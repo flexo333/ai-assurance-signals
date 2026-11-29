@@ -5,9 +5,10 @@
 // a listed, non-blocked source and be on that source's own host (its homepage
 // host, or one of its `hosts`), so seeding can never widen the allow-list.
 //
-// Re-checks: items stored as "irrelevant" under an older prompt, re-fetched
-// and re-analysed a few at a time (within the daily Gemini budget) so items
-// the v3 Financial Services scope now accepts aren't lost.
+// Re-checks: items stored under an older prompt, re-fetched and re-analysed a
+// few at a time (within the daily Gemini budget): "irrelevant" ones so items
+// the v3 Financial Services scope now accepts aren't lost, and published ones
+// so new fields (v4 risks, #55) are backfilled without ever downgrading them.
 
 import { canonicalUrl, itemId } from "./text-pure.js";
 
@@ -65,23 +66,41 @@ export function planSeeds(entries, sources, knownIds = new Set()) {
   return { seeds, rejected };
 }
 
+const PUBLISHED = new Set(["summarised", "headline-only"]);
+
 /**
- * Stored items to re-analyse: status "irrelevant", analysed under a prompt
- * older than `promptVersion`, from news, industry or vendor sources or a
- * financial-services source, newest first, at most `limit`. Each keeps its id,
- * title and dates so the record is replaced in place.
+ * Stored items to re-analyse under a newer `promptVersion`, at most `limit`:
+ * published items (summarised, headline-only) from any unblocked source, so a
+ * new prompt field such as risks (#55) is backfilled; then "irrelevant" items
+ * from news, industry or vendor sources or a financial-services source (#31).
+ * Published first, newest first within each group. Each keeps its id, title
+ * and dates so the record is replaced in place.
  */
 export function pickRechecks(items, sources, { limit = 0, promptVersion }) {
   if (!limit) return [];
   const byId = new Map(sources.map((s) => [s.id, s]));
   return items
-    .filter((i) => i.status === "irrelevant" && (i.provenance?.promptVersion ?? 0) < promptVersion)
-    .filter((i) => !((i.recheck?.promptVersion ?? 0) >= promptVersion)) // already tried (page unavailable)
+    .filter((i) => (PUBLISHED.has(i.status) || i.status === "irrelevant") && (i.provenance?.promptVersion ?? 0) < promptVersion)
+    .filter((i) => !((i.recheck?.promptVersion ?? 0) >= promptVersion)) // already tried (page unavailable, or kept on re-check)
     .filter((i) => {
       const s = byId.get(i.sourceId);
-      return s && s.status !== "blocked" && (["news", "industry", "vendor"].includes(s.authority) || s.sector === "financial-services");
+      return s && s.status !== "blocked" && (PUBLISHED.has(i.status) || ["news", "industry", "vendor"].includes(s.authority) || s.sector === "financial-services");
     })
-    .sort((a, b) => String(b.publishedAt || b.fetchedAt).localeCompare(String(a.publishedAt || a.fetchedAt)))
+    .sort((a, b) => PUBLISHED.has(b.status) - PUBLISHED.has(a.status) || String(b.publishedAt || b.fetchedAt).localeCompare(String(a.publishedAt || a.fetchedAt)))
     .slice(0, limit)
     .map((i) => ({ id: i.id, url: i.url, sourceId: i.sourceId, title: i.title, publishedAt: i.publishedAt ?? null, fetchedAt: i.fetchedAt, recheck: true }));
+}
+
+const RANK = { summarised: 2, "headline-only": 1 };
+
+/**
+ * The record to store for a re-check. A re-check never downgrades a published
+ * item: when the new analysis ranks lower (summarised > headline-only > the
+ * rest), the stored item is kept as it was, with only the new risks tags (#55)
+ * added and `recheck` marking it done for this prompt version.
+ */
+export function mergeRecheck(prev, next, { promptVersion, now = new Date().toISOString() }) {
+  if (!prev || (RANK[next.status] ?? 0) >= (RANK[prev.status] ?? 0)) return next;
+  const risks = next.classification?.risks ?? prev.classification?.risks ?? [];
+  return { ...prev, classification: { ...prev.classification, risks }, recheck: { promptVersion, keptOver: next.status, at: now } };
 }

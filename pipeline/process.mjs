@@ -21,6 +21,7 @@ import { PROMPT_VERSION } from "./lib/prompt.js";
 import { loadRisks } from "./lib/risks.js";
 import { sleep, resolveModelChain, ModelHealth, Pacer } from "./lib/gemini.js";
 import { analyseItem, failedItemAction } from "./lib/analyse-item.js";
+import { mergeRecheck } from "./lib/seeds.js";
 
 const args = process.argv.slice(2);
 const val = (n, d) => (args.includes(n) ? args[args.indexOf(n) + 1] : d);
@@ -37,6 +38,8 @@ if (!process.env.GEMINI_API_KEY) throw new Error("GEMINI_API_KEY not set");
 const collected = JSON.parse(await readFile(inputPath, "utf8"));
 const sources = new Map((await loadSources()).map((s) => [s.id, s]));
 const risks = await loadRisks();
+// Stored records of re-checked items, so a re-check never downgrades one (#55).
+const stored = collected.items.some((i) => i.seed === "recheck") ? new Map((await loadItems()).map((i) => [i.id, i])) : new Map();
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 const stats = { collected: collected.items.length, summarised: 0, headlineOnly: 0, irrelevant: 0, unvetted: 0, skipped: 0, failed: 0, calls: 0, retries: 0 };
@@ -111,7 +114,8 @@ for (const item of collected.items) {
     console.error(`✗ ${item.sourceId} ${item.title}: ${res?.error?.message || res?.error}`);
     continue;
   }
-  const r = res.record;
+  const r = item.seed === "recheck" ? mergeRecheck(stored.get(item.id), res.record, { promptVersion: PROMPT_VERSION }) : res.record;
+  if (r.recheck?.keptOver) console.log(`= re-check kept ${r.status} over ${r.recheck.keptOver}: ${r.sourceId} ${r.id}`);
   if (r.status === "summarised") stats.summarised++;
   else if (r.status === "headline-only") stats.headlineOnly++;
   else if (r.status === "unvetted") stats.unvetted++;

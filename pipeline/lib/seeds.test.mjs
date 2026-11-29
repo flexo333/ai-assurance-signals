@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { planSeeds, pickRechecks, sourceHosts } from "./seeds.js";
+import { planSeeds, pickRechecks, mergeRecheck, sourceHosts } from "./seeds.js";
 import { canonicalUrl, itemId } from "./text-pure.js";
 
 const sources = [
@@ -47,7 +47,7 @@ test("pickRechecks: old-prompt irrelevant news/industry/FS items, newest first, 
     mk("a11", "apra", 1), // official, but an FS source
     mk("a13", "nist", 2), // standards, not FS: not re-checked
     mk("a14", "itnews", 3), // already v3
-    mk("a15", "itnews", 2, { status: "summarised" }),
+    mk("a15", "itnews", 2, { status: "unvetted" }), // never re-checked
     mk("a16", "oaic", 2), // blocked
     mk("a17", "itnews", 2, { recheck: { promptVersion: 3, failedAt: "2026-11-25" } }), // tried, page gone
   ];
@@ -60,4 +60,43 @@ test("pickRechecks: old-prompt irrelevant news/industry/FS items, newest first, 
   const undated = pickRechecks([mk("a18", "itnews", 2, { publishedAt: undefined, fetchedAt: "2026-10-30T00:00:00Z" })], sources, { limit: 1, promptVersion: 3 });
   assert.equal(undated[0].publishedAt, null);
   assert.ok("publishedAt" in JSON.parse(JSON.stringify(undated[0])));
+});
+
+test("#55: pickRechecks backfills published items from any source, before irrelevant ones", () => {
+  const mk = (id, sourceId, status, o = {}) => ({ id, sourceId, url: `https://x/${id}`, title: id, status, publishedAt: `2026-11-${id.slice(-2)}T00:00:00Z`, provenance: { promptVersion: 3 }, ...o });
+  const items = [
+    mk("b10", "itnews", "irrelevant"),
+    mk("b11", "nist", "summarised"), // standards source: picked because it is published
+    mk("b12", "itnews", "headline-only"),
+    mk("b13", "nist", "irrelevant"), // standards, irrelevant: not re-checked
+    mk("b14", "itnews", "summarised", { provenance: { promptVersion: 4 } }), // current
+    mk("b15", "itnews", "summarised", { recheck: { promptVersion: 4, keptOver: "irrelevant" } }), // already kept on re-check
+    mk("b16", "oaic", "summarised"), // blocked
+  ];
+  assert.deepEqual(pickRechecks(items, sources, { limit: 10, promptVersion: 4 }).map((x) => x.id), ["b12", "b11", "b10"]);
+  assert.deepEqual(pickRechecks(items, sources, { limit: 1, promptVersion: 4 }).map((x) => x.id), ["b12"]);
+});
+
+test("#55: mergeRecheck never downgrades a published item, but adds its risks", () => {
+  const opts = { promptVersion: 4, now: "2026-11-29T00:00:00Z" };
+  const prev = { id: "x", status: "summarised", summary: "S", classification: { theme: "regulator-guidance", significance: 4 }, provenance: { promptVersion: 3 } };
+  const summarised = { id: "x", status: "summarised", summary: "S2", classification: { theme: "regulator-guidance", risks: ["2.2"] }, provenance: { promptVersion: 4 } };
+  const headline = { id: "x", status: "headline-only", classification: { theme: "regulator-guidance", risks: ["7.4"] }, provenance: { promptVersion: 4 } };
+  const irrelevant = { id: "x", status: "irrelevant", provenance: { promptVersion: 4 } };
+
+  assert.equal(mergeRecheck(prev, summarised, opts), summarised); // success: normal save
+  assert.equal(mergeRecheck(undefined, irrelevant, opts), irrelevant); // nothing stored
+  assert.equal(mergeRecheck({ ...prev, status: "headline-only" }, headline, opts), headline); // same rank: fresh record
+
+  const kept = mergeRecheck(prev, headline, opts);
+  assert.equal(kept.status, "summarised");
+  assert.equal(kept.summary, "S");
+  assert.deepEqual(kept.classification, { theme: "regulator-guidance", significance: 4, risks: ["7.4"] });
+  assert.deepEqual(kept.provenance, { promptVersion: 3 }); // content still from v3
+  assert.deepEqual(kept.recheck, { promptVersion: 4, keptOver: "headline-only", at: "2026-11-29T00:00:00Z" });
+
+  const keptIrr = mergeRecheck({ ...prev, status: "headline-only" }, irrelevant, opts);
+  assert.equal(keptIrr.status, "headline-only");
+  assert.deepEqual(keptIrr.classification.risks, []);
+  assert.deepEqual(pickRechecks([{ ...keptIrr, sourceId: "itnews", url: "u" }], sources, { limit: 5, promptVersion: 4 }), []); // not picked again
 });

@@ -2,8 +2,9 @@
 // Usage: node build-collect-event.mjs [--since-days N] [--max-items 60] [--only a,b] [--recheck N] > event.json
 //
 // Seeds (#31): unknown URLs from data/seed-urls.yaml (validated against the
-// allow-list), plus up to --recheck N stored "irrelevant" items analysed under
-// an older PROMPT_VERSION, re-fetched and re-analysed under the current one.
+// allow-list), plus up to --recheck N stored items (published first, then
+// "irrelevant") analysed under an older PROMPT_VERSION, re-fetched and
+// re-analysed under the current one (lib/seeds.js pickRechecks, mergeRecheck).
 //
 // Default window reaches back to ARCHIVE_START. Feeds only hold their recent
 // items, so this costs little, and it means the archive backfills itself:
