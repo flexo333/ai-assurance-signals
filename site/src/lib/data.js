@@ -238,7 +238,7 @@ export const fmtDay = (ymd) => dayFmt.format(new Date(`${ymd}T00:00:00Z`));
 
 // ── AI risk register (#54, #56) ──────────────────────────────────────────
 // data/risk-register.yaml: MIT AI Risk Repository subdomains mapped to APRA
-// standards. Items carry `risks: ["2.2", ...]` once tagged (#55); untagged
+// standards. Items carry `classification.risks: ["2.2", ...]` once tagged (#55); untagged
 // items count as [].
 
 /** "2.2" → "2-2": a URL slug without dots, for /risks/<slug>/. */
@@ -255,7 +255,7 @@ export function loadRiskRegister() {
   return registerCache;
 }
 
-export const hasRisk = (item, id) => (item.risks || []).includes(id);
+export const hasRisk = (item, id) => (item.classification?.risks || []).includes(id);
 
 /** Publishable stories with any item tagged with risk `id`, newest first (grouped like other pages). */
 export const riskStories = (id, data) => storiesWhere((i) => hasRisk(i, id), data);

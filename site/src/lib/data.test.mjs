@@ -96,10 +96,10 @@ test("loadRiskRegister: 24 risks, slugs, domains and APRA sources resolve", () =
 
 test("riskStories: publishable items tagged with the id, newest first; missing risks = []", () => {
   const items = [
-    { id: "old", status: "summarised", risks: ["2.2"], publishedAt: "2026-10-01T00:00:00Z" },
-    { id: "new", status: "headline-only", risks: ["1.1", "2.2"], publishedAt: "2026-11-01T00:00:00Z" },
-    { id: "irrelevant", status: "irrelevant", risks: ["2.2"], publishedAt: "2026-11-02T00:00:00Z" },
-    { id: "other", status: "summarised", risks: ["1.1"], publishedAt: "2026-11-03T00:00:00Z" },
+    { id: "old", status: "summarised", classification: { risks: ["2.2"] }, publishedAt: "2026-10-01T00:00:00Z" },
+    { id: "new", status: "headline-only", classification: { risks: ["1.1", "2.2"] }, publishedAt: "2026-11-01T00:00:00Z" },
+    { id: "irrelevant", status: "irrelevant", classification: { risks: ["2.2"] }, publishedAt: "2026-11-02T00:00:00Z" },
+    { id: "other", status: "summarised", classification: { risks: ["1.1"] }, publishedAt: "2026-11-03T00:00:00Z" },
     { id: "untagged", status: "summarised", publishedAt: "2026-11-04T00:00:00Z" },
   ];
   const data = { items, itemsById: new Map(items.map((i) => [i.id, i])), alsoOf: new Map(), leadOf: new Map() };
