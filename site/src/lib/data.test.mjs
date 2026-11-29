@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { consultations, keyDates, isFinancialServices, fsGroupOf, sectionOf, editionItemCount, editionLabel } from "./data.js";
+import { consultations, keyDates, isFinancialServices, fsGroupOf, sectionOf, editionItemCount, editionLabel, loadRiskRegister, riskStories, hasRisk } from "./data.js";
 
 const TODAY = "2026-11-29";
 const consult = (id, extra = {}, cls = {}) => ({
@@ -78,4 +78,32 @@ test("editionItemCount counts grouped coverage; editionLabel formats the week", 
   const e = { topSignals: [{ id: "a", also: ["b", "c"] }], sections: [{ items: [{ id: "d" }], more: [{ id: "e" }] }] };
   assert.equal(editionItemCount(e), 5);
   assert.equal(editionLabel("2026-W48"), "Week 48, 2026");
+});
+
+test("loadRiskRegister: 24 risks, slugs, domains and APRA sources resolve", () => {
+  const { risks, domains, sources } = loadRiskRegister();
+  assert.equal(risks.length, 24);
+  assert.equal(new Set(risks.map((r) => r.slug)).size, risks.length);
+  const r = risks.find((x) => x.id === "2.2");
+  assert.equal(r.slug, "2-2");
+  assert.equal(r.domain, "2");
+  for (const x of risks) {
+    assert.ok(domains[x.domain], `domain for ${x.id}`);
+    assert.ok(["introduced", "heightened"].includes(x.nature), `nature for ${x.id}`);
+    for (const a of x.apra) assert.ok(sources[a.source], `source ${a.source} for ${x.id}`);
+  }
+});
+
+test("riskStories: publishable items tagged with the id, newest first; missing risks = []", () => {
+  const items = [
+    { id: "old", status: "summarised", risks: ["2.2"], publishedAt: "2026-10-01T00:00:00Z" },
+    { id: "new", status: "headline-only", risks: ["1.1", "2.2"], publishedAt: "2026-11-01T00:00:00Z" },
+    { id: "irrelevant", status: "irrelevant", risks: ["2.2"], publishedAt: "2026-11-02T00:00:00Z" },
+    { id: "other", status: "summarised", risks: ["1.1"], publishedAt: "2026-11-03T00:00:00Z" },
+    { id: "untagged", status: "summarised", publishedAt: "2026-11-04T00:00:00Z" },
+  ];
+  const data = { items, itemsById: new Map(items.map((i) => [i.id, i])), alsoOf: new Map(), leadOf: new Map() };
+  assert.deepEqual(riskStories("2.2", data).map((s) => s.lead.id), ["new", "old"]);
+  assert.deepEqual(riskStories("9.9", data), []);
+  assert.ok(!hasRisk(items[4], "2.2"));
 });

@@ -235,3 +235,27 @@ export function sectionStories(sectionId, data) {
 
 const dayFmt = new Intl.DateTimeFormat("en-AU", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 export const fmtDay = (ymd) => dayFmt.format(new Date(`${ymd}T00:00:00Z`));
+
+// ── AI risk register (#54, #56) ──────────────────────────────────────────
+// data/risk-register.yaml: MIT AI Risk Repository subdomains mapped to APRA
+// standards. Items carry `risks: ["2.2", ...]` once tagged (#55); untagged
+// items count as [].
+
+/** "2.2" → "2-2": a URL slug without dots, for /risks/<slug>/. */
+export const riskSlug = (id) => String(id).replace(/\./g, "-");
+
+let registerCache;
+/** The register, with each risk's `slug` and `domain` ("2" for "2.2"). */
+export function loadRiskRegister() {
+  if (registerCache) return registerCache;
+  const file = join(DATA, "risk-register.yaml");
+  const reg = existsSync(file) ? parse(readFileSync(file, "utf8")) : {};
+  const risks = (reg.risks || []).map((r) => ({ ...r, id: String(r.id), slug: riskSlug(r.id), domain: String(r.id).split(".")[0], apra: r.apra || [] }));
+  registerCache = { verified: reg.verified || {}, sources: reg.sources || {}, domains: reg.domains || {}, risks };
+  return registerCache;
+}
+
+export const hasRisk = (item, id) => (item.risks || []).includes(id);
+
+/** Publishable stories with any item tagged with risk `id`, newest first (grouped like other pages). */
+export const riskStories = (id, data) => storiesWhere((i) => hasRisk(i, id), data);
