@@ -158,3 +158,13 @@ test("#21: an all-models 503 wave or unreadable replies fail the item, not the r
   assert.equal(failedItemAction({ res: busy, noModels: false, ...limits, calls: 120 }), "skip");
   assert.equal(failedItemAction({ res: busy, noModels: false, ...limits, retries: 60 }), "skip");
 });
+
+test("#55: risks tags land in classification, unknown ids dropped", async () => {
+  const risks = [{ id: "2.2", name: "Security", gist: "g" }, { id: "7.4", name: "Transparency", gist: "g" }];
+  let config;
+  const ai = { models: { generateContent: async (req) => { config = req.config; return reply({ quotes: GOOD, risks: ["7.4", "1.1"] }); } } };
+  const r = await analyseItem(ai, { source, item, chain: ["m"], risks });
+  assert.deepEqual(r.record.classification.risks, ["7.4"]);
+  assert.deepEqual(config.responseSchema.properties.risks.items.enum, ["2.2", "7.4"]);
+  assert.match(config.systemInstruction, /7\.4 Transparency: g/);
+});

@@ -18,6 +18,7 @@ import { GoogleGenAI } from "@google/genai";
 import { loadSources } from "./lib/sources.js";
 import { saveItem, saveSeen, loadItems } from "./lib/store.js";
 import { PROMPT_VERSION } from "./lib/prompt.js";
+import { loadRisks } from "./lib/risks.js";
 import { sleep, resolveModelChain, ModelHealth, Pacer } from "./lib/gemini.js";
 import { analyseItem, failedItemAction } from "./lib/analyse-item.js";
 
@@ -35,6 +36,7 @@ if (!process.env.GEMINI_API_KEY) throw new Error("GEMINI_API_KEY not set");
 
 const collected = JSON.parse(await readFile(inputPath, "utf8"));
 const sources = new Map((await loadSources()).map((s) => [s.id, s]));
+const risks = await loadRisks();
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 const stats = { collected: collected.items.length, summarised: 0, headlineOnly: 0, irrelevant: 0, unvetted: 0, skipped: 0, failed: 0, calls: 0, retries: 0 };
@@ -85,6 +87,7 @@ for (const item of collected.items) {
       retryBudget: Math.max(0, MAX_RETRIES - stats.retries),
       chain: avail,
       beforeCall: (m) => pacer.wait(m),
+      risks,
     });
     stats.calls += res.calls;
     stats.retries += res.retries ?? 0;

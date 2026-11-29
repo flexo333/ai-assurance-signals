@@ -137,7 +137,7 @@ test("ModelHealth: 404 dead, 429 exhausted, 503 cools down then recovers", () =>
 
 test("#31: v3 schema carries deployment, financial-services and is_financial_services", async () => {
   const { PROMPT_VERSION, ITEM_KINDS, THEMES, SYSTEM_PROMPT } = await import("./prompt.js");
-  assert.equal(PROMPT_VERSION, 3);
+  assert.ok(PROMPT_VERSION >= 3);
   assert.ok(ITEM_KINDS.includes("deployment"));
   assert.ok(THEMES.includes("financial-services"));
   assert.equal(ANALYSIS_SCHEMA.properties.is_financial_services.type, "BOOLEAN");
@@ -246,4 +246,33 @@ test("#21: ModelHealth backs off exponentially on consecutive 503s and resets on
   h.recordSuccess("b");
   hit();
   assert.equal(h.nextRecoveryMs(chain), 1000); // strike counter reset
+});
+
+test("#55: risks parse keeps known register ids, deduped, at most 3; default []", async () => {
+  const { PROMPT_VERSION } = await import("./prompt.js");
+  assert.equal(PROMPT_VERSION, 4);
+  const ids = ["1.1", "2.2", "4.3", "7.3"];
+  const p = (risks) => parseAnalysis(JSON.stringify({ is_ai_governance: true, risks }), ids).risks;
+  assert.deepEqual(p(["2.2", "9.9", "2.2", "7.3"]), ["2.2", "7.3"]);
+  assert.deepEqual(p(["1.1", "2.2", "4.3", "7.3"]), ["1.1", "2.2", "4.3"]);
+  assert.deepEqual(p(undefined), []);
+  assert.deepEqual(p("2.2"), []);
+  assert.deepEqual(parseAnalysis(JSON.stringify({ is_ai_governance: true, risks: ["2.2"] })).risks, []); // no register → no tags
+});
+
+test("#55: prompt and schema carry the register's ids", async () => {
+  const { buildSystemPrompt, buildAnalysisSchema } = await import("./prompt.js");
+  const { loadRisks } = await import("./risks.js");
+  const risks = await loadRisks();
+  assert.equal(risks.length, 24);
+  assert.ok(risks.every((r) => r.id && r.name && r.gist && r.gist.length < 320));
+  const prompt = buildSystemPrompt(risks);
+  for (const r of risks) assert.ok(prompt.includes(`  ${r.id} ${r.name}: `), r.id);
+  assert.match(prompt, /substantively addresses/);
+  assert.ok(!buildSystemPrompt().includes("- risks:"));
+  const schema = buildAnalysisSchema(risks.map((r) => r.id));
+  assert.deepEqual(schema.properties.risks.items.enum, risks.map((r) => r.id));
+  assert.ok(schema.required.includes("risks") && schema.propertyOrdering.includes("risks"));
+  assert.equal(buildAnalysisSchema([]), ANALYSIS_SCHEMA); // an empty enum is invalid for Gemini
+  assert.equal(ANALYSIS_SCHEMA.properties.risks, undefined);
 });

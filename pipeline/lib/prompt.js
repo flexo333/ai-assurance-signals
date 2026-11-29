@@ -8,7 +8,8 @@
 // v2: item_kind + significance calibration for products/business/predictions (#13)
 // v3: financial-services scope — substantive FS AI signals pass the gate,
 //     "deployment" kind, "financial-services" theme, is_financial_services flag (#31)
-export const PROMPT_VERSION = 3;
+// v4: risks tags from data/risk-register.yaml (#55)
+export const PROMPT_VERSION = 4;
 
 export const THEMES = [
   "policy-legislation",
@@ -47,7 +48,7 @@ export const ITEM_KINDS = [
   "other",
 ];
 
-export const SYSTEM_PROMPT = `You are the analyst for "AI Assurance Signals", a weekly digest of AI assurance and AI governance developments for an Australian audience: risk and compliance professionals, AI practitioners, and company directors.
+const BASE_PROMPT = `You are the analyst for "AI Assurance Signals", a weekly digest of AI assurance and AI governance developments for an Australian audience: risk and compliance professionals, AI practitioners, and company directors.
 
 You will receive ONE item (metadata + source text). Work ONLY from that source text. Never add facts, figures, dates or names that are not in it.
 
@@ -67,10 +68,23 @@ You will receive ONE item (metadata + source text). Work ONLY from that source t
 - Significance calibration: rate by impact on how organisations must govern or assure AI. Product launches, vendor announcements, business news and prediction/trend pieces are at most 2, unless they directly change legal, regulatory or assurance obligations. A deployment is rated 1–5 on its operational-risk and assurance significance for a regulated institution: a bank-scale AI code or data migration, or AI in a critical operation, can be 4–5; a narrow internal tool is 1–2. A vendor's customer story without the customer's concrete operational detail is product (at most 2), not deployment.
 - is_consultation: true if it invites public submissions/feedback; closing_date (YYYY-MM-DD) ONLY if the text states it, with closing_date_quote = the exact source passage stating that date.
 - dates_mentioned: future commencement dates, deadlines or milestones stated in the text, each with quote = the exact source passage stating that date. Omit any date you cannot quote.
-
+{{RISKS}}
 3. If false, set the text fields to empty strings and arrays to [].
 
 Use Australian English.`;
+
+/**
+ * The system prompt, with the risk register (#55) as a tagging list.
+ * risks = [{ id, name, gist }] (lib/risks.js); [] leaves the risks field out.
+ */
+export function buildSystemPrompt(risks = []) {
+  const section = risks.length
+    ? `- risks: ids of up to 3 AI risks below that the item substantively addresses (a control, standard, guidance, incident, research finding or regulatory action concerning that risk). Do not tag a risk the item only mentions in passing; use [] when none applies.\n${risks.map((r) => `  ${r.id} ${r.name}: ${r.gist}`).join("\n")}\n`
+    : "";
+  return BASE_PROMPT.replace("{{RISKS}}", section);
+}
+
+export const SYSTEM_PROMPT = buildSystemPrompt();
 
 export const ANALYSIS_SCHEMA = {
   type: "OBJECT",
@@ -120,13 +134,27 @@ export const ANALYSIS_SCHEMA = {
   ],
 };
 
+/** The response schema; with risk ids, adds `risks` (an enum array). */
+export function buildAnalysisSchema(riskIds = []) {
+  if (!riskIds.length) return ANALYSIS_SCHEMA;
+  return {
+    ...ANALYSIS_SCHEMA,
+    properties: { ...ANALYSIS_SCHEMA.properties, risks: { type: "ARRAY", items: { type: "STRING", enum: riskIds }, description: "0–3 risk register ids" } },
+    required: [...ANALYSIS_SCHEMA.required, "risks"],
+    propertyOrdering: [...ANALYSIS_SCHEMA.propertyOrdering, "risks"],
+  };
+}
+
 const clampInt = (v, lo, hi, dflt) => {
   const n = Math.round(Number(v));
   return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : dflt;
 };
 
-/** Model JSON → normalised analysis, or null if malformed (treated as retryable). */
-export function parseAnalysis(text) {
+/**
+ * Model JSON → normalised analysis, or null if malformed (treated as retryable).
+ * risks keeps known `riskIds` only, deduped, at most 3; missing → [].
+ */
+export function parseAnalysis(text, riskIds = []) {
   let o;
   try {
     o = JSON.parse(text);
@@ -157,6 +185,7 @@ export function parseAnalysis(text) {
       .map((d) => ({ date: str(d?.date), what: str(d?.what), quote: str(d?.quote) }))
       .filter((d) => d.date && d.what)
       .slice(0, 6),
+    risks: [...new Set((Array.isArray(o.risks) ? o.risks : []).map(String).filter((r) => riskIds.includes(r)))].slice(0, 3),
   };
 }
 
