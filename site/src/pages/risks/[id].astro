@@ -1,0 +1,57 @@
+---
+import Base from "../../layouts/Base.astro";
+import ItemCard from "../../components/ItemCard.astro";
+import { loadAll, loadRiskRegister, riskStories, consultations, hasRisk, fmtDay, AUTHORITY_LABEL } from "../../lib/data.js";
+export function getStaticPaths() {
+  return loadRiskRegister().risks.map((risk: any) => ({ params: { id: risk.slug }, props: { risk } }));
+}
+const { risk } = Astro.props;
+const all = loadAll();
+const { domains, sources } = loadRiskRegister();
+const stories = riskStories(risk.id, all);
+const open = consultations(all.items).open.filter((i: any) => hasRisk(i, risk.id));
+const title = (i: any) => (i.status === "summarised" ? i.headline : i.title);
+---
+<Base title={`${risk.id} ${risk.name}`} description={`AI risk ${risk.id}: ${risk.name}. MIT definition, APRA mapping and tagged signals.`}>
+  <p class="kicker"><a href="/risks/">AI risk register</a> · {risk.domain}. {domains[risk.domain]}</p>
+  <h1>{risk.id} {risk.name}</h1>
+  <blockquote class="intro">
+    <p>{risk.definition}</p>
+    <p class="muted small">Definition: <a href="https://airisk.mit.edu/risks" rel="noopener">MIT AI Risk Repository</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</p>
+  </blockquote>
+  <p><strong>{risk.nature === "introduced" ? "Introduced" : "Heightened"}</strong> <span class="muted">({risk.nature === "introduced" ? "a risk AI creates" : "an existing risk AI makes worse"})</span> · <strong>FS relevance:</strong> {risk.fs_relevance}</p>
+
+  <h2>APRA mapping</h2>
+  {risk.apra.length === 0 ? <p class="muted">No defensible link to an APRA prudential standard.</p> : (
+    <ul class="dated">
+      {risk.apra.map((a: any) => (
+        <li>
+          <span class="dated__date">{a.standard} · {a.category}</span>
+          <q>{a.evidence}</q>
+          <div class="small">{sources[a.source] ? <a href={sources[a.source].url} rel="noopener">{sources[a.source].name}</a> : a.source}</div>
+        </li>
+      ))}
+    </ul>
+  )}
+  {risk.note && <p class="muted small">{risk.note}</p>}
+
+  {open.length > 0 && (
+    <section>
+      <h2>Open consultations</h2>
+      <ul class="dated">
+        {open.map((i: any) => (
+          <li>
+            <span class="dated__date">Closes {fmtDay(i.classification.closing_date)}</span>
+            <a href={i.url} rel="noopener">{title(i)}</a>
+            <span class="muted small"> · <span class={`badge badge--${i.authority}`}>{AUTHORITY_LABEL[i.authority]}</span> {i.sourceName}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section>
+    <h2>Signals</h2>
+    {stories.length === 0 ? <p class="muted">No signals have been tagged with this risk yet.</p> : stories.map((s: any) => <ItemCard item={s.lead} also={s.also} />)}
+  </section>
+</Base>

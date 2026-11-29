@@ -1,0 +1,33 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadAll, loadRiskRegister, riskStories, fmtDay } from "../../lib/data.js";
+const all = loadAll();
+const { domains, risks, verified } = loadRiskRegister();
+const groups = Object.entries(domains).map(([id, name]) => ({
+  id,
+  name,
+  risks: risks.filter((r: any) => r.domain === id).map((r: any) => ({ ...r, count: riskStories(r.id, all).length })),
+}));
+const standards = (r: any) => [...new Set(r.apra.map((a: any) => a.standard))].join(", ");
+---
+<Base title="AI risk register" description="AI risks from MIT's AI Risk Repository, mapped to APRA prudential standards, with the signals tagged against each.">
+  <h1>AI risk register</h1>
+  <p class="lede">The AI risks this digest tracks, using the domain taxonomy of the <a href="https://airisk.mit.edu/risks" rel="noopener">MIT AI Risk Repository</a>.</p>
+  <p>Each risk is marked <strong>introduced</strong> (a risk AI creates) or <strong>heightened</strong> (an existing risk AI makes worse), rated for relevance to Australian regulated financial services, and mapped to the APRA prudential standards it falls under, with APRA's own words quoted as evidence. Items are tagged against these risks when they are summarised; see the <a href="/methodology/">methodology</a>.</p>
+  <p class="muted small">Risk names and definitions: <a href="https://airisk.mit.edu/risks" rel="noopener">MIT AI Risk Repository</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. The ratings and APRA mapping are editorial judgements, checked against the sources on {fmtDay(String(verified.apra))}.</p>
+
+  {groups.map((g) => (
+    <section>
+      <h2>{g.id}. {g.name}</h2>
+      <ul class="archive">
+        {g.risks.map((r: any) => (
+          <li>
+            <span class="muted">{r.id}</span> <a href={`/risks/${r.slug}/`}>{r.name}</a>{" "}
+            <span class={`tag${r.nature === "introduced" ? " tag--accent" : ""}`}>{r.nature === "introduced" ? "Introduced" : "Heightened"}</span>
+            <br /><span class="muted small">FS relevance: {r.fs_relevance} · APRA: {standards(r) || "no direct link"} · {r.count} {r.count === 1 ? "signal" : "signals"}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>
