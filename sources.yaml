@@ -199,6 +199,17 @@ sources:
     method: citizen-space
     ai_specific: false
 
+  # APRA's 2026 AI letter cites ASD advice on frontier models (#57). The site
+  # reset connections from the dev sandbox (2026-11-29), so the ingest method
+  # is unverified: source-check autodiscovers feeds from the homepage.
+  - id: asd-acsc
+    name: Australian Signals Directorate (ACSC)
+    authority: official
+    jurisdiction: AU-federal
+    homepage: https://www.cyber.gov.au/about-us/view-all-content/news-and-media
+    ai_specific: false
+    status: pending
+
   # ── Regulators (official) ──────────────────────────────────────────────────
   - id: oaic
     name: Office of the Australian Information Commissioner
