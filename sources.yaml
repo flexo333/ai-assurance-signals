@@ -474,6 +474,109 @@ sources:
     homepage: https://lawcouncil.au/media/media-releases
     ai_specific: false
 
+  # ── AI controls & threat catalogues, assurance profession (standards, #57) ──
+  - id: owasp-genai
+    name: OWASP GenAI Security Project
+    authority: standards
+    jurisdiction: INTL
+    homepage: https://genai.owasp.org/
+    feed: https://genai.owasp.org/feed/
+    discover: false
+    ai_specific: true
+    status: pending
+
+  - id: mitre-atlas
+    name: MITRE ATLAS
+    authority: standards
+    jurisdiction: INTL
+    homepage: https://atlas.mitre.org/
+    ai_specific: true
+    status: blocked
+    blocked_reason: "JavaScript-only site: no feed, sitemap or crawlable listing (releases are published on GitHub)"
+
+  - id: csa
+    name: Cloud Security Alliance (AI Controls Matrix, AI research)
+    authority: standards
+    jurisdiction: INTL
+    homepage: https://cloudsecurityalliance.org/
+    # One site-wide feed (blog + press releases); cloud/PQC/zero-trust posts
+    # go through the keyword pre-filter.
+    feed: https://cloudsecurityalliance.org/feed
+    discover: false
+    ai_specific: false
+    status: pending
+
+  # Professional bodies that set assurance standards: ISACA (COBIT, ITAF, AAIA)
+  # and the IIA (Global Internal Audit Standards, AI Auditing Framework).
+  - id: isaca
+    name: ISACA (Press Releases & ISACA Now)
+    authority: standards
+    jurisdiction: INTL
+    homepage: https://www.isaca.org/about-us/newsroom
+    # The sitemap has no lastmod; the newsroom and blog listings are newest first.
+    method: listing
+    listing:
+      - https://www.isaca.org/about-us/newsroom
+      - https://www.isaca.org/resources/news-and-trends/isaca-now-blog
+    include: "^https://www\\.isaca\\.org/(about-us/newsroom/press-releases|resources/news-and-trends/isaca-now-blog)/202[6-9]/[^/?#]+$"
+    max_pages: 20
+    ai_specific: false
+    status: pending
+
+  - id: iia
+    name: The Institute of Internal Auditors (IIA)
+    authority: standards
+    jurisdiction: INTL
+    homepage: https://www.theiia.org/
+    method: sitemap
+    sitemap: https://www.theiia.org/sitemap.xml
+    include: "^https://www\\.theiia\\.org/en/content/(communications/press-releases|articles/(tone-at-the-top|global-best-practices)|research/foundation|position-papers)/202[6-9]/([a-z]+/)?[^/?#]+/$"
+    exclude: "/20\\d\\d/(january|february|march|april|may|june|july|august|september|october|november|december)/$"
+    max_pages: 20
+    ai_specific: false
+    status: pending
+
+  # ── AI risk & evaluation research (research, #57) ──────────────────────────
+  - id: mit-ai-risk
+    name: MIT AI Risk Repository (blog & updates)
+    authority: research
+    jurisdiction: INTL
+    homepage: https://airisk.mit.edu/blog
+    method: sitemap
+    sitemap: https://airisk.mit.edu/sitemap.xml
+    include: "^https://airisk\\.mit\\.edu/blog/[^/?#]+$"
+    max_pages: 10
+    ai_specific: true
+    status: pending
+
+  - id: metr
+    name: METR (Model Evaluation & Threat Research)
+    authority: research
+    jurisdiction: US
+    homepage: https://metr.org/
+    # Full-content feed (~4.7 MB, 100+ items); parsing tolerates the 5 MB cap.
+    feed: https://metr.org/feed.xml
+    discover: false
+    ai_specific: true
+    status: pending
+
+  - id: apollo-research
+    name: Apollo Research
+    authority: research
+    jurisdiction: UK
+    homepage: https://www.apolloresearch.ai/blog
+    # No feed and no sitemap lastmod. Pages show a date but the extractor
+    # didn't find it (2026-11-29), so items may come through undated.
+    method: listing
+    listing:
+      - https://www.apolloresearch.ai/blog
+      - https://www.apolloresearch.ai/science
+      - https://www.apolloresearch.ai/governance
+    include: "^https://www\\.apolloresearch\\.ai/(blog|science|governance)/[^/?#]+$"
+    max_pages: 10
+    ai_specific: true
+    status: pending
+
   # ── Frontier labs (lab) ────────────────────────────────────────────────────
   - id: anthropic
     name: Anthropic
@@ -575,6 +678,18 @@ sources:
     homepage: https://www.nist.gov/artificial-intelligence
     feeds: [https://www.nist.gov/news-events/news/rss.xml]
     ai_specific: false
+
+  # Draft SPs open for comment (e.g. SP 2400-102 Adversarial ML taxonomy, AI
+  # control overlays); feeds the consultations tracker (#57).
+  - id: nist-csrc
+    name: NIST CSRC (drafts open for comment)
+    authority: standards
+    jurisdiction: US
+    homepage: https://csrc.nist.gov/publications/drafts-open-for-comment
+    feed: https://csrc.nist.gov/CSRC/media/feeds/pubs/drafts-open-for-comment.xml
+    discover: false
+    ai_specific: false
+    status: pending
 
   - id: oecd-ai
     name: OECD.AI
