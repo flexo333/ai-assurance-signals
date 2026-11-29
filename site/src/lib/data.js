@@ -97,7 +97,7 @@ export function consultations(items, today = todayIso()) {
   const c = items.filter((i) => isPublishable(i) && i.classification?.is_consultation);
   const open = c.filter((i) => i.classification.closing_date && i.classification.closing_date >= today)
     .sort((a, b) => a.classification.closing_date.localeCompare(b.classification.closing_date));
-  const cutoff = new Date(Date.now() - 60 * 864e5).toISOString();
+  const cutoff = new Date(Date.parse(today) - 60 * 864e5).toISOString();
   const undated = c.filter((i) => !i.classification.closing_date && (i.publishedAt || i.fetchedAt) >= cutoff)
     .sort((a, b) => String(b.publishedAt).localeCompare(String(a.publishedAt)));
   const closed = c.filter((i) => i.classification.closing_date && i.classification.closing_date < today)
@@ -129,7 +129,7 @@ export function keyDates(curated, items, today = todayIso()) {
       const k = `${d.date}|${d.title.toLowerCase()}`;
       return seen.has(k) ? false : seen.add(k);
     });
-  const yearAgo = todayIso(new Date(Date.now() - 365 * 864e5));
+  const yearAgo = new Date(Date.parse(today) - 365 * 864e5).toISOString().slice(0, 10);
   return {
     upcoming: all.filter((d) => d.date >= today).sort((a, b) => a.date.localeCompare(b.date)),
     recent: all.filter((d) => d.date < today && d.date >= yearAgo).sort((a, b) => b.date.localeCompare(a.date)),
