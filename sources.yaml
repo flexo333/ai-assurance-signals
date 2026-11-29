@@ -14,7 +14,7 @@
 #                 title + feed summary (sitemap: title + body) before the item is
 #                 fetched or sent to Gemini. Protects quota on global feeds (#21, #31)
 #   jurisdiction  AU-federal | AU-NSW | AU-VIC | AU-QLD | AU-WA | AU-SA | AU-TAS | AU-ACT | AU-NT
-#                 | INTL | EU | UK | US | SG | CA | NZ
+#                 | INTL | EU | UK | US | SG | HK | CA | NZ
 #   homepage      the page the checker fetches for feed autodiscovery
 #   feeds         candidate RSS/Atom URLs (unverified guesses are fine; the
 #                 checker also autodiscovers <link rel=alternate> and sitemaps)
@@ -740,6 +740,96 @@ sources:
     jurisdiction: CA
     homepage: https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act
     ai_specific: true
+
+  # ── International financial regulators & standard setters (official, #57) ──
+  # Mostly non-AI output (G-SIB lists, monetary policy, bond tenders): the
+  # keyword pre-filter keeps Gemini quota for AI items.
+  - id: fsb
+    name: Financial Stability Board
+    authority: official
+    jurisdiction: INTL
+    homepage: https://www.fsb.org/
+    feed: https://www.fsb.org/feed/
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: bis
+    name: Bank for International Settlements (incl. Basel Committee, FSI)
+    authority: official
+    jurisdiction: INTL
+    homepage: https://www.bis.org/rss
+    # Press releases (incl. BCBS), BIS/FSI publications and BIS management
+    # speeches. cbspeeches.rss (central bankers' speeches worldwide, ~50 a
+    # week) is left out: high volume, and the speaker isn't the BIS.
+    feeds:
+      - https://www.bis.org/doclist/all_pressrels.rss
+      - https://www.bis.org/doclist/bis_fsi_publs.rss
+      - https://www.bis.org/doclist/mgmtspeeches.rss
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: iosco
+    name: International Organization of Securities Commissions
+    authority: official
+    jurisdiction: INTL
+    homepage: https://www.iosco.org/news/
+    # 403 to the dev sandbox (2026-11-29): method unverified, source-check
+    # autodiscovers from the homepage.
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: boe-pra
+    name: Bank of England / Prudential Regulation Authority
+    authority: official
+    jurisdiction: UK
+    homepage: https://www.bankofengland.co.uk/news
+    # News, speeches and PRA publications. The general publications feed
+    # (working papers, weekly reports) is left out.
+    feeds:
+      - https://www.bankofengland.co.uk/rss/news
+      - https://www.bankofengland.co.uk/rss/speeches
+      - https://www.bankofengland.co.uk/rss/prudential-regulation-publications
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: mas
+    name: Monetary Authority of Singapore
+    authority: official
+    jurisdiction: SG
+    homepage: https://www.mas.gov.sg/news
+    # Served a "Maintenance" page to the dev sandbox for every URL
+    # (2026-11-29), so the sitemap and include pattern are unverified.
+    method: sitemap
+    sitemap: https://www.mas.gov.sg/sitemap.xml
+    include: "^https://www\\.mas\\.gov\\.sg/(news/(media-releases|speeches)|publications/consultations)/20\\d\\d/[^/?#]+$"
+    max_pages: 20
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: hkma
+    name: Hong Kong Monetary Authority
+    authority: official
+    jurisdiction: HK
+    homepage: https://www.hkma.gov.hk/eng/other-information/rss/
+    # Press releases and speeches. Circulars, guidelines and consultations
+    # (e.g. the Oct 2026 "Responsible Adoption of AI" circular) link to
+    # brdr.hkma.gov.hk, a host not yet verified; add those feeds with
+    # `hosts: [brdr.hkma.gov.hk]` once it is.
+    feeds:
+      - https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml
+      - https://www.hkma.gov.hk/eng/other-information/rss/rss_speeches.xml
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
 
   # ── Australian financial institutions & peak bodies (industry, #31) ────────
   # First-party posts about the institution's own AI work. Newsrooms without
