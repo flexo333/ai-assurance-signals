@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { analyseItem } from "./analyse-item.js";
+import { analyseItem, failedItemAction } from "./analyse-item.js";
 
 const TEXT = "APRA has written to all regulated entities setting out its expectations for the use of artificial intelligence. Boards remain accountable for AI risk and must ensure appropriate oversight of models used in decision-making.";
 const source = { name: "APRA", authority: "official", jurisdiction: "AU-federal" };
@@ -147,4 +147,14 @@ test("#21: 503 retries count against retryBudget (not budget), and grounding ret
   assert.equal(capped.retries, 2);
   assert.equal(capped.retryBudgetExhausted, true);
   assert.equal(callsByModel.get("m"), undefined);
+});
+
+test("#21: an all-models 503 wave or unreadable replies fail the item, not the run", () => {
+  const limits = { calls: 5, retries: 10, max: 120, maxRetries: 60 };
+  const busy = { record: null, quotaExhausted: true, modelErrors: [{ model: "m", status: 503, message: "high demand" }] };
+  assert.equal(failedItemAction({ res: busy, noModels: false, ...limits }), "fail");
+  assert.equal(failedItemAction({ res: busy, noModels: true, ...limits }), "skip");
+  assert.equal(failedItemAction({ res: { ...busy, retryBudgetExhausted: true }, noModels: false, ...limits }), "skip");
+  assert.equal(failedItemAction({ res: busy, noModels: false, ...limits, calls: 120 }), "skip");
+  assert.equal(failedItemAction({ res: busy, noModels: false, ...limits, retries: 60 }), "skip");
 });

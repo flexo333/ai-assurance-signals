@@ -19,7 +19,7 @@ import { loadSources } from "./lib/sources.js";
 import { saveItem, saveSeen, loadItems } from "./lib/store.js";
 import { PROMPT_VERSION } from "./lib/prompt.js";
 import { sleep, resolveModelChain, ModelHealth, Pacer } from "./lib/gemini.js";
-import { analyseItem } from "./lib/analyse-item.js";
+import { analyseItem, failedItemAction } from "./lib/analyse-item.js";
 
 const args = process.argv.slice(2);
 const val = (n, d) => (args.includes(n) ? args[args.indexOf(n) + 1] : d);
@@ -99,9 +99,8 @@ for (const item of collected.items) {
     if (res.record || !res.modelErrors?.length || retryCapHit || stats.calls >= MAX || stats.retries >= MAX_RETRIES) break;
   }
   if (!res?.record) {
-    if (res?.quotaExhausted) quotaHit = true;
     if (stats.retries >= MAX_RETRIES) retryCapHit = true;
-    if (quotaHit || retryCapHit || stats.calls >= MAX) {
+    if (failedItemAction({ res, noModels: quotaHit, calls: stats.calls, retries: stats.retries, max: MAX, maxRetries: MAX_RETRIES }) === "skip") {
       stats.skipped++; // retried next run (item stays unknown)
       continue;
     }

@@ -156,3 +156,17 @@ export async function analyseItem(ai, { source, item, allowRetry = true, delayMs
     },
   };
 }
+
+/**
+ * What the run does with an item that got no record (#21).
+ *   "skip": the run is out of models, calls or transient retries. The item
+ *           stays unknown and is collected again next run.
+ *   "fail": only this item failed; carry on with the next one.
+ * res.quotaExhausted is deliberately ignored: it is also true when every model
+ * answers 503 or an unreadable reply, which must not end the run. Real quota
+ * exhaustion shows up as no available models (noModels).
+ */
+export function failedItemAction({ res, noModels, calls, retries, max, maxRetries }) {
+  if (noModels || res?.retryBudgetExhausted || calls >= max || retries >= maxRetries) return "skip";
+  return "fail";
+}
