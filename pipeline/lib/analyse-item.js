@@ -5,14 +5,14 @@
 
 import { verifyQuotes, verifyDate } from "./ground.js";
 import { generateWithFallback, sleep, MODEL_CHAIN } from "./gemini.js";
-import { SYSTEM_PROMPT, ANALYSIS_SCHEMA, PROMPT_VERSION, parseAnalysis, buildUserPrompt } from "./prompt.js";
+import { buildSystemPrompt, buildAnalysisSchema, PROMPT_VERSION, parseAnalysis, buildUserPrompt } from "./prompt.js";
 
-const CONFIG = {
-  systemInstruction: SYSTEM_PROMPT,
+const configFor = (risks) => ({
+  systemInstruction: buildSystemPrompt(risks),
   responseMimeType: "application/json",
-  responseSchema: ANALYSIS_SCHEMA,
+  responseSchema: buildAnalysisSchema(risks.map((r) => r.id)),
   temperature: 0.2,
-};
+});
 
 // Dates feed the consultations tracker and key-dates timeline, so each must be
 // stated in a verbatim source quote (verifyDate) — otherwise it is dropped,
@@ -33,16 +33,18 @@ const classificationOf = (a) => ({
   significance_reason: a.significance_reason,
   is_consultation: a.is_consultation,
   closing_date: a.closing_date,
+  risks: a.risks,
 });
 
 /**
  * @param budget       max completed (200) or 4xx Gemini requests this item may use
  * @param retryBudget  max transient 5xx/overload retries this item may use (#21)
+ * @param risks        risk register [{ id, name, gist }] to tag against (#55, lib/risks.js)
  * @returns { record, calls, retries, retryBudgetExhausted, quotaExhausted, error }
  *   calls = completed/4xx generateContent requests made; retries = transient 5xx/overload attempts.
  *   record.status: "summarised" | "headline-only" | "irrelevant" | "unvetted" (no source text); record null on model failure.
  */
-export async function analyseItem(ai, { source, item, allowRetry = true, delayMs = 0, chain, budget = Infinity, retryBudget = Infinity, beforeCall } = {}) {
+export async function analyseItem(ai, { source, item, allowRetry = true, delayMs = 0, chain, budget = Infinity, retryBudget = Infinity, beforeCall, risks = [] } = {}) {
   const base = {
     id: item.id,
     sourceId: item.sourceId,
@@ -68,13 +70,15 @@ export async function analyseItem(ai, { source, item, allowRetry = true, delayMs
   const modelErrors = [];
   const failedModels = new Set();
   const baseChain = chain || MODEL_CHAIN;
+  const config = configFor(risks);
+  const riskIds = risks.map((r) => r.id);
   const call = async (retryNote) => {
     const healthy = baseChain.filter((m) => !failedModels.has(m));
     const r = await generateWithFallback(ai, {
       chain: healthy.length ? healthy : baseChain,
       contents: buildUserPrompt({ source, item, retryNote }),
-      config: CONFIG,
-      parse: parseAnalysis,
+      config,
+      parse: (t) => parseAnalysis(t, riskIds),
       budget: budget - calls,
       retryBudget: retryBudget - retries,
       beforeCall,
