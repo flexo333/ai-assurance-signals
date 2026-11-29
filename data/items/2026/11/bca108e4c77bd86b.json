@@ -1,0 +1,52 @@
+{
+  "id": "bca108e4c77bd86b",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+  "title": "Rewarding defenders with bigger bug bounties",
+  "publishedAt": "2026-11-02T18:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:03.503Z",
+  "status": "summarised",
+  "headline": "OpenAI increases rewards and adds bonuses in Security Bug Bounty program update",
+  "summary": "OpenAI is raising reward ranges across medium, high, and critical findings in its Security Bug Bounty program. The updates introduce new report quality multipliers, tiered loyalty bonuses, and priority campaign multipliers for independent security researchers. Additionally, the new reward structures will be applied retroactively to pending reports and recent awards.",
+  "why_it_matters": "Frontier AI labs are strengthening vulnerability management and external security validation to secure core infrastructure and models against sophisticated exploits.",
+  "quotes": [
+    {
+      "text": "We’re raising rewards in OpenAI’s Security Bug Bounty program to further encourage independent researchers to pursue vulnerabilities in OpenAI software that our testing may have missed.",
+      "supports": "summary"
+    },
+    {
+      "text": "Independent security researchers play an essential role in protecting technology across the industry.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Updates to a major frontier lab's bug bounty and security testing incentives, relevant to technical assurance practitioners.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "dd7c9c39678d3a339cfa5687fc0db6c04752c6ba8bf549920e255702c63a4f1d",
+    "textChars": 3918,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:56:31.045Z",
+    "attempts": 1
+  }
+}

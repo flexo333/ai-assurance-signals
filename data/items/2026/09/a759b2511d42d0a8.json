@@ -1,0 +1,52 @@
+{
+  "id": "a759b2511d42d0a8",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/the-european-union-is-deploying-ai-across-strategic-sectors",
+  "title": "The European Union is deploying AI across strategic sectors",
+  "publishedAt": "2026-09-24T13:56:03.000Z",
+  "fetchedAt": "2026-11-29T00:53:04.641Z",
+  "status": "summarised",
+  "headline": "OECD report analyses AI deployment and governance across European Union sectors",
+  "summary": "The OECD and European AI Office have released a report series analysing the implementation of AI across key European sectors including agriculture, healthcare, manufacturing, and mobility. The research identifies that while AI is being applied to improve efficiency and sustainability, many initiatives remain at pilot stages due to barriers like fragmented data and infrastructure gaps. The report provides recommendations for scaling AI, including strengthening data foundations, expanding compute capacity, and enhancing regulatory coordination.",
+  "why_it_matters": "The report highlights that regulatory sandboxes and harmonised guidance are critical for organisations to manage compliance readiness under the EU AI Act while transitioning from pilot projects to large-scale deployment.",
+  "quotes": [
+    {
+      "text": "The report supports efforts by the European Commission and EU Member States to promote the development, deployment, and use of AI technologies across priority sectors.",
+      "supports": "summary"
+    },
+    {
+      "text": "Regulatory sandboxes allow firms to test innovative AI applications under supervisory conditions, enabling regulatory learning and improving compliance readiness before market entry.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a comprehensive overview of the practical challenges and governance mechanisms required to scale AI in high-impact sectors, offering relevant lessons for international AI policy.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "8cc874e1248f2fd7122abdb47acf34f65d668dd81ce3f4e47295f7bf86deecb4",
+    "textChars": 10529,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:59:39.806Z",
+    "attempts": 1
+  }
+}

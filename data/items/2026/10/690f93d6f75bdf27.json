@@ -1,0 +1,59 @@
+{
+  "id": "690f93d6f75bdf27",
+  "sourceId": "cba",
+  "sourceName": "Commonwealth Bank (Newsroom, Technology & AI)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://commbank.com.au/articles/newsroom/2026/10/preserving-the-past-powering-the-future.html",
+  "title": "Preserving the past, powering the future",
+  "publishedAt": "2026-10-01T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:03.068Z",
+  "status": "summarised",
+  "headline": "CommBank uses open-source AI models to digitise archival video footage",
+  "summary": "Commonwealth Bank's Archives and AI Labs teams used open-source speech-to-text and video description models to digitise and make searchable over 2,000 hours of historical audiovisual recordings. Archivists were kept central to the process to check and preserve the material against degradation on ageing formats. The initiative combined manual archival expertise with custom AI solutions developed by bank technologists.",
+  "why_it_matters": "Financial institutions deploying internal AI systems must maintain human-in-the-loop oversight to ensure accuracy and preserve historical integrity.",
+  "quotes": [
+    {
+      "text": "The Archives team had more than 30 years of audiovisual material to preserve, including over 2,000 hours of video stored on legacy formats.",
+      "supports": "summary"
+    },
+    {
+      "text": "While AI accelerated the work, the Archives team remained at the centre of the project.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-29",
+      "what": "Publication date of the newsroom article",
+      "quote": "29\nOctober 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "A practical internal deployment by a major Australian bank using open-source AI models for archive digitisation, highlighting human-in-the-loop verification controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "0671f0a5de830a53498d35f529c6afc9f9713260a00f6221118ce76dcbc917af",
+    "textChars": 4791,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:57:53.763Z",
+    "attempts": 1
+  }
+}

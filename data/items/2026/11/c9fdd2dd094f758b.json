@@ -1,0 +1,53 @@
+{
+  "id": "c9fdd2dd094f758b",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/sas-predictions-2027-is-the-year-of-ai-consequences",
+  "title": "SAS Predictions: 2027 is the year of AI consequences",
+  "publishedAt": "2026-11-11T00:19:14.625Z",
+  "fetchedAt": "2026-11-29T00:52:56.628Z",
+  "status": "summarised",
+  "headline": "SAS Predictions: 2027 is the year of AI consequences",
+  "summary": "Vendor executives from SAS outline predictions for 2027, focusing on the shift toward autonomous AI agents, increased accountability, and the need for robust governance and trust mechanisms. The commentary highlights challenges in financial decision-making, digital identity, permissions, and the economic reality check facing enterprise AI deployments. It argues that organisations must establish clear rules for independent agent actions, risk management, and human oversight.",
+  "why_it_matters": "As enterprise AI moves toward greater autonomy in 2027, organisations face mounting pressures from boards and regulators to establish clear accountability frameworks and robust governance to manage risks such as unauthorised agent actions.",
+  "quotes": [
+    {
+      "text": "Trust, governance and human oversight will need to be built in from the start so organisations can innovate quickly without losing control of the outcome.",
+      "supports": "summary"
+    },
+    {
+      "text": "Companies that cannot answer it will eventually have to answer to their customers, boards or regulators.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": true,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor commentary and predictions offering strategic foresight on AI governance and accountability challenges, though containing no binding policy or regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "7e98a719bdfa80485a0faa96508261f6880534a4b9c2aff228ed02b113310bb1",
+    "textChars": 8781,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:54:36.403Z",
+    "attempts": 1
+  }
+}

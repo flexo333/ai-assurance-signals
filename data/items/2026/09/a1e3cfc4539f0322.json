@@ -1,0 +1,57 @@
+{
+  "id": "a1e3cfc4539f0322",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/uk-algorithmic-transparency-recording-standard",
+  "title": "Designing transparency for government AI: Insights from the UK’s Algorithmic Transparency Recording Standard initiative",
+  "publishedAt": "2026-09-24T14:27:50.000Z",
+  "fetchedAt": "2026-11-29T00:53:04.641Z",
+  "status": "summarised",
+  "headline": "Insights on the UK Algorithmic Transparency Recording Standard",
+  "summary": "The UK government's Algorithmic Transparency Recording Standard (ATRS) establishes a standardised framework and public repository for public sector bodies to document and publish information regarding their use of algorithmic tools. Following its introduction in 2021, reporting via the ATRS became mandatory for central government departments and Arms-Length Bodies in 2025, with 125 records published by the end of 2025. International partnerships, including reviews by CEIMIA and a pilot by Estonia, are informing future updates to the standard as public sector bodies balance transparency with security.",
+  "why_it_matters": "Public sector adoption of mandatory algorithmic transparency standards demonstrates how governments can mandate documentation and public accountability to mitigate risks like bias and opacity in automated decision-making.",
+  "quotes": [
+    {
+      "text": "The Algorithmic Transparency Recording Standard (ATRS) fits this description. It is a UK government initiative that establishes a standardised way for public sector organisations to publish information about how and why they use algorithmic tools.",
+      "supports": "summary"
+    },
+    {
+      "text": "In 2025, reporting the use of algorithms via the ATRS became mandatory for central government departments and Arms-Length Bodies (a specific classification of public bodies in the UK).",
+      "supports": "summary"
+    },
+    {
+      "text": "Transparency is essential for governments adopting algorithmic tools to enhance productivity and growth.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights international developments in mandatory public sector algorithmic transparency standards, directly relevant to government AI governance practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "4e7ccbd64fc6144771a8fbfe04fe3f1c8106c54df58f38b81271e63ba80ef8db",
+    "textChars": 7288,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:59:07.808Z",
+    "attempts": 1
+  }
+}

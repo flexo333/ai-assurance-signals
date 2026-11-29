@@ -1,0 +1,53 @@
+{
+  "id": "ea8a941d5f203972",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/cisco-brings-claude-mythos-into-controlled-ai-red-teaming",
+  "title": "Cisco brings Claude Mythos into controlled AI red teaming",
+  "publishedAt": "2026-11-11T03:00:11.011Z",
+  "fetchedAt": "2026-11-29T00:52:56.825Z",
+  "status": "summarised",
+  "headline": "Cisco integrates Claude Mythos into AI Defense for enterprise red teaming",
+  "summary": "Cisco is incorporating Anthropic's Claude Mythos into its AI Defense platform to enhance enterprise AI red teaming capabilities. Announced at Cisco Live in Melbourne, the integration uses the model's reasoning capabilities to develop tailored attacks against customer-specified targets. Customer interactions occur within a structured testing interface rather than an open-ended prompting environment.",
+  "why_it_matters": "This development provides Australian enterprises deploying AI agents with advanced adversarial testing controls, while restricting the underlying attack generation model within a governed testing framework.",
+  "quotes": [
+    {
+      "text": "Cisco is bringing Anthropic’s Claude Mythos into its AI Defense platform to help organisations discover how their AI applications and agents could be manipulated once connected to business tools and sensitive data.",
+      "supports": "summary"
+    },
+    {
+      "text": "Cisco's partnership with Anthropic gives customers a way to request targeted assessments that lead to specific changes, while keeping the underlying attack generation capability within a controlled engagement.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Introduces a commercial AI security and red teaming capability with specific controls for enterprise deployments, announced at an Australian event.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "663dcd6b68c30a48a43bc2f2d8e1bb3f40d726a317fd65e65a2905c7a4d70ffa",
+    "textChars": 4621,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:53:49.810Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "25493a43cba550c7",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+  "title": "Accelerating engineering for the physical world",
+  "publishedAt": "2026-11-03T12:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:02.681Z",
+  "status": "summarised",
+  "headline": "OpenAI details frontier model engineering use cases and safety collaborations",
+  "summary": "OpenAI shared advances in how its models assist with physical product engineering, including mechanical, electrical, and system design workflows. The company detailed internal testing using GPT-6 Astra to design a device and highlighted industry collaborations with Chip Ganassi Racing and Mazda to evaluate model outputs. OpenAI noted that manufacturing readiness still requires human review due to model gaps regarding production limits and assembly tolerances.",
+  "why_it_matters": "Organisations deploying AI for engineering and manufacturing workflows must implement rigorous human review and verification processes because frontier models do not consistently account for physical production limits, tolerances, or assembly details.",
+  "quotes": [
+    {
+      "text": "Getting the device ready for manufacturing still required several rounds of review and iteration. Astra did not consistently account for the manufacturer’s production limits, tolerances, or details required for assembly.",
+      "supports": "summary"
+    },
+    {
+      "text": "Their engineers review model outputs for accuracy and practical use, helping us understand which tasks models can support today and what needs to be improved for safe and reliable use.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides insights into frontier model capabilities and limitations in engineering tasks, but represents lab-level deployment and collaboration announcements rather than binding regulatory standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "3738bcd09a2098c05c7a0dd22695d64a5592e167f85049a6f5d64986a60c8ac3",
+    "textChars": 6168,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:56:07.968Z",
+    "attempts": 1
+  }
+}

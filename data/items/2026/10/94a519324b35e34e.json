@@ -1,0 +1,53 @@
+{
+  "id": "94a519324b35e34e",
+  "sourceId": "nsw-digital",
+  "sourceName": "Digital NSW (AI Assurance Framework)",
+  "authority": "official",
+  "jurisdiction": "AU-NSW",
+  "paywalled": false,
+  "url": "https://nsw.gov.au/nsw-government/digital-nsw/strategy-policy-assurance/artificial-intelligence/nsw-ai-operational-policy",
+  "title": "NSW AI Operational Policy (PDF)",
+  "publishedAt": "2026-10-01T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:03.068Z",
+  "status": "summarised",
+  "headline": "NSW AI Operational Policy released for public sector governance",
+  "summary": "Digital NSW has published the NSW AI Operational Policy to establish mandatory requirements for AI governance, assurance, and acceptable use by public servants. The resource outlines how government agencies must manage and assure artificial intelligence systems.",
+  "why_it_matters": "Public sector agencies and suppliers operating in New South Wales must align with these mandatory requirements for AI governance and assurance.",
+  "quotes": [
+    {
+      "text": "The NSW AI Operational Policy sets out requirements for the governance and assurance of AI, and the acceptable use of AI by public servants.",
+      "supports": "summary"
+    },
+    {
+      "text": "The NSW AI Operational Policy sets out requirements for the governance and assurance of AI, and the acceptable use of AI by public servants.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Sets official operational policy and governance requirements for AI use across the New South Wales public sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "a65ee32acfe905cc85dee8b4a907feec07b64880ab4c0908e7937f2a6951bb92",
+    "textChars": 509,
+    "textSource": "article",
+    "extractMethod": "main-text",
+    "analysedAt": "2026-11-29T00:57:44.315Z",
+    "attempts": 1
+  }
+}

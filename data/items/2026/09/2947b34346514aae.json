@@ -1,0 +1,53 @@
+{
+  "id": "2947b34346514aae",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/mistral-x-cloudera",
+  "title": "Cloudera and Mistral Partner to Bring Specialized, Sovereign Intelligence to Enterprise Data",
+  "publishedAt": "2026-09-10T10:42:55.000Z",
+  "fetchedAt": "2026-11-29T00:53:08.502Z",
+  "status": "summarised",
+  "headline": "Mistral and Cloudera partner to support sovereign AI deployment in regulated industries",
+  "summary": "Mistral AI and Cloudera have partnered to enable enterprises to deploy AI models within private, public, or air-gapped environments. The collaboration focuses on allowing organisations to train models on proprietary data while maintaining ownership and control over their data and intelligence. This approach aims to support mission-critical processes in sectors like financial services by keeping operations within customer-defined boundaries.",
+  "why_it_matters": "For Australian organisations in regulated sectors, this partnership highlights a growing focus on sovereign AI architectures that allow for local data residency and governance of the model learning loop.",
+  "quotes": [
+    {
+      "text": "The collaboration is designed to meet growing demand for sovereign AI: AI that keeps data, intelligence, compute, and operations under the customer's control.",
+      "supports": "summary"
+    },
+    {
+      "text": "That’s the shift we’re building for: “from renting generic AI to owning intelligence that’s uniquely theirs.”",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "This is a vendor product partnership announcement that provides options for sovereign AI deployment but does not constitute a regulatory or policy change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "56a9c6935bd81cca44a016191d206cf68feef51aa8c9d8c8777e01eeeae86f87",
+    "textChars": 2927,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:00:48.760Z",
+    "attempts": 1
+  }
+}

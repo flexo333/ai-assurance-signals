@@ -1,0 +1,53 @@
+{
+  "id": "ae05aec856e89806",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/barclays-scales-claude",
+  "title": "Barclays scales Claude to upgrade operations and improve client experience",
+  "publishedAt": "2026-10-01T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:03.068Z",
+  "status": "summarised",
+  "headline": "Barclays scales Anthropic Claude for legacy modernization and customer service",
+  "summary": "Barclays is expanding its strategic collaboration with Anthropic to integrate Claude across its global operations to accelerate software development, modernize legacy systems, and improve customer servicing. The deployment includes a Colleague Knowledge Assistant used by over 16,000 employees and an email processing platform handling approximately 120,000 daily emails in its Global Markets business. The bank applies robust governance, security controls, and human oversight to maintain responsible deployment across these workflows.",
+  "why_it_matters": "Financial institutions can safely scale frontier AI models across core software engineering and high-volume customer operations when backed by robust governance, security controls, and human oversight.",
+  "quotes": [
+    {
+      "text": "Barclays is extending Claude across the bank to accelerate software development, modernize legacy systems, and improve operational efficiency.",
+      "supports": "summary"
+    },
+    {
+      "text": "The bank applies robust governance, security controls, and human oversight to AI use cases, ensuring technology is deployed safely and effectively across the organization.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates enterprise-scale production deployment of frontier AI models within a major international bank, incorporating specific governance and security controls for legacy modernization and customer service.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "e2b5dfbf5a091fe5040cb034f9eeb0cec029e94d50f73274129f38a630e70cc6",
+    "textChars": 4747,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:57:49.483Z",
+    "attempts": 1
+  }
+}

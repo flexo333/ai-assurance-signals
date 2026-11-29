@@ -1,0 +1,53 @@
+{
+  "id": "ee4dc087c2001832",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/hallo-deutschland",
+  "title": "Hallo, Deutschland!",
+  "publishedAt": "2026-09-28T15:57:59.000Z",
+  "fetchedAt": "2026-11-29T00:53:05.021Z",
+  "status": "summarised",
+  "headline": "Mistral AI Opens Munich Hub to Advance Physics and Industrial AI in Germany",
+  "summary": "Mistral AI has opened a new hub in Munich to focus on Physics AI and Industrial AI for heavy industries such as automotive, energy, and aerospace. The hub will house specialised research teams and applied engineers, building on Mistral's acquisition of Emmi AI and partnerships with BMW, Siemens Energy, and the Technical University Munich. The company emphasises its open-weight architecture to support European AI sovereignty, auditability, and data security.",
+  "why_it_matters": "For risk and compliance professionals, open-weight architectures deployed on local infrastructure offer enhanced auditability and data sovereignty compared to closed cloud-based models.",
+  "quotes": [
+    {
+      "text": "Mistral’s model weights are fully accessible to the customer. Our models run on the customer’s own infrastructure, trained on their data, operated under European law, with full auditability and no data leaving the organization.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our models run on the customer’s own infrastructure, trained on their data, operated under European law, with full auditability and no data leaving the organization.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Announces a regional hub and industrial AI deployments with corporate partners, but introduces no new regulatory or legal compliance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "7fa716372d40e16df060641bf699b154633cf1a9b9fc62ddab7ccdfcc9bee110",
+    "textChars": 5393,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:58:44.605Z",
+    "attempts": 1
+  }
+}

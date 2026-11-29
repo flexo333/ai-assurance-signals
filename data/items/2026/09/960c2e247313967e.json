@@ -1,0 +1,53 @@
+{
+  "id": "960c2e247313967e",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/privacy-ai-and-the-new-rules-of-recruitment",
+  "title": "Privacy, AI and the new rules of recruitment",
+  "publishedAt": "2026-09-30T13:32:09.658Z",
+  "fetchedAt": "2026-11-29T00:53:03.804Z",
+  "status": "summarised",
+  "headline": "Privacy and AI governance in recruitment web conference",
+  "summary": "An IAPP web conference examines how AI is changing talent acquisition, covering résumé screening, candidate matching, assessments, and interview tools. The session highlights the introduction of hidden decisions, opaque data uses, and biases that employers may struggle to detect.",
+  "why_it_matters": "Organisations deploying AI in recruitment must address transparency, bias testing, accessibility, and the limits of nominal human oversight.",
+  "quotes": [
+    {
+      "text": "Résumé screening, candidate matching, assessments, interview tools and AI-generated recommendations can make recruiting faster and more consistent — but they can also introduce decisions candidates cannot see, data uses they may not understand and biases employers may struggle to detect.",
+      "supports": "summary"
+    },
+    {
+      "text": "And what should privacy and AI governance professionals be asking about transparency, bias testing, accessibility, vendor claims and meaningful human oversight?",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "General commentary and educational event announcement regarding AI in recruitment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "5a71bf7c8f4662eac53b62ba8814b812ad14ca4aef6e3e01704916f4e13b8618",
+    "textChars": 1316,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:58:16.845Z",
+    "attempts": 2
+  }
+}

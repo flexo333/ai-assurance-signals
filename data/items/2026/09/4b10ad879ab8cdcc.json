@@ -1,0 +1,51 @@
+{
+  "id": "4b10ad879ab8cdcc",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/formalizing-fermats-last-theorem",
+  "title": "Formalizing Fermat's Last Theorem",
+  "publishedAt": "2026-09-04T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:08.243Z",
+  "status": "summarised",
+  "headline": "Anthropic demonstrates AI-driven formal verification of Fermat’s Last Theorem",
+  "summary": "Anthropic researchers used Claude to produce a complete, computer-checked proof of Fermat’s Last Theorem in 11 days using the Lean programming language. The project utilized a multi-agent system and the Prove2Me platform to manage the formalization process, which involved proving 29,500 intermediate theorems. This achievement demonstrates the potential for AI to automate the formal verification of complex mathematical proofs.",
+  "why_it_matters": "The ability to automatically formalize and verify complex logical chains provides a scalable mechanism for auditing AI-generated outputs and ensuring the correctness of mathematical or algorithmic results, reducing reliance on costly human-led verification.",
+  "quotes": [
+    {
+      "text": "In 11 days, working largely autonomously, Claude produced the first end-to-end, computer-checked proof of FLT.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI produces ever more proofs, the ability to easily formalize work can lighten the burden of evaluating new results (a process that can take years).",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates a significant advancement in automated formal verification techniques that could eventually be applied to auditing complex AI systems and algorithmic logic.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "6632816b5189072e625093a8017eb68c39b6b53b8539783a241fe10aa8cd2b6e",
+    "textChars": 11324,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:01:37.892Z",
+    "attempts": 1
+  }
+}

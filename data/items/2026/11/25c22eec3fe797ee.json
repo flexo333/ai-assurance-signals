@@ -9,15 +9,45 @@
   "title": "DXC Collaborates with Cisco to Turn AI-Powered Network Insights into Action with DXC OASIS",
   "publishedAt": "2026-11-22T23:59:23.044Z",
   "fetchedAt": "2026-11-25T08:18:12.300Z",
-  "status": "irrelevant",
+  "status": "summarised",
+  "headline": "DXC and Cisco integrate agentic AI for IT network operations",
+  "summary": "DXC Technology is collaborating with Cisco to integrate Cisco's AgenticOps capabilities into DXC's orchestration platform, DXC OASIS. The initiative aims to accelerate enterprise IT incident resolution and root-cause analysis by combining AI-generated network insights with human oversight and workflow controls. The collaboration will initially focus on workplace Wi-Fi performance in Cisco Meraki environments.",
+  "why_it_matters": "Organisations adopting agentic AI for automated IT operations must implement robust human oversight, guardrails, and change tracking to ensure safe remediation and control.",
+  "quotes": [
+    {
+      "text": "DXC brings Cisco's AI-powered network intelligence together with DXC OASIS to accelerate incident resolution through enterprise orchestration and human oversight.",
+      "supports": "summary"
+    },
+    {
+      "text": "Together, we're helping customers resolve issues faster, reduce operational complexity, and improve the experience for IT teams and end users while maintaining human oversight and control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor product integration focusing on operational AI guardrails and human oversight, but lacking direct regulatory or governance implications.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
     "sourceSha256": "765bc03c1ce7f4073072a6cd5546c7f50168f2aa47524c536d8bec07d429539a",
     "textChars": 4422,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:23:31.366Z",
-    "attempts": 1
+    "analysedAt": "2026-11-29T00:53:17.513Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,53 @@
+{
+  "id": "693cc47fe2ae2164",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/can-the-finance-sector-oversee-ai-innovation-while-maintaining-its-rapid-progress",
+  "title": "Can the finance sector oversee AI innovation while maintaining its rapid progress?",
+  "publishedAt": "2026-09-03T07:34:52.000Z",
+  "fetchedAt": "2026-11-29T00:53:08.502Z",
+  "status": "summarised",
+  "headline": "OECD analysis on supervisory approaches for AI in the financial sector",
+  "summary": "The OECD report examines how financial regulators can oversee AI innovation while maintaining market stability and consumer protection. It highlights that effective oversight relies on adapting existing risk-management frameworks rather than creating new, rigid regulations. The analysis also explores the UK Financial Conduct Authority's AI Live Testing programme as a model for collaborative, evidence-based supervisory engagement.",
+  "why_it_matters": "Financial institutions should prepare for a shift toward more dynamic, engagement-based supervision where regulators expect firms to demonstrate robust, evidence-based testing and governance for AI systems in production.",
+  "quotes": [
+    {
+      "text": "The OECD report Supervision of Artificial Intelligence in Finance offers a timely analysis of supervisory approaches and practices that support policy objectives while promoting safe and responsible AI adoption in finance",
+      "supports": "summary"
+    },
+    {
+      "text": "Rather than imposing rigid, overly prescriptive requirements that could hinder AI adoption, providing interpretative guidance and practical clarifications on applying existing risk-management and governance frameworks in AI contexts may be preferable",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a framework for how financial regulators are likely to approach AI oversight, emphasising existing risk-management adaptation over new regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "1903c5bd7a5de32154d3b8421b3b3393cec4200df6f8bef1af89734ea5fb4256",
+    "textChars": 11490,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:01:58.444Z",
+    "attempts": 1
+  }
+}

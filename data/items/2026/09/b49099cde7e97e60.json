@@ -1,0 +1,53 @@
+{
+  "id": "b49099cde7e97e60",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence",
+  "title": "Gemini 4 Argon: our next era of frontier intelligence",
+  "publishedAt": "2026-09-30T20:01:45.000Z",
+  "fetchedAt": "2026-11-29T00:53:06.007Z",
+  "status": "summarised",
+  "headline": "Google DeepMind Announces Gemini 4 Argon Frontier Model and Safety Framework",
+  "summary": "Google DeepMind announced its new frontier model, Gemini 4 Argon, designed for complex reasoning, coding, and cybersecurity defense. The model is initially rolling out through a phased approach to trusted cyber defenders and internal teams while safeguards are strengthened. DeepMind is utilizing its Frontier Safety Framework to defend against misuse, prompt injection attacks, and misalignment.",
+  "why_it_matters": "Organisations deploying advanced reasoning models must implement rigorous safeguards, including monitoring internal model activations, chain-of-thought oversight, and sandboxed environments to manage security and misalignment risks.",
+  "quotes": [
+    {
+      "text": "Today, we’re announcing our new frontier model, Gemini 4 Argon, which is rolling out to a set of trusted cyber defenders through our Fairwind Program .",
+      "supports": "summary"
+    },
+    {
+      "text": "In line with our agent control roadmap , we are hardening our sandboxed environments by isolating and sealing them before high-risk training or evaluations begin.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Introduction of a frontier model with significant scaling, reasoning, and cybersecurity capabilities accompanied by detailed safety and governance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "404b4e2ed196c3b58934a6002b9a17cf9922c259d168d40ec1bff0333f723674",
+    "textChars": 9887,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:58:03.117Z",
+    "attempts": 2
+  }
+}

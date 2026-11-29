@@ -1,0 +1,53 @@
+{
+  "id": "fc87a45dcfbf03d4",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/heimstaden",
+  "title": "Heimstaden is changing residential real estate management with AI",
+  "publishedAt": "2026-11-03T08:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:02.148Z",
+  "status": "summarised",
+  "headline": "Heimstaden details internal AI deployment and human-in-the-loop controls",
+  "summary": "European real estate operator Heimstaden has integrated OpenAI platforms across its property letting, environmental risk assessment, and procurement workflows to automate tasks and empower staff. The company maintains human oversight by requiring employees to review and approve all AI-generated content and decisions. A central AI transformation office oversees tool adoption, data security rules, and use case sharing across the business.",
+  "why_it_matters": "Organisations deploying enterprise AI tools must establish clear human-in-the-loop accountability structures and data security rules to safely scale internal use while keeping staff responsible for final decisions.",
+  "quotes": [
+    {
+      "text": "Employees remain responsible for reviewing and approving decisions. But the work surrounding those decisions is changing.",
+      "supports": "summary"
+    },
+    {
+      "text": "Employees use approved tools within rules for data security. They remain responsible for reviewing AI-generated content before sending it and for approving decisions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Provides a detailed corporate deployment case study showing internal AI adoption and human oversight controls, but lacks direct Australian regulatory or market relevance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "24330ac3a0963874d033ff52883d57e6b59498a0e44ae5b3d929b98b20a2d24c",
+    "textChars": 8080,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:56:17.535Z",
+    "attempts": 1
+  }
+}

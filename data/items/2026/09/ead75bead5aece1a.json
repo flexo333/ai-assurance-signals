@@ -1,0 +1,57 @@
+{
+  "id": "ead75bead5aece1a",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/participative-stakeholder-involvement-follow-ai-systems-entire-lifecycle",
+  "title": "To be truly participative, stakeholder involvement should follow an AI system’s entire lifecycle",
+  "publishedAt": "2026-09-24T14:21:33.000Z",
+  "fetchedAt": "2026-11-29T00:53:04.641Z",
+  "status": "summarised",
+  "headline": "Moving from participatory AI design to ongoing governance infrastructure",
+  "summary": "A review of 80 participatory AI initiatives indicates that most focus on early-stage consultation rather than providing communities with ongoing decision-making power. The author argues that AI systems are adaptive and require governance infrastructure that persists throughout the entire lifecycle, rather than just during design. Adopting commons-based governance models may help address power imbalances and ensure systems remain trustworthy after deployment.",
+  "why_it_matters": "Organisations must recognise that limiting stakeholder engagement to the design phase creates 'governance debt,' which can lead to system failure or loss of trust; effective assurance requires investing in ongoing governance infrastructure as an operational necessity.",
+  "quotes": [
+    {
+      "text": "a recent review of 80 participatory AI initiatives revealed that, rather than providing participants with genuine decision-making power, the vast majority consult specific communities on narrow implementation details.",
+      "supports": "summary"
+    },
+    {
+      "text": "Just as “ technical debt ” builds up when code is rushed, “governance debt” accumulates when engagement is overlooked. Eventually, the interest is paid in the form of lost trust or system failure.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Moving from participation to power involves treating community governance authority as infrastructure: something that requires investment, upkeep, and institutional backing comparable to the technical systems it oversees.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights a critical gap in AI governance frameworks regarding long-term accountability and power distribution, relevant for Australian organisations implementing AI systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "437d7bc462a9c3f232969dd4758d2379c58553095fd91b1690b44ad112876db0",
+    "textChars": 13064,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:59:21.625Z",
+    "attempts": 1
+  }
+}

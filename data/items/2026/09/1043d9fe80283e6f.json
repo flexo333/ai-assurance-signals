@@ -1,0 +1,58 @@
+{
+  "id": "1043d9fe80283e6f",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
+  "title": "Advancing Private AI Compute with secure, server-side memory",
+  "publishedAt": "2026-09-23T16:00:57.000Z",
+  "fetchedAt": "2026-11-29T00:53:07.846Z",
+  "status": "summarised",
+  "headline": "Google DeepMind updates Private AI Compute architecture with secure server-side memory",
+  "summary": "Google has introduced a persistent memory layer to its Private AI Compute platform, designed to enable cross-device AI memory while maintaining on-device privacy standards. The architecture uses hardware-enforced secure enclaves and user-held cryptographic keys to ensure that cloud-based data remains encrypted and inaccessible to the provider. The company is also publishing a tamper-proof public record of its server software and results from an independent cybersecurity audit to support transparency and verification.",
+  "why_it_matters": "This development demonstrates a technical approach to balancing the computational requirements of frontier AI with strict privacy-by-design principles, providing a model for organisations seeking to assure the security of personal data in cloud-based AI deployments.",
+  "quotes": [
+    {
+      "text": "Today, we are sharing how we will bring private, server-side memory to our Private AI Compute platform. This breakthrough resolves a longstanding dilemma in modern AI: how to give an assistant long-term continuity across devices while upholding the strict privacy standards typically limited to on-device processing.",
+      "supports": "summary"
+    },
+    {
+      "text": "By combining hardware-enforced secure enclaves, encrypted channels, and per-user databases shielded by device-derived encryption keys, this architecture ensures your data stays fully private and under your control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-23",
+      "what": "Publication date of the technical update",
+      "quote": "September 23, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The announcement details a significant technical framework for privacy-preserving cloud AI, which is relevant for organisations evaluating the security and governance of AI-assisted personal computing.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "e43836fbe72158d4bd59bc2a580cd83e792bde5e83bc025683c1edea8709a6e4",
+    "textChars": 4508,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:59:54.019Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "54f4e1a71b19b8e0",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/just-like-your-old-maths-teacher-cisco-s-test-for-autonomous-network-agents-is-to-show-their-working",
+  "title": "Just like your old maths teacher, Cisco’s test for autonomous network agents is to show their working",
+  "publishedAt": "2026-11-11T02:40:04.704Z",
+  "fetchedAt": "2026-11-29T00:52:56.540Z",
+  "status": "summarised",
+  "headline": "Cisco outlines AgenticOps approach for autonomous network agents",
+  "summary": "Cisco executive Joe Vaccaro explains that autonomous AI network agents must show their working and operate within established procedures before being trusted to change production networks. The company's AgenticOps framework combines deterministic execution workflows, digital twins for pre-change testing, and ThousandEyes monitoring to validate actions and build operational trust. Vaccaro also notes that human engineers must document their expertise and operating procedures to supply necessary context for AI agents.",
+  "why_it_matters": "Organisations deploying autonomous AI agents in critical infrastructure must establish verifiable guardrails, reproducible workflows, and documented operational boundaries to build the trust required for automated remediation.",
+  "quotes": [
+    {
+      "text": "Before an AI agent is trusted to change a production network, Joe Vaccaro wants it to satisfy a requirement familiar to any teacher: show the work behind the answer.",
+      "supports": "summary"
+    },
+    {
+      "text": "By letting your agents build trust you can be increasingly assured your agent can become more and more responsible by basing your decisions on work the agent has already demonstrated.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides practical architectural and governance patterns for deploying autonomous network agents with validation and digital twin testing, discussed at an Australian industry event.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "f8baca2856a3130356e3fef934e9ce380efc011e3051af1bb848a791e83fc6c6",
+    "textChars": 7044,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:53:59.217Z",
+    "attempts": 1
+  }
+}

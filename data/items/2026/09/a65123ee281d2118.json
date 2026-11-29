@@ -1,0 +1,53 @@
+{
+  "id": "a65123ee281d2118",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/what-agentic-ai-is-and-does",
+  "title": "Can we create a clear understanding of what agentic AI is and does?",
+  "publishedAt": "2026-09-24T14:20:03.000Z",
+  "fetchedAt": "2026-11-29T00:53:04.641Z",
+  "status": "summarised",
+  "headline": "OECD report clarifies conceptual foundations for agentic AI governance",
+  "summary": "The OECD has published a report defining the conceptual distinctions between AI agents and agentic AI to support consistent terminology for policy development. The report characterises agentic AI as a complex, socio-technical paradigm involving multiple coordinated agents operating with minimal human supervision. It emphasises that while adoption is accelerating, significant gaps remain in security, privacy, and system maturity.",
+  "why_it_matters": "Establishing precise definitions for agentic AI is a prerequisite for Australian organisations and regulators to design effective governance frameworks that account for increasing levels of system autonomy and complexity.",
+  "quotes": [
+    {
+      "text": "In short, agentic AI is more complex, as it can co-ordinate multiple agents, perform task decomposition and delegation, and sustain operations over longer periods.",
+      "supports": "summary"
+    },
+    {
+      "text": "And in a rapidly evolving field, conceptual precision is essential for effective, well-informed governance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides the foundational terminology and conceptual framework that will likely inform future international and domestic AI regulatory standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "c227f5a19293c90b5374009c24a013315f739bb056ac9cc9b73067901d117a47",
+    "textChars": 5518,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:59:25.924Z",
+    "attempts": 1
+  }
+}

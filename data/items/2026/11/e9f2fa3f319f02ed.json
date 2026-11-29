@@ -1,0 +1,53 @@
+{
+  "id": "e9f2fa3f319f02ed",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/barracuda-research-survey-future-msp-growth-in-australia-will-be-driven-by-ai-expertise-and-cyber-resilience",
+  "title": "Barracuda Research Survey: Future MSP Growth in Australia Will Be Driven by AI Expertise and Cyber Resilience",
+  "publishedAt": "2026-11-09T00:54:19.108Z",
+  "fetchedAt": "2026-11-29T00:52:58.225Z",
+  "status": "summarised",
+  "headline": "Barracuda study highlights Australian MSP demand for AI security expertise",
+  "summary": "A research report by Barracuda Networks reveals that Australian organisations are increasingly seeking managed service providers (MSPs) to help navigate AI-related security challenges, such as AI-generated phishing and shadow AI. The study of 200 Australian IT and security leaders indicates that 68% already outsource security to an MSP, while 28% are considering or evaluating providers. Organisations are also prioritising providers who can explain complex cyber and AI risks in plain language to leadership teams.",
+  "why_it_matters": "Australian organisations adopting AI must ensure their external security partners possess the capability to address AI-specific threats like shadow AI and automated social engineering while effectively communicating these risks to company boards.",
+  "quotes": [
+    {
+      "text": "Globally, nearly 6 in 10 (59%) MSP prospects say they are concerned about AI-related risks, including AI-generated phishing, AI-powered social engineering, shadow AI, and AI-enabled insider threats.",
+      "supports": "summary"
+    },
+    {
+      "text": "Attackers are using AI to sharpen their methods, and businesses are adopting AI faster than many of them can secure it. What customers are asking for now is a trusted partner who can help them understand their risk, build resilience, bounce back quickly from an incident and make confident decisions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides survey data on Australian market demand for AI security expertise and risk communication through managed service providers, serving as market commentary.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "427f6fd3d7d0928cabd37b4f994544620365364cdb1705f7f21566dfe0114305",
+    "textChars": 3761,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:55:08.143Z",
+    "attempts": 1
+  }
+}

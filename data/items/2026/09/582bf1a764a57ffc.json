@@ -1,0 +1,65 @@
+{
+  "id": "582bf1a764a57ffc",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/nab-updates/executive-leadership-team-updates",
+  "title": "Executive Leadership Team updates",
+  "publishedAt": "2026-09-30T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:03.804Z",
+  "status": "summarised",
+  "headline": "NAB Executive Changes Expand Digital, Data and AI Portfolio",
+  "summary": "National Australia Bank announced changes to its Executive Leadership Team, including the departure of Group Executive Technology and Enterprise Operations Patrick Wright and Group Chief Operating Officer Les Matheson. Responsibilities will be reallocated by expanding portfolios, with Pete Steel transitioning from Group Executive Digital Data and AI to Group Executive Technology and AI. The changes take effect on 30 September 2026.",
+  "why_it_matters": "For financial institutions, consolidating technology, data and AI responsibilities under a single executive portfolio signals an increased operational focus on integrated AI governance and oversight.",
+  "quotes": [
+    {
+      "text": "Pete Steel, currently Group Executive Digital Data and AI, becomes Group Executive Technology and AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "The organisation is extremely grateful for the significant contributions that Patrick and Les have made to modernising and strengthening NAB’s technology and to our customer focus, products and services.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-30",
+      "what": "Patrick Wright to leave the Executive Leadership Team and Les Matheson to retire from NAB",
+      "quote": "Group Executive Technology and Enterprise Operations, Patrick Wright, has decided to leave the Executive Leadership Team on 30 September 2026 and transition to retirement."
+    },
+    {
+      "date": "2026-10-01",
+      "what": "Jon Benson elevated to the ELT effective 1 October 2026",
+      "quote": "Group General Counsel, Jon Benson, will be elevated to the ELT effective 1 October 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Internal executive restructuring at a major Australian bank that elevates the profile of AI within technology leadership, though it does not establish new regulatory or compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "020fe9bbfa6eb5d78b77cefbc869f31565ab02bb16c4e1b79bbb965ae4a0f2b4",
+    "textChars": 2535,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:58:35.343Z",
+    "attempts": 1
+  }
+}

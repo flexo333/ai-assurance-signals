@@ -1,0 +1,53 @@
+{
+  "id": "fd82a7155ac40f3a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/cost-predictability-starts-with-the-workload-not-the-platform",
+  "title": "Cost predictability starts with the workload, not the platform",
+  "publishedAt": "2026-11-11T01:35:57.942Z",
+  "fetchedAt": "2026-11-29T00:52:56.983Z",
+  "status": "summarised",
+  "headline": "Managing AI and Cloud Consumption Risk Through Governance",
+  "summary": "Australian enterprises face escalating cost risks as unmanaged AI experimentation, token usage, and agents scale faster than internal tracking. Guest commentators highlight that bill shock is migrating from traditional cloud infrastructure to AI workloads when deployed without upfront visibility and controls. Organisations are advised to apply disciplined governance frameworks to ensure AI investments align with intended business value rather than creating uncontrolled expenditure.",
+  "why_it_matters": "Organisations deploying AI must establish visibility and consumption controls before deployment to prevent runaway token and licensing costs from exhausting enterprise budgets.",
+  "quotes": [
+    {
+      "text": "The same pattern is now repeating one layer up. Bill shock is moving from cloud to AI, arriving through licences, tokens, agents and experimentation that starts in pockets of the business and scales faster than anyone is tracking.",
+      "supports": "summary"
+    },
+    {
+      "text": "The lesson from the first wave of cloud is that visibility and controls have to be designed before consumption becomes material.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides practical commentary on managing AI financial and consumption risks, but represents an industry opinion piece rather than binding regulation or a formal standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "51d718377c2f2fe1a5b68691fa55bb74d9125f0d58bb6e53df45f6fb67424977",
+    "textChars": 6067,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:54:17.390Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "21f85b0570183a20",
+  "sourceId": "microsoft-rai",
+  "sourceName": "Microsoft On the Issues (Responsible AI)",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://blogs.microsoft.com/on-the-issues/2026/10/01/preparing-governments-for-an-era-of-interconnected-cyber-risk",
+  "title": "Preparing governments for an era of interconnected cyber risk",
+  "publishedAt": "2026-10-01T14:01:14.000Z",
+  "fetchedAt": "2026-11-29T00:53:04.641Z",
+  "status": "summarised",
+  "headline": "Microsoft Digital Defense Report highlights AI and interconnected cyber risk",
+  "summary": "Microsoft's annual Digital Defense Report indicates that government agencies remain the sector most impacted by cyber threats and nation-state activity. The report highlights that AI is compressing the window for threat action and weaponisation, urging governments to build security into the broader AI ecosystem and adopt resilient public-private partnerships.",
+  "why_it_matters": "Organisations adopting AI must treat security as an interconnected ecosystem challenge rather than a narrow technical fix, integrating AI risk management into broader critical infrastructure resilience.",
+  "quotes": [
+    {
+      "text": "AI is compressing the window for action. Adversaries are moving faster. A vulnerability’s discovery in the wild to active weaponization can be well below 24 hours.",
+      "supports": "summary"
+    },
+    {
+      "text": "As governments continue to adopt AI across public services and encourage its broader use, they should approach its security as a resilience challenge rather than a narrow technical issue.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides threat intelligence and strategic context on AI-enabled cyber risks for government and critical infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "8e70c7a42df51dc8dff5fa37d2e8511e077103e37e29f8ef839ac4b836d88d17",
+    "textChars": 8190,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:57:35.492Z",
+    "attempts": 1
+  }
+}

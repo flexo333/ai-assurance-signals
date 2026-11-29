@@ -1,0 +1,53 @@
+{
+  "id": "edf416eede6ebeb9",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/balancing-innovation-transparency-and-risk-in-open-weight-models",
+  "title": "AI openness: Balancing innovation, transparency and risk in open-weight models",
+  "publishedAt": "2026-09-24T14:22:39.000Z",
+  "fetchedAt": "2026-11-29T00:53:04.641Z",
+  "status": "summarised",
+  "headline": "OECD and GPAI release primer on balancing AI openness and risk",
+  "summary": "The OECD and Global Partnership on AI (GPAI) have released a report, 'AI Openness: A Primer for Policymakers', to help navigate the trade-offs of open-weight AI models. The report clarifies that AI openness is a spectrum rather than a binary state, encompassing code, documentation, and data. It advocates for marginal analysis to assess the specific risks and benefits of sharing model weights compared to closed alternatives.",
+  "why_it_matters": "Organisations evaluating the use of open-weight models should adopt a marginal risk assessment approach that is embedded within a broader, context-specific AI risk management strategy.",
+  "quotes": [
+    {
+      "text": "AI Openness: A Primer for Policymakers directly explores this tension.",
+      "supports": "summary"
+    },
+    {
+      "text": "marginal assessments should not be conducted in isolation when deciding whether to release model weights but should be embedded in a broader risk-management strategy.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides an international framework for assessing the risks of open-weight models, which is increasingly relevant for Australian organisations managing third-party AI supply chain risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "9285e13bcbfb45df274b4b09c018207ed03fa71045b1eaf8e39be999ae3ff3e2",
+    "textChars": 9476,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:59:16.628Z",
+    "attempts": 1
+  }
+}

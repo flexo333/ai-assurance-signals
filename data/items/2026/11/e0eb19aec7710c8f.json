@@ -1,0 +1,53 @@
+{
+  "id": "e0eb19aec7710c8f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-industry-news/strategy/cisco-and-niin-bring-sovereign-ai-cloud-into-live-prototype",
+  "title": "Cisco and NIIN bring sovereign AI cloud into live prototype",
+  "publishedAt": "2026-11-11T00:07:56.857Z",
+  "fetchedAt": "2026-11-29T00:52:57.066Z",
+  "status": "summarised",
+  "headline": "Cisco and NIIN launch live prototype of Australian Sovereign AI Cloud",
+  "summary": "Australia's National Industry Innovation Network has moved its Sovereign AI Cloud into a live prototype to test shared computing infrastructure and university governance for sensitive AI workloads. The initiative features four research use cases spanning emergency services, mining, healthcare, and scientific discovery, with the University of Queensland joining as the second node. Alongside the infrastructure trial, the network is pursuing an AI Skills Challenge targeting 200,000 Australians by 2028.",
+  "why_it_matters": "The pilot provides Australian institutions with a tested framework for maintaining data sovereignty and governance over sensitive AI workloads requiring sustained GPU access.",
+  "quotes": [
+    {
+      "text": "Australia’s National Industry Innovation Network (NIIN) has brought its Sovereign AI Cloud into a live prototype, testing whether shared computing infrastructure and university governance can help researchers work with sensitive data and move useful AI applications towards deployment.",
+      "supports": "summary"
+    },
+    {
+      "text": "Importantly, Australian hosting and authority over the environment establishes firm Australian soveregnty.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Demonstrates a concrete multi-sector Australian sovereign infrastructure prototype addressing data governance and GPU access for sensitive AI workloads.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "6a7bf179cf5945d70babddde9bcab606abccbaca76ae5899372643c16a9dc0ef",
+    "textChars": 6635,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:54:45.343Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "5c57777997cab64f",
+  "sourceId": "apra",
+  "sourceName": "Australian Prudential Regulation Authority",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://apra.gov.au/news-and-publications/apra-and-asic-host-superannuation-ceo-roundtables-june-2026",
+  "title": "APRA and ASIC host Superannuation CEO Roundtables – June 2026",
+  "publishedAt": "2026-09-01T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:09.804Z",
+  "status": "summarised",
+  "headline": "APRA and ASIC host Superannuation CEO Roundtables on AI and operational resilience",
+  "summary": "APRA and ASIC held two joint roundtables in June 2026 with superannuation CEOs to discuss the intersection of frontier AI, cyber risk, and operational resilience. The discussions highlighted that AI is accelerating the scale of cyber threats, necessitating stronger governance and board oversight. Participants also addressed the systemic risks posed by dependencies on material service providers and the need for dynamic third-party assurance.",
+  "why_it_matters": "Financial institutions must prioritise board-level capability and robust third-party oversight to manage the systemic risks introduced by frontier and agentic AI in their operations.",
+  "quotes": [
+    {
+      "text": "The roundtables focused on frontier artificial intelligence (AI), cyber and operational resilience, and crisis preparedness, alongside discussion of broader emerging issues facing the sector.",
+      "supports": "summary"
+    },
+    {
+      "text": "There was broad recognition that AI is accelerating the speed, scale and sophistication of existing cyber threats, reinforcing the importance of strong cyber fundamentals, effective governance and resilient operating models.",
+      "supports": "summary"
+    },
+    {
+      "text": "Participants considered the implications of increasing reliance on a relatively small number of providers and discussed the need for more dynamic approaches to third-party oversight and assurance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-06-30",
+      "what": "Second roundtable date",
+      "quote": "APRA and ASIC recently hosted two joint Superannuation CEO Roundtables on 24 and 30 June 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The roundtables signal clear regulatory expectations from APRA and ASIC regarding board accountability and third-party risk management for AI in the superannuation sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "5b343cb99ca3d26ae14918b5dc5bd14e1fdce44eb634e4dea127b4a2ca433803",
+    "textChars": 6548,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:02:23.415Z",
+    "attempts": 2
+  }
+}

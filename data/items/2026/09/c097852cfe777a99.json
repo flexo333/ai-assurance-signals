@@ -1,0 +1,59 @@
+{
+  "id": "c097852cfe777a99",
+  "sourceId": "oia",
+  "sourceName": "Office of Impact Analysis (PM&C)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://oia.pmc.gov.au/published-impact-analyses-and-reports/digital-duty-care-model-online-safety",
+  "title": "Digital Duty of Care Model for Online Safety",
+  "publishedAt": "2026-09-09T03:28:10.000Z",
+  "fetchedAt": "2026-11-29T00:53:07.600Z",
+  "status": "summarised",
+  "headline": "Proposed Digital Duty of Care Model for Australian Online Safety",
+  "summary": "The Australian Government is considering a new systems-based regulatory model that mandates a duty of care for online services to proactively manage user safety risks. This proposal aims to address harms from service design features, including algorithms, recommender systems, and AI-enabled technologies like deepfakes. The framework would require services to implement risk assessments, mitigation strategies, and transparency reporting, shifting the focus from reactive content removal to preventative risk management.",
+  "why_it_matters": "Organisations will need to integrate AI risk management and safety-by-design principles into their operations to meet new due diligence obligations, moving beyond existing content-based compliance frameworks.",
+  "quotes": [
+    {
+      "text": "The Review further found that a duty of care would provide a more effective mechanism to address a growing range of harms not explicitly captured under the Act. This includes address risks associated with service design features such as algorithms and recommender systems that can amplify harmful content, as well as AI‑enabled technologies, including those used to create deepfakes.",
+      "supports": "summary"
+    },
+    {
+      "text": "shifting the focus of the Act from reacting to harms to preventing them, and from removing pieces of online content to requiring service providers to incorporate risk management into the design and operation of services, to create a substantial uplift in online safety for Australians",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-06-30",
+      "what": "End of the former Australian Government Impact Analysis Framework",
+      "quote": "This IAE was prepared under the former Australian Government Impact Analysis Framework that was in effect up until 30 June 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Represents a major shift in Australian regulatory philosophy towards a systems-based duty of care for digital services, directly impacting AI governance and risk management requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "68df0d1fb3651fc73e919ad8c7aaeaa14b22b8a52a9b638320cb8a5f6efc8979",
+    "textChars": 8319,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:01:07.408Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "56bfec926244076b",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/legacy-code-modernization",
+  "title": "Modernizing complex legacy code with AI agents.",
+  "publishedAt": "2026-09-09T12:00:46.000Z",
+  "fetchedAt": "2026-11-29T00:53:08.243Z",
+  "status": "summarised",
+  "headline": "Mistral AI framework for AI-assisted legacy code migration",
+  "summary": "Mistral AI describes a structured approach for migrating complex legacy codebases, such as Fortran 77, to modern languages like C++. The process involves building a numerical parity harness to verify outputs, documenting code using autonomous agents, and employing a human-in-the-loop workflow for code translation. This methodology was applied to migrate 40,000 lines of a physics-intensive reservoir simulator.",
+  "why_it_matters": "Establishing a numerical parity harness and structured human-in-the-loop review gates provides a critical assurance framework for organisations managing the operational risks of AI-assisted legacy system modernisation.",
+  "quotes": [
+    {
+      "text": "Mistral helped a European energy operator migrate 40,000 lines of Fortran 77 to C++, a physics-intensive reservoir simulator with no test suite and no centralized documentation.",
+      "supports": "summary"
+    },
+    {
+      "text": "Building this part of the harness first was a net-positive investment for the project: it made long agent runs safer, and numerical parity is an easy-to-verify and compelling argument to show a piece of code has been successfully migrated.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a practical, risk-mitigating methodology for AI-assisted code migration that is relevant to organisations managing legacy technical debt.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "25f557f305c738b8b68f0dabea05ef9489dc0237b0f1b1cf0a63618680dfdcc4",
+    "textChars": 7860,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:00:53.284Z",
+    "attempts": 2
+  }
+}

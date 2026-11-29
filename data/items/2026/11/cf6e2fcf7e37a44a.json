@@ -1,0 +1,53 @@
+{
+  "id": "cf6e2fcf7e37a44a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/ai-and-data-investment-surge-as-australian-companies-struggle-to-scale",
+  "title": "AI and data investment surge as Australian companies struggle to scale",
+  "publishedAt": "2026-11-11T00:10:50.167Z",
+  "fetchedAt": "2026-11-29T00:52:57.464Z",
+  "status": "summarised",
+  "headline": "Research reveals low data readiness and governance maturity for AI scaling in Australia",
+  "summary": "New research by ADAPT Research & Advisory for Interactive shows that only 8% of Australian data and AI leaders have data optimised for AI at scale, while 36% rank governance and risk management among their least mature areas. Additionally, 71% of CIOs report their organisation is not prepared, or only slightly prepared, to manage an agentic workforce, with just 9% holding enterprise-wide controls over AI agent access. The findings highlight widespread foundational and governance gaps as organisations attempt to deploy AI.",
+  "why_it_matters": "Before deploying AI agents into production, Australian organisations must establish rigorous controls over data access, ownership, and emergency kill switches to prevent quiet operational failures.",
+  "quotes": [
+    {
+      "text": "Just 8% of Australian data and AI leaders say their data is optimised for AI at scale, and only 15% of surveyed CIOs and CDAOs report returns from AI agents that meet or exceed expectations",
+      "supports": "summary"
+    },
+    {
+      "text": "Before an AI agent goes anywhere near production, leaders need to know three things: what it can access and change, who owns it, and how quickly they can switch it off.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The item highlights empirical data on Australian organisational AI readiness, governance deficits, and agentic AI risks, acting as useful market commentary but not changing legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "99724b25ab1e52b6281f421cdf402b83128b30e3062dd073f9264e0440746552",
+    "textChars": 4116,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:54:40.610Z",
+    "attempts": 1
+  }
+}

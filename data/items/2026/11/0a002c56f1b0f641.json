@@ -1,0 +1,53 @@
+{
+  "id": "0a002c56f1b0f641",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/we-shape-ai-not-the-other-way-around",
+  "title": "We shape AI, not the other way around",
+  "publishedAt": "2026-11-10T23:20:19.510Z",
+  "fetchedAt": "2026-11-29T00:52:57.381Z",
+  "status": "summarised",
+  "headline": "Australia announces dedicated AI safety regulator and mandatory protections",
+  "summary": "Prime Minister Albanese announced Australia's significant AI regulatory development, featuring a dedicated safety regulator and mandatory safety and security protections for frontier AI companies. The new body will possess the authority to enforce significant penalties, emphasising that social license is critical.",
+  "why_it_matters": "The framework will have the most practical impact on enterprise AI running inside Australian businesses and government agencies.",
+  "quotes": [
+    {
+      "text": "Prime Minister Albanese announced Australia's most significant AI regulatory development to date: a dedicated safety regulator and mandatory safety and security protections for frontier AI companies, backed by a dedicated new regulator with the authority to enforce significant penalties.",
+      "supports": "summary"
+    },
+    {
+      "text": "The frontier model debate has consumed most of the oxygen, yet 'enterprise AI', the AI already running inside Australian businesses and government agencies, is how most organisations will actually move from consuming AI to participating in it. That is where this framework will have the most practical impact.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Announces Australia's most significant AI regulatory development to date, establishing a dedicated safety regulator with enforcement powers and mandatory protections.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "a9c5b721d746f4cb53fabff89a4c3d796dcc0e2a9983d076b214d2e6cb31e091",
+    "textChars": 3815,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:54:49.698Z",
+    "attempts": 2
+  }
+}

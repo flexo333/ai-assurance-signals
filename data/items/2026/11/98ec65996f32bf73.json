@@ -9,15 +9,42 @@
   "title": "AI-found Ghostscript flaw turned file uploads into remote code execution",
   "publishedAt": "2026-11-22T20:32:00.000Z",
   "fetchedAt": "2026-11-25T08:18:13.695Z",
-  "status": "irrelevant",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates the real-world utility of AI in finding severe software vulnerabilities, impacting secure deployment practices globally.",
+    "is_consultation": false,
+    "closing_date": null
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
     "sourceSha256": "d522e458fcf137eab1e35aabb0798831ec7b28bf84d2f1ec67ccb7219c2915ca",
     "textChars": 4763,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:25:17.885Z",
-    "attempts": 1
+    "analysedAt": "2026-11-29T00:53:37.332Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

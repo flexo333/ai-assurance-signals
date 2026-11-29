@@ -1,0 +1,53 @@
+{
+  "id": "6f131bbed5e7925d",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/mistral-large-4",
+  "title": "Introducing Mistral Large 4",
+  "publishedAt": "2026-10-06T12:00:27.000Z",
+  "fetchedAt": "2026-11-29T00:53:05.500Z",
+  "status": "summarised",
+  "headline": "Mistral AI launches public preview of open-weight Mistral Large 4",
+  "summary": "Mistral AI has launched a public preview of Mistral Large 4 (ML4), a one trillion-parameter open-weight model trained on 3,800 NVIDIA Grace Blackwell GPUs in Europe. The model demonstrates high performance in coding, agentic workflows, and cybersecurity tasks. Mistral plans to release the model weights by the end of the month following ongoing red-teaming with cybersecurity leaders and state authorities.",
+  "why_it_matters": "The release provides organisations with a high-performance open-weight model that can be deployed locally or in private clouds to support security and compliance requirements under local policy.",
+  "quotes": [
+    {
+      "text": "Today, we’re launching a public preview of Mistral Large 4. Unofficially ML4, very officially: le Chonk . ML4 pushes the frontier of open-weight performance.",
+      "supports": "summary"
+    },
+    {
+      "text": "For organisations that need sovereign, auditable AI for security operations, it will be able to run on private cloud or on-premise.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Introduction of a frontier-scale open-weight model with specific enterprise capabilities, security profiling, and sovereign deployment options.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "fe441062bfa9dc72e987cb44719f32a43875ae9699373515cda9c10961d97cb0",
+    "textChars": 14151,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:56:54.202Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "13dfc795bb7bc0e6",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/splunk-aims-to-show-whether-ai-agents-are-earning-their-keep",
+  "title": "Splunk aims to show whether AI agents are earning their keep",
+  "publishedAt": "2026-11-11T00:35:56.676Z",
+  "fetchedAt": "2026-11-29T00:52:56.900Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides new observability and evaluation tooling for tracking AI costs and output quality, though it is a vendor product update rather than a regulatory mandate.",
+    "is_consultation": false,
+    "closing_date": null
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "c84b666cd13a35520b328513eb6bc37709b0903823ef4098d79e7af3bf373524",
+    "textChars": 4653,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:54:26.853Z",
+    "attempts": 2
+  }
+}

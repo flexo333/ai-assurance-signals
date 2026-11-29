@@ -1,0 +1,53 @@
+{
+  "id": "08aa8115cb5d9c89",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/introducing-synthid-bio",
+  "title": "Introducing SynthID Bio",
+  "publishedAt": "2026-09-30T15:03:07.000Z",
+  "fetchedAt": "2026-11-29T00:53:06.587Z",
+  "status": "summarised",
+  "headline": "Google DeepMind Introduces SynthID Bio for Watermarking AI-Generated Proteins",
+  "summary": "Google DeepMind has introduced SynthID Bio, a watermarking technology designed to embed imperceptible signatures into synthetic biological code and predicted 3D structures without impairing biological function. The technology aims to strengthen biosecurity by helping DNA synthesis providers screen orders and maintaining the integrity of public biological databases. The lab has published its methods paper, open-sourced the code and in vitro data, and released model weights to the research community.",
+  "why_it_matters": "Watermarking tools like SynthID Bio provide a technical verification layer that can assist DNA synthesis providers and database maintainers in tracking the provenance of AI-designed biological materials.",
+  "quotes": [
+    {
+      "text": "Today, we’re introducing SynthID Bio to bring watermarking technology to synthetic biology. SynthID Bio embeds an imperceptible signature directly into the biological code, ensuring the watermark is verifiable not just on a digital model but on the synthesized, physical protein itself – all while preserving its biological function in laboratory testing.",
+      "supports": "summary"
+    },
+    {
+      "text": "By linking designs to the model developer, these watermarks empower developers to lead on safety and allow synthesis providers to streamline screening for customers who have used those models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Introduces a technical biosecurity safeguard for synthetic biology, addressing provenance and screening challenges associated with frontier generative AI in life sciences.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "52202e7f8f2d233c52ebb60db0239f6707a5dd6d334f19cae4170baa6867d782",
+    "textChars": 9455,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:58:12.214Z",
+    "attempts": 1
+  }
+}

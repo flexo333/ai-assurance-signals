@@ -1,0 +1,52 @@
+{
+  "id": "b79d22df6b0123ab",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/claude-frontier-academy",
+  "title": "Claude Frontier Academy: $100M to train 10,000 engineers",
+  "publishedAt": "2026-10-02T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:02.681Z",
+  "status": "summarised",
+  "headline": "Anthropic Launches $100M Claude Frontier Academy for Enterprise AI Talent",
+  "summary": "Anthropic has launched the Claude Frontier Academy with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027. The residency program combines in-person training with a 12-week supported deployment of a real use case inside the engineer's organization. Initial cohorts include engineers from major global enterprises and financial institutions such as the Commonwealth Bank of Australia and Morgan Stanley.",
+  "why_it_matters": "Organisations scaling enterprise AI deployments can leverage structured residency programs and accredited engineering credentials to address the critical talent shortage in safe and effective AI implementation.",
+  "quotes": [
+    {
+      "text": "Backed by a $100 million commitment, Anthropic aims to train 10,000 Frontier Deployed Engineers (FDEs) by the end of 2027.",
+      "supports": "summary"
+    },
+    {
+      "text": "Those who pass earn the Claude Resident Engineer badge and move into the 12-week residency, where they lead a real Claude use case at their own organization, supported by Anthropic engineers and learning from their cohort as they build.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "It introduces a major vendor-led training and deployment framework for enterprise AI engineers, involving Australian financial institutions, but primarily functions as a workforce development product rather than a regulatory or governance standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "ad4a4ed19f9547a41e6fb97eaa3b2aa0b0bdb46aa819651fa5d38f21e29e6187",
+    "textChars": 4065,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:57:26.234Z",
+    "attempts": 1
+  }
+}

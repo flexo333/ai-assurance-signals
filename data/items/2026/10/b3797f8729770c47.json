@@ -1,0 +1,51 @@
+{
+  "id": "b3797f8729770c47",
+  "sourceId": "auspaynet",
+  "sourceName": "Australian Payments Network",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://auspaynet.com.au/insights/blog/mental_health_2026",
+  "title": "Maintaining a thriving payments industry in the AI era",
+  "publishedAt": "2026-10-09T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:02.148Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides industry commentary and practical internal governance insights on managing workplace psychosocial risks during AI adoption within the Australian payments sector.",
+    "is_consultation": false,
+    "closing_date": null
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "29c3f8806c3f2ff146fecc1a4f8d469c045c899362b783f8ed33cd1b5cb73fa9",
+    "textChars": 5233,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:56:45.005Z",
+    "attempts": 2
+  }
+}

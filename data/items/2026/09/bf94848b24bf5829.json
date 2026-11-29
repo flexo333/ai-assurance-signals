@@ -1,0 +1,52 @@
+{
+  "id": "bf94848b24bf5829",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises",
+  "title": "Proactive cyber defense for governments and enterprises",
+  "publishedAt": "2026-09-02T16:24:24.000Z",
+  "fetchedAt": "2026-11-29T00:53:10.948Z",
+  "status": "summarised",
+  "headline": "Google DeepMind launches Fairwind Program for autonomous cyber vulnerability remediation",
+  "summary": "Google DeepMind has launched the Fairwind Program, providing government agencies and enterprise partners with access to Gemini 3.8 Flash Cyber and the CodeMender harness. This initiative enables organizations to autonomously identify, verify, and patch software vulnerabilities within their own secure cloud environments. Participating entities must adhere to strict operational standards, including restricted internal access and mandatory multi-factor authentication.",
+  "why_it_matters": "The program introduces a model for the responsible deployment of agentic AI in critical infrastructure, requiring organisations to implement specific governance controls to manage the risks of autonomous vulnerability remediation.",
+  "quotes": [
+    {
+      "text": "To ensure these powerful AI capabilities are used responsibly, participating organizations agree to strict operational standards, including limiting access to employees within their internal cybersecurity, incident response, or penetration testing teams and deploying protections like multi-factor authentication.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "As a first step, the Fairwind Program will give defenders access to powerful and advanced Gemini models to help them autonomously find and fix vulnerabilities, protecting critical infrastructure, public services, and national security.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The program establishes a structured, gated access framework for high-risk autonomous cyber-defense capabilities, setting a precedent for how frontier labs manage dual-use AI technologies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "8a3980c951ebe180d7e87b656683be0bdcd668682d90f51f2d34ced912d3c3db",
+    "textChars": 5043,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:02:04.580Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "7403c2fe64159d16",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/fight-climate-change",
+  "title": "We need to use AI to fight climate change",
+  "publishedAt": "2026-09-08T07:28:44.000Z",
+  "fetchedAt": "2026-11-29T00:53:08.243Z",
+  "status": "summarised",
+  "headline": "Integrating climate impact considerations into AI governance and policy frameworks",
+  "summary": "The OECD highlights the dual role of AI as both a tool for climate mitigation and a source of environmental risk. It advocates for governments and industry to establish guardrails, such as environmental impact reporting and energy consumption metrics, to ensure responsible AI deployment. International standards and policy initiatives are increasingly focusing on aligning AI development with sustainability goals.",
+  "why_it_matters": "Organisations must prepare for emerging regulatory expectations that require the assessment and reporting of the environmental impact of high-risk AI systems, mirroring trends in the EU AI Act.",
+  "quotes": [
+    {
+      "text": "As we employ AI to address critical global issues like climate change, businesses, investors, and regulators must establish effective guardrails that ensure responsible AI deployment without stifling its potential impact.",
+      "supports": "summary"
+    },
+    {
+      "text": "the most updated draft of the EU AI Act requires any high-risk AI system to assess and report on “the reasonably foreseeable adverse impact of the use of the system on the environment.”",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides an overview of international policy trends regarding AI's environmental footprint, which may influence future Australian regulatory standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "5789a368c590b16e20a5ae8fdce8d8de96078db5cbcbf475c46f1fe5e6f25282",
+    "textChars": 9334,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:01:25.734Z",
+    "attempts": 1
+  }
+}

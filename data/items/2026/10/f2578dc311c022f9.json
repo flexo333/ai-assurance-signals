@@ -1,0 +1,54 @@
+{
+  "id": "f2578dc311c022f9",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/technology-ai/nab-first-australian-bank-to-announce-tamper-proof-encrypted-ide",
+  "title": "NAB first Australian bank to announce tamper-proof encrypted identity verification at selected QLD branches.",
+  "publishedAt": "2026-10-01T01:00:40.000Z",
+  "fetchedAt": "2026-11-29T00:53:03.068Z",
+  "status": "summarised",
+  "headline": "NAB deploys tamper-proof encrypted identity verification in QLD branches",
+  "summary": "NAB has become the first Australian bank to launch tamper-proof encrypted identity verification in selected Queensland branches, allowing customers to securely share information from their Queensland mobile driver licence. The system uses the ISO/IEC 18013-5 encryption standard for direct device-to-device secure data exchange without manual data entry. NAB plans to expand the capability to other states based on state-by-state technological readiness.",
+  "why_it_matters": "Financial institutions must implement robust identity verification controls to mitigate sophisticated fraud and scam threats targeting customer onboarding processes.",
+  "quotes": [
+    {
+      "text": "As identity fraud and scams become increasingly sophisticated, NAB is providing customers with a simpler and more secure way to confirm their identity, becoming the first Australian bank to announce tamper-proof encrypted identity verification in branch.",
+      "supports": "summary"
+    },
+    {
+      "text": "NAB Head of Identity Management Si Phan said leading the adoption of secure digital identity solutions showed NAB’s commitment to making banking safer and more convenient in the face of increasingly sophisticated AI-powered threats and scams.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Represents a major Australian bank deploying advanced cryptographic identity verification to counter AI-enabled fraud and scams in production.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "9722dfaecbeb299598f93b61af588d7de53e36f00b7fc76c80d3beac079fa6b4",
+    "textChars": 3287,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:57:39.956Z",
+    "attempts": 1
+  }
+}

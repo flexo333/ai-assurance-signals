@@ -1,0 +1,52 @@
+{
+  "id": "fbcaa9f1941ef308",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/resilient-by-design-when-ai-changes-faster-than-its-controls",
+  "title": "Resilient by design: When AI changes faster than its controls",
+  "publishedAt": "2026-10-05T17:51:31.052Z",
+  "fetchedAt": "2026-11-29T00:53:02.681Z",
+  "status": "summarised",
+  "headline": "Managing AI behavioral drift and static control failures",
+  "summary": "Static compliance controls struggle to keep pace with artificial intelligence systems because provider-side model updates and agentic applications introduce continuous behavioral drift. For privacy, security and legal professionals, this means protections such as data-minimization assumptions and access boundaries can drift out of alignment without causing noticeable outages. Organisations must therefore engineer dynamic architectures that maintain functional alignment between existing protections and operational reality.",
+  "why_it_matters": "Organisations must move beyond static compliance reviews and implement continuous monitoring frameworks to account for provider-side model updates and agentic drift.",
+  "quotes": [
+    {
+      "text": "Protections are usually codified during early deployment and need deliberate revision as the systems they cover are woven into enterprise infrastructure.",
+      "supports": "summary"
+    },
+    {
+      "text": "The prevailing requirement is to engineer dynamic architectures that keep existing protections functionally aligned with operational reality.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides general commentary and methodology on managing behavioral drift in AI controls, offering a useful perspective for practitioners.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "0529d2f82ad95a156e4d484302457acff509bb81f7a4daa9ce1c8d9655de9799",
+    "textChars": 2051,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:57:16.906Z",
+    "attempts": 1
+  }
+}

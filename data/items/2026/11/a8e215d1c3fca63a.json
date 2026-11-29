@@ -1,0 +1,53 @@
+{
+  "id": "a8e215d1c3fca63a",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/franklin-templeton",
+  "title": "Franklin Templeton uses OpenAI to support investment research",
+  "publishedAt": "2026-11-05T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:52:59.326Z",
+  "status": "summarised",
+  "headline": "Franklin Templeton deploys OpenAI tools for investment research workflows",
+  "summary": "Asset management firm Franklin Templeton is using OpenAI's Codex and other tools to develop a connected intelligence layer for investment research, risk analysis, compliance, and trading. The firm utilizes security reviews, data controls, and hackathons to transition experiments into production-ready workflows while avoiding biased research filtering. Leadership emphasises innovation and experimentation within clearly defined risk guardrails.",
+  "why_it_matters": "Financial institutions deploying generative AI for investment research and portfolio management must balance operational efficiency with structured risk controls and data governance to prevent model bias.",
+  "quotes": [
+    {
+      "text": "Codex is one of several tools our investment teams are using to develop workflows for investment research.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our message from leadership is consistent: we encourage innovation and experimentation with AI within clearly defined risk guardrails.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a concrete asset management case study detailing production AI deployment, risk controls, and governance practices for investment research.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "4fb0caa1a4cd1fc9a5cb4e80a9f841358a7ce5752b7a075e2e7ab2287371fa94",
+    "textChars": 5397,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:55:35.600Z",
+    "attempts": 1
+  }
+}

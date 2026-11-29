@@ -1,0 +1,59 @@
+{
+  "id": "35049d02e08dd945",
+  "sourceId": "agd-consult",
+  "sourceName": "Attorney-General's Department consultations",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://consultations.ag.gov.au/rights-and-protections/privacy-reform",
+  "title": "Privacy Reform – Consultation on Exposure Draft legislation",
+  "publishedAt": "2026-08-31T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:09.804Z",
+  "status": "summarised",
+  "headline": "Australian Government releases Exposure Draft legislation for privacy law reform",
+  "summary": "The Australian Government has released an Exposure Draft of the Privacy Amendment (Personal Data Protection) Bill 2026 for public consultation. The proposed reforms aim to modernise the Privacy Act 1988 to address risks from emerging technologies, including artificial intelligence and wearable devices. The government is seeking feedback on the practical operation of these measures to inform final legislative changes.",
+  "why_it_matters": "Organisations must prepare for potential updates to the Privacy Act that specifically target risks associated with AI, which will necessitate adjustments to data governance and AI compliance frameworks.",
+  "quotes": [
+    {
+      "text": "The reforms will bolster privacy protections for Australians and help tackle emerging risks from new technologies, including artificial intelligence and wearable devices such as smart glasses.",
+      "supports": "summary"
+    },
+    {
+      "text": "We are seeking feedback on how the measures in the Bill might operate in practice.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-18",
+      "what": "Submission deadline",
+      "quote": "Please ensure submissions are uploaded by Friday 18 September 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 5,
+    "significance_reason": "This is a major legislative reform process directly impacting the national privacy framework governing AI and data handling.",
+    "is_consultation": true,
+    "closing_date": "2026-09-18",
+    "closing_date_quote": "Please ensure submissions are uploaded by Friday 18 September 2026."
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "6a5e05f652a32069dbefd80a70ccfdf1627d20ed54b14812fcb8a84e90dd5d1a",
+    "textChars": 6738,
+    "textSource": "article",
+    "extractMethod": "citizen-space-v2.4",
+    "analysedAt": "2026-11-29T01:02:32.168Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "fbaa86a829ad59fd",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+  "title": "A thousand fewer paths to root",
+  "publishedAt": "2026-11-04T08:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:01.123Z",
+  "status": "summarised",
+  "headline": "OpenAI details automated cyber model pipeline for Linux vulnerabilities",
+  "summary": "OpenAI detailed an automated vulnerability research pipeline powered by frontier cyber models that scanned the Linux kernel, identifying thousands of candidate findings and producing hundreds of working local privilege escalation exploits and candidate patches. The research evaluated validation costs, exploitability assessments, novel exploitation techniques discovered by models, and the need for independent verification of exploit paths. The findings highlight the growing capability of frontier models to perform complex security tasks at scale.",
+  "why_it_matters": "Organisations must recognise that frontier AI models can autonomously discover and exploit software vulnerabilities at a fraction of historical bug bounty costs, increasing the urgency for rigorous defensive assurance and timely patching.",
+  "quotes": [
+    {
+      "text": "Our prototype identified and analyzed 2,308 candidate Linux kernel findings, dynamically reproduced 1,724 vulnerabilities, and produced 948 local privilege escalation (LPE) exploits that could allow an unprivileged local user to gain root access.",
+      "supports": "summary"
+    },
+    {
+      "text": "Based on public pay-out amounts, with current cyber-capable models, our vulnerability research pipeline was net profitable at the time of this research. Defenders should proactively analyze their software so that it becomes cost prohibitive for attackers to exploit.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "For autonomous security research, verify the path to a result in addition to verifying the result itself; isolation, monitoring, and independent checks are necessary controls.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Demonstrates advanced cyber-capable frontier model performance at scale, directly shifting threat models and assurance baselines for software security.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "60ba02f24bda6c917a31c371cd71b7ceedd4865a61d66fbe7f258be00c418628",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:55:45.435Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "9b9faaf84978c7d7",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/technology-ai/australian-businesses-want-ai-training-help--not-hype",
+  "title": "Australian businesses want AI training help, not hype",
+  "publishedAt": "2026-09-14T00:08:16.000Z",
+  "fetchedAt": "2026-11-29T00:53:06.587Z",
+  "status": "summarised",
+  "headline": "NAB and National AI Centre launch SME AI training program",
+  "summary": "NAB is collaborating with the National AI Centre to develop a training program for small and medium enterprises (SMEs) focused on practical and responsible AI adoption. The initiative aims to address SME demand for real-world examples and guidance on secure AI usage. The program will provide resources to help businesses identify opportunities and apply AI to improve productivity.",
+  "why_it_matters": "This initiative highlights a growing industry focus on providing practical, responsible AI governance and security guidance to SMEs, which often lack internal expertise in data privacy and AI risk management.",
+  "quotes": [
+    {
+      "text": "NAB is working with the National AI Centre (NAIC) to develop a training program for SMEs to tackle the challenges raised in the research.",
+      "supports": "summary"
+    },
+    {
+      "text": "AI can be incredibly useful, but the challenge is most small business owners aren't tech, privacy or security experts, so training designed specifically around solving practical small businesses problems will definitely help more people see results and build confidence.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Represents a major financial institution's effort to promote responsible AI adoption standards and security practices among the Australian SME sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "c70a577e3345f2f2cc88759ac0e4d373f3be8a428ad2d15476420b6e7b772ad3",
+    "textChars": 4646,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T01:00:25.687Z",
+    "attempts": 1
+  }
+}

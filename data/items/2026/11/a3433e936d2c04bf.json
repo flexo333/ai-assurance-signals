@@ -1,0 +1,52 @@
+{
+  "id": "a3433e936d2c04bf",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+  "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+  "publishedAt": "2026-11-04T07:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:52:59.929Z",
+  "status": "summarised",
+  "headline": "Daybreak Red and GPT-5.6 Cyber available in AWS GovCloud",
+  "summary": "OpenAI has made GPT-5.6 Cyber available through Daybreak Red in AWS GovCloud (US-East) for approved government security teams. The platform provides access to cybersecurity models for authorized vulnerability research, exploit validation, and security testing within established government workflows. Access requires specific Daybreak Red approval and AWS provisioning, with safeguards ensuring inference data is not used for model training.",
+  "why_it_matters": "Organisations deploying high-risk dual-use security models must implement strict identity verification, access controls, and human-in-the-loop validation of findings to meet operational and governance requirements.",
+  "quotes": [
+    {
+      "text": "Building on the availability of Daybreak models on Amazon Bedrock, GPT‑5.6 Cyber is now available to approved customers in AWS GovCloud (US-East) ⁠ (opens in a new window) through Daybreak Red.",
+      "supports": "summary"
+    },
+    {
+      "text": "Qualified security practitioners should review findings and proposed fixes before implementation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces availability of a frontier cybersecurity model in a specialized government cloud environment, demonstrating governance and deployment controls for dual-use models but limited direct local impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "6a8221d913c98fd5542bb41ba373b68375ae610b3ff3469810621c94c97a00bd",
+    "textChars": 2040,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:55:49.592Z",
+    "attempts": 1
+  }
+}

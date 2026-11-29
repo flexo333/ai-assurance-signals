@@ -1,0 +1,50 @@
+{
+  "id": "dedfd77a2ec2f331",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/cyber-verification-program",
+  "title": "Expanding the Cyber Verification Program",
+  "publishedAt": "2026-10-06T00:00:00.000Z",
+  "fetchedAt": "2026-11-29T00:53:02.681Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes an influential industry precedent for tier-based access control and verification models for dual-use frontier AI capabilities.",
+    "is_consultation": false,
+    "closing_date": null
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 3,
+    "sourceSha256": "e3d3a45404158e56d8e32aad5ede2ae147ab242336a0953206ad5b0273d21275",
+    "textChars": 9633,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-29T00:57:03.555Z",
+    "attempts": 2
+  }
+}
