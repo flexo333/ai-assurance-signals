@@ -15,7 +15,7 @@ test("risk register: valid enums, and every APRA mapping is sourced and quoted",
   for (const r of reg.risks) {
     assert.ok(["introduced", "heightened"].includes(r.nature), `${r.id} nature`);
     assert.ok(["low", "medium", "high"].includes(r.fs_relevance), `${r.id} fs_relevance`);
-    assert.ok(r.name && r.summary, `${r.id} name/summary`);
+    assert.ok(r.name && r.definition, `${r.id} name/definition`);
     for (const a of r.apra) {
       assert.ok(reg.sources[a.source], `${r.id} unknown source ${a.source}`);
       assert.ok(a.category && a.standard && a.evidence, `${r.id} incomplete apra entry`);
