@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { analyseItem } from "./analyse-item.js";
+import { analyseItem, failedItemAction } from "./analyse-item.js";
 
 const TEXT = "APRA has written to all regulated entities setting out its expectations for the use of artificial intelligence. Boards remain accountable for AI risk and must ensure appropriate oversight of models used in decision-making.";
 const source = { name: "APRA", authority: "official", jurisdiction: "AU-federal" };
@@ -106,4 +106,55 @@ test("every real request counts against the budget, fallbacks included", async (
   assert.equal(capped.record, null);
   assert.equal(capped.calls, 1);
   assert.equal(n, 1);
+});
+
+test("#21: 503 retries count against retryBudget (not budget), and grounding retry skips broken models", async () => {
+  const callsByModel = new Map();
+  let mReplies = [reply({ quotes: GOOD })];
+  let mi = 0;
+  const ai = {
+    models: {
+      generateContent: async ({ model }) => {
+        callsByModel.set(model, (callsByModel.get(model) || 0) + 1);
+        if (model.startsWith("busy")) throw Object.assign(new Error("high demand"), { status: 503 });
+        return mReplies[Math.min(mi++, mReplies.length - 1)];
+      },
+    },
+  };
+
+  // budget: 1 still succeeds when the lead model 503s and the fallback succeeds.
+  const ok = await analyseItem(ai, { source, item, chain: ["busy", "m"], budget: 1, retryBudget: 1 });
+  assert.equal(ok.record.status, "summarised");
+  assert.equal(ok.calls, 1);
+  assert.equal(ok.retries, 1);
+
+  // Corrective grounding retry goes straight to "m" instead of re-hitting "busy".
+  callsByModel.clear();
+  mReplies = [reply({ quotes: BAD }), reply({ quotes: GOOD })];
+  mi = 0;
+  const retried = await analyseItem(ai, { source, item, chain: ["busy", "m"], budget: 2, retryBudget: 1 });
+  assert.equal(retried.record.status, "summarised");
+  assert.equal(retried.calls, 2);
+  assert.equal(retried.retries, 1);
+  assert.equal(callsByModel.get("busy"), 1);
+  assert.equal(callsByModel.get("m"), 2);
+
+  // Sustained 503s stop once retryBudget is exhausted without calling later models.
+  callsByModel.clear();
+  const capped = await analyseItem(ai, { source, item, chain: ["busy1", "busy2", "m"], budget: 5, retryBudget: 1 });
+  assert.equal(capped.record, null);
+  assert.equal(capped.calls, 0);
+  assert.equal(capped.retries, 2);
+  assert.equal(capped.retryBudgetExhausted, true);
+  assert.equal(callsByModel.get("m"), undefined);
+});
+
+test("#21: an all-models 503 wave or unreadable replies fail the item, not the run", () => {
+  const limits = { calls: 5, retries: 10, max: 120, maxRetries: 60 };
+  const busy = { record: null, quotaExhausted: true, modelErrors: [{ model: "m", status: 503, message: "high demand" }] };
+  assert.equal(failedItemAction({ res: busy, noModels: false, ...limits }), "fail");
+  assert.equal(failedItemAction({ res: busy, noModels: true, ...limits }), "skip");
+  assert.equal(failedItemAction({ res: { ...busy, retryBudgetExhausted: true }, noModels: false, ...limits }), "skip");
+  assert.equal(failedItemAction({ res: busy, noModels: false, ...limits, calls: 120 }), "skip");
+  assert.equal(failedItemAction({ res: busy, noModels: false, ...limits, retries: 60 }), "skip");
 });

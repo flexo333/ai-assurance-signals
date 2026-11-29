@@ -4,7 +4,7 @@
 // `ai` is injected so this is testable with a fake client.
 
 import { verifyQuotes, verifyDate } from "./ground.js";
-import { generateWithFallback, sleep } from "./gemini.js";
+import { generateWithFallback, sleep, MODEL_CHAIN } from "./gemini.js";
 import { SYSTEM_PROMPT, ANALYSIS_SCHEMA, PROMPT_VERSION, parseAnalysis, buildUserPrompt } from "./prompt.js";
 
 const CONFIG = {
@@ -36,12 +36,13 @@ const classificationOf = (a) => ({
 });
 
 /**
- * @param budget  max real Gemini requests this item may use (fallbacks/retries count)
- * @returns { record, calls, quotaExhausted, error }
- *   calls = real generateContent requests made. record.status: "summarised" |
- *   "headline-only" | "irrelevant" | "unvetted" (no source text); record null on model failure.
+ * @param budget       max completed (200) or 4xx Gemini requests this item may use
+ * @param retryBudget  max transient 5xx/overload retries this item may use (#21)
+ * @returns { record, calls, retries, retryBudgetExhausted, quotaExhausted, error }
+ *   calls = completed/4xx generateContent requests made; retries = transient 5xx/overload attempts.
+ *   record.status: "summarised" | "headline-only" | "irrelevant" | "unvetted" (no source text); record null on model failure.
  */
-export async function analyseItem(ai, { source, item, allowRetry = true, delayMs = 0, chain, budget = Infinity, beforeCall } = {}) {
+export async function analyseItem(ai, { source, item, allowRetry = true, delayMs = 0, chain, budget = Infinity, retryBudget = Infinity, beforeCall } = {}) {
   const base = {
     id: item.id,
     sourceId: item.sourceId,
@@ -58,27 +59,38 @@ export async function analyseItem(ai, { source, item, allowRetry = true, delayMs
   // No text means no relevance check is possible: store as "unvetted" (so it
   // isn't re-fetched) but never publish it — not even headline-only.
   if (!item.text || item.text.trim().length < 40) {
-    return { calls: 0, record: { ...base, status: "unvetted", reason: "no-source-text", provenance: { textSource: item.textSource, extractMethod: item.extractMethod } } };
+    return { calls: 0, retries: 0, record: { ...base, status: "unvetted", reason: "no-source-text", provenance: { textSource: item.textSource, extractMethod: item.extractMethod } } };
   }
 
   let calls = 0;
+  let retries = 0;
+  let retryBudgetExhausted = false;
   const modelErrors = [];
+  const failedModels = new Set();
+  const baseChain = chain || MODEL_CHAIN;
   const call = async (retryNote) => {
+    const healthy = baseChain.filter((m) => !failedModels.has(m));
     const r = await generateWithFallback(ai, {
-      ...(chain ? { chain } : {}),
+      chain: healthy.length ? healthy : baseChain,
       contents: buildUserPrompt({ source, item, retryNote }),
       config: CONFIG,
       parse: parseAnalysis,
       budget: budget - calls,
+      retryBudget: retryBudget - retries,
       beforeCall,
     });
     calls += r.attempts ?? 0;
-    modelErrors.push(...(r.errors || []));
+    retries += r.retries ?? 0;
+    if (r.retryBudgetExhausted) retryBudgetExhausted = true;
+    for (const e of r.errors || []) {
+      modelErrors.push(e);
+      if (e.model) failedModels.add(e.model);
+    }
     return r;
   };
 
   let res = await call();
-  if (!res.ok) return { calls, modelErrors, record: null, quotaExhausted: !!res.quotaExhausted, error: res.error };
+  if (!res.ok) return { calls, retries, retryBudgetExhausted, modelErrors, record: null, quotaExhausted: !!res.quotaExhausted, error: res.error };
   let a = res.value;
   const provenance = {
     model: res.model,
@@ -91,10 +103,10 @@ export async function analyseItem(ai, { source, item, allowRetry = true, delayMs
     attempts: 1,
     ...(item.seed ? { via: item.seed } : {}),
   };
-  if (!a.is_ai_governance) return { calls, modelErrors, record: { ...base, status: "irrelevant", provenance } };
+  if (!a.is_ai_governance) return { calls, retries, retryBudgetExhausted, modelErrors, record: { ...base, status: "irrelevant", provenance } };
 
   let grounding = verifyQuotes(a.quotes, item.text);
-  if (!grounding.grounded && allowRetry && calls < budget) {
+  if (!grounding.grounded && allowRetry && calls < budget && !retryBudgetExhausted) {
     const failed = grounding.checked.filter((c) => !c.found).map((c) => `"${c.text.slice(0, 80)}" (${c.reason})`);
     if (delayMs) await sleep(delayMs);
     provenance.attempts = 2;
@@ -112,6 +124,8 @@ export async function analyseItem(ai, { source, item, allowRetry = true, delayMs
     const dates = groundedDates(a, item.text);
     return {
       calls,
+      retries,
+      retryBudgetExhausted,
       modelErrors,
       record: {
         ...base,
@@ -129,6 +143,8 @@ export async function analyseItem(ai, { source, item, allowRetry = true, delayMs
   // Ungrounded generated text (and any dates it claimed) is discarded — never stored or published.
   return {
     calls,
+    retries,
+    retryBudgetExhausted,
     modelErrors,
     record: {
       ...base,
@@ -139,4 +155,18 @@ export async function analyseItem(ai, { source, item, allowRetry = true, delayMs
       provenance,
     },
   };
+}
+
+/**
+ * What the run does with an item that got no record (#21).
+ *   "skip": the run is out of models, calls or transient retries. The item
+ *           stays unknown and is collected again next run.
+ *   "fail": only this item failed; carry on with the next one.
+ * res.quotaExhausted is deliberately ignored: it is also true when every model
+ * answers 503 or an unreadable reply, which must not end the run. Real quota
+ * exhaustion shows up as no available models (noModels).
+ */
+export function failedItemAction({ res, noModels, calls, retries, max, maxRetries }) {
+  if (noModels || res?.retryBudgetExhausted || calls >= max || retries >= maxRetries) return "skip";
+  return "fail";
 }

@@ -10,7 +10,7 @@
 // Items not processed this run (quota/limit) are NOT written; they stay
 // unknown and are collected again tomorrow while still in the window.
 //
-// Usage: node process.mjs collected.json [--max 60] [--delay-ms 6500] [--dry-run]
+// Usage: node process.mjs collected.json [--max 120] [--max-retries 60] [--delay-ms 0] [--dry-run]
 // Needs GEMINI_API_KEY.
 
 import { readFile, appendFile } from "node:fs/promises";
@@ -19,13 +19,14 @@ import { loadSources } from "./lib/sources.js";
 import { saveItem, saveSeen, loadItems } from "./lib/store.js";
 import { PROMPT_VERSION } from "./lib/prompt.js";
 import { sleep, resolveModelChain, ModelHealth, Pacer } from "./lib/gemini.js";
-import { analyseItem } from "./lib/analyse-item.js";
+import { analyseItem, failedItemAction } from "./lib/analyse-item.js";
 
 const args = process.argv.slice(2);
 const val = (n, d) => (args.includes(n) ? args[args.indexOf(n) + 1] : d);
-const flagValues = new Set(["--max", "--delay-ms"].map((f) => val(f)).filter(Boolean));
+const flagValues = new Set(["--max", "--max-retries", "--delay-ms"].map((f) => val(f)).filter(Boolean));
 const inputPath = args.find((a) => !a.startsWith("--") && !flagValues.has(a));
 const MAX = Number(val("--max", 120));
+const MAX_RETRIES = Number(val("--max-retries", Math.max(10, Math.ceil(MAX * 0.5))));
 const DELAY_MS = Number(val("--delay-ms", 0)); // extra spacing; per-model RPM pacing is automatic (Pacer)
 const DRY = args.includes("--dry-run");
 
@@ -36,8 +37,9 @@ const collected = JSON.parse(await readFile(inputPath, "utf8"));
 const sources = new Map((await loadSources()).map((s) => [s.id, s]));
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
-const stats = { collected: collected.items.length, summarised: 0, headlineOnly: 0, irrelevant: 0, unvetted: 0, skipped: 0, failed: 0, calls: 0 };
+const stats = { collected: collected.items.length, summarised: 0, headlineOnly: 0, irrelevant: 0, unvetted: 0, skipped: 0, failed: 0, calls: 0, retries: 0 };
 let quotaHit = false;
+let retryCapHit = false;
 const modelErrorCounts = new Map();
 // Live chain discovered from the API; per-run health drops retired (404) and
 // quota-exhausted (429) models and cools down overloaded (503) ones.
@@ -58,7 +60,7 @@ async function modelsNow() {
 }
 
 for (const item of collected.items) {
-  if (stats.calls >= MAX || quotaHit) {
+  if (stats.calls >= MAX || quotaHit || retryCapHit) {
     stats.skipped++;
     continue;
   }
@@ -74,19 +76,31 @@ for (const item of collected.items) {
       quotaHit = true;
       break;
     }
-    if (stats.calls > 0 && DELAY_MS) await sleep(DELAY_MS);
-    res = await analyseItem(ai, { source, item, delayMs: DELAY_MS, budget: MAX - stats.calls, chain: avail, beforeCall: (m) => pacer.wait(m) });
+    if (stats.calls + stats.retries > 0 && DELAY_MS) await sleep(DELAY_MS);
+    res = await analyseItem(ai, {
+      source,
+      item,
+      delayMs: DELAY_MS,
+      budget: MAX - stats.calls,
+      retryBudget: Math.max(0, MAX_RETRIES - stats.retries),
+      chain: avail,
+      beforeCall: (m) => pacer.wait(m),
+    });
     stats.calls += res.calls;
+    stats.retries += res.retries ?? 0;
     health.record(res.modelErrors);
+    if (res.record?.provenance?.model) health.recordSuccess(res.record.provenance.model);
     for (const e of res.modelErrors || []) {
       const key = `${e.model} ${e.status ?? ""} ${e.message.slice(0, 80)}`;
       modelErrorCounts.set(key, (modelErrorCounts.get(key) || 0) + 1);
     }
+    if (res.retryBudgetExhausted) retryCapHit = true;
     // Retry once only when the failure was the models' (quota/overload/retired), not the item's.
-    if (res.record || !res.modelErrors?.length || stats.calls >= MAX) break;
+    if (res.record || !res.modelErrors?.length || retryCapHit || stats.calls >= MAX || stats.retries >= MAX_RETRIES) break;
   }
   if (!res?.record) {
-    if (quotaHit || stats.calls >= MAX) {
+    if (stats.retries >= MAX_RETRIES) retryCapHit = true;
+    if (failedItemAction({ res, noModels: quotaHit, calls: stats.calls, retries: stats.retries, max: MAX, maxRetries: MAX_RETRIES }) === "skip") {
       stats.skipped++; // retried next run (item stays unknown)
       continue;
     }
@@ -118,6 +132,7 @@ if (!DRY && recheckFailed.size) {
 let seenTotal = null;
 if (!DRY && collected.dropped?.length) seenTotal = await saveSeen(collected.dropped);
 
+const callsCell = stats.retries ? `${stats.calls} (+${stats.retries} retries)` : `${stats.calls}`;
 const summary = [
   `### Collect + process${DRY ? " (dry run)" : ""}`,
   "",
@@ -125,9 +140,13 @@ const summary = [
   "",
   "| collected | summarised (grounded) | headline-only | irrelevant | unvetted (no text) | not processed (cap/quota) | failed | Gemini calls |",
   "|---|---|---|---|---|---|---|---|",
-  `| ${stats.collected} | ${stats.summarised} | ${stats.headlineOnly} | ${stats.irrelevant} | ${stats.unvetted} | ${stats.skipped} | ${stats.failed} | ${stats.calls} |`,
+  `| ${stats.collected} | ${stats.summarised} | ${stats.headlineOnly} | ${stats.irrelevant} | ${stats.unvetted} | ${stats.skipped} | ${stats.failed} | ${callsCell} |`,
   "",
-  quotaHit ? "⚠️ No usable Gemini model left this run (quota exhausted / retired) — remaining items will be retried next run." : "",
+  quotaHit
+    ? "⚠️ No usable Gemini model left this run (quota exhausted / overloaded) — remaining items will be retried next run."
+    : retryCapHit
+      ? `⚠️ Transient 5xx retry cap (${MAX_RETRIES}) reached — remaining items will be retried next run.`
+      : "",
   `Model chain: ${chain.join(", ")}`,
   collected.seeds?.requested ? `Seed URLs / re-checks: ${collected.seeds.fetched} of ${collected.seeds.requested} fetched${recheckFailed.size ? ` · ${recheckFailed.size} re-check pages unavailable (marked)` : ""}` : "",
   collected.dropped?.length ? `Sitemap pages checked and set aside (not AI / out of window): ${collected.dropped.length}${seenTotal != null ? ` · seen list now ${seenTotal}` : ""}` : "",
