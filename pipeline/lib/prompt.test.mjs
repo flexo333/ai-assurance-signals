@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parseAnalysis, buildUserPrompt, ANALYSIS_SCHEMA } from "./prompt.js";
-import { generateWithFallback, isRetryableModelError, orderModels, ModelHealth, Pacer, rpmFor } from "./gemini.js";
+import { generateWithFallback, isRetryableModelError, isTransientServerError, orderModels, ModelHealth, Pacer, rpmFor } from "./gemini.js";
 
 test("parseAnalysis normalises and clamps", () => {
   const a = parseAnalysis(
@@ -157,4 +157,93 @@ test("#31: parseAnalysis keeps FS flag; theme implies it; missing → false", ()
   assert.equal(p({ item_kind: "deployment", theme: "financial-services" }).item_kind, "deployment");
   assert.equal(p({ theme: "policy-legislation" }).is_financial_services, false);
   assert.equal(p({ theme: "policy-legislation", is_financial_services: "yes" }).is_financial_services, false);
+});
+
+test("#21: generateWithFallback separates 5xx/overload retries from call budget", async () => {
+  assert.equal(isTransientServerError(Object.assign(new Error("high demand"), { status: 503 })), true);
+  assert.equal(isTransientServerError(Object.assign(new Error("internal"), { status: 500 })), true);
+  assert.equal(isTransientServerError(new Error("generateContent timed out after 90000ms")), true);
+  assert.equal(isTransientServerError(new Error("empty response")), false);
+  assert.equal(isTransientServerError(Object.assign(new Error("quota"), { status: 429 })), false);
+  assert.equal(isTransientServerError(Object.assign(new Error("not found"), { status: 404 })), false);
+
+  const busy = Object.assign(new Error("This model is currently experiencing high demand"), { status: 503 });
+  const seen = [];
+  const mkAi = (fn) => ({
+    models: {
+      generateContent: async ({ model }) => {
+        seen.push(model);
+        return fn(model);
+      },
+    },
+  });
+
+  // 503 on "a" does not consume `budget: 1`, so "b" runs and succeeds.
+  const ok = await generateWithFallback(
+    mkAi((m) => {
+      if (m === "a") throw busy;
+      return { text: '{"ok":true}' };
+    }),
+    { chain: ["a", "b"], budget: 1, retryBudget: 1, parse: JSON.parse },
+  );
+  assert.equal(ok.ok, true);
+  assert.equal(ok.model, "b");
+  assert.equal(ok.attempts, 1);
+  assert.equal(ok.retries, 1);
+
+  // retryBudget: 1 allows 1 retry ("b") after "a" 503s, then stops before "c".
+  seen.length = 0;
+  const capped = await generateWithFallback(
+    mkAi((m) => {
+      if (m !== "c") throw busy;
+      return { text: "ok" };
+    }),
+    { chain: ["a", "b", "c"], budget: 5, retryBudget: 1 },
+  );
+  assert.equal(capped.ok, false);
+  assert.equal(capped.budgetExhausted, true);
+  assert.equal(capped.retryBudgetExhausted, true);
+  assert.equal(capped.attempts, 0);
+  assert.equal(capped.retries, 2);
+  assert.deepEqual(seen, ["a", "b"]);
+
+  // retryBudget: 0 still allows a healthy first call, and stops immediately on a 503.
+  const zeroOk = await generateWithFallback(mkAi(() => ({ text: "ok" })), { chain: ["a", "b"], budget: 1, retryBudget: 0 });
+  assert.equal(zeroOk.ok, true);
+  assert.equal(zeroOk.attempts, 1);
+  assert.equal(zeroOk.retries, 0);
+
+  seen.length = 0;
+  const zeroBusy = await generateWithFallback(mkAi(() => { throw busy; }), { chain: ["a", "b"], budget: 1, retryBudget: 0 });
+  assert.equal(zeroBusy.ok, false);
+  assert.equal(zeroBusy.retryBudgetExhausted, true);
+  assert.deepEqual(seen, ["a"]);
+});
+
+test("#21: ModelHealth backs off exponentially on consecutive 503s and resets on recordSuccess", () => {
+  let t = 0;
+  const h = new ModelHealth({ cooldownMs: 1000, now: () => t });
+  const chain = ["b"];
+  const hit = () => h.record([{ model: "b", status: 503, message: "high demand" }]);
+
+  hit();
+  assert.equal(h.nextRecoveryMs(chain), 1000);
+  t += 1000;
+  assert.deepEqual(h.available(chain), ["b"]);
+
+  hit();
+  assert.equal(h.nextRecoveryMs(chain), 2000);
+  t += 2000;
+
+  hit();
+  assert.equal(h.nextRecoveryMs(chain), 4000);
+  t += 4000;
+
+  hit();
+  assert.equal(h.nextRecoveryMs(chain), 5000); // clamped at maxCooldownMs (5 * cooldownMs)
+  t += 5000;
+
+  h.recordSuccess("b");
+  hit();
+  assert.equal(h.nextRecoveryMs(chain), 1000); // strike counter reset
 });

@@ -103,14 +103,16 @@ export async function resolveModelChain(ai) {
  * Per-run model health. Pure apart from the injected clock.
  *   404 / "not found" / "no longer available" → dead for the run
  *   429 (quota)                               → exhausted for the run
- *   503 / overloaded                          → cooling down for `cooldownMs`
+ *   5xx / overloaded                          → cooling down (`cooldownMs`, doubling per consecutive hit up to `maxCooldownMs`, reset on `recordSuccess`)
  */
 export class ModelHealth {
-  constructor({ cooldownMs = 120_000, now = () => Date.now() } = {}) {
+  constructor({ cooldownMs = 120_000, maxCooldownMs = cooldownMs * 5, now = () => Date.now() } = {}) {
     this.dead = new Set();
     this.exhausted = new Set();
     this.cooling = new Map();
+    this.strikes = new Map();
     this.cooldownMs = cooldownMs;
+    this.maxCooldownMs = Math.max(cooldownMs, maxCooldownMs);
     this.now = now;
   }
   record(errors = []) {
@@ -118,8 +120,18 @@ export class ModelHealth {
       const msg = String(e.message || "").toLowerCase();
       if (e.status === 404 || msg.includes("not found") || msg.includes("no longer available")) this.dead.add(e.model);
       else if (e.status === 429 || msg.includes("quota") || msg.includes("resource_exhausted")) this.exhausted.add(e.model);
-      else if (e.status === 503 || e.status === 500 || msg.includes("high demand") || msg.includes("overloaded")) this.cooling.set(e.model, this.now() + this.cooldownMs);
+      else if (isTransientServerError(e)) {
+        const n = (this.strikes.get(e.model) || 0) + 1;
+        this.strikes.set(e.model, n);
+        const wait = Math.min(this.maxCooldownMs, this.cooldownMs * 2 ** (n - 1));
+        this.cooling.set(e.model, this.now() + wait);
+      }
     }
+  }
+  recordSuccess(model) {
+    if (!model) return;
+    this.strikes.delete(model);
+    this.cooling.delete(model);
   }
   available(chain) {
     const t = this.now();
@@ -133,6 +145,28 @@ export class ModelHealth {
       .map((m) => Math.max(0, this.cooling.get(m) - t));
     return waits.length ? Math.min(...waits) : null;
   }
+}
+
+/**
+ * True for transient server-side overload/timeout failures (503, 500, high
+ * demand, request timeout) that did not complete inference and should not
+ * consume the caller's daily `--max` call budget (#21).
+ * 200 responses (including empty/unparseable) and 4xx errors (400, 404, 429)
+ * return false and count against `budget`.
+ */
+export function isTransientServerError(err) {
+  const status = err?.status ?? err?.response?.status;
+  if (typeof status === "number" && status >= 500 && status < 600) return true;
+  if (typeof status === "number" && status >= 400 && status < 500) return false;
+  const msg = String(err?.message || "").toLowerCase();
+  if (msg.includes("empty response") || msg.includes("quota") || msg.includes("resource_exhausted")) return false;
+  return (
+    msg.includes("high demand") ||
+    msg.includes("overloaded") ||
+    msg.includes("unavailable") ||
+    msg.includes("timed out") ||
+    msg.includes("timeout")
+  );
 }
 
 export function isRetryableModelError(err) {
@@ -163,11 +197,12 @@ export function withTimeout(promise, ms) {
 }
 
 /**
- * Walk the chain; returns { ok: true, model, value, attempts } or
- * { ok: false, error, quotaExhausted, budgetExhausted, attempts }.
- * `attempts` counts every real generateContent request (fallbacks and retries
- * included); `budget` caps them. quotaExhausted = every model failed with a
- * retryable (quota/overload) error — the caller should stop for this run.
+ * Walk the chain; returns { ok: true, model, value, attempts, retries, errors } or
+ * { ok: false, error, quotaExhausted, budgetExhausted, retryBudgetExhausted, attempts, retries, errors }.
+ * `attempts` counts completed (200) and 4xx requests against `budget`;
+ * `retries` counts transient 5xx/overload/timeout failures against `retryBudget` (#21).
+ * quotaExhausted = every model failed with a retryable (quota/overload) error —
+ * the caller should stop for this run.
  */
 export async function generateWithFallback(ai, {
   chain = MODEL_CHAIN,
@@ -178,16 +213,28 @@ export async function generateWithFallback(ai, {
   timeoutMs = 90_000,
   parse = (text) => text,
   budget = Infinity,
+  retryBudget = Infinity,
   beforeCall, // async (model) => void — e.g. Pacer.wait
 } = {}) {
   let lastErr;
   let allRetryable = true;
   let used = 0;
+  let retries = 0;
   const errors = [];
   for (const model of chain) {
     for (let attempt = 0; attempt < attempts; attempt++) {
-      if (used >= budget) return { ok: false, error: lastErr || new Error("request budget exhausted"), quotaExhausted: false, budgetExhausted: true, attempts: used, errors };
-      used++;
+      if (used >= budget || retries > retryBudget) {
+        return {
+          ok: false,
+          error: lastErr || new Error(retries > retryBudget ? "retry budget exhausted" : "request budget exhausted"),
+          quotaExhausted: false,
+          budgetExhausted: true,
+          retryBudgetExhausted: retries > retryBudget,
+          attempts: used,
+          retries,
+          errors,
+        };
+      }
       try {
         if (beforeCall) await beforeCall(model);
         const res = await withTimeout(ai.models.generateContent({ model, contents, ...(config ? { config } : {}) }), timeoutMs);
@@ -195,17 +242,32 @@ export async function generateWithFallback(ai, {
         if (!text) throw new Error("empty response");
         const value = parse(text);
         if (value == null) throw new Error("empty response (unparseable payload)");
-        return { ok: true, model, value, attempts: used, errors };
+        used++;
+        return { ok: true, model, value, attempts: used, retries, errors };
       } catch (err) {
+        if (isTransientServerError(err)) retries++;
+        else used++;
         lastErr = err;
-        errors.push({ model, status: err?.status ?? null, message: String(err?.message || err).slice(0, 200) });
+        errors.push({ model, status: err?.status ?? err?.response?.status ?? null, message: String(err?.message || err).slice(0, 200) });
+        if (retries > retryBudget) {
+          return {
+            ok: false,
+            error: lastErr,
+            quotaExhausted: false,
+            budgetExhausted: true,
+            retryBudgetExhausted: true,
+            attempts: used,
+            retries,
+            errors,
+          };
+        }
         if (!isRetryableModelError(err)) {
           allRetryable = false;
           break;
         }
-        if (attempt < attempts - 1) await sleep(backoffMs(attempt));
+        if (attempt < attempts - 1 && used < budget) await sleep(backoffMs(attempt));
       }
     }
   }
-  return { ok: false, error: lastErr, quotaExhausted: allRetryable, attempts: used, errors };
+  return { ok: false, error: lastErr, quotaExhausted: allRetryable && errors.length > 0, budgetExhausted: false, retryBudgetExhausted: false, attempts: used, retries, errors };
 }
