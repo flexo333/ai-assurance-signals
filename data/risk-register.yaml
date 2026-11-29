@@ -1,0 +1,312 @@
+# AI risk register (#54). Curated by hand like key-dates.yaml; the LLM only
+# tags items against these ids (#55), it never writes entries.
+#
+# Taxonomy: MIT AI Risk Repository domain taxonomy (7 domains, 24 subdomains),
+# https://airisk.mit.edu/. Ids are MIT's subdomain numbers.
+#   NOT YET VERIFIED: airisk.mit.edu and arxiv.org are unreachable from the dev
+#   sandbox, so names and summaries below are from memory of the published
+#   taxonomy. Check them against the source, replace each `summary` with MIT's
+#   wording, then set verified.mit.
+#
+# APRA mapping: every `apra` entry quotes its source verbatim (`evidence`).
+# Quotes checked against the live pages on the date in verified.apra.
+#
+#   nature        introduced: a risk AI creates
+#                 heightened: an existing risk AI makes worse
+#                 (editorial judgement; APRA's letter: AI has "the potential to
+#                 create new risks and escalate existing challenges")
+#   fs_relevance  low | medium | high, for Australian regulated FS
+#   apra          [{ category, standard, evidence, source }]; [] when there is no
+#                 defensible prudential link. category is a CPS 220 material-risk
+#                 class or a CPS 230 operational risk type.
+#   note          optional; says when a mapping is an analogy, not a match
+
+verified:
+  apra: 2026-11-29
+  mit: null
+
+sources:
+  apra-ai-letter: { name: "APRA — Letter to industry on artificial intelligence (30 April 2026)", url: "https://www.apra.gov.au/news-and-publications/apra-letter-industry-artificial-intelligence-ai" }
+  cps-220: { name: "APRA — CPS 220 Risk Management", url: "https://www.apra.gov.au/standards/cps-220" }
+  cps-230: { name: "APRA — CPS 230 Operational Risk Management", url: "https://www.apra.gov.au/standards/cps-230" }
+  cps-234: { name: "APRA — CPS 234 Information Security", url: "https://www.apra.gov.au/standards/cps-234" }
+  cps-510: { name: "APRA — CPS 510 Governance", url: "https://www.apra.gov.au/standards/cps-510" }
+
+domains:
+  "1": Discrimination & toxicity
+  "2": Privacy & security
+  "3": Misinformation
+  "4": Malicious actors & misuse
+  "5": Human-computer interaction
+  "6": Socioeconomic & environmental
+  "7": AI system safety, failures & limitations
+
+risks:
+  # 1 Discrimination & toxicity
+  - id: "1.1"
+    name: Unfair discrimination and misrepresentation
+    summary: AI treats people or groups unequally, or misrepresents them, based on sensitive characteristics.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Conduct risk
+        standard: CPS 230
+        evidence: "ethical considerations such as inherent bias"
+        source: apra-ai-letter
+
+  - id: "1.2"
+    name: Exposure to toxic content
+    summary: AI exposes users to harmful, abusive, unsafe or inappropriate content.
+    nature: introduced
+    fs_relevance: low
+    apra:
+      - category: Conduct risk
+        standard: CPS 230
+        evidence: "including but not limited to legal risk, regulatory risk, compliance risk, conduct risk"
+        source: cps-230
+    note: Relevant where generative AI talks to customers directly.
+
+  - id: "1.3"
+    name: Unequal performance across groups
+    summary: AI accuracy or effectiveness varies across groups of people.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Conduct risk
+        standard: CPS 230
+        evidence: "Few entities had continuous validation or monitoring in place to detect issues such as model drift, bias, failure modes, or control breakdowns in a timely manner."
+        source: apra-ai-letter
+
+  # 2 Privacy & security
+  - id: "2.1"
+    name: Compromise of privacy by obtaining, leaking or correctly inferring sensitive information
+    summary: AI memorises, leaks or infers personal or sensitive information.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Data risk
+        standard: CPS 230
+        evidence: "privacy and data risks"
+        source: apra-ai-letter
+      - category: Information security
+        standard: CPS 234
+        evidence: "minimise the likelihood and impact of information security incidents on the confidentiality , integrity or availability of information assets"
+        source: cps-234
+
+  - id: "2.2"
+    name: AI system security vulnerabilities and attacks
+    summary: Weaknesses in AI systems themselves (prompt injection, poisoning, model theft, insecure integrations) that attackers exploit.
+    nature: introduced
+    fs_relevance: high
+    apra:
+      - category: Information security
+        standard: CPS 234
+        evidence: "Common attack pathways observed include prompt injection, data leakage, insecure integrations, exploit injection and the manipulation or misuse of autonomous AI agents."
+        source: apra-ai-letter
+      - category: Technology risk
+        standard: CPS 230
+        evidence: "Identity and access management capabilities have not yet adjusted to nonhuman actors such as AI agents."
+        source: apra-ai-letter
+
+  # 3 Misinformation
+  - id: "3.1"
+    name: False or misleading information
+    summary: AI produces inaccurate or fabricated output that people rely on.
+    nature: introduced
+    fs_relevance: high
+    apra:
+      - category: Operational risk
+        standard: CPS 230
+        evidence: "key AI risks such as unpredictable model behaviour and the impact on critical operations"
+        source: apra-ai-letter
+
+  - id: "3.2"
+    name: Pollution of information ecosystem and loss of consensus reality
+    summary: Mass AI-generated content degrades shared information and trust.
+    nature: heightened
+    fs_relevance: low
+    apra: []
+
+  # 4 Malicious actors & misuse
+  - id: "4.1"
+    name: Disinformation, surveillance, and influence at scale
+    summary: AI used to run large-scale disinformation, surveillance or influence campaigns.
+    nature: heightened
+    fs_relevance: low
+    apra: []
+
+  - id: "4.2"
+    name: Cyberattacks, weapon development or use, and mass harm
+    summary: AI used to develop or carry out cyberattacks or weapons that cause large-scale harm.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Information security
+        standard: CPS 234
+        evidence: "The use of AI increases the pathways that cyber attackers can use and lead to more frequent cyber attacks."
+        source: apra-ai-letter
+
+  - id: "4.3"
+    name: Fraud, scams, and targeted manipulation
+    summary: AI used for fraud, impersonation (e.g. deepfakes), scams or targeted manipulation.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Operational risk
+        standard: CPS 230
+        evidence: "operational risks that may result from inadequate or failed internal processes or systems, the actions or inactions of people or external drivers and events"
+        source: cps-230
+
+  # 5 Human-computer interaction
+  - id: "5.1"
+    name: Overreliance and unsafe use
+    summary: People trust or use AI more than is warranted, including unsanctioned use outside controls.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Operational risk
+        standard: CPS 230
+        evidence: "The use of enterprise AI tools by staff outside approved control frameworks is also a concern."
+        source: apra-ai-letter
+      - category: Governance
+        standard: CPS 510
+        evidence: "an overreliance on vendor presentations and summaries without sufficient examination of key AI risks"
+        source: apra-ai-letter
+
+  - id: "5.2"
+    name: Loss of human agency and autonomy
+    summary: Decisions are delegated to AI so that human judgement and control erode.
+    nature: introduced
+    fs_relevance: medium
+    apra:
+      - category: Governance
+        standard: CPS 510
+        evidence: "human involvement for high-risk decisions and accountability"
+        source: apra-ai-letter
+
+  # 6 Socioeconomic & environmental
+  - id: "6.1"
+    name: Power centralization and unfair distribution of benefits
+    summary: AI concentrates power and benefits in a small number of actors.
+    nature: heightened
+    fs_relevance: medium
+    apra:
+      - category: Service provider / concentration risk
+        standard: CPS 230
+        evidence: "APRA observed some entities heavily dependent on a single provider for multiple AI use cases."
+        source: apra-ai-letter
+    note: Analogy, not a match. MIT means societal power concentration; the prudential counterpart is concentration on a few AI providers.
+
+  - id: "6.2"
+    name: Increased inequality and decline in employment quality
+    summary: AI displaces work or worsens job quality and inequality.
+    nature: heightened
+    fs_relevance: low
+    apra: []
+
+  - id: "6.3"
+    name: Economic and cultural devaluation of human effort
+    summary: AI undermines the value of human creative and intellectual work.
+    nature: heightened
+    fs_relevance: low
+    apra: []
+
+  - id: "6.4"
+    name: Competitive dynamics
+    summary: Competitive pressure drives AI adoption faster than safety and controls can keep up.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Strategic risk
+        standard: CPS 220
+        evidence: "failing to embrace AI may put businesses at a strategic disadvantage"
+        source: apra-ai-letter
+      - category: Strategic risk
+        standard: CPS 220
+        evidence: "risks arising from the strategic objectives and business plans"
+        source: cps-220
+
+  - id: "6.5"
+    name: Governance failure
+    summary: Governance, regulation and oversight fail to keep pace with AI.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Governance
+        standard: CPS 510
+        evidence: "However, governance has not matured at the same pace."
+        source: apra-ai-letter
+      - category: Risk management framework
+        standard: CPS 220
+        evidence: "assurance practices are not keeping pace with the scale, speed and complexity of AI"
+        source: apra-ai-letter
+
+  - id: "6.6"
+    name: Environmental harm
+    summary: AI's energy, water and hardware footprint harms the environment.
+    nature: heightened
+    fs_relevance: low
+    apra: []
+
+  # 7 AI system safety, failures & limitations
+  - id: "7.1"
+    name: AI pursuing its own goals in conflict with human goals or values
+    summary: AI systems, especially autonomous agents, act against the intentions of the people deploying them.
+    nature: introduced
+    fs_relevance: medium
+    apra:
+      - category: Technology risk
+        standard: CPS 230
+        evidence: "controls over agentic and autonomous workflows"
+        source: apra-ai-letter
+
+  - id: "7.2"
+    name: AI possessing dangerous capabilities
+    summary: AI has capabilities (e.g. offensive cyber) that could cause serious harm.
+    nature: introduced
+    fs_relevance: high
+    apra:
+      - category: Information security
+        standard: CPS 234
+        evidence: "the potential for increased cyber threats from high capability AI frontier models"
+        source: apra-ai-letter
+
+  - id: "7.3"
+    name: Lack of capability or robustness
+    summary: AI fails, degrades or behaves unreliably, including under changing conditions.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Change management risk
+        standard: CPS 230
+        evidence: "Gaps include weak controls over post deployment monitoring, weak model behaviour monitoring, change management, and decommissioning of AI capabilities."
+        source: apra-ai-letter
+      - category: Operational risk
+        standard: CPS 230
+        evidence: "probabilistic models that learn, adapt and degrade over time"
+        source: apra-ai-letter
+
+  - id: "7.4"
+    name: Lack of transparency or interpretability
+    summary: It is hard to explain AI decisions or see inside AI systems and their supply chain.
+    nature: heightened
+    fs_relevance: high
+    apra:
+      - category: Service provider risk
+        standard: CPS 230
+        evidence: "upstream dependencies such as foundation models, training data sources and fourth party service providers are opaque"
+        source: apra-ai-letter
+
+  - id: "7.5"
+    name: AI welfare and rights
+    summary: Ethical questions about the moral status and treatment of AI systems.
+    nature: introduced
+    fs_relevance: low
+    apra: []
+
+  - id: "7.6"
+    name: Multi-agent risks
+    summary: Risks from interactions between multiple AI agents, such as collusion or cascading failures.
+    nature: introduced
+    fs_relevance: medium
+    apra: []
