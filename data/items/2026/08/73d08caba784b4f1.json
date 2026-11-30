@@ -1,0 +1,68 @@
+{
+  "id": "73d08caba784b4f1",
+  "sourceId": "tga-consult",
+  "sourceName": "TGA consultations",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://consultations.tga.gov.au/medicines-regulation-division/proposed-changes-to-support-adm-listed-medicines",
+  "title": "Proposed changes to support automated decision making (ADM) for applications to change listed medicines",
+  "publishedAt": "2026-08-18T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:12.534Z",
+  "status": "summarised",
+  "headline": "TGA consults on automated decision-making for listed medicine variations",
+  "summary": "The Therapeutic Goods Administration is seeking feedback on proposed changes to clarify legislative provisions, definitions, and guidance relating to automated decision-making for applications to vary listed medicines in the Australian Register of Therapeutic Goods. The consultation covers the legislative basis for ADM variation decisions, guidance on changing listed medicine information, and the scope of 'restricted ingredient' definitions. Submissions close on 30 September 2026.",
+  "why_it_matters": "Regulated entities and sponsors must engage with emerging federal agency frameworks that formalise automated decision-making processes and transparency requirements for administrative approvals.",
+  "quotes": [
+    {
+      "text": "In most circumstances, decisions on proposed variations for listed medicines are made by the TBS system via an Automated Decision Making (ADM) process [namely, decisions made under section 9D of the Act excluding subsection 9D(1)].",
+      "supports": "summary"
+    },
+    {
+      "text": "The TGA is seeking feedback on proposed approaches to provide greater transparency and certainty regarding automated decision-making in relation to proposed variations (and other changes) for listed medicines.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-30",
+      "what": "Consultation closing date",
+      "quote": "Closed 30 Sep 2026"
+    },
+    {
+      "date": "2026-08-18",
+      "what": "Consultation opening date",
+      "quote": "Opened 18 Aug 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "It addresses formal federal regulator-led governance and transparency for automated decision-making systems in healthcare product regulation.",
+    "is_consultation": true,
+    "closing_date": "2026-09-30",
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": "Closed 30 Sep 2026"
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c3edf35d3a03bb7a637a0e12a4b749695b08fa14374586eaad2cb7e3e7f3a04d",
+    "textChars": 4065,
+    "textSource": "article",
+    "extractMethod": "citizen-space-v2.4",
+    "analysedAt": "2026-11-30T01:49:05.451Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "6b12759a43bc2822",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/australian-retirement-trust-pilots-ai-for-call-quality-assurance-checks-630524",
+  "title": "Australian Retirement Trust pilots AI for call quality assurance checks",
+  "publishedAt": "2026-11-29T20:36:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:01.576Z",
+  "status": "summarised",
+  "headline": "Australian Retirement Trust pilots AI for contact centre quality assurance",
+  "summary": "Australian Retirement Trust has launched an AI quality assurance pilot in its contact centre to analyse all member calls rather than a small sample. The superannuation fund temporarily paused the proof-of-concept to address findings after discovering more data than expected. General manager of member services Helen Crossan stated that automation should be limited to routine requests, leaving complex or stressful calls to human staff.",
+  "why_it_matters": "Financial institutions deploying AI for operational quality assurance must prepare for increased visibility into internal processes and operational risks, necessitating cautious scaling and robust governance controls.",
+  "quotes": [
+    {
+      "text": "Australian Retirement Trust has started a pilot of AI quality assurance in its contact centre operations, intended to analyse all calls rather than just a sample.",
+      "supports": "summary"
+    },
+    {
+      "text": "Crossan said the fund has had to temporarily pause the proof-of-concept to address some of its findings.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides practical operational insights into a major Australian superannuation fund deploying AI quality assurance, highlighting the need to pause and govern unexpected findings.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1e1f4c8215155af37633ed8a96985f623edbde1a047bd4774321cb4822a19e72",
+    "textChars": 3421,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:42:11.593Z",
+    "attempts": 2
+  }
+}

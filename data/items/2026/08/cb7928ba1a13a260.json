@@ -1,0 +1,58 @@
+{
+  "id": "cb7928ba1a13a260",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/mistral-x-humain",
+  "title": "Mistral x HUMAIN",
+  "publishedAt": "2026-08-24T16:02:41.000Z",
+  "fetchedAt": "2026-11-30T01:41:11.957Z",
+  "status": "summarised",
+  "headline": "Mistral and HUMAIN announce sovereign AI collaboration in Saudi Arabia",
+  "summary": "Mistral AI and HUMAIN have established a strategic collaboration spanning AI infrastructure, advanced model development, and regional deployment in Saudi Arabia. The partnership focuses on localization, cybersecurity, voice capabilities, and Arabic-language frontier models. It aims to support regulated industries by enabling local compute, data sovereignty, and open-weight model adaptation.",
+  "why_it_matters": "Organisations in regulated industries seeking sovereign AI can utilise local infrastructure, open weights, and customer-defined boundaries to maintain operational autonomy and compliance without ceding control of the learning loop.",
+  "quotes": [
+    {
+      "text": "Mistral and HUMAIN today announced a strategic collaboration spanning AI infrastructure, advanced model development, and the deployment of AI solutions in Saudi Arabia and across the region.",
+      "supports": "summary"
+    },
+    {
+      "text": "The collaboration is designed to meet growing demand for sovereign AI: AI that keeps data, intelligence, compute, and operations under the customer's control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "A commercial partnership announcement focused on infrastructure and regional market expansion, rather than a new governance standard or regulatory obligation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1ca92f85b7d4741df5718c1749c658ab92402095fb278896c5af745fd683e476",
+    "textChars": 3119,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:47:42.085Z",
+    "attempts": 1
+  }
+}

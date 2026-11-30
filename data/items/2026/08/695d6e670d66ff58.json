@@ -1,0 +1,62 @@
+{
+  "id": "695d6e670d66ff58",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/item-response-theory-for-ai-safety",
+  "title": "Item Response Theory for AI Safety",
+  "publishedAt": "2026-08-25T10:37:33.284Z",
+  "fetchedAt": "2026-11-30T01:41:10.274Z",
+  "status": "summarised",
+  "headline": "UK AISI applies Item Response Theory to improve language model safety evaluations",
+  "summary": "Researchers from the UK AI Security Institute applied Item Response Theory (IRT) to eight safety benchmarks across 192 language models in a large psychometric analysis. The study found that three interpretable factors—refusal strictness, truthfulness, and contextual harm—explain most variance between models. It also demonstrated that IRT enables psychometrically selected items to recover full benchmark scores with lower error while cutting evaluation costs by 97 to 99 percent, and supports model audits to detect naive sandbagging and API backend changes.",
+  "why_it_matters": "Organisations and frontier labs performing safety evaluations can adopt Item Response Theory to significantly reduce evaluation costs and improve audit rigor for model compliance.",
+  "quotes": [
+    {
+      "text": "We fit IRT models to eight safety benchmarks across 192 language models, the largest psychometric analysis of LLM safety evaluations to date, and contribute three results.",
+      "supports": "summary"
+    },
+    {
+      "text": "Overall, we show IRT is a ready-made toolkit for reading, reducing, and auditing safety benchmarks, which we recommend frontier labs and evaluators adopt.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-05",
+      "what": "Publication date of the paper or blog post",
+      "quote": "Aug 5, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a robust statistical methodology for evaluating and auditing AI safety benchmarks, impacting how labs measure model risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "e26ff0b8d43addae4298cb1b0984513a1738b6bcc47b8d503f1e0e35276d1f0c",
+    "textChars": 1546,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:47:31.306Z",
+    "attempts": 1
+  }
+}

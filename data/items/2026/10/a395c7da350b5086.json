@@ -1,0 +1,57 @@
+{
+  "id": "a395c7da350b5086",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
+  "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+  "publishedAt": "2026-10-28T13:15:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:09.956Z",
+  "status": "summarised",
+  "headline": "OpenAI and ServiceNow expand partnership for enterprise AI workflow integration",
+  "summary": "OpenAI and ServiceNow are expanding their partnership to integrate OpenAI models and agents into ServiceNow's enterprise platforms. The collaboration aims to assist with application development, IT incident resolution, and cybersecurity risk management by connecting business workflows with ChatGPT and Codex. ServiceNow will utilise its existing permission frameworks to govern AI actions within these integrated environments.",
+  "why_it_matters": "For Australian organisations, this integration highlights the importance of leveraging existing enterprise access controls and business rules when deploying generative AI to ensure that automated actions remain compliant with internal governance policies.",
+  "quotes": [
+    {
+      "text": "ServiceNow’s Action Fabric applies existing business rules and permissions, so the actions people can take reflect their organization’s configuration and access.",
+      "supports": "summary"
+    },
+    {
+      "text": "ServiceNow is the Super Intelligence Control Tower that orchestrates, secures, and governs AI across the enterprise.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a product partnership announcement; while it mentions governance features like 'Action Fabric', it does not introduce new regulatory or assurance standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f0e174b4674d0b8c4558f6e6f6e726853f804ec3b6fb99ab847455e27ac72257",
+    "textChars": 4061,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:45:40.407Z",
+    "attempts": 1
+  }
+}

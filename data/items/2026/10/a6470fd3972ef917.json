@@ -1,0 +1,54 @@
+{
+  "id": "a6470fd3972ef917",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/ai-expectations-gap",
+  "title": "The AI expectations gap",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:09.179Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides empirical data on the 'expectations gap' between AI developers and the public, which is relevant for governance and workforce planning.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4720ba1f505c0b001c4f55b80fda9e306ed2cf6ffb24545405cfcae45bc62936",
+    "textChars": 17759,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:45:49.944Z",
+    "attempts": 2
+  }
+}

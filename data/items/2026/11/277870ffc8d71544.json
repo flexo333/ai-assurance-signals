@@ -1,0 +1,56 @@
+{
+  "id": "277870ffc8d71544",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/scaling-git-at-openai",
+  "title": "Scaling Git at OpenAI",
+  "publishedAt": "2026-11-02T15:30:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:05.795Z",
+  "status": "summarised",
+  "headline": "OpenAI builds Pando backend to scale Git infrastructure for agentic AI",
+  "summary": "OpenAI developed a new Git backend called Pando to manage its expanding monorepo and support high-volume concurrent code generation by autonomous AI agents like Codex. The architecture uses a relaxed causal consistency model and packfile reuse to achieve horizontal scalability for writes and reads, cutting median push latency by nearly five times. This infrastructure addresses scaling bottlenecks encountered as automated software engineering agents generate intensive parallel development workloads.",
+  "why_it_matters": "As organisations scale the deployment of autonomous software engineering agents, underlying source-control and infrastructure governance must evolve to handle massive concurrent workloads without sacrificing system reliability.",
+  "quotes": [
+    {
+      "text": "Over the past year, the size and demands on our monorepo have increased at a staggering pace. It was clear that we needed to revamp our source control system to scale to the level of concurrent work that Codex makes possible.",
+      "supports": "summary"
+    },
+    {
+      "text": "We also discuss what’s next, and how we’ll continue contributing to Git to support agent-scale work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It details technical infrastructure scaling for AI agent workloads at a frontier lab, but does not alter direct legal, regulatory, or governance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "15afdcfd57119c4107d0e705407683876cd10e46cb2a52a0815c44cc21e95060",
+    "textChars": 19993,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:44:11.581Z",
+    "attempts": 1
+  }
+}

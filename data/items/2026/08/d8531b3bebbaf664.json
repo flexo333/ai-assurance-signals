@@ -1,0 +1,56 @@
+{
+  "id": "d8531b3bebbaf664",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/introducing-gemini-3-7-flash",
+  "title": "Introducing Gemini 3.7 Flash",
+  "publishedAt": "2026-08-13T17:04:18.000Z",
+  "fetchedAt": "2026-11-30T01:41:14.115Z",
+  "status": "summarised",
+  "headline": "Google DeepMind Releases Gemini 3.7 Flash with Safety Safeguards",
+  "summary": "Google DeepMind has introduced Gemini 3.7 Flash, an AI model designed for coding and agents with improvements across software engineering and knowledge work. The release includes updated safety safeguards against misuse in Chemical, Biological, Radiological, and Nuclear and cyber offense domains. The model is also being integrated into Gemini Spark and made available to developers and enterprises.",
+  "why_it_matters": "Organisations adopting new foundation models must review updated vendor safety safeguards and model cards to ensure risk controls remain effective for advanced use cases.",
+  "quotes": [
+    {
+      "text": "Today, we’re building on the progress of our widely used Flash series by introducing Gemini 3.7 Flash, our most intelligent workhorse model yet for coding and agents.",
+      "supports": "summary"
+    },
+    {
+      "text": "Gemini 3.7 Flash is shipping with updated safeguards against misuse in the domains of Chemical, Biological, Radiological, and Nuclear (CBRN) and cyber offense, while enabling beneficial use cases, in accordance with our approach to bioresilience and our cyber program .",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces a new frontier model release and minor safety updates, but does not alter regulatory or governance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8f3acd717761981904417165822f9e187418cda189f5c92b3291348b64918e36",
+    "textChars": 4534,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:49:28.181Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "974499d91ce48e1a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/unsloth-studio-optimises-compute-for-local-ai-modelling",
+  "title": "Unsloth Studio Optimises Compute For Local AI Modelling",
+  "publishedAt": "2026-11-05T23:04:48.236Z",
+  "fetchedAt": "2026-11-30T01:41:02.573Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides practical technical controls for local AI deployments, though it is vendor documentation rather than binding regulation or policy.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "2.1"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6205fdf823d9339a2254f318f2129b26f0c0615a7c9acc049a1f10226cc5dfc0",
+    "textChars": 6129,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:43:52.952Z",
+    "attempts": 2
+  }
+}

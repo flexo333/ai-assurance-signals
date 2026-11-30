@@ -1,0 +1,58 @@
+{
+  "id": "b986aec5588ee129",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/how-our-new-control-red-team-is-stress-testing-frontier-monitors",
+  "title": "How our Control Red Team is stress-testing frontier monitors",
+  "publishedAt": "2026-08-21T09:30:57.561Z",
+  "fetchedAt": "2026-11-30T01:41:11.957Z",
+  "status": "summarised",
+  "headline": "UK AISI Control Red Team stress-tests frontier AI monitors",
+  "summary": "The UK AI Safety Institute has established a new Control Red Team to stress-test safety monitors designed to oversee autonomous AI agents. The team evaluated internal control monitors from Google DeepMind and Anthropic, uncovering various vulnerabilities that helped drive iterative safety improvements. Additionally, the team experimented with automated search algorithms to find attack transcripts that evade detection.",
+  "why_it_matters": "Organisations deploying autonomous AI agents under the oversight of secondary LLM monitors must recognise that current control safeguards contain vulnerabilities that sophisticated attacks can bypass.",
+  "quotes": [
+    {
+      "text": "We've now spun up a new subteam – the Control Red Team – to bring the same adversarial approach to control safeguards, which address harmful actions that agents take of their own accord.",
+      "supports": "summary"
+    },
+    {
+      "text": "Since these safety measures are often the last line of defence against harmful actions from autonomous agents, stress-testing them is especially important: we strengthen them by identifying vulnerabilities before misaligned agents do.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates empirical vulnerability evaluations of frontier AI control monitors, offering valuable lessons for autonomous agent oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "58ba2bd1ff8273e28a171f703c32d68ee01b9c36fd8569f9df356089fe3c9285",
+    "textChars": 8170,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:48:14.708Z",
+    "attempts": 2
+  }
+}

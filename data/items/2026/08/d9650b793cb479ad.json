@@ -1,0 +1,57 @@
+{
+  "id": "d9650b793cb479ad",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/Claude-accelerates-protein-design",
+  "title": "Claude accelerates protein design and analytical chemistry",
+  "publishedAt": "2026-08-18T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:12.534Z",
+  "status": "summarised",
+  "headline": "Anthropic evaluates Claude in protein design and analytical chemistry",
+  "summary": "Anthropic tested Claude's capabilities in life sciences by evaluating protein binder design and chemical analysis workflows. The model designed functional protein binders across multiple targets and processed raw analytical chemistry data. Anthropic noted that while these agentic research capabilities accelerate scientific discovery, they are dual-use and require robust safety measures to prevent misuse such as bioweapons development.",
+  "why_it_matters": "Organizations deploying advanced scientific AI models must implement robust safety measures and access controls because dual-use biological discovery capabilities can be misused for dangerous research.",
+  "quotes": [
+    {
+      "text": "The uplift provided by the increasingly autonomous research capabilities of AI models will undoubtedly speed the development of human therapies and fundamental scientific discoveries. However, such capabilities are also dual-use: without robust safety measures, they could enable bad actors to perform dangerous research, such as the development of bioweapons.",
+      "supports": "summary"
+    },
+    {
+      "text": "However, such capabilities are also dual-use: without robust safety measures, they could enable bad actors to perform dangerous research, such as the development of bioweapons.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates frontier model capabilities in dual-use biological design, highlighting the tension between scientific acceleration and biosecurity risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0f1addad5e8d19bf220ee83585de0fea5ba1237d980d0d256ed6dd7c83961d27",
+    "textChars": 19997,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:49:09.853Z",
+    "attempts": 2
+  }
+}

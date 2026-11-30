@@ -1,0 +1,55 @@
+{
+  "id": "00acd92c47ed5e2b",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/you-can-fake-anything-nowadays-new-study-unpacks-assumptions-about-online-news-297503",
+  "title": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
+  "publishedAt": "2026-11-29T19:09:07.000Z",
+  "fetchedAt": "2026-11-30T01:41:01.314Z",
+  "status": "summarised",
+  "headline": "New study examines public assumptions about online news and generative AI",
+  "summary": "A study published in the Journal of Communication Inquiry examines public assumptions about online news, media trust, and generative AI. Researchers interviewed 20 Australians drawn from a national survey of nearly 4,000 participants to understand perceptions of digital media, video manipulation, and information environments. The findings highlight how technological advances, including generative AI, enable the creation of convincing synthetic media that complicate trust and make it easier for people to dismiss legitimate reporting.",
+  "why_it_matters": "Understanding public assumptions about generative AI and misinformation helps Australian organisations and risk professionals anticipate how audiences evaluate digital content and media reliability.",
+  "quotes": [
+    {
+      "text": "As technology evolves, so do the opportunities for misleading people with it. This is the case with advances in generative artificial intelligence (AI) that can create convincing images and audio that depict people saying or doing things they didn’t.",
+      "supports": "summary"
+    },
+    {
+      "text": "Unless a good portion of the population have the ability to discern information critically, it’s going to lead to a gross distortion of awareness and truth knowledge in our society as a whole.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "Academic research examining public perceptions of generative AI and misinformation, offering context on media literacy without altering compliance or regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e2dcbf0264302e075837a866330b6918e96be85bcd0820459af63bddd31779e5",
+    "textChars": 5833,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:42:30.135Z",
+    "attempts": 1
+  }
+}

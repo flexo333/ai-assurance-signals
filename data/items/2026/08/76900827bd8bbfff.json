@@ -1,0 +1,56 @@
+{
+  "id": "76900827bd8bbfff",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games",
+  "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+  "publishedAt": "2026-08-21T11:59:48.000Z",
+  "fetchedAt": "2026-11-30T01:41:15.377Z",
+  "status": "summarised",
+  "headline": "Google DeepMind details gaming AI research partnerships and safety approach",
+  "summary": "Google DeepMind has published an overview of its 15 years of AI research using games, highlighting its SIMA generalist agents and a new research partnership with Fenris Creations for the EVE Universe. The work explores foundational capabilities like continual learning, memory, long-horizon planning, and multi-agent dynamics. DeepMind notes that its research program begins in offline sandbox environments before progressing through controlled spaces to study human-agent coexistence.",
+  "why_it_matters": "Organisations exploring complex autonomous agents can look to DeepMind's staged research methodology—progressing from offline sandboxes to open environments—as a model for testing advanced AI capabilities safely.",
+  "quotes": [
+    {
+      "text": "Our longer-term research program begins with an offline instance of EVE Online, which is a safe sandbox, separate from live players.",
+      "supports": "summary"
+    },
+    {
+      "text": "To develop SIMA agents safely and responsibly, we've partnered with acclaimed game studios and we are building a growing portfolio of games for AI research.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Provides insights into frontier agent development and safety testing methodologies, but relates to game research rather than direct corporate or regulatory governance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b48436154310badb553bebc917bdf4d9e91c8cf10b84ac6dca9aa7cceee2c3da",
+    "textChars": 9978,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:48:10.009Z",
+    "attempts": 1
+  }
+}

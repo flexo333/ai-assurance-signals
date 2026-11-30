@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-26T19:15:26.000Z",
   "fetchedAt": "2026-11-27T02:27:35.283Z",
   "status": "summarised",
-  "headline": "AI use in school reports raises consistency and privacy risks in Australia",
-  "summary": "Australian schools face fragmented state policies regarding teachers using AI to assist with school reports, while national requirements mandate accurate and understandable reporting. While pre-written comment banks have long been used, generative AI introduces new risks related to student data privacy if unapproved tools are used. Ultimately, policies dictate that teachers remain responsible for pedagogical judgements regardless of AI assistance.",
-  "why_it_matters": "Organisations and public agencies deploying AI in educational settings must navigate divergent state-level guidelines and strict student privacy obligations when staff input sensitive learning records into AI tools.",
+  "headline": "AI in Australian school reports highlights consistency and privacy risks",
+  "summary": "Australian schools face fragmented state-level policies regarding the use of AI to assist teachers in writing student reports. While tools can reduce administrative workloads and generate tailored drafts from teacher notes, unapproved AI platforms can introduce privacy risks by processing sensitive student data. Despite these technologies, educators remain responsible for ensuring assessments are accurate, objective, and reflect genuine knowledge of the student.",
+  "why_it_matters": "Organisations deploying generative AI in educational settings must navigate inconsistent jurisdictional rules and enforce strict data protection controls to prevent student privacy breaches when processing sensitive learning records.",
   "quotes": [
     {
       "text": "Currently, there is no consistent national guidance for AI use in school reports.",
@@ -27,26 +27,30 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "theme": "policy-legislation",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Discusses policy and governance challenges of AI deployment in Australian schools, highlighting state-level fragmentation and privacy risks.",
+    "significance_reason": "Discusses policy and governance challenges of AI use in Australian schools, highlighting state-level discrepancies and privacy risks.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "375f14d4d89b052047555c9e523ff40e9b8bd323e8a5bfc621af51990a82ab56",
     "textChars": 4841,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:28:42.772Z",
-    "attempts": 1
+    "analysedAt": "2026-11-30T01:41:43.928Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

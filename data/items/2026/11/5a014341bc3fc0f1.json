@@ -1,0 +1,56 @@
+{
+  "id": "5a014341bc3fc0f1",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/lifeval",
+  "title": "LifeVal",
+  "publishedAt": "2026-11-02T09:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:03.739Z",
+  "status": "summarised",
+  "headline": "OpenAI introduces LifeVal evaluation suite for everyday agentic tasks",
+  "summary": "OpenAI has developed a new evaluation framework called LifeVal to measure and drive improvements in model performance on practical, everyday tasks. The evaluation is based on time-use studies and a representative survey identifying areas where people want AI assistance, such as caregiving, health, and household administration. OpenAI states that tracking these capabilities helps transition ChatGPT from a conversational tool into an agentic personal assistant capable of taking real-world actions.",
+  "why_it_matters": "Organisations building or deploying agentic AI systems can use evaluation frameworks like LifeVal to measure model performance and safety on complex, multi-step real-world workflows rather than relying solely on academic knowledge benchmarks.",
+  "quotes": [
+    {
+      "text": "To measure model performance over time on everyday tasks, we built an evaluation of tasks covering areas where users wanted the most help from AI and personal agents.",
+      "supports": "summary"
+    },
+    {
+      "text": "That means going beyond academic assessments of model knowledge and actually measuring how well AI models can help people navigate decisions, manage everyday responsibilities, and get meaningful things done.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces a proprietary model evaluation benchmark for agentic task performance, but lacks operational detail on independent auditing or governance controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2a416e344b694f91cd4d2c5f9f6f4518c9295645a81f2a14006b1ae2143bea68",
+    "textChars": 4244,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:44:20.401Z",
+    "attempts": 1
+  }
+}

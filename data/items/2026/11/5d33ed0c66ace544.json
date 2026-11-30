@@ -1,0 +1,56 @@
+{
+  "id": "5d33ed0c66ace544",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/grid-protectors-program",
+  "title": "Introducing the Grid Protectors Program",
+  "publishedAt": "2026-11-02T15:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:06.336Z",
+  "status": "summarised",
+  "headline": "OpenAI Launches Grid Protectors Program for AI Infrastructure Energy Management",
+  "summary": "OpenAI has announced the Grid Protectors Program to coordinate with utilities and regulators so its future AI compute campuses can reduce electricity demand or supply on-site power during grid strain. The initiative includes a pilot agreement with Georgia Power for the Effingham County campus, featuring up to 1,000 megawatts of flexible demand response. The program aims to ensure AI infrastructure helps cover grid costs and protects residential ratepayers from bearing the burden of surging energy demands.",
+  "why_it_matters": "Frontier AI developers must increasingly negotiate formal operational arrangements with utilities and regulators to manage the massive electricity demands of data centers and mitigate community grid stress.",
+  "quotes": [
+    {
+      "text": "Today we’re launching the Grid Protectors Program , a national effort to support affordable, reliable electricity for families and businesses in the communities where we build.",
+      "supports": "summary"
+    },
+    {
+      "text": "We will work with utilities, regulators and policymakers to develop practical arrangements for the campuses we build in the future—arrangements that reflect local grid needs, help campuses support the grid when it is under pressure, and pay the costs we create.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Introduces a voluntary corporate infrastructure framework for managing AI energy demands, though its direct regulatory and assurance impact is primarily operational and localized to the US.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e9a48eb082a55e858dcfc78562bb0698c31f1dcb21366b0a30d31dbc2a17a2a8",
+    "textChars": 5659,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:44:16.357Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "b400329945864602",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/before-you-buy-another-gpu-three-steps-to-ai-ready-data",
+  "title": "Before you buy another GPU: three steps to AI-ready data",
+  "publishedAt": "2026-11-30T00:55:54.284Z",
+  "fetchedAt": "2026-11-30T01:41:00.934Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Offers strategic guidance on data readiness and governance for AI deployments, highlighting a common operational bottleneck for enterprises.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    },
+    {
+      "found": true,
+      "supports": "summary"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "89ceed2fde1915d06b2b30a7c104662ddc52cae9ba9d180fc2ae73d94dce99dc",
+    "textChars": 5941,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:41:48.604Z",
+    "attempts": 2
+  }
+}

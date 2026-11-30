@@ -1,0 +1,58 @@
+{
+  "id": "9349f418e7bc7ab4",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/updated-model-spec",
+  "title": "An updated Model Spec for more capable and beneficial AI",
+  "publishedAt": "2026-10-29T17:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:07.853Z",
+  "status": "summarised",
+  "headline": "OpenAI updates Model Spec around five core values and new guidance",
+  "summary": "OpenAI has updated its public Model Spec to reorganize its behavioral guidance around five core values: faithfulness to human intent, harm minimization, honesty and transparency, human agency, and care. The revision adds new guidance on context, oversight, and agency, adjusts behavioral defaults, and retires much of the detailed style guidance. The update aims to help models exercise better judgment in situations not explicitly covered by direct instructions.",
+  "why_it_matters": "Organisations examining frontier model behavior can review OpenAI's updated value-based alignment framework to benchmark their own internal safety and governance policies.",
+  "quotes": [
+    {
+      "text": "Today we’re updating the Model Spec ⁠ (opens in a new window) , our public description of how we want our models to behave. The update reorganizes its guidance around five underlying values: faithfulness to human intent , harm minimization , honesty and transparency , human agency , and care .",
+      "supports": "summary"
+    },
+    {
+      "text": "This update is a first step in making the values and reasoning behind the Spec more explicit as models become more capable. The Model Spec describes the behavior we are working toward; our models do not yet fully reflect it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Major frontier lab updates to behavioral safety specifications set de facto industry standards for alignment and governance.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1f8f4beb18cea48c2a9182ef65a720f8654a323a3743cde9336b04a9c518cf82",
+    "textChars": 7784,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:44:57.567Z",
+    "attempts": 1
+  }
+}

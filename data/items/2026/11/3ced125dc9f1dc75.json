@@ -1,0 +1,57 @@
+{
+  "id": "3ced125dc9f1dc75",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/google-cloud-unveils-new-security-capabilities-to-help-organisations-build-securely-and-defend-at-machine-speed",
+  "title": "Google Cloud unveils new security capabilities to help organisations build securely and defend at machine speed",
+  "publishedAt": "2026-11-09T00:38:01.818Z",
+  "fetchedAt": "2026-11-30T01:41:01.391Z",
+  "status": "summarised",
+  "headline": "Google Cloud unveils new security and governance controls for autonomous AI agents",
+  "summary": "Google Cloud has announced new security capabilities designed to help organisations safely adopt autonomous AI agents. The updates include CodeMender for autonomous code patching with human oversight, along with strengthened identity controls to eliminate static keys for AI agents.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must establish rigorous human-in-the-loop controls and secure identity management to prevent rapid vulnerability introduction and unauthorised access.",
+  "quotes": [
+    {
+      "text": "Google Cloud has announced new security capabilities to help organisations adopt autonomous AI agents safely, as the speed of software development and cyber attacks continues to accelerate.",
+      "supports": "summary"
+    },
+    {
+      "text": "While autonomous agents dramatically speed up software delivery, rapid and ungoverned adoption of these systems into traditional workflows can lead to critical security incidents.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces technical security and governance controls for autonomous AI agents, though it is vendor product tooling rather than binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "93b069d5dbd5f82afaa8b9e72dd67d0b05bfca36e791f5b1eff72aa3cabd020b",
+    "textChars": 3614,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:42:57.461Z",
+    "attempts": 2
+  }
+}

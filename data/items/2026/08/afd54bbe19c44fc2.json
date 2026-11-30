@@ -1,0 +1,53 @@
+{
+  "id": "afd54bbe19c44fc2",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/agentic-search",
+  "title": "Agentic Search. More accurate and efficient results from your AI systems.",
+  "publishedAt": "2026-08-20T12:00:17.000Z",
+  "fetchedAt": "2026-11-30T01:41:13.620Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces a vendor product capability for document retrieval and verification, which aids technical risk management but does not alter regulation or governance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "520c562da0bacf6fd564d0f797145bf4aab95814b4f1a4c789558adf61652353",
+    "textChars": 12646,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:48:33.082Z",
+    "attempts": 2
+  }
+}

@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-26T22:20:05.712Z",
   "fetchedAt": "2026-11-27T02:27:35.683Z",
   "status": "summarised",
-  "headline": "SailPoint 2027 Identity Security Predictions for Autonomous AI Agents",
-  "summary": "SailPoint has released identity security predictions for 2027, warning that enterprises face a 40:1 agent security gap where autonomous agents operate in production without adequate governance. The research highlights risks from unmanaged machine secrets, agentic supply-chain vulnerabilities, and regulatory pressures. It predicts a shift toward continuous intent assurance, out-of-band identity control planes, and strict accountability for AI deployments.",
-  "why_it_matters": "Organisations deploying autonomous AI agents must establish rigorous identity governance and zero standing privilege controls to meet upcoming regulatory, board, and insurer expectations.",
+  "headline": "SailPoint 2027 Predictions: Agentic AI Governance and Identity Security",
+  "summary": "SailPoint released predictions for 2027 warning of a 40:1 agentic security gap as autonomous AI agents outpace human workforces. The research highlights that while 79% of enterprises run AI agents in production, only 2% have purpose-built identity security for them, creating extreme risks of self-inflicted operational failures and supply-chain breaches. The report forecasts a shift from unchecked AI experimentation to mandatory cryptographic identity lineage, separation of duties, and continuous intent assurance.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must implement unified identity governance and zero standing privilege to satisfy boards, insurers, and regulators demanding clear executive accountability for agent actions.",
   "quotes": [
     {
       "text": "79% of enterprises are already running AI agents in production, yet only 2% have deployed identity security purpose-built to secure them.",
@@ -27,7 +27,7 @@
   "classification": {
     "item_kind": "prediction",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,19 +35,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Vendor predictions highlighting future identity governance trends for AI agents, without concrete new regulatory mandates.",
+    "significance_reason": "Vendor prediction report highlighting future identity and governance challenges for autonomous agents, without direct regulatory or legal mandates.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "dcc48d4117cb13bb1e68375e00268def919e9c4d7a3698aa2a19103640fff89e",
     "textChars": 8193,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:28:24.338Z",
-    "attempts": 1
+    "analysedAt": "2026-11-30T01:41:39.788Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,56 @@
+{
+  "id": "574dbaf7fc8731e4",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/fair-use-benefits-everyone",
+  "title": "Fair use benefits everyone",
+  "publishedAt": "2026-10-30T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:08.935Z",
+  "status": "summarised",
+  "headline": "OpenAI Publishes Amicus Briefs Defending Fair Use in AI Training",
+  "summary": "OpenAI has compiled and published excerpts from various amicus curiae briefs filed in support of fair use in ongoing litigation with The New York Times. The submissions argue that training large language models on copyrighted works is transformative, does not act as a market substitute, and aligns with historical copyright principles. Contributors span legal scholars, industry associations, computer scientists, creators, and the United States Government.",
+  "why_it_matters": "The legal outcome of this litigation regarding fair use and generative AI training will significantly shape the operational and compliance landscape for organizations building or deploying foundation models.",
+  "quotes": [
+    {
+      "text": "The New York Times’ lawsuit , meanwhile, asks everyone to ignore a half century of legal history and progress, and toss aside the longstanding principle of fair use in their own narrow pursuit of an undeserved payday.",
+      "supports": "summary"
+    },
+    {
+      "text": "Constraining LLM development under a misunderstanding of fair use doctrine would thwart such creative and scientific progress while hindering American prosperity and economic mobility.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Curated vendor commentary and excerpts from legal briefs relating to US litigation, interesting for context but does not alter local legal or regulatory obligations directly.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7f0d8dfb2f6f22cbe21ff2a8e2d33e6ccadc414feb7d981c8e2eaf242f53dd07",
+    "textChars": 16582,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:44:52.499Z",
+    "attempts": 1
+  }
+}

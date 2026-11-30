@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-27T03:16:23.000Z",
   "fetchedAt": "2026-11-28T02:13:20.347Z",
   "status": "summarised",
-  "headline": "Aged care algorithms need redesign and human override, Senate finds",
-  "summary": "A year-long Senate inquiry has concluded that automated decision-making algorithms used in aged care must be fundamentally redesigned. The inquiry calls for new human overrides at the point of assessment to address inaccurate and inappropriate care level decisions.",
-  "why_it_matters": "Organisations deploying automated decision systems in regulated care sectors face heightened pressure to implement robust human-in-the-loop safeguards and system redesigns.",
+  "headline": "Senate inquiry urges overhaul and human overrides for aged care algorithms",
+  "summary": "A year-long Senate inquiry has found that automated decision-making algorithms used in aged care assessments make inaccurate and inappropriate determinations. The inquiry recommends a fundamental redesign of the tool, backed by new human overrides at the point of assessment.",
+  "why_it_matters": "Organisations deploying algorithmic decision systems in regulated human services face mounting pressure to incorporate mandatory human oversight and transparent review mechanisms.",
   "quotes": [
     {
       "text": "Aged care algorithms making inaccurate and inappropriate automated decisions on care levels must be “fundamentally” redesigned and safeguarded by new human overrides at the point of assessment, a year-long Senate inquiry has found.",
@@ -26,7 +26,7 @@
   "dates_mentioned": [
     {
       "date": "2026-11-27",
-      "what": "Publication date of the Senate inquiry findings report",
+      "what": "Publication date of the inquiry findings",
       "quote": "27 November 2026"
     }
   ],
@@ -41,19 +41,25 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "A parliamentary inquiry finding significant flaws in a national government automated assessment tool highlights critical public sector AI governance and oversight requirements.",
+    "significance_reason": "Direct parliamentary inquiry findings targeting critical government-backed algorithmic assessment tools in the aged care sector.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.3",
+      "5.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "40c2985e90ba1af2c963afbd4a52ef142d1850b9e44f4ca0137e655728f26119",
     "textChars": 694,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:14:51.890Z",
-    "attempts": 1
+    "analysedAt": "2026-11-30T01:41:34.855Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

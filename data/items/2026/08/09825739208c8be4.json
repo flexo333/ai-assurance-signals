@@ -1,0 +1,58 @@
+{
+  "id": "09825739208c8be4",
+  "sourceId": "uk-dsit",
+  "sourceName": "UK Department for Science, Innovation and Technology",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://gov.uk/government/news/new-partnership-set-to-see-the-uk-and-ukraine-develop-battle-winning-technology-as-britain-secures-access-to-ukraines-avengers-ai-labs",
+  "title": "New partnership set to see the UK and Ukraine develop battle winning technology as Britain secures access to Ukraine's Avengers AI Labs",
+  "publishedAt": "2026-08-24T17:00:04.000Z",
+  "fetchedAt": "2026-11-30T01:41:13.738Z",
+  "status": "summarised",
+  "headline": "UK and Ukraine sign AI partnership for military and security tech collaboration",
+  "summary": "The UK and Ukraine have signed a bilateral AI partnership giving British innovators and researchers access to Ukraine's Avengers AI Labs database. The platform collects real-world battlefield data from sensors and cameras to train military AI models. Initial pilot projects include a fibre-optic sensor security system for defence sites and the development of next-generation low-power AI chips for drones and autonomous systems.",
+  "why_it_matters": "Organisations developing national security or dual-use AI applications must navigate bilateral research frameworks and data-sharing agreements that link frontline operational data with domestic startup ecosystems.",
+  "quotes": [
+    {
+      "text": "The platform provides real world data and insights to train AI models, collected by thousands of daylight cameras and infrared sensors across the battlefield in Ukraine.",
+      "supports": "summary"
+    },
+    {
+      "text": "This is AI sovereignty in practice: building our own capabilities and turning frontline experience into systems that protect our armed forces overseas and our critical infrastructure at home.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Establishes a major bilateral government-backed AI development framework integrating battlefield data with domestic commercial startups for defence applications.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "87e9c8ec60da397afb50cc4e56d567635e7ee695564b49bdc212f91eb512774b",
+    "textChars": 5875,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:47:37.801Z",
+    "attempts": 1
+  }
+}

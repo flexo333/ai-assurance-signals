@@ -1,0 +1,57 @@
+{
+  "id": "d68d96eb1cca54ae",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/326736-ato-launches-first-public-facing-ai",
+  "title": "ATO launches first public-facing AI",
+  "publishedAt": "2026-11-29T19:29:56.000Z",
+  "fetchedAt": "2026-11-30T01:41:03.035Z",
+  "status": "summarised",
+  "headline": "ATO launches first public-facing AI Smart Search interface",
+  "summary": "The Australian Taxation Office is launching its first public-facing generative AI interface called 'Smart Search' as a live beta test this week. The tool builds on existing online query and search functionality to improve customer experience, with its permanent rollout contingent on performance.",
+  "why_it_matters": "Federal agencies adopting public-facing generative AI must establish rigorous performance, reliability, and assurance measures to validate tools before permanent deployment.",
+  "quotes": [
+    {
+      "text": "The Australian Taxation Office will quietly launch its first public-facing generative artificial intelligence interface this week as a live beta test of its already well-established online query and search functionality",
+      "supports": "summary"
+    },
+    {
+      "text": "the ATO has told its staff the new generative service, known as ‘Smart Search’, will go live on Tuesday, but made it clear that the permanency of the new service is contingent on its performance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "First major public-facing generative AI deployment by a federal revenue agency, setting a benchmark for public sector AI adoption and testing.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "20d07c9ddcb10cefaa7c1116e2987adccf2695847008eb025c83272c94f3a9ff",
+    "textChars": 685,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:42:25.312Z",
+    "attempts": 1
+  }
+}

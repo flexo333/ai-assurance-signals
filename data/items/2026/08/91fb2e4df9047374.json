@@ -1,0 +1,59 @@
+{
+  "id": "91fb2e4df9047374",
+  "sourceId": "apra",
+  "sourceName": "Australian Prudential Regulation Authority",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://apra.gov.au/news-and-publications/insights-apra-asic-industry-roundtables",
+  "title": "Insights from the APRA-ASIC Industry Roundtables",
+  "publishedAt": "2026-08-27T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:09.956Z",
+  "status": "summarised",
+  "headline": "APRA and ASIC release insights from APRA-ASIC Industry Roundtables on Frontier AI",
+  "summary": "APRA and ASIC have published insights from nine industry roundtables held in June and July 2026 involving over 380 financial entities to address frontier AI and cyber risks. The regulators highlighted that financial institutions must transition from risk awareness to actionable implementation, testing governance and operational resilience under compressed timeframes. Participants emphasised that frontier AI raises the cost of weak cyber fundamentals and amplifies concentration risks through shared third-party dependencies.",
+  "why_it_matters": "Financial institutions and regulated entities in Australia must review their cyber fundamentals, governance escalation pathways, and third-party dependencies to ensure they can withstand rapid AI-enabled disruptions in alignment with APRA and ASIC expectations.",
+  "quotes": [
+    {
+      "text": "The key message from the roundtable participants was that the financial services industry needs to move from awareness of frontier AI risk to action.",
+      "supports": "summary"
+    },
+    {
+      "text": "As set out in APRA's and ASIC’s letters, the regulators expect entities to take action now to lift their resilience and to demonstrate that key decisions, escalation pathways, recovery arrangements, assurance activities and governance processes can operate at the speed required by emerging frontier AI threats.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Joint guidance and extensive cross-industry roundtable findings from APRA and ASIC setting direct operational and governance expectations for the Australian financial sector regarding frontier AI risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "01558bab6e876228d4544c0fb039276b3991bb14648304f41bd6dabaa3f8d4ae",
+    "textChars": 13457,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:47:08.542Z",
+    "attempts": 1
+  }
+}

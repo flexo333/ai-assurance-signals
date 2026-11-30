@@ -1,0 +1,58 @@
+{
+  "id": "d1ad81f24787814b",
+  "sourceId": "apra",
+  "sourceName": "Australian Prudential Regulation Authority",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://apra.gov.au/news-and-publications/apra-executive-director-jane-magills-remarks-retirement-leaders-summit",
+  "title": "APRA Executive Director Jane Magill's remarks to the Conexus Retirement Leaders Summit, \"Navigating the retirement phase\"",
+  "publishedAt": "2026-08-19T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:12.534Z",
+  "status": "summarised",
+  "headline": "APRA highlights frontier AI risks for superannuation operational resilience",
+  "summary": "In a speech to the Conexus Retirement Leaders Summit, APRA Executive Director Jane Magill discussed trustee obligations under the Retirement Income Covenant and broader operational challenges as superannuation members transition into retirement. She noted that the emergence of frontier artificial intelligence introduces operational benefits while amplifying risks such as cyber threats and scams. Magill emphasised that trustees remain strictly responsible for the effectiveness of their cyber controls and asset protection.",
+  "why_it_matters": "Australian superannuation trustees must ensure their operational risk management and oversight of service providers adequately address the cyber and scam risks amplified by frontier AI adoption.",
+  "quotes": [
+    {
+      "text": "The emergence of frontier AI represents potential operational benefits, but it also amplifies risks including cyber risks and scams.",
+      "supports": "summary"
+    },
+    {
+      "text": "These expectations place an even greater premium on your adherence to APRA’s operational risk standard, to build resilience in your systems and controls, and the effectiveness of your oversight of service providers.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "An APRA executive director speech explicitly calls out frontier AI risks and operational resilience expectations for superannuation trustees.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2e951c72c68a3f89ff59178b3013f4bddeb89fd29044c97c19bdafe7f973c31c",
+    "textChars": 8475,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:49:00.547Z",
+    "attempts": 1
+  }
+}

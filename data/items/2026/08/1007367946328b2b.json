@@ -1,0 +1,56 @@
+{
+  "id": "1007367946328b2b",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/regional-inference-open-models-new-compute",
+  "title": "In-region inference, open models, and new European infrastructure for sovereign AI.",
+  "publishedAt": "2026-08-11T12:00:27.000Z",
+  "fetchedAt": "2026-11-30T01:41:14.393Z",
+  "status": "summarised",
+  "headline": "Mistral AI launches regional inference endpoints and compute coalition for AI sovereignty",
+  "summary": "Mistral AI has announced new regional inference endpoints allowing customers to process data in Europe or the US to meet data-residency and regulatory requirements. It is also introducing a priority tier with guaranteed service levels and expanding its platform to support third-party open models. Additionally, the lab is forming a coalition with European enterprises to secure long-term compute capacity.",
+  "why_it_matters": "Organisations deploying AI workloads can utilise regional endpoints and dedicated service levels to address data residency, compliance, and operational reliability requirements.",
+  "quotes": [
+    {
+      "text": "Mistral Regional Endpoints , now generally available, let customers choose whether their inference runs in Europe or the US, helping them align inference location with their data-residency, regulatory, and latency requirements.",
+      "supports": "summary"
+    },
+    {
+      "text": "Mistral allows us to run open models under strict regional controls and service commitments, making it easy for us to maintain data residency and compliance requirements while furthering our commitment to open source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces commercial regional inference controls and compute infrastructure arrangements, primarily focused on European sovereignty.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "626450730f3a01c9d6596a8a9adc6e154f90c60f1fd7aa1e3a0f61664b3bb2eb",
+    "textChars": 8389,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:49:50.985Z",
+    "attempts": 1
+  }
+}

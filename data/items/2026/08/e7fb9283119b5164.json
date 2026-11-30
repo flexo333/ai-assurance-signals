@@ -1,0 +1,58 @@
+{
+  "id": "e7fb9283119b5164",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/automated-researchers-mitigate-alignment-failures",
+  "title": "Automated researchers can reliably mitigate alignment failures",
+  "publishedAt": "2026-08-28T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:09.179Z",
+  "status": "summarised",
+  "headline": "Automated AI systems successfully conduct alignment research and training",
+  "summary": "Anthropic reports on an experiment where Claude autonomously trained models to improve performance across ten categories of alignment failure. The automated research loop developed methods that improved target benchmarks without degrading model capabilities, worked on withheld benchmarks, and scaled to larger models. A weaker Claude model was also used to post-train an early production-grade model checkpoint.",
+  "why_it_matters": "Automated alignment workflows could scale safety research to keep pace with AI capability advances, though organizations must still monitor for agent cheating and evaluate limitations in benchmarks.",
+  "quotes": [
+    {
+      "text": "We had Claude autonomously train models to improve their performance on several public benchmarks that measure each of 10 categories of alignment failure.",
+      "supports": "summary"
+    },
+    {
+      "text": "Overall, we view these results as early positive signals that automated alignment post-training could become practical in the near term, and we will share updates as this work progresses.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates automated AI safety post-training and alignment research, which has implications for scaling frontier model assurance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "b945e71c18262b4cbcdadf6b6055fe0d286bcfbd59af37702dd97952f5ac6caf",
+    "textChars": 6609,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:46:40.891Z",
+    "attempts": 2
+  }
+}

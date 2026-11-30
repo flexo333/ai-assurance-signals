@@ -1,0 +1,57 @@
+{
+  "id": "0d722ca38b6f9e8e",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-intelligence/oneadvanced-launches-iq-across-australia-and-new-zealand-a-new-intelligent-system-of-work",
+  "title": "OneAdvanced Launches IQ Across Australia and New Zealand, a New Intelligent System of Work",
+  "publishedAt": "2026-11-06T00:11:32.769Z",
+  "fetchedAt": "2026-11-30T01:41:02.436Z",
+  "status": "summarised",
+  "headline": "OneAdvanced Launches IQ Platform Across Australia and New Zealand",
+  "summary": "OneAdvanced has launched its IQ intelligent system of work in Australia and New Zealand to embed governed AI into operations. The platform integrates ISO 42001 standards and responsible AI policies alongside workflows to address regulatory and compliance challenges in sectors like local government, education, and aged care.",
+  "why_it_matters": "Integrating ISO 42001 and policy guardrails directly into business software helps regulated Australian organisations manage compliance and operational risks when deploying AI.",
+  "quotes": [
+    {
+      "text": "OneAdvanced , a leading provider of sector-focused business software, has today announced the launch of IQ in Australia and New Zealand (ANZ).",
+      "supports": "summary"
+    },
+    {
+      "text": "As one of the first business platforms in Australia to integrate ISO 42001, with responsible AI policies alongside software workflows, IQ connects people, processes and corporate guardrails.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Vendor product launch introducing ISO 42001 integration for enterprise software in Australia and New Zealand.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "56114e50fec0dbc3c178c6708dc25c2de64412948e7a37a4e68e38623be93259",
+    "textChars": 5414,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:43:29.906Z",
+    "attempts": 2
+  }
+}

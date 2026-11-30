@@ -1,0 +1,62 @@
+{
+  "id": "0a82fe78baeec366",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-274mr-asic-forms-markets-expert-advisory-group-to-strengthen-australia-s-market-resilience-and-competitiveness",
+  "title": "26-274MR ASIC forms Markets Expert Advisory Group to strengthen Australia’s market resilience and competitiveness",
+  "publishedAt": "2026-11-10T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:01.091Z",
+  "status": "summarised",
+  "headline": "ASIC Forms Markets Expert Advisory Group Amid Rising AI Risks",
+  "summary": "The Australian Securities and Investments Commission has formed the Markets Expert Advisory Group to help improve the resilience, efficiency, accessibility, and competitiveness of Australia’s capital markets. ASIC Commissioner Simone Constant highlighted that markets are operating in a heightened strategic risk environment that includes growing AI risks alongside market uncertainty and cyber threats. The advisory group will provide industry expertise and international perspectives to help ASIC identify practical actions and strategic choices for Australia's financial markets.",
+  "why_it_matters": "Australian financial institutions and market participants must factor growing AI risks and operational resilience expectations into their strategic planning and risk management frameworks as ASIC ramps up its focus on strategic market risks.",
+  "quotes": [
+    {
+      "text": "ASIC has announced the formation of the Markets Expert Advisory Group, bringing together market leaders and experts to help identify and prioritise practical improvements to the resilience, efficiency, accessibility and competitiveness of Australia’s capital markets.",
+      "supports": "summary"
+    },
+    {
+      "text": "‘We are operating in a heightened strategic risk environment of market and credit risk uncertainty, growing cyber, AI and real economy risks and industrial-scale disruption and globalisation of traditional investment and capital markets operations and practices,’ continued Commissioner Constant.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-27",
+      "what": "ASIC’s reconvened Financial Markets and Innovation Roundtable",
+      "quote": "The announcement follows ASIC’s reconvened Financial Markets and Innovation Roundtable on 27 October 2026, which considered how Australian markets are responding to technological change, global competition for capital, and increasing interdependencies across markets."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Establishes a new advisory body at ASIC addressing strategic market risks, including AI risks, across Australia's capital markets and superannuation sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4956e7bdccea2326fe73f47aa138f7d69b493b9e2ad2926a1886d6e2ee06c66e",
+    "textChars": 11689,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:42:48.502Z",
+    "attempts": 1
+  }
+}

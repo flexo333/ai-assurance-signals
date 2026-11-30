@@ -1,0 +1,58 @@
+{
+  "id": "d176f2b427536fc3",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/sandboxes-matter-responsible-innovation-public-trust",
+  "title": "Why AI Sandboxes matter for responsible innovation and public trust",
+  "publishedAt": "2026-08-26T13:23:12.000Z",
+  "fetchedAt": "2026-11-30T01:41:10.274Z",
+  "status": "summarised",
+  "headline": "Why AI Sandboxes matter for responsible innovation and public trust",
+  "summary": "Regulatory sandboxes are increasingly used globally as a governance tool to enable supervised AI testing under controlled conditions and limited timeframes. Drawing on an OECD webinar and international examples, the paper outlines six key insights regarding sandbox design, cross-border interoperability, coordination challenges, and the role of incentives. These environments bridge the gap between high-level regulatory frameworks and real-world compliance, helping shape future policy.",
+  "why_it_matters": "Understanding how international jurisdictions design and coordinate AI regulatory sandboxes provides practical lessons for Australian policymakers and regulators seeking to balance safe AI deployment with innovation.",
+  "quotes": [
+    {
+      "text": "Among the various tools available to policymakers, regulatory sandboxes have gained considerable prominence in the AI governance landscape because they enable supervised innovation testing under controlled conditions and within limited timeframes.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI systems operate across borders, there is a growing need for AI sandboxes to extend beyond national borders. Without international coordination, firms may engage in ‘jurisdiction hopping’, seeking the most permissive regulatory environments.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Synthesises global insights on AI regulatory sandboxes, highlighting design principles, coordination challenges, and international interoperability relevant to AI governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "1126349db25279f64449980a1bc7cebfcb366c6869b2d6465c2508f91adce5dc",
+    "textChars": 17585,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:47:23.104Z",
+    "attempts": 1
+  }
+}

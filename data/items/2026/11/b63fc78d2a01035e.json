@@ -1,0 +1,56 @@
+{
+  "id": "b63fc78d2a01035e",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/your-ai-shopping-assistant-could-be-a-backdoor-into-your-work-network-this-black-friday",
+  "title": "Your AI shopping assistant could be a backdoor into your work network this Black Friday",
+  "publishedAt": "2026-11-29T22:08:07.346Z",
+  "fetchedAt": "2026-11-30T01:41:01.091Z",
+  "status": "summarised",
+  "headline": "AI shopping assistants risk corporate network security",
+  "summary": "AI shopping assistants used for Black Friday deals can be manipulated by scammers on malicious websites, potentially handing over credit card details. When run on personal BYOD devices with broad permissions, compromised shopping agents can act as a bridge for attackers to access work networks and corporate data. Users are advised to limit agent permissions, require explicit purchase approval, and keep personal shopping assistants off work devices.",
+  "why_it_matters": "Organisations must account for personal AI agents running on BYOD devices as a vector for bypassing corporate security controls and accessing sensitive enterprise systems.",
+  "quotes": [
+    {
+      "text": "While they aren't malevolent, they are still prone to making errors. Humans can be savvy when it comes to spotting phishing emails, bogus deals and suspicious websites, but agents don't have the same level of intuition and could still be manipulated by scammers.",
+      "supports": "summary"
+    },
+    {
+      "text": "If a malicious site hijacks a personal shopping agent, that agent could easily become a bridge for attackers to access your work life.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "An expert opinion piece highlighting operational security risks of consumer AI agents on BYOD devices, without new regulatory or binding governance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "96da6fec3636149b9effddfd46b4632e156a806b140bfd6eca52a346c4974a88",
+    "textChars": 2343,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:42:07.089Z",
+    "attempts": 1
+  }
+}

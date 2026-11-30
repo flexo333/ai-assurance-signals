@@ -1,0 +1,58 @@
+{
+  "id": "57c5eae83f37c15d",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/fortinet-and-equinix-secure-distributed-ai-at-scale",
+  "title": "Fortinet and Equinix secure distributed AI at scale",
+  "publishedAt": "2026-11-06T00:11:06.158Z",
+  "fetchedAt": "2026-11-30T01:41:02.237Z",
+  "status": "summarised",
+  "headline": "Fortinet and Equinix launch AI security reference architecture",
+  "summary": "Fortinet has announced the availability of FortiAIGate on the Equinix Distributed AI Hub as a validated reference architecture. The offering provides organisations with a way to secure and govern AI across hybrid and multi-cloud environments. It features capabilities for inspecting prompts and responses, protecting sensitive data, supporting data sovereignty, and controlling AI costs.",
+  "why_it_matters": "Organisations can use this reference architecture to implement security guardrails and policy enforcement directly into distributed AI infrastructure, supporting data sovereignty requirements.",
+  "quotes": [
+    {
+      "text": "Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of networking and security, has announced the availability of FortiAIGate on the Equinix Distributed AI Hub, a new validated reference architecture , giving organisations a simpler way to secure and govern AI as models, data, compute, applications, and agents become increasingly distributed.",
+      "supports": "summary"
+    },
+    {
+      "text": "By embedding security and policy enforcement directly into AI infrastructure, organisations scale AI securely while protecting sensitive data, supporting sovereignty requirements, and maintaining visibility and control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a vendor product and reference architecture launch rather than a regulatory mandate or binding standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6d7e3fb123b99bcb41791cd8489e0d342354ab030cf69099c27b3da297c74e6f",
+    "textChars": 6986,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:43:38.907Z",
+    "attempts": 1
+  }
+}

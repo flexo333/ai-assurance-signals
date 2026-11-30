@@ -1,0 +1,56 @@
+{
+  "id": "bf1cb8e8654a8e9b",
+  "sourceId": "nist-ai",
+  "sourceName": "NIST (AI)",
+  "authority": "standards",
+  "jurisdiction": "US",
+  "paywalled": false,
+  "url": "https://nist.gov/news-events/news/2026/08/nist-joins-national-genesis-mission-accelerate-ai-innovation",
+  "title": "NIST Joins National Genesis Mission to Accelerate AI Innovation",
+  "publishedAt": "2026-08-04T12:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:16.619Z",
+  "status": "summarised",
+  "headline": "NIST and DOE Partner on Genesis Mission for AI-Driven Science and Security",
+  "summary": "NIST and the U.S. Department of Energy have signed an MOU to collaborate on AI-accelerated innovation under the whole-of-government Genesis Mission. The initiative includes two-year sprints focused on advanced manufacturing productivity using autonomous robotics and securing critical infrastructure against cyberthreats. NIST will execute these efforts through public-private partnerships, targeting scalable production and ultra-high-speed cyberthreat detection.",
+  "why_it_matters": "Organisations operating in manufacturing, critical infrastructure, and cybersecurity must align with emerging public-private AI assurance frameworks and deployment strategies designed to accelerate secure AI adoption.",
+  "quotes": [
+    {
+      "text": "The U.S. Department of Commerce’s National Institute of Standards and Technology (NIST) and the U.S. Department of Energy (DOE) Office of Science have signed a memorandum of understanding establishing a collaboration to use AI-accelerated innovation to address national science and technology challenges established by the Genesis Mission.",
+      "supports": "summary"
+    },
+    {
+      "text": "Both initiatives are designed as two-year sprints that aim to rapidly produce high-impact results for commercial and industrial deployment while also yielding generalizable strategies that can be replicated across other manufacturing and cybersecurity domains.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Establishes a bilateral agency partnership and specific public-private focus areas for AI in manufacturing and critical infrastructure, though its direct regulatory impact is limited to US federal scope.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "df3dc1597049cf36d620559d386b002a333086c00ac0a196a0748d3d86d5b254",
+    "textChars": 3556,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:50:28.284Z",
+    "attempts": 1
+  }
+}

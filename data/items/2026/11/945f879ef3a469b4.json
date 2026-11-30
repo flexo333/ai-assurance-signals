@@ -1,0 +1,56 @@
+{
+  "id": "945f879ef3a469b4",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/dan-driscoll-joins-openai",
+  "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+  "publishedAt": "2026-11-02T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:06.653Z",
+  "status": "summarised",
+  "headline": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security",
+  "summary": "OpenAI has appointed former U.S. Secretary of the Army Dan Driscoll as Senior Counselor for National Security Modernization. In this role, he will advise on strengthening national and cyber security through advanced AI and work with allies to promote the responsible use of democratic AI. He will also assist internal teams in understanding the operational needs of global national security institutions.",
+  "why_it_matters": "Frontier AI labs are actively integrating high-level defense and national security expertise to shape their engagement with governments and allied institutions on responsible AI deployment.",
+  "quotes": [
+    {
+      "text": "Dan Driscoll will join OpenAI as Senior Counselor for National Security Modernization, working with senior leadership and external partners to advise on how advanced AI can strengthen national and cyber security, with a particular focus on working with U.S. allies to advance its responsible use.",
+      "supports": "summary"
+    },
+    {
+      "text": "Dan’s appointment reflects our commitment to helping democratic institutions use advanced AI responsibly to strengthen shared security, and builds on OpenAI’s work with allies and partners to strengthen cyber resilience and protect essential services under its Daybreak program.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Senior personnel appointment focusing on national security and allied deployment strategy, which is of broader industry interest but does not change compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "99f9f2e65e23b2bebe1b22f32bfbcdd2003a76b58d14910348e40760da350817",
+    "textChars": 2001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:44:25.117Z",
+    "attempts": 1
+  }
+}

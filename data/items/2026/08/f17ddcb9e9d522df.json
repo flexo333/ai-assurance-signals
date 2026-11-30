@@ -1,0 +1,55 @@
+{
+  "id": "f17ddcb9e9d522df",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/economy-markets/nab-business-summit-australia-must-move-faster-on-productivity",
+  "title": "NAB Business Summit: Australia must move faster on productivity, CEO says",
+  "publishedAt": "2026-08-24T07:26:02.000Z",
+  "fetchedAt": "2026-11-30T01:41:11.594Z",
+  "status": "summarised",
+  "headline": "NAB CEO urges faster AI adoption for productivity at Business Summit",
+  "summary": "NAB Group CEO Andrew Irvine stated at the NAB Business Summit that artificial intelligence can help drive productivity, innovation and growth. He noted that AI acts as an amplifier that accelerates productivity and trust in organisations with good governance, but warned that firms failing to adapt risk being left behind.",
+  "why_it_matters": "Organisations must ensure strong cultures, processes and governance are in place to successfully leverage AI as a productivity amplifier.",
+  "quotes": [
+    {
+      "text": "At its best, AI will expand human capability by compressing complexity and scaling outcomes at unimaginable speed.",
+      "supports": "summary"
+    },
+    {
+      "text": "In strong organisations with good cultures, processes and governance, it will accelerate productivity, trust and innovation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "High-level commentary by a major bank CEO on AI adoption and governance, lacking concrete operational deployment details.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b2835c82c83652a9749c8265be70f7d03d259cd8ac8d411812ca95e51849b600",
+    "textChars": 2694,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:47:51.135Z",
+    "attempts": 1
+  }
+}

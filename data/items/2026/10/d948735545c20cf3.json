@@ -1,0 +1,55 @@
+{
+  "id": "d948735545c20cf3",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/ropes-gray-ai-diligence",
+  "title": "How Ropes & Gray is developing AI for transactional diligence",
+  "publishedAt": "2026-10-29T07:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:10.772Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Illustrates standard enterprise deployment and risk mitigation practices (human-in-the-loop verification) for professional services AI, but represents vendor-highlighted case study material rather than a new regulatory or governance standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "dd0106abe0963a9a18bbb95e6d950bc576b925b1444294eed977692e0d931496",
+    "textChars": 5299,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:45:06.636Z",
+    "attempts": 2
+  }
+}

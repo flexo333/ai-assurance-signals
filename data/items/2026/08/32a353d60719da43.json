@@ -1,0 +1,58 @@
+{
+  "id": "32a353d60719da43",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/ai-inclusive-and-resilient-agri-food-systems",
+  "title": "AI for inclusive and resilient agri-food systems: Potential ways forward",
+  "publishedAt": "2026-08-26T13:26:18.000Z",
+  "fetchedAt": "2026-11-30T01:41:10.274Z",
+  "status": "summarised",
+  "headline": "AI for inclusive and resilient agri-food systems: OECD and GPAI analysis",
+  "summary": "An OECD report highlights how artificial intelligence can support resilient agri-food systems while addressing challenges such as uneven adoption, data interoperability, and cybersecurity. It details discussions from the India AI Impact Summit held in February 2026, co-hosted by the Netherlands and the OECD, focusing on data sharing, farmer-led design, and scaling secure solutions. The document suggests that the OECD's Global Partnership on AI (GPAI) and related groups could undertake further comparative analysis and policy co-operation.",
+  "why_it_matters": "Organisations governing or deploying AI in agriculture must address foundational prerequisites such as cybersecurity, data interoperability, and local stakeholder engagement to ensure trustworthy and inclusive deployment.",
+  "quotes": [
+    {
+      "text": "At the same time, the lack of agri-food-specific AI governance could create regulatory uncertainty, making the case for targeted frameworks that promote the trustworthy deployment of AI while accounting for the sector’s unique characteristics.",
+      "supports": "summary"
+    },
+    {
+      "text": "Cybersecurity must also be treated as a foundational prerequisite for AI-enabled agri-food systems (e.g. through secure-by-design approaches).",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "The report provides valuable international analysis and policy perspectives on sector-specific AI governance, data interoperability, and cybersecurity for agri-food systems, though it does not establish binding regulations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "a34538cfa68d322dc5a3d37e05db7fb18adefb2972962519613dc6006a9a9dac",
+    "textChars": 14548,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:47:17.580Z",
+    "attempts": 1
+  }
+}

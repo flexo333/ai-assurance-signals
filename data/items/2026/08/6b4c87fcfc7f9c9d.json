@@ -1,0 +1,56 @@
+{
+  "id": "6b4c87fcfc7f9c9d",
+  "sourceId": "westpac",
+  "sourceName": "Westpac (Wire & Media Releases)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://westpac.com.au/news/money-matters/2026/08/beyond-inflation-australias-next-economic-challenge",
+  "title": "Beyond inflation: Australia's next economic challenge",
+  "publishedAt": "2026-08-19T17:57:17.000Z",
+  "fetchedAt": "2026-11-30T01:41:12.534Z",
+  "status": "summarised",
+  "headline": "Westpac Chief Economist on AI infrastructure and economic supply constraints",
+  "summary": "Westpac Chief Economist Luci Ellis highlighted that the rapid growth of data centres and artificial intelligence infrastructure is creating strain on resources and competing for workers. Speaking on a podcast, Ellis noted that while AI infrastructure expands, certain industries remain fundamentally dependent on physical labour such as construction.",
+  "why_it_matters": "Financial institutions and regulated entities investing in AI infrastructure must navigate broader economic externalities including resource competition and workforce constraints across the construction and technology sectors.",
+  "quotes": [
+    {
+      "text": "Ellis pointed to the rapid growth of data centres and artificial intelligence infrastructure, which the Reserve Bank recently highlighted as a source of demand for workers, materials and investment.",
+      "supports": "summary"
+    },
+    {
+      "text": "For Ellis, the broader conversation about Australia's capacity to grow will become increasingly important as the country seeks to tackle housing shortages, deliver major infrastructure projects and embrace new technologies.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Discusses macroeconomic impacts and resource constraints driven by AI infrastructure deployment from an Australian major bank's chief economist perspective.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8399f54403337208143936fb1096f115942875430ed4f3492ec2c006c070da15",
+    "textChars": 4841,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:48:46.651Z",
+    "attempts": 2
+  }
+}

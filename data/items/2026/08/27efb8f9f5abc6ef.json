@@ -1,0 +1,63 @@
+{
+  "id": "27efb8f9f5abc6ef",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/technology-ai/nab-backs-australian-ai-innovators",
+  "title": "NAB backs Australian AI innovators",
+  "publishedAt": "2026-08-27T08:10:58.000Z",
+  "fetchedAt": "2026-11-30T01:41:09.956Z",
+  "status": "summarised",
+  "headline": "NAB joins Buy Australian AI Partnership for financial sector adoption",
+  "summary": "NAB has joined the Federal Government's Buy Australian AI Partnership as a founding enterprise partner to support local AI startups and scaleups. Selected companies will participate in an eight-week accelerator focusing on commercial readiness, including AI assurance, regulatory requirements, procurement, and technology implementation. The initiative aims to bridge the gap between homegrown AI innovators and large financial institutions.",
+  "why_it_matters": "The partnership highlights how major Australian financial institutions are actively collaborating with government and startups to navigate complex AI assurance and procurement requirements for enterprise adoption.",
+  "quotes": [
+    {
+      "text": "NAB has joined the Federal Government’s newly announced ‘Buy Australian AI Partnership’ as a founding partner, to create stronger pathways between Australian AI innovators and the large organisations that can help turn promising ideas into trusted, commercially viable solutions.",
+      "supports": "summary"
+    },
+    {
+      "text": "Selected companies will complete an intensive eight-week accelerator focused on commercial readiness, including AI assurance, regulatory requirements, procurement navigation and technology implementation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-24",
+      "what": "Expressions of interest close for Australian startups and scaleups with AI solutions for financial services.",
+      "quote": "Expressions of interest are open to Australian startups and scaleups with AI solutions for financial services and close on 24 September 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Involves a major Australian bank and federal government initiative addressing enterprise AI assurance and procurement pathways for local startups.",
+    "is_consultation": true,
+    "closing_date": "2026-09-24",
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": "Expressions of interest are open to Australian startups and scaleups with AI solutions for financial services and close on 24 September 2026."
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "f2c1d838a63e6f6e3b86dff3f0b67554f98532787c23cd23c6470b873a554691",
+    "textChars": 3411,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:46:59.053Z",
+    "attempts": 1
+  }
+}

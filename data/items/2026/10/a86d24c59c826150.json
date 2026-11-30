@@ -1,0 +1,57 @@
+{
+  "id": "a86d24c59c826150",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+  "title": "Community safety report and new protections for teens",
+  "publishedAt": "2026-10-30T09:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:08.131Z",
+  "status": "summarised",
+  "headline": "OpenAI announces safety report, teen protections and violence prevention rules",
+  "summary": "OpenAI has announced a new Community Safety Report commitment, alongside tighter content restrictions on past mass attacks, automated chat termination for violent fixations, and enhanced weapons-related limits for teenage users. The first safety report is scheduled for early 2027 covering the second half of 2026. The company also uses behavioural age prediction signals and parental control linkages to enforce these protections.",
+  "why_it_matters": "Frontier AI developers are expanding proactive behavioural monitoring, automated safety interventions, and age-based access limits to mitigate real-world physical harms and violence risks.",
+  "quotes": [
+    {
+      "text": "We’re committing to launch the Community Safety Report on violence prevention and other community safety issues, and the effectiveness of our safeguards.",
+      "supports": "summary"
+    },
+    {
+      "text": "Developing effective violence safeguards in AI systems requires solving novel problems in recognizing risk and responding appropriately, and we will continue to invest in, iterate, and share learnings on how best to implement the protections we’re pursuing.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces proactive safety interventions and reporting commitments from a major frontier lab, affecting global users.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "4.3",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "bc67ad2a65a2a37f85a4b523ca5612c98ff6792a9ce18a0690da0f89ea61147d",
+    "textChars": 7334,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:44:43.720Z",
+    "attempts": 1
+  }
+}

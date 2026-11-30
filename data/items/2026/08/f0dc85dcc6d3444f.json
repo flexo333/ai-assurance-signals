@@ -1,0 +1,57 @@
+{
+  "id": "f0dc85dcc6d3444f",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations",
+  "title": "Piloting the world's first double-blind AI evaluations",
+  "publishedAt": "2026-08-27T12:59:16.000Z",
+  "fetchedAt": "2026-11-30T01:41:13.012Z",
+  "status": "summarised",
+  "headline": "Google DeepMind pilots double-blind cryptographic AI model evaluations",
+  "summary": "Google DeepMind has introduced a double-blind evaluation framework for frontier AI models using cryptographic environments to prevent benchmark contamination. Partnering with bodies including the Singapore AI Safety Institute, OpenMined, AVERI, and MLCommons, the pilot tested a Gemini model against confidential benchmarks to ensure evaluation integrity.",
+  "why_it_matters": "Cryptographic double-blind testing addresses benchmark contamination by ensuring frontier models cannot access test questions in advance, providing organisations and regulators with trustworthy performance metrics.",
+  "quotes": [
+    {
+      "text": "Today, we’re introducing the world’s first double-blind evaluation of a proprietary, frontier class AI model, which keeps external evaluations confined to a cryptographic “box” where they can’t be used by models later to optimize performance ahead of testing.",
+      "supports": "summary"
+    },
+    {
+      "text": "Policymakers, researchers, and enterprises need to trust that AI benchmarks accurately reflect a model's true capabilities and safety, but if models are able to “peek” at the evaluation questions in advance, it can artificially inflate scores and undermine this trust.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Advances evaluation methodology for frontier models by introducing cryptographic safeguards against data contamination, though primarily a technical pilot.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "00618f9dfa01c19b04bb5c1b768fe477e23b0e3d9fba92f3e51743e815b806e0",
+    "textChars": 2307,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:46:54.161Z",
+    "attempts": 1
+  }
+}

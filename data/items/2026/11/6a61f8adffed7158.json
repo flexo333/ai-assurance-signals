@@ -1,0 +1,58 @@
+{
+  "id": "6a61f8adffed7158",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/speeches/helping-australians-navigate-financial-decisions-in-an-increasingly-complex-information-environment",
+  "title": "Helping Australians navigate financial decisions in an increasingly complex information environment",
+  "publishedAt": "2026-11-10T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:01.091Z",
+  "status": "summarised",
+  "headline": "ASIC Speech Highlights AI-Driven Financial Scams and Digital Literacy Needs",
+  "summary": "ASIC has highlighted how the rise of AI-generated content and deepfake videos is complicating the financial information environment and increasing scam risks for consumers. Speaking at a financial literacy summit, the regulator noted that consumers increasingly rely on AI-generated answers rather than traditional trusted sites like Moneysmart. ASIC stressed that building financial capability now requires fostering digital financial literacy so individuals can understand the strengths and weaknesses of AI tools.",
+  "why_it_matters": "Financial institutions and compliance professionals must account for how AI-generated misinformation and deepfakes increase consumer scam risks and reshape how customers interact with financial guidance.",
+  "quotes": [
+    {
+      "text": "ASIC is seeing that with the increasing number of pump and dump schemes reported to us, where scammers are often using AI-generated, deep fake videos of well-known personalities and fake news sites to promote investments.",
+      "supports": "summary"
+    },
+    {
+      "text": "That means that building financial capability increasingly involves building digital financial literacy – the ability to distinguish between different information sources, separate truth from hype, and understand the strengths and weaknesses of AI tools.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "An official speech by the corporate and financial sector regulator addressing AI-driven scams and digital literacy expectations, relevant to financial services governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ea4734d99af7a7ce1e12ad796ba25c93137fd55aeb7d6e97dfd406908b0fc536",
+    "textChars": 10356,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:42:53.223Z",
+    "attempts": 1
+  }
+}

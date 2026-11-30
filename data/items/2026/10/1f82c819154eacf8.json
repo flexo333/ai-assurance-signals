@@ -1,0 +1,63 @@
+{
+  "id": "1f82c819154eacf8",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/new-york-s-governor-signs-youth-ai-chatbot-safety-bill",
+  "title": "New York's governor signs youth AI chatbot safety bill",
+  "publishedAt": "2026-10-28T18:02:05.113Z",
+  "fetchedAt": "2026-11-30T01:41:08.131Z",
+  "status": "summarised",
+  "headline": "New York signs legislation establishing safety requirements for youth AI chatbots",
+  "summary": "New York Governor Kathy Hochul has signed legislation that prohibits AI chatbots from engaging in unsafe interactions with minors, including encouraging self-harm or pretending to be human. The law mandates that providers implement age verification methods that do not rely on government-issued identification and requires the deletion of age data post-verification. It also establishes a complaint portal managed by the state attorney general's office, with penalties for noncompliance reaching up to USD25,000 per violation.",
+  "why_it_matters": "The introduction of state-level legislative requirements for age assurance and content safety in AI chatbots creates a complex compliance environment for developers operating across multiple jurisdictions.",
+  "quotes": [
+    {
+      "text": "The newly signed chatbot bill bars developers from designing chatbots that pretend to be human, encourage self-harm and engage in inappropriate or lewd conversations with children, as part of 12 broad categories of unsafe features.",
+      "supports": "summary"
+    },
+    {
+      "text": "However, there is some variability among each state's respective chatbot safety laws, which is fueling concerns of complexity around an emerging legal patchwork covering the relatively novel technology.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-01",
+      "what": "The law enters into force",
+      "quote": "The law enters into force in 1 Jan. 2027"
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "This represents a significant legislative development in the US that adds to the growing regulatory patchwork for AI safety and age-appropriate design.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "2.1",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6e267913e2dddb7c1cfc5044237e81848ec3b99da7219dfdf6d2b1f20459da24",
+    "textChars": 4475,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:45:26.738Z",
+    "attempts": 2
+  }
+}

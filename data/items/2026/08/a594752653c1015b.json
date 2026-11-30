@@ -1,0 +1,57 @@
+{
+  "id": "a594752653c1015b",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/shieldstral",
+  "title": "Introducing Shieldstral.",
+  "publishedAt": "2026-08-04T12:00:26.000Z",
+  "fetchedAt": "2026-11-30T01:41:14.834Z",
+  "status": "summarised",
+  "headline": "Mistral AI releases Shieldstral, an open-weights multimodal safety classifier",
+  "summary": "Mistral AI has released Shieldstral, a 3B open-weights multimodal safety classifier distributed under the Apache 2.0 license. The model introduces a policy-adaptive question-answering framework that accepts plain-language policies at inference time, allowing developers to evaluate text and images without retraining. It unifies various moderation tasks into a single interface and runs efficiently on a standard 16GB NVIDIA GPU.",
+  "why_it_matters": "Organisations deploying AI can adapt safety guardrails to specific contexts and policies at inference time using plain-language questions rather than retraining fixed-taxonomy models.",
+  "quotes": [
+    {
+      "text": "Shieldstral introduces a 3B open-weights multimodal safety classifier that outperforms models up to 7x its size by framing content moderation as a policy-adaptive question-answering task.",
+      "supports": "summary"
+    },
+    {
+      "text": "you write the policy as a plain-language question at inference time, and the model returns a calibrated safety score.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Releases an open-weights safety model with policy-adaptive evaluation, offering a practical technical tool for AI practitioners and risk teams.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e08b902415ea254e9c4ab97ec6b9fc682976de9fd933b313217a1c7b704150aa",
+    "textChars": 6628,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:50:23.218Z",
+    "attempts": 1
+  }
+}

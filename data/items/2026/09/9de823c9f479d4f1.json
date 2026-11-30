@@ -1,0 +1,55 @@
+{
+  "id": "9de823c9f479d4f1",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/Articles/2026/September/How-drones-are-being-put-to-work-in-environmental-research",
+  "title": "Eyes in the sky: how drones are being put to work for science and sustainability",
+  "publishedAt": "2026-09-16T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:09.179Z",
+  "status": "summarised",
+  "headline": "CSIRO drone operations and data collection governance",
+  "summary": "CSIRO has expanded its drone fleet to approximately 160 units, utilising advanced sensor technology and software to collect environmental and agricultural data. The agency maintains a centralised oversight structure led by a chief remote pilot to manage fleet maintenance, pilot training, and the approval of work plans. These operations ensure that drone deployments for research, such as koala monitoring and crop phenotyping, remain safe, legal, and compliant with regulatory standards.",
+  "why_it_matters": "The systematic management of drone fleets and their associated data streams highlights the importance of operational governance frameworks in ensuring that AI-enabled remote sensing and predictive modelling remain repeatable, safe, and compliant with aviation regulations.",
+  "quotes": [
+    {
+      "text": "CSIRO's chief remote pilot Amanda Meys oversees the maintenance of a fleet of 160 drones, the training of CSIRO's remote pilots who operate around the country and reviews work plans for drone operations to ensure compliance.",
+      "supports": "summary"
+    },
+    {
+      "text": "For CSIRO’s chief remote pilot, that now means managing and maintaining the fleet, training CSIRO’s certified remote pilots, overseeing compliance and approving work plans to ensure each flight is safe, legal and conforms with regulations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The item details the internal governance and operational safety framework for a large-scale government research agency's drone fleet, which serves as a model for institutional AI and robotics deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "78efc5801f8bfc9e37d5af3550b544bafb1e9283b9b0c7a37a95f97bb92bbb55",
+    "textChars": 11704,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:46:27.098Z",
+    "attempts": 1
+  }
+}

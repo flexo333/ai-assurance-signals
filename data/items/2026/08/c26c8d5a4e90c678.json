@@ -1,0 +1,62 @@
+{
+  "id": "c26c8d5a4e90c678",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands",
+  "title": "Putting sign language AI into users’ hands",
+  "publishedAt": "2026-08-12T14:01:59.000Z",
+  "fetchedAt": "2026-11-30T01:41:17.457Z",
+  "status": "summarised",
+  "headline": "Google DeepMind deploys sign-language-to-text AI model in consumer devices",
+  "summary": "Google DeepMind has introduced a multilingual sign-language-to-text translation model, SL2T, which powers new sign language features in Gboard and Live Transcribe on Pixel devices starting with American Sign Language. To protect user privacy, the model processes sign language as a sequence of pose landmark locations rather than raw camera feeds, discarding the original video immediately. The development was guided by a participatory governance model involving the AI Sign Language Advisory Committee and Deaf community partners.",
+  "why_it_matters": "Organisations deploying consumer AI models can adopt participatory governance structures and privacy-preserving data collection techniques, such as translating visual inputs into geometric coordinate sequences rather than retaining raw video.",
+  "quotes": [
+    {
+      "text": "Today, we’re introducing a massively multilingual sign-language-to-text (SL2T) translation model that marks a breakthrough in quality and generality.",
+      "supports": "summary"
+    },
+    {
+      "text": "To guide responsible real-world deployment, we established the AI Sign Language Advisory Committee (AISLAC), bringing together many global Deaf organizations and subject-matter experts.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-12",
+      "what": "Publication date of the blog post introducing SL2T models and features",
+      "quote": "August 12, 2026 Models"
+    }
+  ],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It represents a notable consumer deployment of a specialised vision-translation model with privacy-preserving architectural controls and participatory governance, though its direct regulatory impact is limited.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b6aa51472ab91bca3eb558b42bc10def8e0ea31c90113e4c43f05aa6b289e85a",
+    "textChars": 10316,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:49:37.436Z",
+    "attempts": 1
+  }
+}

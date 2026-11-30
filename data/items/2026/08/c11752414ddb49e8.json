@@ -1,0 +1,57 @@
+{
+  "id": "c11752414ddb49e8",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/improving-fable-5-s-biology-safeguards",
+  "title": "Improving Fable 5's safeguards",
+  "publishedAt": "2026-08-07T00:00:00.000Z",
+  "fetchedAt": "2026-11-30T01:41:13.620Z",
+  "status": "summarised",
+  "headline": "Anthropic updates Claude Fable 5 safeguards to reduce false positives",
+  "summary": "Anthropic has updated its safety classifiers for Claude Fable 5 to significantly reduce false positive fallbacks on biology queries. The update cuts biology-related fallbacks by about 85%, improving access for educational, everyday health, and clinical tasks. However, queries involving dual-use areas like virology and molecular design remain restricted while the lab develops trusted access pathways.",
+  "why_it_matters": "Frontier AI labs must continuously balance the reduction of safety false positives for benign users against the risk of misuse in dual-use domains like biology.",
+  "quotes": [
+    {
+      "text": "In our testing, this update reduced biology-related fallbacks by about 85% across our product surfaces.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our objective is to get Fable 5’s frontier capabilities into the hands of as many of our users as possible, as quickly as possible. However, to do so, we need to manage the increasing risks that come with models this capable.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates technical adjustments to frontier model safety classifiers and dual-use guardrails, relevant to AI safety and alignment practice.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "fe8d9a11c66b589f6dea248b08dfc9653a39584b5102a6f8b3d53b1cf359f1f1",
+    "textChars": 7350,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-11-30T01:50:14.854Z",
+    "attempts": 1
+  }
+}
