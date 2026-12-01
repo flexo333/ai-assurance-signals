@@ -1,0 +1,56 @@
+{
+  "id": "ee4c22366ef7e7ab",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+  "publishedAt": "2026-10-23T17:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:54.363Z",
+  "status": "summarised",
+  "headline": "Scaling OpenAI's Global Storage Platform for ChatGPT Infrastructure",
+  "summary": "OpenAI details the architectural evolution of Habitat, its globally distributed online storage platform backed by Azure Cosmos DB that serves over one billion ChatGPT users across 40 geographic regions. The piece outlines the challenges of transitioning between single-tenant and multi-tenant database designs, managing noisy neighbors, handling regional cloud outages through co-engineering, and implementing a layered read-performance and caching strategy. Through deep collaboration with Azure, OpenAI mitigated infrastructure bottlenecks and scaling failures that arose as they operated cloud services at unprecedented volumes.",
+  "why_it_matters": "As AI systems scale to serve billions of global users, engineering teams face critical infrastructure and operational reliability risks that require deep co-management and joint failure-mode testing across organizational boundaries.",
+  "quotes": [
+    {
+      "text": "OpenAI products require fast, reliable access to data, provided by our storage platform, Habitat. It has to respond in milliseconds to over 1 billion users across 40 geographic regions.",
+      "supports": "summary"
+    },
+    {
+      "text": "At scale, managed services become less managed and require deep integrations with the service provider at all levels from design to operations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Provides deep operational and infrastructure insights into scaling massive AI backend systems and managing cloud provider dependencies, though it lacks direct regulatory or policy mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c7f8391afd5331a8656e5787676b2ef39c5b447d0ce3012ea81f0149b703c3e3",
+    "textChars": 19991,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:16:06.580Z",
+    "attempts": 1
+  }
+}

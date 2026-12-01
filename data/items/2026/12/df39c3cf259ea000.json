@@ -1,0 +1,57 @@
+{
+  "id": "df39c3cf259ea000",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/bunnings-goes-national-with-facial-recognition-after-privacy-win",
+  "title": "Bunnings goes national with facial recognition after privacy win",
+  "publishedAt": "2026-12-01T03:58:32.000Z",
+  "fetchedAt": "2026-12-01T09:08:39.501Z",
+  "status": "summarised",
+  "headline": "Bunnings rolls out facial recognition nationally following privacy ruling",
+  "summary": "Bunnings has announced plans to deploy facial recognition cameras across its Australian store network starting in February. The hardware giant stated the technology will be used to protect staff from harm and reduce theft, following a legal victory against the Privacy Commissioner earlier in the year.",
+  "why_it_matters": "This national retail rollout signals a significant escalation in commercial biometric surveillance and privacy compliance challenges for Australian organisations.",
+  "quotes": [
+    {
+      "text": "Bunnings will roll out facial recognition cameras to scan shoppers across its network of stores from February, after winning a legal battle against the Privacy Commissioner earlier this year.",
+      "supports": "summary"
+    },
+    {
+      "text": "In a move that could jumpstart a wave of retail surveillance, the Wesfarmers-owned hardware giant on Tuesday revealed plans to use the controversial technology to protect its staff from serious harm and reduce theft.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "A major Australian commercial deployment of biometric facial recognition technology following significant regulatory scrutiny and privacy litigation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "4.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "35934e85d5ae190b2235821c2cda98ca82e2d6283d444a028cd2ea599414ca45",
+    "textChars": 677,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:10:07.242Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "b2f6dfb688ed1a6a",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/326793-preparing-government-services-for-agentic-ai",
+  "title": "Preparing government services for agentic AI",
+  "publishedAt": "2026-11-30T22:11:26.000Z",
+  "fetchedAt": "2026-12-01T09:08:43.663Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights a strategic shift in Australian public sector digital infrastructure to accommodate future agentic AI capabilities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "abf0c7e22acf120b752d84087deb8d308831e13f46162c90863e201fef5848b8",
+    "textChars": 781,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:11:59.564Z",
+    "attempts": 2
+  }
+}

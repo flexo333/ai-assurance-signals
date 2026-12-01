@@ -1,0 +1,57 @@
+{
+  "id": "7be6600c28b022af",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/fortinet-advances-ai-and-cloud-security",
+  "title": "Fortinet advances AI and cloud security",
+  "publishedAt": "2026-11-30T22:48:08.273Z",
+  "fetchedAt": "2026-12-01T09:08:40.763Z",
+  "status": "summarised",
+  "headline": "Fortinet launches cloud-delivered AI security and governance service",
+  "summary": "Fortinet has announced new security capabilities, including FortiAIGate-as-a-Service, designed to provide guardrails, usage policies, and spend controls for AI applications. The service aims to allow organisations to move AI agents into production while maintaining oversight of data use and security. Additionally, the company is introducing AI-powered traffic intelligence to detect automated attacks against web applications and APIs.",
+  "why_it_matters": "This development provides organisations with tools to implement technical guardrails and compliance policies for AI, addressing the need to govern AI interactions and data security in production environments.",
+  "quotes": [
+    {
+      "text": "FortiAIGate-as-a-Service provides the guardrails, usage policies, and spend controls of self-hosted FortiAIGate without requiring users to deploy or manage the underlying infrastructure.",
+      "supports": "summary"
+    },
+    {
+      "text": "The service enables teams to move AI applications and agents into production while maintaining oversight of security, data use, and costs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The announcement introduces specific technical controls for AI governance and security, but is a vendor product release.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7736a1ced32307dd14c624452309a2e19cf8e85595f51e1db252fd11d3d4eaee",
+    "textChars": 7254,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:11:55.034Z",
+    "attempts": 1
+  }
+}

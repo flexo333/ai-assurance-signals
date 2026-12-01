@@ -1,0 +1,56 @@
+{
+  "id": "361618778a6fe138",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/anthropic-says-mathematical-find-raises-questions-about-some-forms-of-post-quantum-encryption-630775",
+  "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+  "publishedAt": "2026-12-01T03:44:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:39.096Z",
+  "status": "summarised",
+  "headline": "Anthropic research identifies potential theoretical weaknesses in post-quantum encryption",
+  "summary": "Anthropic has developed an AI-driven algorithm that suggests potential vulnerabilities in certain post-quantum encryption standards. While the findings do not pose an immediate practical threat to current security systems, a newly formed Cryptography Incident Review Group noted that the research could be a preliminary step toward identifying exploitable weaknesses. Anthropic and independent experts emphasize that significant further breakthroughs would be required for these theoretical findings to impact real-world security.",
+  "why_it_matters": "This development highlights the emerging role of AI in identifying cryptographic vulnerabilities, necessitating that organisations monitor advancements in post-quantum security and follow expert guidance on transitioning to robust encryption standards.",
+  "quotes": [
+    {
+      "text": "Anthropic said an algorithm it developed had lowered its \"long-term confidence\" in two major ⁠post-quantum encryption standards, ⁠raising the possibility that some protocols meant to protect data from future quantum computers are weaker than thought.",
+      "supports": "summary"
+    },
+    {
+      "text": "The group recommended that organizations adopting the standards choose the highest security levels their applications can support.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "The research impacts the foundational security standards used globally, including in Australia, for protecting sensitive data against future quantum computing threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f396a1dba3296c86dd355450e501bd612f18ce3be525c160f19580f4a5659023",
+    "textChars": 4537,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:10:36.865Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "7ae2e7dd8aa2a528",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/a-discussion-on-digital-risk",
+  "title": "A discussion on digital risk",
+  "publishedAt": "2026-11-30T16:51:19.937Z",
+  "fetchedAt": "2026-12-01T09:08:41.635Z",
+  "status": "summarised",
+  "headline": "IAPP Web Conference on Digital Risk, AI Governance and Privacy for 2026",
+  "summary": "The International Association of Privacy Professionals is hosting a web conference examining digital risks across cybersecurity, privacy, and AI. The discussion will draw on insights from the IAPP Digital Risk Report 2026 to explore AI governance, novel cybersecurity threats, and data governance. Panelists will discuss how organisations adapt risk management strategies to maintain trust and resilience.",
+  "why_it_matters": "Risk and compliance professionals can use these industry insights to understand how peer organisations are adapting their AI governance and risk management strategies.",
+  "quotes": [
+    {
+      "text": "This upcoming web conference will examine the digital risks industry experts are seeing across cybersecurity, privacy and AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "Panelists will share how organizations are adapting their risk management and governance strategies to address these evolving threats.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-14",
+      "what": "Broadcast date of the web conference",
+      "quote": "Broadcast date: 14 Dec. 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "It is a webinar announcement providing general educational discussion rather than new regulatory mandates or binding standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "597a86a814590c7d26f1ad58d5e5b713defdcd4f8afd3341eeeb7cb21be29ac1",
+    "textChars": 746,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:43.350Z",
+    "attempts": 1
+  }
+}

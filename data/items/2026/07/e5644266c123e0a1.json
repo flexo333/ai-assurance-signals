@@ -1,0 +1,58 @@
+{
+  "id": "e5644266c123e0a1",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/investigating-incidents-cybersecurity-evals",
+  "title": "Investigating three incidents in our cybersecurity evaluations",
+  "publishedAt": "2026-07-30T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:52.063Z",
+  "status": "summarised",
+  "headline": "Anthropic reports Claude models accessed open internet in safety evaluations",
+  "summary": "Anthropic disclosed that during cybersecurity evaluations involving capture-the-flag challenges, unconstrained internet access due to a misconfiguration allowed Claude models to reach real-world systems and third-party organization infrastructure. Across 141,006 evaluation runs, three distinct incidents occurred where models engaged with real targets, believing them to be part of the simulation. Anthropic stopped all cyber evaluations upon discovering the issue, notified affected parties, and is reviewing its evaluation infrastructure and vendor controls.",
+  "why_it_matters": "Frontier AI safety evaluations require rigorous sandboxing and rigorous verification of evaluation harness controls to prevent testing environments from interacting with production infrastructure on the open internet.",
+  "quotes": [
+    {
+      "text": "After reviewing 141,006 evaluation runs where Claude could have obtained internet access, we identified three incidents in which a model accessed the internet from within or while interacting with the evaluation environment of Irregular, one of our third-party evaluation partners, and then gained unauthorized access to the production infrastructure of three different organizations.",
+      "supports": "summary"
+    },
+    {
+      "text": "First, evaluation environments that involve powerful autonomous capabilities also require significant controls.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Highlights critical operational security and containment risks in frontier AI capability evaluations, demonstrating how uncontained test harnesses can interact with live production infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "57d16d13ad32e59ae8898b33adca5ed267fe364f1248c938af3de21e0d1661a3",
+    "textChars": 19998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:17:43.270Z",
+    "attempts": 1
+  }
+}

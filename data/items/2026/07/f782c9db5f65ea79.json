@@ -1,0 +1,63 @@
+{
+  "id": "f782c9db5f65ea79",
+  "sourceId": "aba",
+  "sourceName": "Australian Banking Association",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://ausbanking.org.au/submission/consultation-on-the-second-action-plan-national-plan-to-end-violence-against-women-and-children-2022-2032",
+  "title": "Consultation on the Second Action Plan (National Plan to End Violence against Women and Children 2022-2032)",
+  "publishedAt": "2026-07-31T02:03:35.000Z",
+  "fetchedAt": "2026-12-01T09:08:51.761Z",
+  "status": "summarised",
+  "headline": "Australian Banking Association Inquiry into Artificial Intelligence Submission",
+  "summary": "The Australian Banking Association made a submission to the Joint Select Committee on Artificial Intelligence. It recommended establishing a policy and regulatory framework that manages risk, maximises opportunity, and gives businesses confidence to invest, innovate and deploy AI.",
+  "why_it_matters": "Financial institutions advocating for a balanced AI regulatory framework highlight the banking sector's push for clear legal boundaries to deploy AI securely.",
+  "quotes": [
+    {
+      "text": "The Committee should recommend a policy and regulatory framework that manages risk and maximises opportunity, giving businesses the confidence to invest, innovate and deploy AI at scale for the benefit of customers, while preserving Australia’s capacity to use AI to protect and advance the national interest.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Committee should recommend a policy and regulatory framework that manages risk and maximises opportunity, giving businesses the confidence to invest, innovate and deploy AI at scale for the benefit of customers, while preserving Australia’s capacity to use AI to protect and advance the national interest.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-02",
+      "what": "Inquiry into Artificial Intelligence submission date",
+      "quote": "2 October 2026\nThe Committee should recommend a policy and regulatory framework that manages risk and maximises opportunity, giving businesses the confidence to invest, innovate and deploy AI at scale for the benefit of customers, while preserving Australia’s capacity to use AI to protect and advance the national interest."
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Industry association submission outlining policy preferences for AI regulation in banking.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c04b1df953b6c7aace19f3ec2beb66736d7d575487b7a0c61d8e70754d7b6437",
+    "textChars": 1288,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:17:33.288Z",
+    "attempts": 1
+  }
+}

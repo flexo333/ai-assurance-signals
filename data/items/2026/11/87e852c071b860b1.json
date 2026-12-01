@@ -1,0 +1,64 @@
+{
+  "id": "87e852c071b860b1",
+  "sourceId": "microsoft-rai",
+  "sourceName": "Microsoft On the Issues (Responsible AI)",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work",
+  "title": "Beyond adoption: How organizations shape AI’s effects on work",
+  "publishedAt": "2026-11-30T18:35:26.000Z",
+  "fetchedAt": "2026-12-01T09:08:42.976Z",
+  "status": "summarised",
+  "headline": "Microsoft AI Economy Institute convenes researchers on workplace impacts",
+  "summary": "Microsoft's AI Economy Institute convened senior international researchers and partners to examine the economic and workforce implications of AI deployment. Discussions focused on workflow redesign, the preservation of entry-level apprenticeship, and the shifting scarcity of human attention and judgment. The initiative also announced its fourth research call for proposals focusing on augmented work.",
+  "why_it_matters": "Organisations deploying AI must redesign workflows and maintain training pipelines for junior staff rather than simply automating tasks, as unmanaged AI adoption can degrade internal expertise and shift hidden review costs across teams.",
+  "quotes": [
+    {
+      "text": "Its economic consequences are not determined by model capability or adoption alone. They emerge from how organizations reorganize workflows, attention, expertise, data, and accountability around AI, and from how markets allocate the resulting value and risk.",
+      "supports": "summary"
+    },
+    {
+      "text": "Automating tasks can raise near-term efficiency while removing the experiences through which people build judgment, and firms have weak short-term incentives to protect those experiences.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-31",
+      "what": "Deadline for AIEI's fourth call for proposals, AI and Jobs: Designing for Augmented Work",
+      "quote": "deadline is December 31, 2026, at 6:00 PM Pacific Time."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides valuable economic and organisational insights from a major AI lab regarding workforce and workflow governance, but lacks binding regulatory force.",
+    "is_consultation": true,
+    "closing_date": "2026-12-31",
+    "risks": [
+      "5.2",
+      "6.2",
+      "6.3"
+    ],
+    "closing_date_quote": "The call is open to researchers at accredited universities and research institutions worldwide, and the deadline is December 31, 2026, at 6:00 PM Pacific Time."
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2344dd56670539fb80670e917d445c14f276b84cffa48502e8a18d4b436ba946",
+    "textChars": 9001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:34.338Z",
+    "attempts": 1
+  }
+}

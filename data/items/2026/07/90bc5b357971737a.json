@@ -1,0 +1,57 @@
+{
+  "id": "90bc5b357971737a",
+  "sourceId": "westpac",
+  "sourceName": "Westpac (Wire & Media Releases)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://westpac.com.au/news/in-depth/2026/07/ai-carus-will-ai-keep-flying-or-fall-back-to-earth",
+  "title": "AI-carus: will AI keep flying or fall back to Earth?",
+  "publishedAt": "2026-07-17T13:41:09.000Z",
+  "fetchedAt": "2026-12-01T09:08:55.304Z",
+  "status": "summarised",
+  "headline": "Westpac analysis on AI investment risks and financial stability",
+  "summary": "This article examines the current AI investment boom, comparing it to historical market cycles and assessing the risks associated with high capital expenditure on data centres. It highlights concerns regarding opaque financing structures and the potential for commercial discipline to be lost amidst geopolitical competition. The author suggests that the stability of the sector depends on whether revenue growth can justify the significant investment costs.",
+  "why_it_matters": "Financial institutions and regulators are scrutinising AI-related debt and capital expenditure to determine if potential market corrections could pose systemic risks to the broader financial system.",
+  "quotes": [
+    {
+      "text": "Regulators will be watching closely to see where the debt sits and whether losses could spread through more highly leveraged parts of the financial system.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "That ultimately raises a more important question: can the industry generate enough revenue to justify the investment?",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides a high-level perspective from a major Australian bank on the systemic financial risks associated with AI infrastructure investment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c19013d48c3d312b2611fd3ea2a841ca2f19ed59d0a1e541d4f1c46ccdab821c",
+    "textChars": 4382,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:53.275Z",
+    "attempts": 1
+  }
+}

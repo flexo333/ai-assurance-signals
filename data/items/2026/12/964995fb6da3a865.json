@@ -1,0 +1,57 @@
+{
+  "id": "964995fb6da3a865",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/your-email-may-be-read-by-an-ai-agent-instead-of-a-human-should-you-write-for-the-machine-297829",
+  "title": "Your email may be read by an AI agent instead of a human. Should you write for the machine?",
+  "publishedAt": "2026-12-01T00:45:24.000Z",
+  "fetchedAt": "2026-12-01T09:08:40.678Z",
+  "status": "summarised",
+  "headline": "The impact of AI agents on professional communication and workplace equity",
+  "summary": "AI agents are increasingly used to manage professional inboxes by summarising and prioritising messages. This shift requires senders to adopt explicit writing styles, such as using absolute dates and clear task descriptions, to ensure their emails are processed correctly by software. The transition creates a dual-audience environment where messages must cater to both human recipients and automated systems.",
+  "why_it_matters": "Organisations must recognise that prioritising AI-readable communication may inadvertently disadvantage employees whose cultural or professional norms rely on indirect language, potentially creating new forms of workplace inequity.",
+  "quotes": [
+    {
+      "text": "Many people now use AI agents, software that works autonomously through an inbox: sorting messages, summarising them and drafting replies.",
+      "supports": "summary"
+    },
+    {
+      "text": "The people asked to adapt most are those whose ways of speaking already carry less prestige, and those who don’t adapt risk going unheard",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights operational and equity risks associated with the widespread, often unmanaged, adoption of AI agents in professional communication.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "1.3",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "cf679f50bf3ba84cbaa6b8b55f2dcfe26861e94a92943f9e97d8e731a9416759",
+    "textChars": 5639,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:11:32.581Z",
+    "attempts": 2
+  }
+}

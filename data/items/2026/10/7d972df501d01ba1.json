@@ -1,0 +1,56 @@
+{
+  "id": "7d972df501d01ba1",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
+  "title": "GPT-6.1 Sol helps CodeRabbit strengthen security across complex codebases",
+  "publishedAt": "2026-10-26T13:45:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:52.644Z",
+  "status": "summarised",
+  "headline": "CodeRabbit uses GPT-6.1 Sol for security agent reviews and exploit verification",
+  "summary": "CodeRabbit is using OpenAI's GPT-6.1 Sol as the primary model in its security agent to review pull requests and investigate risks across complex codebases. The system connects behavior across files and repositories to flag security issues, attempts exploit verification in an isolated sandbox, and drafts proposed fixes. Human reviewers maintain responsibility for approving and shipping any changes.",
+  "why_it_matters": "Organisations adopting AI code security agents must ensure rigorous human oversight and isolated sandbox testing are maintained while automating vulnerability detection and remediation across complex codebases.",
+  "quotes": [
+    {
+      "text": "CodeRabbit is using GPT‑6.1 Sol as the primary model in its security agent to extend review beyond individual changes and help developers understand risks across complex codebases.",
+      "supports": "summary"
+    },
+    {
+      "text": "Human reviewers remain responsible for deciding which changes to ship.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "This is a vendor product marketing announcement detailing a commercial integration, with limited direct regulatory or governance implications.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "cab167d35ea23aef49654d5df45f0eb40c7e247dbba96ac3667f67001e6471f3",
+    "textChars": 1996,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:15:47.468Z",
+    "attempts": 1
+  }
+}

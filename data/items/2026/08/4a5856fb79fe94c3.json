@@ -1,0 +1,58 @@
+{
+  "id": "4a5856fb79fe94c3",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/personal-finance/nab-nexus-keeping-customers-safe-in-an-ai-driven-threat-environment",
+  "title": "NAB Nexus keeping customers safe in an AI driven threat environment",
+  "publishedAt": "2026-08-03T07:03:32.000Z",
+  "fetchedAt": "2026-12-01T09:08:51.761Z",
+  "status": "summarised",
+  "headline": "NAB launches Nexus operations hub to combat AI-enabled threats",
+  "summary": "National Australia Bank (NAB) has launched NAB Nexus, a 24/7 integrated operations hub designed to protect customers against AI-enabled fraud, scams, and cyber-attacks. The hub unifies frontline responders across technology, cyber security, fraud, payments, and physical security into a single operational unit. This deployment follows a $900 million investment in FY25 across financial crime protections, including AI and advanced analytics.",
+  "why_it_matters": "Financial institutions must deploy integrated, real-time operational hubs combining AI defences and cross-functional teams to counter sophisticated AI-enabled threats and systemic cyber risks.",
+  "quotes": [
+    {
+      "text": "In response, NAB has launched NAB Nexus, a 24/7 integrated operations hub designed to keep the bank ahead of rapidly evolving AI-enabled threats, protect customers and support critical banking services.",
+      "supports": "summary"
+    },
+    {
+      "text": "NAB Nexus gives us a more connected way to see what is happening, make decisions faster and act earlier to help protect customers and keep the bank safe",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Major domestic bank deployment of an integrated 24/7 AI-backed security and fraud operations hub, reflecting operational responses to systemic Australian threat environments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8eedb0a1ffba3ad94aac494ae346f748f0d9ee9e727aa7c824656195ed0a4495",
+    "textChars": 2923,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:17:14.909Z",
+    "attempts": 1
+  }
+}

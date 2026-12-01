@@ -1,0 +1,58 @@
+{
+  "id": "0d8f38684e9d25a9",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/why-ai-isnt-fixing-software-developer-burnout",
+  "title": "Why AI isn't fixing software developer burnout",
+  "publishedAt": "2026-11-30T02:39:36.617Z",
+  "fetchedAt": "2026-12-01T09:08:44.720Z",
+  "status": "summarised",
+  "headline": "AI adoption and developer burnout in Australian digital transformations",
+  "summary": "Recent research reveals that developer burnout remains stubbornly high despite the rapid adoption of AI-assisted development tools in Australia. Structural barriers such as fragmented legacy systems, complex integrations, and governance demands mean developers spend more time reviewing and correcting AI outputs rather than eliminating effort. Without proper guardrails and operating model reforms, accelerating output with AI can inadvertently increase technical debt and operational risk.",
+  "why_it_matters": "Organisations must recognise that deploying AI coding tools without structural reform and architectural guardrails increases cognitive load and operational risk rather than solving productivity challenges.",
+  "quotes": [
+    {
+      "text": "Recent research from OutSystems found that Australian organisations are rapidly adopting AI-assisted development, yet many still face significant barriers around fragmented legacy systems, integration complexity and governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "Embedding AI into such environments without structural alignment often introduces new integration overhead and operational risk, especially in regulated industries like financial services, healthcare, utilities and government.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Discusses operational risks, technical debt, and governance challenges of deploying AI in Australian regulated sectors, though it is an opinion piece rather than binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1",
+      "6.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "3ad2daeae5c44eaf080856e762cc7a0424c3660d0fc9c34a9bc2144f8b4775cf",
+    "textChars": 7046,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:14:02.474Z",
+    "attempts": 1
+  }
+}

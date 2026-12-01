@@ -1,0 +1,56 @@
+{
+  "id": "638736a8589b0a8b",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/briefing/anthropic-delays-next-ai-model-six-weeks-to-strengthen-safeguards-d58a4a79-8638-45bd-b6f2-4c230e55c791",
+  "title": "Anthropic delays next AI model six weeks to strengthen safeguards",
+  "publishedAt": "2026-11-30T15:03:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:42.595Z",
+  "status": "summarised",
+  "headline": "Anthropic delays next AI model by six weeks to enhance safety",
+  "summary": "Anthropic chief executive Dario Amodei announced that the AI lab has delayed the development of its next model by at least six weeks. The pause is intended to focus on strengthening safety measures.",
+  "why_it_matters": "Frontier AI developers prioritising deployment buffers for safety interventions highlights the operational trade-offs labs face when balancing release velocity with risk mitigation.",
+  "quotes": [
+    {
+      "text": "Anthropic chief executive Dario Amodei said the AI lab had delayed work on its next model by at least six weeks to strengthen safety measures.",
+      "supports": "summary"
+    },
+    {
+      "text": "Anthropic chief executive Dario Amodei said the AI lab had delayed work on its next model by at least six weeks to strengthen safety measures.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Signals a short deployment pause by a major frontier lab to reinforce safety controls, though operational details are limited.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "90a42d7d1d6bccd96a2ac95f11a51953fa912ae435824639985b3581a62b2e3e",
+    "textChars": 142,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-01T09:13:06.270Z",
+    "attempts": 1
+  }
+}

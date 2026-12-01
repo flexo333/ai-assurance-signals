@@ -1,0 +1,58 @@
+{
+  "id": "ace537def583190e",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-297mr-asic-warns-australians-about-ai-bots-calling-to-talk-about-superannuation",
+  "title": "26-297MR ASIC warns Australians about AI bots calling to talk about superannuation",
+  "publishedAt": "2026-12-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:39.501Z",
+  "status": "summarised",
+  "headline": "ASIC warns of AI-powered cold calling scams targeting superannuation members",
+  "summary": "ASIC has issued a warning regarding the use of AI bots by lead generators to conduct unsolicited calls about superannuation. These AI agents mimic human voices to collect personal information and qualify consumers for financial advice referrals, often without disclosing their non-human nature. The regulator highlighted that this activity exploits gaps in licensee oversight and poses significant risks to consumer retirement savings.",
+  "why_it_matters": "Financial services licensees are legally responsible for the conduct of their lead generators, and ASIC has signalled it will pursue enforcement action against firms that fail to maintain adequate oversight of AI-driven lead generation practices.",
+  "quotes": [
+    {
+      "text": "ASIC is warning Australians to hang up on superannuation cold calls amid growing concern that artificial intelligence (AI) is enabling lead generators to target consumers at scale, increasing the risk of harm.",
+      "supports": "summary"
+    },
+    {
+      "text": "ASIC is clear that financial services licensees using lead generators, whether via a human or AI, must meet their legal obligations, and ASIC will consider enforcement action where we identify evidence of misconduct or breaches of the law.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Direct regulatory intervention regarding the use of AI in financial services lead generation, highlighting specific compliance failures and enforcement intent.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "74062654f380f37775c03a3fec4dea51d538daaffe1e15b11af353d42411121c",
+    "textChars": 5723,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:11:45.830Z",
+    "attempts": 1
+  }
+}

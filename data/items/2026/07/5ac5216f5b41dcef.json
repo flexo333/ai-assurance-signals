@@ -1,0 +1,67 @@
+{
+  "id": "5ac5216f5b41dcef",
+  "sourceId": "health-consult",
+  "sourceName": "Department of Health and Aged Care consultations",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://consultations.health.gov.au/health-economics-and-research-division/consultation-on-mrff-strategy-priorities",
+  "title": "Consultation on the Medical Research Future Fund (MRFF) Australian Medical Research and Innovation Strategy and Priorities",
+  "publishedAt": "2026-07-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:55.304Z",
+  "status": "summarised",
+  "headline": "Consultation on MRFF Medical Research and Innovation Strategy and Priorities",
+  "summary": "The Australian Medical Research Advisory Board is seeking public feedback on the draft Medical Research Future Fund (MRFF) Strategy 2026–2031 and Priorities 2026–2028. The consultation aims to ensure funding advice reflects current health challenges and opportunities, including the impact of artificial intelligence. Feedback will inform the final advice provided to the Australian Government regarding future research funding directions.",
+  "why_it_matters": "The inclusion of artificial intelligence as a key driver of change in the draft strategy signals that future Australian medical research funding will increasingly prioritise the governance and integration of AI technologies in health systems.",
+  "quotes": [
+    {
+      "text": "This consultation seeks your views on the next Strategy and Priorities. It comes at a time of rapid change, including advances in technology such as artificial intelligence",
+      "supports": "summary"
+    },
+    {
+      "text": "It comes at a time of rapid change, including advances in technology such as artificial intelligence",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-04",
+      "what": "Webinar date",
+      "quote": "Join a webinar on 4 August 2026 at 11:00am AEST to hear directly from AMRAB about the draft Strategy and Priorities."
+    },
+    {
+      "date": "2026-08-16",
+      "what": "Consultation closing date",
+      "quote": "Provide input by completing this online survey by 11:59 pm AEST on 16 August 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The consultation explicitly identifies AI as a factor in future health research strategy, which will influence the scope and governance requirements for AI-enabled medical research projects.",
+    "is_consultation": true,
+    "closing_date": "2026-08-16",
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": "Provide input by completing this online survey by 11:59 pm AEST on 16 August 2026"
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "bf494bf7f31add610bdafc48d736e71c193a9fb79a7d97c43b2764c7911b7441",
+    "textChars": 4074,
+    "textSource": "article",
+    "extractMethod": "citizen-space-v2.4",
+    "analysedAt": "2026-12-01T09:18:57.557Z",
+    "attempts": 1
+  }
+}

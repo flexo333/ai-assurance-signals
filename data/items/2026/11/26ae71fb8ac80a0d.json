@@ -1,0 +1,58 @@
+{
+  "id": "26ae71fb8ac80a0d",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+  "title": "Attack policy selection can make monitor evaluations misleading",
+  "publishedAt": "2026-11-30T16:31:29.258Z",
+  "fetchedAt": "2026-12-01T09:08:42.077Z",
+  "status": "summarised",
+  "headline": "UK AISI finds synthetic attack policies make AI monitor evaluations misleading",
+  "summary": "The UK AI Safety Institute tested whether synthetic attack generation methods affect LLM monitor evaluations. Researchers found that the same monitor's miss rate varied from 0.2% to 23% depending on the attack policy and optimization level used, giving potentially false confidence in monitor robustness. The study highlights that proving synthetic attack transcripts represent real-world harmful agent activity remains an unsolved problem.",
+  "why_it_matters": "Organisations relying on LLM-based monitors to catch dangerous agent actions cannot treat synthetic evaluation pass rates as definitive proof of safety without solving the challenge of attack representation.",
+  "quotes": [
+    {
+      "text": "We found that the same monitor missed 0.2% to 23% of successful attacks depending on the “attack policy” used to generate them, so a low miss rate could give false confidence in a monitor.",
+      "supports": "summary"
+    },
+    {
+      "text": "Without a solution, monitor evaluations on synthetic transcripts cannot on their own provide assurance that monitors will catch harmful activity at deployment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Demonstrates fundamental evaluation blind spots for autonomous agent monitors, directly impacting safety assurance methodologies used globally.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "21de3d791cb7cacc732da39c2429379c1bc7b2e27ba92ad89f0d824e027bbaa3",
+    "textChars": 8087,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:52.638Z",
+    "attempts": 1
+  }
+}

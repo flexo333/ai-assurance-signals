@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-26T02:26:32.416Z",
   "fetchedAt": "2026-11-27T02:27:36.472Z",
   "status": "summarised",
-  "headline": "Avalara Predicts 2027 Will Be the Year AI Is Put to the Trust Test",
-  "summary": "Executives at Avalara predict that enterprise AI adoption in 2027 will focus heavily on trust, accountability, and rigorous governance as agentic AI manages more complex business processes. A global survey of finance leaders in summer 2026 revealed that 30% had not updated internal controls for agentic AI, and 44% were only somewhat confident in explaining agent actions to auditors. Leaders emphasize that integrating strong financial controls, orchestrating multi-agent systems, and maintaining human oversight are essential for sustainable AI deployment.",
-  "why_it_matters": "Organisations deploying agentic AI must embed robust risk management, auditing, and human-in-the-loop controls directly into financial and compliance frameworks rather than treating governance as an afterthought.",
+  "headline": "Avalara 2027 Outlook: Enterprise AI Trust, Controls and Compliance",
+  "summary": "Executives at Avalara predict that 2027 will be defined by a focus on enterprise AI trust, accountability, and rigorous financial controls. As organisations deploy agentic AI to manage complex tax, compliance, and cross-border workflows, auditors and finance leaders will demand traceable, explainable actions and robust oversight mechanisms. Open protocols and agent orchestration will become critical control systems for managing multi-agent interactions and mitigating compounding errors.",
+  "why_it_matters": "Organisations adopting agentic AI for financial and compliance workflows must integrate proactive governance, testing, and human oversight into their systems rather than treating AI compliance as an afterthought.",
   "quotes": [
     {
-      "text": "In a global survey of finance leaders conducted in summer 2026, 30% of respondents had not updated internal controls in the past year to reflect agentic AI usage, while 44% were only somewhat confident they could explain an agent's actions to an auditor.",
+      "text": "In 2027, enterprise AI will face a new standard of accountability",
       "supports": "summary"
     },
     {
@@ -41,19 +41,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides industry forecasts and survey data on financial controls for agentic AI, though it is primarily a vendor commentary piece rather than a binding standard.",
+    "significance_reason": "Provides executive predictions and industry commentary on enterprise AI governance, controls, and compliance trends for 2027 without introducing specific new regulatory obligations or mandates.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "a65883db7467984b9f48b40149ca8712d2fdfdb03a22630af90dafd1e27f67ea",
     "textChars": 12259,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:29:19.540Z",
-    "attempts": 1
+    "analysedAt": "2026-12-01T09:09:35.867Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

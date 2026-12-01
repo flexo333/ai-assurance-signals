@@ -1,0 +1,57 @@
+{
+  "id": "184b29d005e3a7cd",
+  "sourceId": "aba",
+  "sourceName": "Australian Banking Association",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://ausbanking.org.au/aba-opening-statement-to-senate-select-committee-on-productivity-in-australia",
+  "title": "ABA opening statement to Senate Select Committee on Productivity in Australia",
+  "publishedAt": "2026-07-20T01:54:18.000Z",
+  "fetchedAt": "2026-12-01T09:08:54.363Z",
+  "status": "summarised",
+  "headline": "ABA highlights AI-driven document fraud risks in credit lending",
+  "summary": "The Australian Banking Association (ABA) has identified that artificial intelligence is increasingly being used to create fraudulent loan documentation, such as fake payslips and doctored statements. To mitigate this risk, the ABA is advocating for a secure, consent-based mechanism to share Australian Taxation Office (ATO) data with banks via the Consumer Data Right. This reform aims to provide lenders with a trusted source of truth for income verification, thereby strengthening the integrity of the lending process.",
+  "why_it_matters": "Financial institutions face an escalating threat from AI-generated document fraud, necessitating a shift toward verified, authoritative data sources to maintain the integrity of credit risk assessments.",
+  "quotes": [
+    {
+      "text": "Fraudulent loan documentation is a growing problem, and artificial intelligence is making fake payslips and doctored statements frighteningly easy to produce.",
+      "supports": "summary"
+    },
+    {
+      "text": "Verified ATO data would give lenders a single, trusted source of truth for a customer’s income – helping to prevent document fraud at its source.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights a specific, growing operational risk (AI-enabled fraud) in the Australian financial sector and proposes a regulatory solution to address it.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "176a5f789d7f870495c8d968129cce64f72d139dffd2c1dee8ae30cd0eaf9f3c",
+    "textChars": 5288,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:43.956Z",
+    "attempts": 1
+  }
+}

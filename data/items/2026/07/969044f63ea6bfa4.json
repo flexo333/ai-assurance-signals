@@ -1,0 +1,56 @@
+{
+  "id": "969044f63ea6bfa4",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber",
+  "title": "Introducing Gemini 3.5 Flash Cyber",
+  "publishedAt": "2026-07-17T15:00:11.000Z",
+  "fetchedAt": "2026-12-01T09:08:56.716Z",
+  "status": "summarised",
+  "headline": "Google introduces Gemini 3.5 Flash Cyber for automated vulnerability discovery",
+  "summary": "Google has released Gemini 3.5 Flash Cyber, a lightweight model fine-tuned to identify, validate, and patch software vulnerabilities. The model is being deployed through a limited-access pilot program for governments and trusted partners via the CodeMender platform. It is designed to be integrated into automated security pipelines to scan large codebases and analyze numerous code paths efficiently.",
+  "why_it_matters": "The model's dual-use nature and its ability to autonomously generate reliable exploits for critical vulnerabilities necessitate strict access controls and robust internal governance for organisations integrating such tools into their security operations.",
+  "quotes": [
+    {
+      "text": "introducing Gemini 3.5 Flash Cyber, our lightweight cybersecurity model built on top of 3.5 Flash and fine-tuned to find, validate, and patch vulnerabilities quickly and efficiently",
+      "supports": "summary"
+    },
+    {
+      "text": "Given the dual-use nature of this technology, we have taken an intentional approach to how we deploy 3.5 Flash Cyber. As part of a limited-access pilot program, 3.5 Flash Cyber will be exclusively available to governments and trusted partners",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The model demonstrates advanced autonomous capabilities in vulnerability research and exploit generation, representing a significant shift in the operational risk profile for software security and automated defense.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7015a58bbcb9bf4e82abb2cbc3a2f549707bc391e2574313187bc4a3d38c7e84",
+    "textChars": 6605,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:48.720Z",
+    "attempts": 1
+  }
+}

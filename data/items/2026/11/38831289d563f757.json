@@ -1,0 +1,58 @@
+{
+  "id": "38831289d563f757",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/80-of-australian-organisations-hand-human-decisions-to-ai-but-half-can-t-audit-its-actions",
+  "title": "80% of Australian Organisations Hand Human Decisions to AI, but Half Can’t Audit Its Actions",
+  "publishedAt": "2026-11-05T04:34:55.765Z",
+  "fetchedAt": "2026-12-01T09:08:48.221Z",
+  "status": "summarised",
+  "headline": "Research highlights gap in Australian AI cyber autonomy and auditability",
+  "summary": "Global research from Illumio indicates that 80% of Australian organisations now delegate decisions and actions to AI that previously required human approval. However, only 55% can see and audit every action taken by these AI agents, revealing a gap between AI authority and organisational control.",
+  "why_it_matters": "Organisations deploying AI in high-stakes environments must ensure visibility and control keep pace with autonomy, using frameworks like Zero Trust and ASD guidance to restrict access and maintain monitoring.",
+  "quotes": [
+    {
+      "text": "It finds that 80% of Australian organisations now delegate decisions and actions to AI that required human approval a year ago, yet only 55% can see and audit every action taken by AI agents.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI is used more extensively in cybersecurity operations, Australian organisations must ensure this does not come at the expense of security and control. AI agents with excessive access or insufficient controls may take unintended or unauthorised actions",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights widespread Australian adoption of autonomous AI in cybersecurity alongside significant visibility and auditing gaps.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ea752cd0a0e7b2e9384980dd447be728c84a33e503ade97712658a77f4c65a35",
+    "textChars": 4844,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:14:47.987Z",
+    "attempts": 2
+  }
+}

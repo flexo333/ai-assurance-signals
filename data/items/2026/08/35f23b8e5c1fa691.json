@@ -1,0 +1,63 @@
+{
+  "id": "35f23b8e5c1fa691",
+  "sourceId": "nsw-digital",
+  "sourceName": "Digital NSW (AI Assurance Framework)",
+  "authority": "official",
+  "jurisdiction": "AU-NSW",
+  "paywalled": false,
+  "url": "https://nsw.gov.au/nsw-government/digital-nsw/resource-library/security-awareness-resources",
+  "title": "Cyber Security NSW awareness resources",
+  "publishedAt": "2026-08-03T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:51.761Z",
+  "status": "summarised",
+  "headline": "Cyber Security NSW Generative AI guidance for agencies and councils",
+  "summary": "Cyber Security NSW has published awareness resources and guidelines for NSW agencies and councils. The resources include specific guidance on using public generative artificial intelligence tools safely. These materials support government bodies in managing security practices related to emerging technologies.",
+  "why_it_matters": "Organisations operating within the NSW public sector must align with state-issued security guidelines when deploying or permitting the use of public generative AI tools.",
+  "quotes": [
+    {
+      "text": "Cyber Security NSW Generative Artificial Intelligence (AI)",
+      "supports": "summary"
+    },
+    {
+      "text": "Using public Generative Artificial Intelligence tools safely",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-03",
+      "what": "Publication date of the guidance",
+      "quote": "Publication Date: 03 August 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides official state government cyber security and generative AI guidance for NSW agencies and councils.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f1cbf3069cc06e3e784bc630496fec07d674839e7e674471fd9d0924903c1ba0",
+    "textChars": 985,
+    "textSource": "article",
+    "extractMethod": "main-text",
+    "analysedAt": "2026-12-01T09:17:28.531Z",
+    "attempts": 1
+  }
+}

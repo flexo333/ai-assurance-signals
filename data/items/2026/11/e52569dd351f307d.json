@@ -1,0 +1,56 @@
+{
+  "id": "e52569dd351f307d",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/nabs-instagram-nightmare-coincides-with-ai-anxiety-da6d7733-ebea-4597-91e9-4ca2de1b6781",
+  "title": "NAB’s Instagram nightmare coincides with AI anxiety",
+  "publishedAt": "2026-11-30T02:04:20.000Z",
+  "fetchedAt": "2026-12-01T09:08:46.696Z",
+  "status": "summarised",
+  "headline": "NAB AI investments coincide with staff layoff backlash on social media",
+  "summary": "National Australia Bank is promoting its artificial intelligence investments while facing risks of staff backlash over layoffs playing out on social media platforms like Instagram. The situation highlights tensions between workforce reductions and corporate AI adoption.",
+  "why_it_matters": "Financial institutions deploying AI must carefully manage workforce impacts and communication strategies to avoid internal and public backlash.",
+  "quotes": [
+    {
+      "text": "National Australia Bank is touting its AI investments, but risks inflaming a staff revolt over layoffs playing out on social media.",
+      "supports": "summary"
+    },
+    {
+      "text": "National Australia Bank is touting its AI investments, but risks inflaming a staff revolt over layoffs playing out on social media.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights reputational and workforce risks associated with AI-driven restructuring at a major Australian bank, though based only on a brief media standfirst.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0a63dfb2d3a43db50e175db1e840ceb9b3ffea07c758a02dd14551e2cfd7f397",
+    "textChars": 131,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-01T09:14:15.265Z",
+    "attempts": 1
+  }
+}

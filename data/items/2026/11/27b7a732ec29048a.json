@@ -1,0 +1,56 @@
+{
+  "id": "27b7a732ec29048a",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/nabs-strategic-wait-and-see-approach-to-winning-the-ai-arms-race-563c253e-f5d2-4caa-a253-3ffac82c6399",
+  "title": "NAB’s strategic ‘wait and see’ approach to winning the AI arms race",
+  "publishedAt": "2026-11-30T05:47:14.000Z",
+  "fetchedAt": "2026-12-01T09:08:44.378Z",
+  "status": "summarised",
+  "headline": "NAB adopts measured approach to banking AI deployment",
+  "summary": "National Australia Bank is pursuing a strategic approach to artificial intelligence that avoids outspending rivals or deploying tools on the bleeding edge. The lender aims to establish itself as Australia's top AI bank through measured adoption rather than aggressive capability expansion.",
+  "why_it_matters": "Financial institutions must balance competitive pressures in AI adoption with measured risk management and governance rather than rushing to deploy bleeding-edge tools.",
+  "quotes": [
+    {
+      "text": "The under-pressure lender wants to be known as Australia’s top AI bank. Its plans don’t include outspending its rivals, deploying the most tools or building on the bleeding edge.",
+      "supports": "summary"
+    },
+    {
+      "text": "Its plans don’t include outspending its rivals, deploying the most tools or building on the bleeding edge.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides insight into major Australian bank AI strategy and risk appetite, though limited by summary-only source text.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f319d0ae031dc05b9922a9ff5d80b7e00eae5d30d211964651d255775111d364",
+    "textChars": 178,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-01T09:13:47.913Z",
+    "attempts": 1
+  }
+}

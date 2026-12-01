@@ -1,0 +1,55 @@
+{
+  "id": "8a641aa330c544da",
+  "sourceId": "adms",
+  "sourceName": "ARC Centre of Excellence for Automated Decision-Making and Society",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://admscentre.org.au/book-release-automating-media-the-transformation-of-culture-and-communication",
+  "title": "Book Release: Automating Media: The Transformation of Culture and Communication",
+  "publishedAt": "2026-12-01T03:57:41.000Z",
+  "fetchedAt": "2026-12-01T09:08:44.859Z",
+  "status": "summarised",
+  "headline": "New research book examines the impact of automation on media and communication",
+  "summary": "The book 'Automating Media: The Transformation of Culture and Communication' explores how automation reshapes media through five key areas: making, generating, discovering, curating, and advertising. Authored by ADM+S researchers, the work investigates the opportunities and challenges of automated systems in journalism and social media. It contextualises current AI developments within historical technological shifts to address questions about cultural production and communication.",
+  "why_it_matters": "The research provides a critical framework for media industry professionals to assess the risks of algorithmic amplification and inequitable content curation in their automated systems.",
+  "quotes": [
+    {
+      "text": "The News and Media Focus Area examines both the opportunities and challenges presented by automated systems, from computer-assisted reporting and audience analytics in journalism to the risks of algorithmic amplification of misinformation, inequitable content curation and impacts on democratic processes and social cohesion.",
+      "supports": "summary"
+    },
+    {
+      "text": "A critical, imaginative framework for analysing media culture in the age of AI. This urgent book challenges us to rethink how we understand creativity, technological change and cultural production.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides academic research and a framework for understanding systemic risks in media automation, relevant for practitioners managing content and algorithmic governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "970aade16707a9721164d69266915abbbb53b7b8be41f948fe86c30b3f0a4c76",
+    "textChars": 1897,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:10:22.811Z",
+    "attempts": 1
+  }
+}

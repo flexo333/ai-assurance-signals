@@ -1,0 +1,56 @@
+{
+  "id": "2fa2e6fe298c0b48",
+  "sourceId": "treasury",
+  "sourceName": "The Treasury",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://treasury.gov.au/speech/ipaa-secretaries-series-2026",
+  "title": "Address to the Institute of Public Administration Australia Secretary Series",
+  "publishedAt": "2026-07-23T12:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:53.215Z",
+  "status": "summarised",
+  "headline": "Treasury Secretary reflects on generative AI and public administration",
+  "summary": "In an address to the Institute of Public Administration Australia, the Treasury Secretary reflected on four years of leadership navigating unexpected shocks, including the emergence of generative AI. The speech highlights how the public service must manage immediate disruptions while maintaining delivery on core portfolios. It also examines the role of evidence-based advice in pursuing policy reforms.",
+  "why_it_matters": "Public service leaders must balance unexpected technological disruptions like generative AI with ongoing core responsibilities while maintaining rigorous policy analysis.",
+  "quotes": [
+    {
+      "text": "The past 4 years have involved assisting government deal with a range of issues that they confronted – from managing the energy shocks associated with the invasion of Ukraine and the most recent Middle East crisis, to grappling with the implications of generative AI that burst onto the scene in December 2022.",
+      "supports": "summary"
+    },
+    {
+      "text": "The second thing I want to say about reform is that you have to be pragmatic. The public service exists in a real political and fiscal environment, and the advice we give has to reckon seriously with that.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "A high-level speech by the Treasury Secretary referencing generative AI as an operational shock, but offering no new regulatory or assurance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "86c4bec7f11d985b8c51b91cb0f04ea10ba2c312c0ab54bcd5251eeed72d8cd5",
+    "textChars": 19998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:19.680Z",
+    "attempts": 1
+  }
+}

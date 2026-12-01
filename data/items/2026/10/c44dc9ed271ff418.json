@@ -1,0 +1,57 @@
+{
+  "id": "c44dc9ed271ff418",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/check-point-daybreak",
+  "title": "How Check Point accelerates vulnerability research with Daybreak",
+  "publishedAt": "2026-10-27T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:50.703Z",
+  "status": "summarised",
+  "headline": "Check Point uses OpenAI Daybreak to accelerate vulnerability research",
+  "summary": "Cybersecurity firm Check Point is using OpenAI's Daybreak frontier cyber models to automate and accelerate vulnerability research, reducing analysis times from hours to minutes. The tool analyses vulnerabilities, reasons through attack paths, and identifies security gaps in code and configurations to help develop customer protections faster. Check Point is also collaborating with OpenAI to develop an Agentic Network Security Orchestration solution featuring defined operating boundaries and human approval for consequential actions.",
+  "why_it_matters": "Organisations adopting agentic AI and frontier models for automated vulnerability research and security orchestration must implement rigorous operating boundaries and human-in-the-loop approvals for consequential actions.",
+  "quotes": [
+    {
+      "text": "Check Point uses OpenAI Daybreak to automate more of this workflow. “We leverage Daybreak to speed up and automate this process, and we can now do it in minutes instead of hours,” Zanger says.",
+      "supports": "summary"
+    },
+    {
+      "text": "The approach Zanger describes would combine continuous monitoring of customer environments with clearly defined operating boundaries and human approval for consequential actions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor case study detailing an enterprise deployment of frontier cyber models for security research and agentic orchestration, but lacking independent assurance validation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "3d454cd3764d03994c41a6b30f1b12d4919cbe9ec8f8373f9e58a6a1643757de",
+    "textChars": 3938,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:15:24.500Z",
+    "attempts": 1
+  }
+}

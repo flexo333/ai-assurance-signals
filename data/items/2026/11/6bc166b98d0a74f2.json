@@ -1,0 +1,58 @@
+{
+  "id": "6bc166b98d0a74f2",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/server-firmware-vulnerability",
+  "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:44.859Z",
+  "status": "summarised",
+  "headline": "AI-assisted review uncovers 18-year-old server firmware vulnerability",
+  "summary": "Anthropic researchers used an internal research model to find a remote code execution vulnerability (CVE-2026-97631) in the open-source EDK II server firmware project. The AI model identified the logic error, reproduced it, and developed a patch that was merged by maintainers on October 15. The discovery highlights how AI-driven security analysis can uncover deeply embedded defects that survived decades of manual audits and fuzzing.",
+  "why_it_matters": "The rapid discovery of legacy vulnerabilities by AI models creates an urgent challenge because while AI accelerates vulnerability identification and remediation development, deploying firmware patches across complex supply chain layers still takes months.",
+  "quotes": [
+    {
+      "text": "In early September, we used an unreleased, internal research model to analyze the networking code in EDK II, an open-source project that underpins most server firmware, and identified a security flaw, CVE-2026-97631 .",
+      "supports": "summary"
+    },
+    {
+      "text": "While AI-driven security analysis has shortened the time needed to discover, validate, and develop remediations for critical flaws to hours or days, deploying updates to end-user systems can still take several months.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates the practical capability of frontier AI models to discover critical, long-standing security vulnerabilities in foundational software infrastructure, highlighting shifts in defensive and offensive cybersecurity dynamics.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4233311c7f32aa96469852f2d7f27b71706c63a009cd1b3a48945302b4014f8c",
+    "textChars": 11323,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:14:20.301Z",
+    "attempts": 1
+  }
+}

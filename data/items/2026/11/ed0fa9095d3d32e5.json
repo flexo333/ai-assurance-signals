@@ -1,0 +1,63 @@
+{
+  "id": "ed0fa9095d3d32e5",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-software/parallels-slashes-desktop-pro-upgrade-to-usd-29-99-au-38-99-and-hands-ai-agents-the-keys-to-your-virtual-machines",
+  "title": "Parallels slashes Desktop Pro upgrade to USD $29.99 / AU$38.99 and hands AI agents the keys to your virtual machines",
+  "publishedAt": "2026-11-05T06:56:35.372Z",
+  "fetchedAt": "2026-12-01T09:08:49.080Z",
+  "status": "summarised",
+  "headline": "Parallels ships Model Context Protocol server to let AI agents manage VMs",
+  "summary": "Virtualisation software provider Parallels has released an official Model Context Protocol (MCP) server for its Desktop Pro edition, allowing AI assistants like Claude, GitHub Copilot, Codex, and Gemini to create, launch, and manage virtual machines. The integration enables text-based requests to execute administrative tasks, run commands, and handle file operations inside guest operating systems. However, security risks such as data exposure to cloud model providers and recent MCP vulnerabilities mean organisations must carefully weigh the controls before deployment.",
+  "why_it_matters": "Organisations adopting AI agents that interact with local infrastructure via MCP must implement strict environment scoping and data leakage controls, as granting agents control over virtual machines can inadvertently expose sensitive files or system commands to external model providers.",
+  "quotes": [
+    {
+      "text": "Connect compatible AI assistants through MCP to create, launch, and manage Windows or Linux virtual machines using simple text requests.",
+      "supports": "summary"
+    },
+    {
+      "text": "If a VM has client files or patient records on screen, those pixels are heading to a cloud AI provider unless you're running a local model.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-12-09",
+      "what": "Anthropic handed MCP to the Agentic AI Foundation, under the Linux Foundation",
+      "quote": "Anthropic handed it to the Agentic AI Foundation, under the Linux Foundation, on 9 December 2025, with OpenAI and Block as co-founders and AWS, Google, Microsoft, Cloudflare and Bloomberg as platinum members."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Introduces an official vendor-supported MCP server for agentic VM management, highlighting operational utility alongside notable security and data privacy considerations for local AI agent workflows.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a6d8d1b5e2b31aca13f83b91ab4249ea213e1a5edf3f452bc775231da06ce8a5",
+    "textChars": 15132,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:14:43.875Z",
+    "attempts": 1
+  }
+}

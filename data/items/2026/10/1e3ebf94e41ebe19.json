@@ -1,0 +1,64 @@
+{
+  "id": "1e3ebf94e41ebe19",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/retell-ai",
+  "title": "Retell uses OpenAI models to help power 100M monthly calls",
+  "publishedAt": "2026-10-27T15:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:51.400Z",
+  "status": "summarised",
+  "headline": "Retell AI details enterprise voice deployments using OpenAI models",
+  "summary": "Voice AI platform Retell reports that OpenAI models power responses for 80 percent of its monthly calls, supporting over 4,000 businesses. The company uses proprietary benchmarks to test model hallucination and instruction-following, while its engineers rely on coding assistants and computer-use tools for development. The platform also utilises regional API endpoints to help meet customer data residency requirements in regulated sectors.",
+  "why_it_matters": "Organisations deploying voice AI in regulated sectors must balance low-latency demands with strict data residency and policy-adherence requirements.",
+  "quotes": [
+    {
+      "text": "Today, OpenAI models generate responses for 80% of calls on Retell, with customers achieving resolution rates above 80%.",
+      "supports": "summary"
+    },
+    {
+      "text": "OpenAI’s regional API endpoints allow developers to route traffic to specific geographic regions, which helps Retell reduce network travel time and meet customers’ data residency requirements in industries such as healthcare and financial services.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-13",
+      "what": "Retell benchmark publication for GPT-6 Astra instruction following and latency",
+      "quote": "In Retell’s October 13, 2026 benchmark, GPT‑6 Astra ranked first for instruction following at 89.7%."
+    }
+  ],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor customer deployment story detailing operational metrics and regional API usage, but lacks specific governance framework details.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "470ad646e99529275e30c54ac962618b6e7cb32f8854562318c6b0264ee66e6f",
+    "textChars": 8001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:15:06.512Z",
+    "attempts": 1
+  }
+}

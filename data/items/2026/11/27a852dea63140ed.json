@@ -1,0 +1,56 @@
+{
+  "id": "27a852dea63140ed",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+  "title": "AI learns from us. How can we learn from AI?",
+  "publishedAt": "2026-11-30T10:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:44.199Z",
+  "status": "summarised",
+  "headline": "Extracting Human Understanding from Complex Neural Networks",
+  "summary": "An excerpt from Grace Huckins' book 'The Prediction Revolution' explores whether humans can gain new scientific insights and understanding from deep neural networks. Researchers such as Google DeepMind's Been Kim are investigating pedagogical methods, such as testing chess grandmasters with AlphaZero concepts, to determine if humans can learn from AI systems even when the underlying mechanisms are obscure.",
+  "why_it_matters": "Understanding how advanced AI systems arrive at their solutions is critical for maintaining human agency, scientific rigor, and meaningful oversight as models become increasingly complex.",
+  "quotes": [
+    {
+      "text": "Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward.",
+      "supports": "summary"
+    },
+    {
+      "text": "I want them to be an expert in something and have that satisfaction of understanding something so deeply and [knowing] they made the progress. I want them to keep that agency.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses interpretability research and methods for human understanding of AI systems, but represents book excerpt commentary rather than binding standards or regulations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d47d253582301ed6f4cc8042a2bb6394bafadfa195f749d0d82644237b091242",
+    "textChars": 8923,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:13:29.531Z",
+    "attempts": 1
+  }
+}

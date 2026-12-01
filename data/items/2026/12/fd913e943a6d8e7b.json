@@ -1,0 +1,58 @@
+{
+  "id": "fd913e943a6d8e7b",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/frontier-ai-chiefs-renew-calls-for-mandatory-limits-and-guardrails",
+  "title": "Frontier AI chiefs renew calls for mandatory limits and guardrails",
+  "publishedAt": "2026-12-01T03:57:44.000Z",
+  "fetchedAt": "2026-12-01T09:08:40.515Z",
+  "status": "summarised",
+  "headline": "Frontier AI executives call for government regulation of frontier models",
+  "summary": "Executives from Anthropic and OpenAI have published blog posts advocating for direct government intervention in the regulation of frontier AI models. Anthropic CEO Dario Amodei reported that the company delayed the pre-training of its next model by at least six weeks to enhance security and alignment.",
+  "why_it_matters": "The public advocacy by major AI labs for mandatory government guardrails signals a shift toward formalised regulatory compliance as a standard for frontier model development.",
+  "quotes": [
+    {
+      "text": "Top executives at both Anthropic and OpenAI have published blogs within hours of each other renewing calls for direct government intervention on the regulation of frontier models.",
+      "supports": "summary"
+    },
+    {
+      "text": "Anthropic chief executive Dario Amodei says the company has delayed pre-training of its next model by at least six weeks in order to improve its security and the quality of its alignment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Major frontier labs are publicly advocating for mandatory government regulation, which may influence global and Australian policy approaches to AI safety.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e6903b276eb36afd5f98563438da65e66cebcc7535e2ce4ee0d6a03f8293e6b9",
+    "textChars": 643,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:10:11.879Z",
+    "attempts": 2
+  }
+}

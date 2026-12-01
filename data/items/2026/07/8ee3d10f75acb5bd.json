@@ -1,0 +1,58 @@
+{
+  "id": "8ee3d10f75acb5bd",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber",
+  "title": "How Far Behind the Frontier are Leading Open Weight Models on Cyber?",
+  "publishedAt": "2026-07-23T14:36:03.237Z",
+  "fetchedAt": "2026-12-01T09:08:53.215Z",
+  "status": "summarised",
+  "headline": "UK AISI Evaluates Cyber Capabilities of Leading Open Weight AI Models",
+  "summary": "The UK AI Security Institute (AISI) published its first public analysis tracking the cyber capabilities of leading open weight models compared to closed frontier models. Evaluations of models such as GLM-5.2 and DeepSeek V4-Pro found they trail the closed frontier by 4 to 7 months, a narrower gap than the 6 to 10 months measured in 2025. This narrowing capability gap poses persistent and irreversible security risks once weights are publicly released without robust safeguards.",
+  "why_it_matters": "A narrowing capability gap between open weight and closed frontier models leaves organisations with a shorter window to prepare for advanced AI-driven cyber threats before they become widely accessible without developer-controlled safeguards.",
+  "quotes": [
+    {
+      "text": "Based on our evaluation methodology, recent open weight models lag frontier closed models’ cyber capabilities by 4 to 7 months – a narrower gap than the 6 to 10 months we measured internally through most of 2025.",
+      "supports": "summary"
+    },
+    {
+      "text": "This implies cyber defenders have a short window to prepare before today’s frontier cyber capabilities may become accessible without the same safeguards.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical benchmark data on the safety and capability gap of open weight frontier models, informing global AI security risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "20c47cc4213bc80284a789bdb8ee21b65d8011ea87cc90001e332a29c4bba86c",
+    "textChars": 9702,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:10.562Z",
+    "attempts": 1
+  }
+}

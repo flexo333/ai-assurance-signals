@@ -1,0 +1,57 @@
+{
+  "id": "7f4487467c2c8562",
+  "sourceId": "westpac",
+  "sourceName": "Westpac (Wire & Media Releases)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://westpac.com.au/news/money-matters/2026/07/stepping-up-the-fight-against-scammers",
+  "title": "Stepping up the fight against scammers",
+  "publishedAt": "2026-07-25T10:06:26.000Z",
+  "fetchedAt": "2026-12-01T09:08:53.214Z",
+  "status": "summarised",
+  "headline": "Westpac highlights AI-driven scam tactics and calls for stronger platform rules",
+  "summary": "Westpac reports that criminals are using AI and digital platforms to reach more victims with convincing scams. The bank states that its transaction analysis systems process over 30 million transactions daily to prevent customer losses. Westpac calls for stronger obligations on social media platforms, including advertiser verification and faster removal of scam content, to stop scams at their source.",
+  "why_it_matters": "Australian financial institutions deploying real-time transaction monitoring to counter AI-enabled scams must navigate cross-sector dependencies and regulatory frameworks like the Scam Prevention Framework.",
+  "quotes": [
+    {
+      "text": "AI and new technology are allowing scammers to reach more people with more convincing lies.",
+      "supports": "summary"
+    },
+    {
+      "text": "As a country, our priority should be to improve detection and prevention measures and this includes lifting expectations on the platforms where scams originate.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides industry commentary on AI-enabled scams, transaction monitoring metrics, and regulatory expectations under Australia's Scam Prevention Framework, but introduces no new binding legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b44ea658816eb57452dfbe20692d06a2704b3f91c9435ea8daf9c4c04fed14d6",
+    "textChars": 3675,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:00.640Z",
+    "attempts": 1
+  }
+}

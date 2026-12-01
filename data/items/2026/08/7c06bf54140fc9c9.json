@@ -1,0 +1,57 @@
+{
+  "id": "7c06bf54140fc9c9",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/claude-text-watermark",
+  "title": "How Claude's text watermarking works",
+  "publishedAt": "2026-08-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:51.760Z",
+  "status": "summarised",
+  "headline": "Anthropic details Claude text watermarking approach to comply with EU AI Act",
+  "summary": "Anthropic is implementing text watermarking in future Claude models to comply with the EU AI Act and the EU Code of Practice on Transparency of AI-Generated Content. The chosen method utilizes SynthID-Text, embedding a statistically detectable pattern during low-stakes token selection without impacting output quality, readability, or cost. The watermark cannot trace text to specific users and is less effective on factual or heavily edited human text.",
+  "why_it_matters": "AI providers serving international markets are adopting standardized model watermarking to meet emerging regulatory transparency mandates, which influences compliance obligations for global deployments.",
+  "quotes": [
+    {
+      "text": "Future Claude models will generate text that contains a watermark. This is a way of determining the likelihood that Claude was involved in writing the text, and we, along with several other major AI providers, are implementing this change to comply with the EU AI Act.",
+      "supports": "summary"
+    },
+    {
+      "text": "We’re implementing watermarking to comply with the EU AI Act. Anthropic, along with several other major AI model providers and around 190 total signatories , signed the EU Code of Practice on Transparency of AI-Generated Content in July 2026.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines technical implementation of mandatory AI watermarking by a major frontier lab to meet EU regulatory requirements, setting a precedent for global compliance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "df5d380ecd5760e69de3b68006ee40e36f41d361920a82a4b3776831e307c694",
+    "textChars": 13032,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:16:47.471Z",
+    "attempts": 2
+  }
+}

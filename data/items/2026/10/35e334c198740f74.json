@@ -1,0 +1,58 @@
+{
+  "id": "35e334c198740f74",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+  "title": "Introducing GPT-6.1 Terra",
+  "publishedAt": "2026-10-26T18:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:49.683Z",
+  "status": "summarised",
+  "headline": "OpenAI releases GPT-6.1 Terra with safety and benchmark details",
+  "summary": "OpenAI has introduced GPT-6.1 Terra, a frontier model focused on visual reasoning, computer use, and cost efficiency. The release includes evaluations on benchmarks such as Agents' Last Exam, OSWorld 2.1, and MMMU-Pro, alongside improved performance in coding and reduced hallucination rates. The model meets the Critical threshold in cybersecurity under OpenAI's Preparedness Framework and includes alignment improvements.",
+  "why_it_matters": "Organisations deploying frontier models must review safety frameworks, system cards, and alignment evaluations to ensure proper risk management for high-volume automated workflows.",
+  "quotes": [
+    {
+      "text": "GPT-6.1 Terra meets the Critical threshold in cybersecurity under our Preparedness Framework, and maintains the protections developed for GPT‑6 Astra.",
+      "supports": "summary"
+    },
+    {
+      "text": "As we make powerful AI more efficient and accessible, we continue training, testing, and refining our safeguards.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Major frontier model release with explicit safety evaluations, cybersecurity threshold reporting, and preparedness framework disclosures.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c0fb79e41609b7004adadd3af44fcddce15c82932a8223c454152d61f9118c4f",
+    "textChars": 4534,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:15:34.410Z",
+    "attempts": 2
+  }
+}

@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-26T19:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:35.969Z",
   "status": "summarised",
-  "headline": "AI skills gaps demand coordinated IT, HR and L&D planning",
-  "summary": "Organisations face major skills shortfalls in governance, cloud, and data that threaten to stall AI deployments. Industry experts warn that AI adoption is outrunning governance and that training cannot be left to learning and development teams alone. Successful deployment requires IT, HR, and L&D to share responsibility for defining tools, roles, and learning paths.",
-  "why_it_matters": "Organisations deploying AI need to align technical risk management with workforce planning to ensure staff can adequately oversee automated outputs like generated code.",
+  "headline": "AI skills gaps demand coordinated IT, HR and L&D strategy",
+  "summary": "Industry research highlights that widespread skills shortages in governance, cloud and data are threatening enterprise AI programs. Pluralsight APAC solutions head Geo Verghese argues that organisations must combine IT, HR and learning and development into a single aligned workforce plan to manage AI deployment risks and project blowouts.",
+  "why_it_matters": "Organisations adopting AI must establish collaborative governance models where IT defines technical guardrails while HR and L&D manage workforce readiness, ensuring staff are skilled enough to validate AI outputs.",
   "quotes": [
     {
-      "text": "Governance is being outrun by adoption. Informatica’s CDO Insights 2026 study with Deloitte found that 76% of data leaders say their AI governance has not fully kept up with the way employees are using the technology, and 75% say their workforce needs upskilling in data literacy.",
+      "text": "When AI is writing code for you, for your organisation, the question to ask is, who in your organisation is skilled enough to know when it’s wrong?",
       "supports": "summary"
     },
     {
-      "text": "When AI is writing code for you, for your organisation, the question to ask is, who in your organisation is skilled enough to know when it’s wrong?",
+      "text": "For the deployment of AI to be successful, you can have a technology plan. However, if you do not have an aligned workforce plan, it’s definitely going to stall",
       "supports": "why_it_matters"
     }
   ],
@@ -35,19 +35,25 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Highlights widespread operational risks and governance shortfalls regarding AI skills gaps, offering a tripartite workforce planning model for organisations.",
+    "significance_reason": "Provides practical commentary on enterprise AI workforce readiness and skills governance, though it is based on vendor research and expert opinion rather than new regulation or mandates.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "e4d211b1bb9373885939f4c06f387d9511901b8f2c33964cfad052b894a2fc55",
     "textChars": 3273,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:28:56.354Z",
-    "attempts": 1
+    "analysedAt": "2026-12-01T09:09:21.603Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

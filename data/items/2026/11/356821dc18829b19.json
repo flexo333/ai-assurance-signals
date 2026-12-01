@@ -1,0 +1,58 @@
+{
+  "id": "356821dc18829b19",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/uks-burnham-calls-for-g20-accord-on-ai-safety-framework",
+  "title": "UK’s Burnham calls for G20 accord on AI safety framework",
+  "publishedAt": "2026-11-30T20:36:55.000Z",
+  "fetchedAt": "2026-12-01T09:08:42.077Z",
+  "status": "summarised",
+  "headline": "UK PM calls for G20 accord on AI safety framework",
+  "summary": "British Prime Minister Andy Burnham warned that AI capabilities could outpace human control. He announced plans to seek a G20 accord to ensure AI benefits humanity when the UK hosts the summit next year, citing warnings from the UK's AI Security Institute about recursive AI development.",
+  "why_it_matters": "International coordination on AI safety frameworks through bodies like the G20 could shape global baseline standards and regulatory expectations for AI governance across jurisdictions.",
+  "quotes": [
+    {
+      "text": "British Prime Minister Andy Burnham warned on Monday that AI capabilities could advance faster than humans’ ability to control them, saying he wanted a G20 accord that ensured AI works for humanity’s benefit when he hosts the summit next year.",
+      "supports": "summary"
+    },
+    {
+      "text": "British Prime Minister Andy Burnham warned on Monday that AI capabilities could advance faster than humans’ ability to control them, saying he wanted a G20 accord that ensured AI works for humanity’s benefit when he hosts the summit next year.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights international political efforts toward a G20 AI safety accord, which may influence future global standards but currently remains a high-level policy call.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ebc163581985c098ef4aea8738ee65b0be60cb80bbf943591f9dd575783451ee",
+    "textChars": 641,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:24.963Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "6e007bde67a99933",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/trust-by-design-provenance-for-the-agentic-ai-era",
+  "title": "Trust by design: Provenance for the agentic AI era",
+  "publishedAt": "2026-10-05T17:37:18.397Z",
+  "fetchedAt": "2026-12-01T09:08:51.760Z",
+  "status": "summarised",
+  "headline": "Trust by design: Content provenance and accountability in the agentic AI era",
+  "summary": "Agentic artificial intelligence shifts governance challenges from verifying static media authenticity to establishing algorithmic accountability. Autonomous systems that plan, use tools, and act across multiple steps require verifiable chains of actions and delegated permissions rather than simple watermarking. Organizations deploying autonomous workplace tools face difficulties in reconstructing why specific actions were taken.",
+  "why_it_matters": "Organisations adopting autonomous AI agents must establish robust mechanisms to track chains of action and delegated permissions, as traditional media authentication and watermarking are insufficient for multi-step agentic systems.",
+  "quotes": [
+    {
+      "text": "Agentic artificial intelligence marks this shift, introducing systems that can plan, use tools and act across multiple steps without a human directing each one.",
+      "supports": "summary"
+    },
+    {
+      "text": "In the agentic era, organizations must contend with systems taking unintended autonomous actions, misusing tools or operating beyond their guardrails.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides conceptual commentary on the governance challenges of agentic AI systems, highlighting the need for algorithmic accountability over media authentication.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9eb2a1bb47f4a3ec66e4b119a1d76986179176bdc9b39c49e0a6064a9bae2e51",
+    "textChars": 2026,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:16:28.628Z",
+    "attempts": 1
+  }
+}

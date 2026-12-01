@@ -1,0 +1,57 @@
+{
+  "id": "d520becff781c127",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/speeches/access-efficiency-and-resilience-in-australia-s-capital-markets",
+  "title": "Access, efficiency and resilience in Australia’s capital markets",
+  "publishedAt": "2026-10-29T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:48.098Z",
+  "status": "summarised",
+  "headline": "ASIC Financial Markets Roundtable Discusses Practical AI and Digital Infrastructure",
+  "summary": "The Australian Securities and Investments Commission hosted its second Financial Markets and Innovation Roundtable, focusing on market access, efficiency, and resilience. Discussions highlighted a shift in artificial intelligence from future possibilities to practical applications aimed at reducing friction. Stakeholders also emphasised the importance of operational resilience, cyber preparedness, and managing concentration risks amid increasing technology dependence.",
+  "why_it_matters": "Financial market participants must focus on practical AI applications that lift productivity and strengthen operational resilience while managing infrastructure dependencies and concentration risks.",
+  "quotes": [
+    {
+      "text": "Since then, the focus appears to have shifted from future possibilities to practical applications, including how technology can reduce friction and support more efficient and resilient markets that continue to meet the needs of investors and businesses.",
+      "supports": "summary"
+    },
+    {
+      "text": "Stakeholders continue to highlight operational resilience, cyber preparedness, infrastructure dependencies and concentration risk as key areas of focus.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "ASIC speech discussing market-wide themes including practical AI adoption and operational resilience in Australian capital markets.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "aad70078d47c50c2dd6a327725308419a616e94b6faf04d6772c443997787854",
+    "textChars": 7698,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:14:56.665Z",
+    "attempts": 1
+  }
+}

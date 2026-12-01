@@ -1,0 +1,56 @@
+{
+  "id": "6da2c1cd67f1a482",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+  "title": "AI has helped crack the No. 1 problem in math. What now?",
+  "publishedAt": "2026-11-30T18:19:07.000Z",
+  "fetchedAt": "2026-12-01T09:08:43.456Z",
+  "status": "summarised",
+  "headline": "AI capabilities in mathematics and the transition to biological applications",
+  "summary": "Mathematicians and industry leaders are examining the implications of recent AI breakthroughs in mathematics, including using Anthropic's Claude to help address the Riemann hypothesis. While some speculate about rapid progress toward artificial general intelligence and impacts on encryption or medicine, industry figures and pharmaceutical executives caution that evaluation in medicine relies on real-world biological experiments rather than automated checking. Consequently, translating AI achievements from mathematics to drug development will require slow, careful work.",
+  "why_it_matters": "Organisations must distinguish between automated evaluation domains like mathematics and empirical domains like medicine, ensuring risk management accounts for the limits of training data and the necessity of physical trials.",
+  "quotes": [
+    {
+      "text": "At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math.",
+      "supports": "summary"
+    },
+    {
+      "text": "Checking that a math result is correct can be done relatively quickly with a computer; checking that a drug works in human bodies takes years (as well as actual human bodies).",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses frontier AI capabilities and industry speculation, but offers commentary and analysis rather than new regulatory or compliance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a8eae8be56836e7466b853963a08965e145e138b849e6c1065f5741dff191a9b",
+    "textChars": 5451,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:39.289Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ea438fa9a6935478",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/cloud/fujitsu-expands-strategic-partnership-with-google-cloud-to-accelerate-ai-transformation",
+  "title": "Fujitsu expands strategic partnership with Google Cloud to accelerate AI transformation",
+  "publishedAt": "2026-12-01T03:47:53.211Z",
+  "fetchedAt": "2026-12-01T09:08:38.782Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The announcement outlines a strategic approach to managing AI security and data sovereignty in high-stakes environments, relevant to Australian public sector and critical infrastructure governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "79ce3801c62fe7b74a2e9c0b2496281da61f8f9ba3a563c19fc08c1ecc278db1",
+    "textChars": 6374,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:10:27.939Z",
+    "attempts": 2
+  }
+}

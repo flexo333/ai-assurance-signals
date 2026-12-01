@@ -1,0 +1,65 @@
+{
+  "id": "2281be3cc1112148",
+  "sourceId": "health-consult",
+  "sourceName": "Department of Health and Aged Care consultations",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://consultations.health.gov.au/ageing-and-aged-care/escalation-pathway",
+  "title": "Escalation Pathway | Learning Element Feedback",
+  "publishedAt": "2026-12-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:39.501Z",
+  "status": "summarised",
+  "headline": "Department of Health and Aged Care seeks feedback on AI-supported escalation training",
+  "summary": "The Department of Health and Aged Care is conducting a consultation to evaluate a learning module regarding escalation pathways in aged care. The training covers the role of assessment information and algorithms in clinical or administrative decision-making. Feedback will be used to improve the effectiveness of the training content for relevant personnel.",
+  "why_it_matters": "As government agencies integrate algorithmic tools into health and aged care pathways, ensuring staff understand the role and limitations of these systems is a critical component of operational risk management.",
+  "quotes": [
+    {
+      "text": "Your feedback will help us evaluate how effectively this training has supported your understanding of the escalation pathway, including the role of assessment information and algorithms",
+      "supports": "summary"
+    },
+    {
+      "text": "Your responses will help us identify opportunities to improve the learning experience and ensure the content supports you in your role.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2028-01-01",
+      "what": "Consultation closing date",
+      "quote": "Closes 1 Jan 2028"
+    },
+    {
+      "date": "2026-12-01",
+      "what": "Consultation opening date",
+      "quote": "Opened 1 Dec 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "This is a narrow consultation on training effectiveness for a specific government pathway, rather than a broad policy or regulatory change.",
+    "is_consultation": true,
+    "closing_date": "2028-01-01",
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": "Closes 1 Jan 2028"
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a325ea5fa8f1a035717ccdefa36f6cc847645c14704453800800ddc8789cf4df",
+    "textChars": 533,
+    "textSource": "article",
+    "extractMethod": "citizen-space-v2.4",
+    "analysedAt": "2026-12-01T09:11:41.660Z",
+    "attempts": 1
+  }
+}

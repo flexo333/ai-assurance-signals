@@ -1,0 +1,56 @@
+{
+  "id": "e9c838cb4f3e07ef",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/News/2026/September/Australia-first-pilot-to-transform-data-centres-from-static-loads-into-dynamic-grid-aware-assets",
+  "title": "Australia-first pilot to transform data centres from static loads into dynamic grid aware assets",
+  "publishedAt": "2026-09-10T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:51.760Z",
+  "status": "summarised",
+  "headline": "Australia-first pilot tests dynamic grid-aware AI workloads",
+  "summary": "CSIRO, The University of Queensland, ResetData, and FlexSysAI have launched an Australia-first pilot to test a platform that shifts GPU-based AI workloads across locations and time to ease pressure on the electricity grid. The pilot uses FlexSysAI to categorise AI workloads into 'Flex Tiers' to protect critical tasks while dynamically shifting elastic training jobs in response to grid signals. CSIRO and UQ will independently evaluate the operational data to understand how flexible AI workloads can support electricity system reliability and inform future network planning and regulatory frameworks.",
+  "why_it_matters": "Organisations deploying large-scale AI infrastructure face emerging energy constraints and potential regulatory scrutiny over power usage, making demand-flexibility frameworks critical for grid integration and compliance.",
+  "quotes": [
+    {
+      "text": "Australian energy technology company FlexSysAI today launched a pilot with ResetData, Australia’s national science agency CSIRO and The University of Queensland to use its platform to make data centre demand more flexible by shifting GPU-based AI workloads across locations and time without impacting service, easing pressure on the grid at times of high demand.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our role at UQ is to take the operational data this pilot generates and use it to examine how data centre flexibility could be represented in future network planning and regulatory frameworks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides local operational evidence on energy demand management for AI infrastructure, relevant to emerging data centre and grid regulations in Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c9e006897fd981e8d3e3ba87fb98efb6991e7c36ed9570502b8907a871a1bda3",
+    "textChars": 4147,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:16:42.982Z",
+    "attempts": 1
+  }
+}

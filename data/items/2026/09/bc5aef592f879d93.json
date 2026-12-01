@@ -1,0 +1,55 @@
+{
+  "id": "bc5aef592f879d93",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/claude-uplifts-biomolecular-modeling",
+  "title": "How Claude is uplifting biomolecular modeling",
+  "publishedAt": "2026-09-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:51.760Z",
+  "status": "summarised",
+  "headline": "Anthropic reports Claude-optimized biomolecular models and compute reduction",
+  "summary": "Anthropic shares results showing that an internal research model optimized more than 30 deep learning models for biological tasks such as structure prediction and protein design. The optimizations achieved an average 4x speedup with minimal precision loss while reducing GPU resource requirements by two orders of magnitude. Anthropic is open-sourcing the optimized code and co-sponsoring a protein design competition with Adaptyv Bio.",
+  "why_it_matters": "Frontier AI models can significantly accelerate the development of scientific tools, helping researchers build models with greater speed and ease.",
+  "quotes": [
+    {
+      "text": "Here, we present new results showing how an internal, general-purpose research model was able to optimize more than 30 deep learning models trained for a variety of biological tasks, such as structure prediction and protein design, as well as for genomics and protein language models.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our results suggest that frontier AI models will help others in the field build scientific tools with greater speed and ease.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates significant capability gains and compute-cost reductions in biological AI modeling, which has dual-use safety implications for life sciences.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7c7a5212f7c87e47ce5d6faa21443090440339ce255a325ef7763ebe66de4146",
+    "textChars": 10717,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:16:33.656Z",
+    "attempts": 2
+  }
+}

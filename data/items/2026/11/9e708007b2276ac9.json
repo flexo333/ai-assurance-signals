@@ -1,0 +1,57 @@
+{
+  "id": "9e708007b2276ac9",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/overwhelmed-cyber-firms-turn-away-hack-victims-630750",
+  "title": "Overwhelmed cyber firms turn away hack victims",
+  "publishedAt": "2026-11-30T21:03:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:41.197Z",
+  "status": "summarised",
+  "headline": "Cybersecurity industry reports surge in breaches linked to AI-powered hacking tools",
+  "summary": "Cybersecurity firms globally are reporting a significant increase in cyber incidents, with many attributing the surge to the use of AI tools by hacking groups. The rise in automated, agentic AI tools has enabled hackers to conduct complex operations with greater autonomy, leading to an acute capacity crunch for incident response providers. Several major firms have reported substantial increases in breach investigations, with some providers forced to turn away new clients due to overwhelming demand.",
+  "why_it_matters": "The rapid escalation of AI-enabled cyberattacks creates a critical operational risk for Australian organisations, as the resulting capacity constraints in the global cybersecurity industry may delay incident response and recovery efforts during major security breaches.",
+  "quotes": [
+    {
+      "text": "Experts say the rise of freely available agentic tools — which can let AI models carry out long-term, complex operations with almost complete autonomy — has dramatically increased hackers' effectiveness.",
+      "supports": "summary"
+    },
+    {
+      "text": "Palo Alto did not provide incident figures but said it had also seen a surge in attacks that was \"causing an acute capacity crunch across the broader industry.\"",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The report highlights a systemic shift in the threat landscape driven by AI, impacting the availability and efficacy of critical incident response services globally.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "46099d8be85e24038b693e15cb0dae1b44f46b5f3e9c92c5c9fda5c9e7405f2c",
+    "textChars": 5042,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:18.516Z",
+    "attempts": 1
+  }
+}

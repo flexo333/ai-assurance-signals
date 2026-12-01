@@ -1,0 +1,56 @@
+{
+  "id": "de25ce2d357f7f39",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/attack-policy-selection-can-mislead-monitor-evaluators",
+  "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+  "publishedAt": "2026-11-30T16:31:29.258Z",
+  "fetchedAt": "2026-12-01T09:08:42.077Z",
+  "status": "summarised",
+  "headline": "Attack policy selection can mislead AI monitor evaluators",
+  "summary": "Research from the UK AI Security Institute shows that false negative rates in AI monitor evaluations are highly sensitive to the methods and optimisation levels used to generate attack policies. Evaluating an ex-production OpenAI monitor, the study found measured false negative rates ranged from 0.5% to 20.8% across optimisation levels of a single method. The authors warn that basic attack methods can provide false confidence in monitor strength, meaning evaluations require explicit justification to be interpreted as evidence of deployment performance.",
+  "why_it_matters": "Organisations relying on control-style evaluations to test safety monitors must justify their attack policy choices and proxies, as basic testing methods can produce misleading results and false confidence.",
+  "quotes": [
+    {
+      "text": "Control-style evaluations measure a monitor’s false negative rate (FNR, also known as “miss rate”) on transcripts depicting attempts at harmful behaviour.",
+      "supports": "summary"
+    },
+    {
+      "text": "Reading measured FNR as evidence about deployment therefore requires a separate legitimacy argument for why the proxies are informative, including any justification of conservativeness.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights a critical methodological vulnerability in AI safety monitoring evaluations, directly impacting how labs and advanced practitioners assess monitor efficacy.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ef09ca5b55adc739e050329dcb41356cbeb30618a74383918d29ef1498136a55",
+    "textChars": 2398,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:57.240Z",
+    "attempts": 1
+  }
+}

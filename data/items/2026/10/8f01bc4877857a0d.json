@@ -1,0 +1,63 @@
+{
+  "id": "8f01bc4877857a0d",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/sb-53-and-the-tdta-how-california-is-regulating-ai-transparency",
+  "title": "SB 53 and the TDTA: How California is regulating AI transparency",
+  "publishedAt": "2026-10-21T15:02:33.120Z",
+  "fetchedAt": "2026-12-01T09:08:51.760Z",
+  "status": "summarised",
+  "headline": "California AI Transparency Laws: SB 53 and TDTA Compliance",
+  "summary": "California enacted Senate Bill 53, the Transparency in Frontier Artificial Intelligence Act, and Assembly Bill 2013, the Generative Artificial Intelligence Training Data Transparency Act, both taking effect on 1 January 2026. SB 53 focuses on safety and oversight for a small number of frontier developers exceeding specific computational and revenue thresholds. Conversely, the TDTA applies broadly to any developer designing, coding, producing, or substantially modifying generative AI systems for public use.",
+  "why_it_matters": "Organisations must carefully distinguish between the narrow scope of frontier safety mandates under SB 53 and the broad public-facing training data disclosure obligations under the TDTA when determining their compliance scope.",
+  "quotes": [
+    {
+      "text": "SB 53 was not the only AI transparency law California had enacted, though. A year earlier, Newsom signed Assembly Bill 2013, the Generative Artificial Intelligence Training Data Transparency Act . Both laws took effect 1 Jan. 2026.",
+      "supports": "summary"
+    },
+    {
+      "text": "The difference in scope between SB 53 and the TDTA is the most important distinction for organizations trying to determine their compliance obligations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-01-01",
+      "what": "Both SB 53 and AB 2013 (TDTA) took effect",
+      "quote": "Both laws took effect 1 Jan. 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Details major state-level AI transparency and safety legislation that sets global compliance benchmarks for frontier developers and generative AI providers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a8f6a3111cb6cb08afe623788c75b1f0f1dcc86229b5e011f9ab7ea367b14470",
+    "textChars": 1910,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:16:10.630Z",
+    "attempts": 1
+  }
+}

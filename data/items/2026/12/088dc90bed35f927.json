@@ -1,0 +1,56 @@
+{
+  "id": "088dc90bed35f927",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/booker-prize-winners-are-wrong-on-copyright-ai-training-is-not-pirating-20261201-p61im9",
+  "title": "Booker Prize winners are wrong on copyright: AI training is not pirating",
+  "publishedAt": "2026-12-01T01:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:39.138Z",
+  "status": "summarised",
+  "headline": "Commentary on AI copyright and training",
+  "summary": "Authors Thomas Keneally, Peter Carey and Richard Flanagan have characterised AI companies as thieves in relation to copyright. The article argues that this position represents a flawed logical leap regarding the nature of AI model training.",
+  "why_it_matters": "The debate over whether AI training constitutes copyright infringement remains a critical legal and ethical uncertainty for Australian organisations deploying generative AI models.",
+  "quotes": [
+    {
+      "text": "Thomas Keneally, Peter Carey and Richard Flanagan described AI companies as “the richest thieves in history”",
+      "supports": "summary"
+    },
+    {
+      "text": "but make an awkward logical leap at best.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "This is an opinion piece on a high-level legal debate rather than a change in regulation or policy.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7671fecb3bb1f67a6bdc5cd4bf048f21334465e721f8b08e0ed962a63c8629b5",
+    "textChars": 151,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-01T09:11:22.307Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "cde7b4a2f0694376",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/a-close-attention-to-the-nature-of-work-gareth-davies-on-how-to-find-the-astonishing-benefits-of-ai-technology",
+  "title": "A close attention to the nature of work: Gareth Davies on how to find the astonishing benefits of \"AI\" technology",
+  "publishedAt": "2026-11-30T02:21:58.947Z",
+  "fetchedAt": "2026-12-01T09:08:44.955Z",
+  "status": "summarised",
+  "headline": "Gareth Davies on governing probabilistic AI and work design",
+  "summary": "ANU candidate Gareth Davies presented masterclasses on how examining the nature of work helps organisations safely capture AI benefits. He highlighted that generative AI breaks traditional deterministic control frameworks because outputs cannot be fully predicted or enumerated. The analysis was paired with Desmond Seeley's presentation on integrated developer platforms generating governance evidence automatically.",
+  "why_it_matters": "Organising governance around probabilistic AI requires understanding that traditional testing, change management and audit assumptions break down when a generative engine is introduced.",
+  "quotes": [
+    {
+      "text": "Every control framework in your organisation assumes otherwise. Testing, change management, incident classification, warranty, audit. Put a generative engine in that chain and the assumption fails downstream.",
+      "supports": "summary"
+    },
+    {
+      "text": "Two guarantees break at once: you can't predict the next output, and you can't enumerate all the possible ones. Every control framework in your organisation assumes otherwise.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Offers practitioner insights on AI governance, control framework limitations, and platform-based evidence generation in an Australian context.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "155a427c49ab4ecfbdf7b736561c91725c9ae82700a0a1ebd5fd641f43e93908",
+    "textChars": 7951,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:14:06.797Z",
+    "attempts": 2
+  }
+}

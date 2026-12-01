@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-26T19:15:14.000Z",
   "fetchedAt": "2026-11-27T02:27:35.392Z",
   "status": "summarised",
-  "headline": "Auckland dance study highlights alternative models for responsible AI development",
-  "summary": "Researchers in an Auckland dance studio developed an experimental AI dance partner over ten months to explore alternative methods of AI creation. The project involved local data ownership, direct participation by dancers in training and testing, and a focus on context-specific training rather than massive scraped datasets. The authors argue that keeping domain experts involved makes development more accountable and prevents the homogenization of outputs.",
-  "why_it_matters": "The study demonstrates that embedding human creators directly in the development and testing loop fosters accountability and prevents AI systems from ignoring minority or nuanced human inputs.",
+  "headline": "Lessons on responsible AI development from an interactive dance project",
+  "summary": "Researchers in Aotearoa New Zealand built an AI dance partner in extended reality to study human-AI relationships and alternative development models. The project used movement data from specific dancers kept on local encrypted drives, contrasting with large-scale scraped data models. The authors argue that keeping skilled domain experts involved ensures accountability and prevents models from flattening cultural and individual diversity.",
+  "why_it_matters": "Demonstrating small-scale, community-accountable AI development provides a practical alternative to massive data scraping and centralized tech governance, relevant for organizations designing specialized systems.",
   "quotes": [
     {
       "text": "Over ten months, our team built an AI dance partner in “extended reality” (which blends the physical world with digital elements) as part of our laboratory’s research into the relationships between people and digital-physical environments",
       "supports": "summary"
     },
     {
-      "text": "When the people who know the work stay close to a system, they become what feminist philosopher and science studies scholar Donna Haraway calls “ response-able ”: responsive to the system and one another, and accountable for what happens.",
+      "text": "The size of the model may not be what matters most. A small country can build and reward AI specific to its users.",
       "supports": "why_it_matters"
     }
   ],
@@ -29,24 +29,31 @@
     "is_financial_services": false,
     "theme": "news-commentary",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides an academic and practical commentary on responsible AI development methods and data sovereignty, offering insights relevant to governance discussions in Australia and New Zealand.",
+    "significance_reason": "Offers conceptual and practical insights into alternative, community-grounded AI development and data sovereignty, though it is an academic commentary rather than a regulatory mandate.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.3",
+      "2.1",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "c9451d5b9c905fc2a17978a4e2824fa0ba9883c7b9d062542222a69d67293f13",
     "textChars": 6194,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:28:47.919Z",
-    "attempts": 2
+    "analysedAt": "2026-12-01T09:09:17.169Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

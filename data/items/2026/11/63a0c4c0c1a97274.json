@@ -1,0 +1,58 @@
+{
+  "id": "63a0c4c0c1a97274",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/anthropic-plans-announcement-around-the-security-of-post-quantum-encryption-630749",
+  "title": "Anthropic plans announcement around the security of post-quantum encryption",
+  "publishedAt": "2026-11-30T21:03:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:41.497Z",
+  "status": "summarised",
+  "headline": "Anthropic plans disclosure on post-quantum encryption security",
+  "summary": "Anthropic is preparing an announcement concerning the security of post-quantum encryption algorithms. Sources indicate the discovery has sparked intense speculation across the cryptography community regarding whether the security issue is theoretical or practical. The disclosure comes amid wider concerns about AI models being used to uncover software vulnerabilities and power cyber intrusions.",
+  "why_it_matters": "Organisations must monitor frontier lab disclosures on cryptographic vulnerabilities, as AI capabilities increasingly intersect with cybersecurity and digital infrastructure security.",
+  "quotes": [
+    {
+      "text": "Anthropic plans an announcement connected to the security of post-quantum encryption, three ⁠people familiar ⁠with the matter told Reuters , following days of speculation it had found a significant vulnerability in one of the many encryption algorithms that underpin life online.",
+      "supports": "summary"
+    },
+    {
+      "text": "News of the planned announcement comes amid broadening anxiety over the power of AI to destabilise the architecture of the digital world.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Reports of frontier AI labs discovering cryptographic vulnerabilities have broad implications for digital security governance, though specific technical details remain pending.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "519b03d28382263ea51217ee0017603e6b43d7391f8704fd7875501c83fb81b6",
+    "textChars": 4367,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:20.340Z",
+    "attempts": 1
+  }
+}

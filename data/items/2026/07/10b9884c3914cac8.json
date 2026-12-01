@@ -1,0 +1,61 @@
+{
+  "id": "10b9884c3914cac8",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/the-right-to-keep-vs-the-obligation-to-delete-navigating-data-retention-data-minimization-and-legal-holds",
+  "title": "The right to keep vs. the obligation to delete: Navigating data retention, data minimization and legal holds",
+  "publishedAt": "2026-07-22T19:07:57.048Z",
+  "fetchedAt": "2026-12-01T09:08:53.215Z",
+  "status": "summarised",
+  "headline": "Navigating data retention, data minimisation and legal holds in the AI era",
+  "summary": "Organisations face competing pressures between privacy laws demanding data minimisation and the obligation to preserve data for litigation and industry regulations. The onset of the AI agentic era exacerbates this challenge, creating difficulties in balancing data retention and deletion requirements simultaneously. A webinar by filerskeepers discusses building compliant retention programs.",
+  "why_it_matters": "Practitioners must design data governance frameworks that reconcile the conflicting legal demands of privacy minimisation and AI system record retention.",
+  "quotes": [
+    {
+      "text": "Organizations are under increasing pressure to keep less data while simultaneously preserving more of it. And with the onset of the AI agentic era this problem is only becoming bigger.",
+      "supports": "summary"
+    },
+    {
+      "text": "Join filerskeepers for a practical discussion on building retention programs that hold up across legal, regulatory and privacy requirements simultaneously.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-10",
+      "what": "Publication date of the video resource",
+      "quote": "Published 10 Nov. 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "An educational webinar and promotional resource highlighting general tension between data retention and AI agent requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4187227b4a955cf369532c54374d043d2c348e71194b9da894f6188e4eaa9fd9",
+    "textChars": 1178,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:24.239Z",
+    "attempts": 1
+  }
+}

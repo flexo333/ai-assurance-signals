@@ -1,0 +1,58 @@
+{
+  "id": "ed36a6f663ddfbb0",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "title": "People must remain in control of the future",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:48.097Z",
+  "status": "summarised",
+  "headline": "OpenAI proposes capability thresholds and shared standards for superintelligence",
+  "summary": "OpenAI argues that humanity must retain control over the future of artificial intelligence by placing limits on the capability of superintelligence relative to humans. The lab proposes two principles for industry standards: evolving limits on model intelligence, and mandatory safeguards before crossing capability thresholds. OpenAI suggests using perplexity alongside other evaluations as a basis for these standards and calls for coordination among frontier labs to avoid competitive disadvantages for exercising caution.",
+  "why_it_matters": "Frontier AI labs must establish shared safety standards and monitorability criteria to prevent competitive disadvantages when pausing development for risk mitigation.",
+  "quotes": [
+    {
+      "text": "First, there should be evolving limits on how smart superintelligence becomes relative to people.",
+      "supports": "summary"
+    },
+    {
+      "text": "Shared safety standards are essential to ensuring that progress can continue without putting those who exercise greater caution at a competitive disadvantage.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines proposed industry-wide governance principles and capability thresholds for superintelligence from a major frontier lab.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c9acd03c82008e4cf38705f564435f6eeba3133f3a9b30bc549a5721ca1c2a26",
+    "textChars": 3744,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:14:24.838Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "8eb6001a836a6e50",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+  "title": "Working with academic communities to build scientific understanding",
+  "publishedAt": "2026-10-26T14:30:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:50.063Z",
+  "status": "summarised",
+  "headline": "OpenAI tests new academic collaboration models for AI scientific discoveries",
+  "summary": "OpenAI announced three scientific discoveries produced by its models in mathematics, computer science, and physics concerning harmonic analysis, complexity theory, and quantum field theory. To convert these outputs into scientific understanding, OpenAI is experimenting with different external release strategies guided by academic shepherds. The collaborations follow principles of transparency, no academic credit for OpenAI, recognition for working groups, and independence. The initiatives are supported by funding commitments, including contributions to a Simons Foundation initiative.",
+  "why_it_matters": "Organisations developing frontier AI models must establish transparent, independent mechanisms and academic partnerships to safely release, verify, and peer-review complex scientific outputs.",
+  "quotes": [
+    {
+      "text": "We are announcing three new discoveries in mathematics, computer science, and physics about harmonic analysis, complexity theory, and quantum field theory.",
+      "supports": "summary"
+    },
+    {
+      "text": "We are committed to ensuring funding for researchers to independently examine, explain, and build on the results above.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Transparency. We are transparent about the existence of our collaborations. Participants will not be asked to sign nondisclosure agreements and will be free to discuss the work, share intermediate products, and publish their conclusions.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-18",
+      "what": "Obtained AI output for local smoothing conjecture",
+      "quote": "We obtained our AI output on October 18th, 2026, which was formalized in Lean the following day"
+    },
+    {
+      "date": "2026-10-16",
+      "what": "AI found its natural language disproof for the ETH",
+      "quote": "Our AI found its natural language disproof for the ETH on October 16th, 2026 and then subsequently we formalized the result in Lean on October 17th, 2026"
+    },
+    {
+      "date": "2026-09-09",
+      "what": "AI models produced natural language proof for Yang–Mills existence",
+      "quote": "Our models produced a natural language proof for Yang–Mills existence on September 9th, 2026, and then subsequently produced a proof for QCD on September 18th, 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates a novel governance and disclosure framework for managing frontier AI-generated scientific discoveries and engaging academic communities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "6.4",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ae6c93331924cde3234410bb8f65a5b1389a5b9fabe9c940487d286a13f8c58e",
+    "textChars": 11362,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:15:43.762Z",
+    "attempts": 1
+  }
+}

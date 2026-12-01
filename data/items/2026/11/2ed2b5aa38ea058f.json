@@ -1,0 +1,58 @@
+{
+  "id": "2ed2b5aa38ea058f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/snowflake-helps-enterprises-deploy-ai-agents-with-trusted-business-context-and-built-in-controls",
+  "title": "Snowflake Helps Enterprises Deploy AI Agents with Trusted Business Context and Built-In Controls",
+  "publishedAt": "2026-11-05T22:26:59.862Z",
+  "fetchedAt": "2026-12-01T09:08:48.922Z",
+  "status": "summarised",
+  "headline": "Snowflake announces governance and context controls for enterprise AI agents",
+  "summary": "Snowflake has announced new features for its Horizon platform, including Business Ontology and Cortex AI Gateway, to provide centralized governance, security, and shared business context for enterprise AI agents. Business Ontology allows organizations to establish approved, accountable definitions for core business terms, while Cortex AI Gateway applies unified policies, access controls, cost limits, and abuse detection across agent workflows. Industry participants such as dentsu, Merkle, Glean, and Kargo are utilising these tools to manage security and oversight as agent deployments scale.",
+  "why_it_matters": "Organisations scaling autonomous AI agents can use centralized gateways and ontology frameworks to enforce data governance, audit trails, and security policies across multi-cloud environments.",
+  "quotes": [
+    {
+      "text": "Snowflake’s new Business Ontology allows these agents to operate with a shared, pre-approved understanding of core business definitions to enable reliable answers. While Cortex AI Gateway 1 governs how the agents access models, invoke tools, and take action across enterprise systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "Governance has to be in place before agents reach production, not after an incident forces the issue. A single ungoverned connection or unexpected bill is enough to pause an entire AI program.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor product launch introducing governance tooling and guardrails for enterprise AI agents, relevant to practitioners but not changing regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b0b42323b56871d9c5ab7c8b19395b062535bb855660656254fb108045b4e35c",
+    "textChars": 14465,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:14:38.797Z",
+    "attempts": 1
+  }
+}

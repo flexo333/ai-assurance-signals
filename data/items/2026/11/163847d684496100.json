@@ -1,0 +1,58 @@
+{
+  "id": "163847d684496100",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/before-turning-on-workplace-ai-assistants-permission-sprawl-data-hygiene-and-licensing",
+  "title": "Before turning on workplace AI assistants: Permission sprawl, data hygiene, and licensing",
+  "publishedAt": "2026-11-30T21:34:56.749Z",
+  "fetchedAt": "2026-12-01T09:08:40.942Z",
+  "status": "summarised",
+  "headline": "Managing permission sprawl, data hygiene, and licensing in workplace AI deployments",
+  "summary": "The rapid adoption of workplace AI assistants introduces significant operational risks, including permission sprawl, poor data quality, and complex licensing obligations. Organisations must implement rigorous access management, data governance, and legal due diligence to prevent security vulnerabilities and compliance failures. Proactive planning and ongoing monitoring are essential to ensure AI tools deliver value while maintaining security and regulatory standards.",
+  "why_it_matters": "Organisations must treat AI deployment as a governance-heavy process, as failing to manage access rights and data quality can lead to significant security breaches and regulatory non-compliance.",
+  "quotes": [
+    {
+      "text": "Among the most pressing concerns are permission sprawl, data hygiene, and licensing complexities. These issues, if overlooked, can lead to security vulnerabilities, compliance problems, and operational inefficiencies",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations that rush into AI deployments without addressing permission sprawl, data hygiene, and licensing risks often face setbacks that erode confidence and delay benefits.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a framework for managing operational risks in AI deployment, though it is a general commentary rather than a specific regulatory or legal development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "17aca7e28f0f15fc9e397a2d8c592223a7da49971f60aad6c72a9db236f72d62",
+    "textChars": 10070,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:12:13.771Z",
+    "attempts": 1
+  }
+}

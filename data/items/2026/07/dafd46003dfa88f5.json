@@ -1,0 +1,56 @@
+{
+  "id": "dafd46003dfa88f5",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/international-evaluation-best-practice-and-open-questions-in-ai-measurement",
+  "title": "International evaluation best practice and open questions in AI measurement",
+  "publishedAt": "2026-07-23T14:36:03.237Z",
+  "fetchedAt": "2026-12-01T09:08:53.215Z",
+  "status": "summarised",
+  "headline": "International AI Institutes Publish Evaluation Guidance in Seoul",
+  "summary": "The International Network for Advanced AI Measurement, Evaluation and Science published its first best practice guidance document during a gathering in Seoul. The guidance supports third-party evaluators by addressing objectives, benchmark selection, output comparability, and capability elicitation. Member institutes from countries including Australia, the UK, the US, and Singapore also released publications exploring systemic testing, transparency, and resource prioritisation.",
+  "why_it_matters": "Organisations conducting or relying on third-party AI evaluations can use this international guidance to improve evaluation comparability, benchmark selection, and capability elicitation.",
+  "quotes": [
+    {
+      "text": "The event in Seoul coincides with the completion of the Network’s first best practice guidance document.",
+      "supports": "summary"
+    },
+    {
+      "text": "Network best practices are designed to support the growing ecosystem of third-party evaluators, who play a crucial role in promoting trusted adoption of AI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Establishes international best practice guidance for third-party AI evaluation across multiple national safety institutes including Australia's.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9cafae113ea2672cbef632a9dfc5fbcf5de4702204b458701e792faf34fc85c5",
+    "textChars": 4983,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:14.651Z",
+    "attempts": 1
+  }
+}

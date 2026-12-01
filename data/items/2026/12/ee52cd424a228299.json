@@ -1,0 +1,56 @@
+{
+  "id": "ee52cd424a228299",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/ai-builders-caught-in-us-china-chip-fight-68beea0f-86d0-48c1-a0b9-7ed494270d80",
+  "title": "AI builders caught in US-China chip fight",
+  "publishedAt": "2026-12-01T05:57:32.000Z",
+  "fetchedAt": "2026-12-01T09:08:39.137Z",
+  "status": "summarised",
+  "headline": "US chip restrictions complicate Australian AI expansion in Asia",
+  "summary": "Washington's crackdown on Chinese access to advanced chips could complicate Asian expansion plans for Australia's AI infrastructure companies. The geopolitical tensions between the US and China directly impact the regional deployment strategies of Australian firms.",
+  "why_it_matters": "Australian AI infrastructure companies seeking regional growth must navigate tightening US export controls on advanced semiconductors.",
+  "quotes": [
+    {
+      "text": "Washington’s crackdown on Chinese access to advanced chips could complicate Asian expansion plans for Australia’s AI infrastructure companies.",
+      "supports": "summary"
+    },
+    {
+      "text": "Washington’s crackdown on Chinese access to advanced chips could complicate Asian expansion plans for Australia’s AI infrastructure companies.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights geopolitical constraints affecting Australian AI infrastructure expansion into Asia, though operational details are limited.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e7dfcf5e79c444838bb10075e2befbca3397f735e04789519e7dc68ab1365192",
+    "textChars": 142,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-01T09:09:44.251Z",
+    "attempts": 1
+  }
+}

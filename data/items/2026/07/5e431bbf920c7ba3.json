@@ -1,0 +1,57 @@
+{
+  "id": "5e431bbf920c7ba3",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber",
+  "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+  "publishedAt": "2026-07-21T15:16:30.000Z",
+  "fetchedAt": "2026-12-01T09:08:56.536Z",
+  "status": "summarised",
+  "headline": "Google DeepMind releases Gemini 3.6 Flash and 3.5 Flash Cyber with safety safeguards",
+  "summary": "Google DeepMind has released new Gemini models, including 3.6 Flash and 3.5 Flash-Lite, designed for increased efficiency and performance in agentic workflows. The 3.6 Flash model includes enhanced safety safeguards specifically targeting CBRN and cyber offense risks. Additionally, the company introduced 3.5 Flash Cyber, a specialized model for vulnerability detection, which will be deployed through a limited-access pilot program for governments and trusted partners.",
+  "why_it_matters": "The integration of specialized cyber-offense safeguards and restricted access models for vulnerability management highlights the increasing focus on managing dual-use risks in AI-assisted software security.",
+  "quotes": [
+    {
+      "text": "3.6 Flash is shipping with enhanced Frontier Safety safeguards in the domains of Chemical, Biological, Radiological, and Nuclear (CBRN) and cyber offense misuses.",
+      "supports": "summary"
+    },
+    {
+      "text": "Given the dual-use nature of this technology, we have taken an intentional approach to deploying 3.5 Flash Cyber. The model will be exclusively available to governments and trusted partners",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release includes specific safety enhancements for high-risk domains and a restricted deployment model for cybersecurity tools, reflecting evolving industry standards for managing dual-use AI.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6dfdfbee129309d087b24700a7e6db1a0c1dc11607d087779c16e74cce636b4d",
+    "textChars": 7834,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:18:39.442Z",
+    "attempts": 1
+  }
+}

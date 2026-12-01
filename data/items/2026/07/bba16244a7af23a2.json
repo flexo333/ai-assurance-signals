@@ -1,0 +1,56 @@
+{
+  "id": "bba16244a7af23a2",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+  "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+  "publishedAt": "2026-07-28T13:21:37.000Z",
+  "fetchedAt": "2026-12-01T09:08:56.061Z",
+  "status": "summarised",
+  "headline": "Google DeepMind Announces Gemini Robotics 2 with New Safety Framework",
+  "summary": "Google DeepMind has introduced Gemini Robotics 2, an intelligence layer featuring whole-body control, dexterity, and multi-robot collaboration. The release includes three models: a vision-language-action model, an embodied reasoning model, and an on-device model. Alongside the release, DeepMind introduced ASIMOV-Agentic, a new benchmark for agentic safety orchestration and uncertainty resolution.",
+  "why_it_matters": "Organisations deploying physical AI systems must establish robust safety frameworks and benchmarks, such as agentic safety orchestration, to manage real-world uncertainty and human proximity risks.",
+  "quotes": [
+    {
+      "text": "Today, we are introducing Gemini Robotics 2 - the intelligence layer powering the next generation of truly adaptable robots.",
+      "supports": "summary"
+    },
+    {
+      "text": "We’re introducing ASIMOV-Agentic , a new benchmark for agentic safety orchestration and uncertainty resolution.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Introduces new frontier robotics models combined with an agentic safety benchmark and technical safety report.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "bdf10c6e6e5e49df6837346a49823cb40eace50e2430418b962e9db2f6218fc3",
+    "textChars": 12326,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:17:56.058Z",
+    "attempts": 1
+  }
+}

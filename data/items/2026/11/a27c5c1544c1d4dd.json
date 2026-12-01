@@ -1,0 +1,56 @@
+{
+  "id": "a27c5c1544c1d4dd",
+  "sourceId": "adms",
+  "sourceName": "ARC Centre of Excellence for Automated Decision-Making and Society",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://admscentre.org.au/you-can-fake-anything-nowadays",
+  "title": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
+  "publishedAt": "2026-11-30T04:02:03.000Z",
+  "fetchedAt": "2026-12-01T09:08:48.382Z",
+  "status": "summarised",
+  "headline": "Study examines public assumptions and AI-driven misinformation risks in Australia",
+  "summary": "Researchers from the ARC Centre of Excellence for Automated Decision-Making and Society published a study examining how ordinary Australians perceive and navigate online news, misinformation, and digital media. The study highlights that advances in generative artificial intelligence enable the creation of convincing fake audio and images, eroding trust in visual media. The findings draw on a survey of nearly 4,000 Australians and qualitative interviews exploring digital literacy and media credibility.",
+  "why_it_matters": "Organisations assuring and governing AI must account for how generative AI tools erode public trust in authentic media and facilitate scalable misinformation in digital environments.",
+  "quotes": [
+    {
+      "text": "These advances also make it easier for people to cast doubt on legitimate media and to discount all representations as fake for political or economic gain.",
+      "supports": "summary"
+    },
+    {
+      "text": "As technology evolves, so do the opportunities for misleading people with it. This is the case with advances in generative artificial intelligence (AI) that can create convincing images and audio that depict people saying or doing things they didn’t.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides empirical academic research on public perceptions of AI-generated content and misinformation in Australia, supporting risk identification without introducing direct regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "567bcb20f9e04ebf04f7979f0f6a044b68c9392b3a2e37c5497b89e92068d618",
+    "textChars": 10718,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:13:57.149Z",
+    "attempts": 1
+  }
+}

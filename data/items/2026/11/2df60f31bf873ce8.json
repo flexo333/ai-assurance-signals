@@ -1,0 +1,69 @@
+{
+  "id": "2df60f31bf873ce8",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents",
+  "title": "The ADM moment: Why privacy law, not AI law, will govern AI agents",
+  "publishedAt": "2026-11-30T14:35:22.231Z",
+  "fetchedAt": "2026-12-01T09:08:42.595Z",
+  "status": "summarised",
+  "headline": "Why privacy law and automated decision-making rules will govern AI agents",
+  "summary": "Upcoming regulatory deadlines in Australia, California, and Europe highlight that automated decision-making provisions in privacy laws will serve as the primary mechanism for governing AI agents rather than static AI acts. Australia's Privacy Act will require disclosures under APP 1.7 from December 2026, while California and European regulators enforce strict rules on automated decision-making. Privacy laws provide dynamic oversight for data processing and protect individual self-determination regardless of AI accuracy.",
+  "why_it_matters": "Organisations deploying AI agents must prepare to comply with automated decision-making provisions under privacy legislation such as Australia's Privacy Principle 1.7, rather than relying solely on AI-specific safety frameworks.",
+  "quotes": [
+    {
+      "text": "Beginning 10 Dec. 2026, entities covered by Australia's Privacy Act must disclose in their privacy policies, under the new Australian Privacy Principle 1.7 , how computer programs use personal information to make, or substantially contribute to, decisions that significantly affect individuals.",
+      "supports": "summary"
+    },
+    {
+      "text": "As they do, it will become clear that the center of gravity of AI regulation lies not in AI-specific statutes but in privacy and data protection law.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Entities covered by Australia's Privacy Act must disclose how computer programs use personal information for significant decisions under APP 1.7",
+      "quote": "Beginning 10 Dec. 2026, entities covered by Australia's Privacy Act must disclose in their privacy policies, under the new Australian Privacy Principle 1.7 , how computer programs use personal information to make, or substantially contribute to, decisions that significantly affect individuals."
+    },
+    {
+      "date": "2027-01-01",
+      "what": "California begins enforcing regulations adopted by the California Privacy Protection Agency regarding automated decision-making technology",
+      "quote": "From 1 Jan. 2027, California begins enforcing regulations adopted by the California Privacy Protection Agency that require businesses using automated decision-making technology for significant decisions to provide pre-use notice, an opt-out or human appeal and an explanation of the outcome."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights the critical operational impact of impending privacy law amendments (APP 1.7) for Australian organisations using AI in automated decision-making.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "11d8ea6bf15d39aac6701306a8aa5ff21bf494ae8a9dd28f7a4f22b420664ec2",
+    "textChars": 1792,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:13:11.673Z",
+    "attempts": 1
+  }
+}

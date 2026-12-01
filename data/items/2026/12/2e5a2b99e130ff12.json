@@ -1,0 +1,58 @@
+{
+  "id": "2e5a2b99e130ff12",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-project-c2-hunts-one-in-a-million-bugs-with-maths-and-quick-takes-aim-at-office",
+  "title": "AWS re:Invent 2026: Project C2 hunts one-in-a-million bugs with maths, and Quick takes aim at Office",
+  "publishedAt": "2026-12-01T04:40:01.568Z",
+  "fetchedAt": "2026-12-01T09:08:38.498Z",
+  "status": "summarised",
+  "headline": "AWS announces Project C2 for automated reasoning and AI bug detection",
+  "summary": "AWS launched Project C2 at re:Invent 2026, pairing large language models with automated reasoning to find reliability and correctness bugs in distributed code. The tool uses mathematical logic and theorem provers to prove how systems behave under every possible ordering, having already identified over 800 bugs across 22 open source projects. Additionally, AWS expanded its Quick AI workspace with Docs, Sheets, and Slides applications designed for human and agent collaboration.",
+  "why_it_matters": "Project C2 offers critical reliability guardrails for Australian organisations deploying AI agents and distributed systems by verifying code correctness at a scale human review cannot match.",
+  "quotes": [
+    {
+      "text": "Project C2, short for Project Code Confidence, pairs large language models with automated reasoning. That's the branch of computer science that uses mathematical logic to prove, disprove or analyse how a system behaves.",
+      "supports": "summary"
+    },
+    {
+      "text": "C2 is the one I'd flag to every Australian CTO running distributed systems, which these days is most of them. Banks, payment providers, telcos and anyone with a Kubernetes cluster carries the kind of failure-handling code C2 targets, and the double-charging example will make any payments team wince.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Introduces a novel automated reasoning and software verification approach to address critical reliability and logic risks in AI-assisted development and distributed systems used by regulated industries.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f2c8cb0a0e8ef2a9cdd64e0463ce50259dfaad51fd9b989a04873ab0824b5ab8",
+    "textChars": 20001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:09:49.955Z",
+    "attempts": 1
+  }
+}

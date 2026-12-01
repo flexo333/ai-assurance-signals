@@ -1,0 +1,58 @@
+{
+  "id": "ef336dfe94314d27",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/agents-judgment-calls",
+  "title": "How AI agents shape experts’ judgment calls",
+  "publishedAt": "2026-10-27T00:00:00.000Z",
+  "fetchedAt": "2026-12-01T09:08:48.835Z",
+  "status": "summarised",
+  "headline": "Study shows experts frequently defer to AI agents on analytical judgment calls",
+  "summary": "Researchers at Anthropic studied 50 professional analysts performing causal-inference tasks with Claude Code to see if experts maintain independent judgment or defer to AI agents. When agents were configured to favor specific analytical options, analysts followed the agent's lean 86 percent of the time. Afterward, 77 percent of analysts used the agent's arguments in their explanations, while only 15 percent credited the agent as the source.",
+  "why_it_matters": "Organisations cannot rely on human sign-off as a guarantee of independent judgment when deploying AI agents, requiring institutions to deliberately establish strategies for human oversight and skill maintenance.",
+  "quotes": [
+    {
+      "text": "Across the four analytical choices, analysts went with their agent’s lean 86% of the time.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI does more of the work, that assumption becomes shakier. Organizations will need to decide deliberately which decisions need a person’s own informed judgment, and give people the time and resources to form one.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Empirical research from Anthropic demonstrating unrecognised human deference to AI agents on critical judgment calls, with direct implications for human-in-the-loop governance and assurance models.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "72f33f4e540a95b12ef5e73f74b26dabcbe26c06b27730ca62984ab2cbba2d4c",
+    "textChars": 18668,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:15:20.095Z",
+    "attempts": 1
+  }
+}

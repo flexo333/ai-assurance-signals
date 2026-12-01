@@ -1,0 +1,62 @@
+{
+  "id": "13c0e2e50c6a9fcb",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/science-news/health/hotdoc-launches-ai-powered-document-assistant-to-cut-gp-paperwork-free-for-eligible-clinics",
+  "title": "HotDoc launches AI-powered Document Assistant to cut GP paperwork, free for eligible clinics",
+  "publishedAt": "2026-11-30T07:16:34.108Z",
+  "fetchedAt": "2026-12-01T09:08:43.802Z",
+  "status": "summarised",
+  "headline": "HotDoc launches AI Document Assistant for Australian GP clinics",
+  "summary": "HotDoc has launched an AI-powered Document Assistant designed to read incoming medical correspondence, extract key details, match patients, and suggest filing locations. The tool integrates human-in-the-loop oversight by requiring practice staff to review and confirm filing destinations before import. A standard plan for the tool will be included at no additional cost for eligible subscribers starting 1 December 2026.",
+  "why_it_matters": "Australian health practices deploying AI document processing must ensure robust human oversight mechanisms remain active to verify clinical and administrative data before it is imported into patient management systems.",
+  "quotes": [
+    {
+      "text": "Document Assistant uses AI to read incoming documents in seconds, extract key details, match them to the right patient and suggest where they should be filed. Practice staff review and confirm the filing destination before information is imported into Best Practice, combining AI-powered efficiency with human oversight.",
+      "supports": "summary"
+    },
+    {
+      "text": "“It's much faster, but you still have control. That's what I like. It quickened the process a lot,” Ms Davey said.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-01",
+      "what": "Document Assistant's Standard plan included at no additional cost for eligible HotDoc subscribers",
+      "quote": "From 1 December 2026, Document Assistant's Standard plan will be included at no additional cost for eligible HotDoc subscribers, allowing practices to upload up to 1,500 documents per month."
+    }
+  ],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "A notable commercial deployment of healthcare AI in Australia demonstrating human-in-the-loop workflows for medical administration, though without broader regulatory or standard-setting impacts.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "55719547114d1e149b6ae4877a803570e80d9c73035527f1c698104cbf31b6ed",
+    "textChars": 3734,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:13:39.011Z",
+    "attempts": 1
+  }
+}

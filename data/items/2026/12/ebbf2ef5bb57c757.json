@@ -1,0 +1,56 @@
+{
+  "id": "ebbf2ef5bb57c757",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/informatica-from-salesforce-expands-collaboration-with-aws-to-accelerate-enterprise-ai-workflows",
+  "title": "Informatica from Salesforce Expands Collaboration with AWS to Accelerate Enterprise AI Workflows",
+  "publishedAt": "2026-12-01T03:59:16.725Z",
+  "fetchedAt": "2026-12-01T09:08:38.301Z",
+  "status": "summarised",
+  "headline": "Informatica Expands AWS Collaboration for Governed Enterprise AI Workflows",
+  "summary": "Informatica from Salesforce has announced new integrations across AWS agentic surfaces, embedding headless data governance and automated data pipelines directly into Amazon Bedrock AgentCore, AWS Agent Registry, Kiro, and AWS Quick. The announcements aim to provide trusted, governed data and enterprise context for autonomous agents and enterprise AI workflows. The release includes general availability for several components and preview availability for others.",
+  "why_it_matters": "Autonomous agents require governed, authoritative enterprise data and compliance boundaries to prevent executing high-stakes business logic on inaccurate or unauthorized inputs.",
+  "quotes": [
+    {
+      "text": "Informatica from Salesforce announced four key innovations across Amazon Web Services (AWS) agentic surfaces at AWS re:Invent.",
+      "supports": "summary"
+    },
+    {
+      "text": "Without catalogued assets, authoritative definitions, and governance guardrails, enterprise AI tools face critical operational gaps",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor product and partnership announcement introducing data governance tools for AWS agentic workflows, without creating new regulatory or legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "63d4169877fed0457fd4843ef3a70982e0dd24f004ba971c30a330a41622e6e9",
+    "textChars": 6496,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-01T09:10:02.541Z",
+    "attempts": 1
+  }
+}

@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-26T06:15:40.000Z",
   "fetchedAt": "2026-11-27T02:27:36.965Z",
   "status": "summarised",
-  "headline": "Australian AI legislation faces a trust and transparency challenge",
-  "summary": "Australia faces a widespread social licence issue regarding global AI companies and data centres. Government efforts to address community concerns through the Joint Select committee have struggled alongside a broader lack of clear communication.",
-  "why_it_matters": "Organisations operating in Australia must navigate a landscape where public distrust and legislative uncertainty surrounding AI infrastructure require stronger transparency and trust-building mechanisms.",
+  "headline": "Looming AI legislation has a trust and transparency problem",
+  "summary": "Australia faces widespread concern regarding the social licence of global AI companies and supporting data centres. Government efforts to lead the conversation and articulate community benefits have faced challenges despite parliamentary mechanisms.",
+  "why_it_matters": "Organisations must navigate mounting community trust and transparency pressures as looming Australian AI legislation and parliamentary inquiries grapple with public concerns.",
   "quotes": [
     {
       "text": "There seems almost universal agreement in Australia that the global AI companies and the data centres that support them have a social licence problem.",
@@ -23,7 +23,13 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-26",
+      "what": "Publication date of the commentary article",
+      "quote": "26 November 2026"
+    }
+  ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
@@ -35,19 +41,24 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Highlights domestic political and public sentiment challenges regarding AI social licence and transparency without introducing new binding regulatory obligations.",
+    "significance_reason": "Highlights ongoing Australian policy and social licence debates surrounding looming AI legislation and government leadership.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "e8db90c24d6e33c09bee43f5ad30cb68a404da088baec1bc5d8a92234df426c6",
     "textChars": 653,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:29:00.661Z",
-    "attempts": 1
+    "analysedAt": "2026-12-01T09:09:25.972Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }
