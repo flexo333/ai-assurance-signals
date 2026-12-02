@@ -1,0 +1,58 @@
+{
+  "id": "5a83b000ae6c9a23",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/between-the-homework-app-and-the-midnight-feed",
+  "title": "Between the homework app and the midnight feed",
+  "publishedAt": "2026-10-22T17:07:48.668Z",
+  "fetchedAt": "2026-12-02T15:50:41.622Z",
+  "status": "summarised",
+  "headline": "Regulating youth personalization in AI and digital services",
+  "summary": "Legislative and regulatory measures targeting youth-facing personalization are advancing across jurisdictions like the US and Australia. These actions attempt to distinguish between harmful addictive recommendation feeds and beneficial functional adaptations like educational tools. Policymakers face challenges in drawing precise boundaries around data usage and algorithmic design.",
+  "why_it_matters": "Organisations designing youth-facing AI and personalization systems must move beyond binary restrictions to adopt risk-proportionate governance that differentiates functional implementations from higher-impact engagement mechanics.",
+  "quotes": [
+    {
+      "text": "Proposals now before Congress would give minors more control over personalized recommendation systems and limit design features tied to compulsive use.",
+      "supports": "summary"
+    },
+    {
+      "text": "A risk-proportionate approach built on those answers can reduce harm without discarding what well-designed personalization offers young people.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Discusses emerging policy approaches and legislative trends for algorithmic personalization and youth safety, relevant to compliance strategies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.3",
+      "2.1",
+      "3.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e57cf87f0962a6bcb501b95c617c8042523c03a1f7fde9a14b4ddbd9f1f8d6c1",
+    "textChars": 4858,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:57:02.191Z",
+    "attempts": 2
+  }
+}

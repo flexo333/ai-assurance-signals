@@ -1,0 +1,56 @@
+{
+  "id": "aa9a52d03df1d4ef",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/aussie-firms-urged-to-put-ai-governance-first-20261202-p61ipt",
+  "title": "Aussie firms urged to put AI governance first",
+  "publishedAt": "2026-12-01T22:15:51.000Z",
+  "fetchedAt": "2026-12-02T15:50:32.884Z",
+  "status": "summarised",
+  "headline": "Aussie firms urged to put AI governance first",
+  "summary": "Nearly 55,000 Australian businesses are running artificial intelligence with minimal guardrails. As the year 2027 approaches, improving data controls is becoming the dividing line between stalled pilots and genuine productivity.",
+  "why_it_matters": "Organisations must establish robust data controls and guardrails to move past stalled AI pilots and achieve real productivity gains.",
+  "quotes": [
+    {
+      "text": "Nearly 55,000 Australian businesses are running AI with minimal guardrails.",
+      "supports": "summary"
+    },
+    {
+      "text": "Heading into 2027, fixing data controls is becoming the dividing line between stalled pilots and real productivity.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights the broad adoption of AI without guardrails across Australian businesses and the importance of data controls, but lacks operational or regulatory detail.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "344264dffcf03b43455aeeccde3de947f5cb5461195b70cbfd44d5a34a9884a9",
+    "textChars": 191,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-02T15:53:50.940Z",
+    "attempts": 1
+  }
+}

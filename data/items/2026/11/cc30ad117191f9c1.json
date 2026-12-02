@@ -1,0 +1,58 @@
+{
+  "id": "cc30ad117191f9c1",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-intelligence/snowflake-coco-and-cowork-power-the-agentic-enterprise-grounded-in-governed-data-and-built-for-autonomous-action",
+  "title": "Snowflake CoCo and CoWork Power the Agentic Enterprise, Grounded in Governed Data and Built for Autonomous Action",
+  "publishedAt": "2026-11-05T04:09:53.906Z",
+  "fetchedAt": "2026-12-02T15:50:41.326Z",
+  "status": "summarised",
+  "headline": "Snowflake Expands Enterprise AI Agents with Built-In Governance and Training",
+  "summary": "Snowflake has announced new features for its CoCo and CoWork AI agents, including always-on bots, automated workflows, and shared context capabilities designed to operate within enterprise data governance controls. The platform updates also introduce Cortex Training, enabling organisations to serverlessly fine-tune open-weight models using proprietary data within a governed environment.",
+  "why_it_matters": "Organisations deploying autonomous enterprise AI agents must ensure these tools operate within strict data access permissions, role contexts, and built-in governance frameworks to maintain security and trust.",
+  "quotes": [
+    {
+      "text": "Operating like an autonomous chief of staff, Bots act on behalf of the user, inheriting their exact access rights, role context, and permissions.",
+      "supports": "summary"
+    },
+    {
+      "text": "An agent that doesn't know how a company defines revenue, or the rules it runs on, may give a confident wrong answer that someone has to catch. To earn that trust, agents must understand how the business uniquely operates, and work within uncompromising built-in governance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Announces enterprise product updates with governance features and serverless model fine-tuning for proprietary data, relevant to practitioners and risk teams.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "b13d2fdfa8ab6d982d83e71b63937416a344d30765a89b80704c259f482e5ba1",
+    "textChars": 13718,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:56:05.211Z",
+    "attempts": 1
+  }
+}

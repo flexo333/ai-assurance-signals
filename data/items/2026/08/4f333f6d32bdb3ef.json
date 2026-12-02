@@ -1,0 +1,58 @@
+{
+  "id": "4f333f6d32bdb3ef",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/Articles/2026/August/Cotton-genomics",
+  "title": "When an old fix needs an upgrade: inside CSIRO's search for cotton's next resistance gene",
+  "publishedAt": "2026-08-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:46.187Z",
+  "status": "summarised",
+  "headline": "CSIRO explores AI predictive applications for cotton gene editing",
+  "summary": "CSIRO researchers are using genomic sequencing and building pangenome maps to find backup disease resistance genes for Australian cotton. Amid ongoing agricultural research, bioinformatician Dr Angel Popa-Báez notes that artificial intelligence could soon assist in predicting the impacts of gene editing prior to physical implementation. Such AI capabilities remain part of future research trajectories rather than immediate production deployments.",
+  "why_it_matters": "Organisations exploring biotechnological AI applications must consider how predictive modeling tools can anticipate biological trade-offs before physical trials occur.",
+  "quotes": [
+    {
+      "text": "Artificial intelligence, he suspects, will help close the gap between ambition and success rate, particularly in predicting which genes are worth editing in the first place.",
+      "supports": "summary"
+    },
+    {
+      "text": "There's a real push now to use AI to predict the impact of gene editing, before you even make it",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-04",
+      "what": "Publication date of the article",
+      "quote": "4 August 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "The item briefly mentions potential future applications of AI in gene editing as part of a general science feature, presenting no immediate governance or regulatory changes.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "aab44fe4c9c76c09e11db2fc5b17dc3734f75887fc15df03ee1e10f2c020be00",
+    "textChars": 8693,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:58:48.902Z",
+    "attempts": 1
+  }
+}

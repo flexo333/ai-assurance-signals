@@ -1,0 +1,54 @@
+{
+  "id": "ce2287be5e6c9fd1",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/where-the-name-artificial-intelligence-came-from-and-why-super-intelligence-is-something-else-altogether-294632",
+  "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
+  "publishedAt": "2026-12-02T13:35:53.000Z",
+  "fetchedAt": "2026-12-02T15:50:27.982Z",
+  "status": "summarised",
+  "headline": "US Executive Order directs replacement of AI terminology with 'super intelligence'",
+  "summary": "President Donald Trump issued an executive order directing US federal agencies to replace the term artificial intelligence with 'super intelligence'. The move aims to reflect advanced technological capabilities but has faced mixed adoption, with major tech companies, scientific organisations and California continuing to use 'AI'. Experts note that superintelligence describes a hypothetical future state rather than the current field of research.",
+  "why_it_matters": "Imposing government terminology for AI risks confusing standard research fields with hypothetical future capabilities, potentially distorting public expectations and regulatory focus.",
+  "quotes": [
+    {
+      "text": "On Sept. 29, 2026, President Donald Trump issued an executive order directing federal agencies to replace artificial intelligence with “super intelligence.”",
+      "supports": "summary"
+    },
+    {
+      "text": "I believe the distinction matters for everyone who uses AI, not just the scientists who study it, because the names for technologies shape public expectations of their capabilities.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "An opinion piece discussing US naming conventions and executive orders, which carries minimal direct operational or regulatory impact for Australian practice.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1a85d9d7684ce42a25eb55e572342b1deedeaa07e1949eafe3400b5582862c67",
+    "textChars": 6978,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:51:36.164Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "675aeb739824264e",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/us-lawmakers-say-nvidias-huang-was-evasive-over-sharing-secrets",
+  "title": "US lawmakers say Nvidia’s Huang was evasive over sharing secrets",
+  "publishedAt": "2026-12-02T05:34:25.000Z",
+  "fetchedAt": "2026-12-02T15:50:31.406Z",
+  "status": "summarised",
+  "headline": "US lawmakers criticise Nvidia CEO over China export controls and national security",
+  "summary": "US lawmakers expressed skepticism regarding Nvidia chief executive Jensen Huang's responses during a closed-door interview concerning advanced AI chips reaching China despite export restrictions. Lawmakers stated his answers revealed a deep misunderstanding of national security concerns as they consider whether to introduce tougher controls on the company.",
+  "why_it_matters": "Heightened scrutiny on semiconductor supply chains and export controls highlights the growing geopolitical risks and regulatory pressures facing hardware providers and AI deployers operating across international markets.",
+  "quotes": [
+    {
+      "text": "US lawmakers said they were skeptical of Nvidia chief executive Jensen Huang’s answers about his affair with an alleged spy for Beijing and advanced AI chips reaching China during a closed-door interview, saying his responses exposed a deep misunderstanding of national security concerns.",
+      "supports": "summary"
+    },
+    {
+      "text": "The interview comes as lawmakers weigh whether Nvidia’s conduct, and the flow of its AI chips to China despite US export restrictions, warrant tougher controls on the …",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights geopolitical tensions and potential tighter export controls on AI hardware, though details are preliminary.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "3717d0855cce508260879d9bcad41bb85d2414d7d40d4acb101c74e05220f1b9",
+    "textChars": 669,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:26.166Z",
+    "attempts": 1
+  }
+}

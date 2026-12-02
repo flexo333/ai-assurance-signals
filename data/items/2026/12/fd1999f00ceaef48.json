@@ -1,0 +1,56 @@
+{
+  "id": "fd1999f00ceaef48",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/cyber-testing-of-gpt-6-2-astra-and-gpt-6-astra",
+  "title": "Cyber Testing of GPT-6.2 Astra and GPT-6 Astra",
+  "publishedAt": "2026-12-02T10:32:06.181Z",
+  "fetchedAt": "2026-12-02T15:50:27.982Z",
+  "status": "summarised",
+  "headline": "UK AISI Cyber Testing of GPT-6.2 Astra and GPT-6 Astra",
+  "summary": "The UK AI Security Institute evaluated models including GPT-6.2 Astra and GPT-6 Astra on Zero Energy, a new cyber range designed to test autonomous exploitation of threat-modelled enterprise networks. The tests were conducted with cyber safeguards disabled to examine unconstrained model performance.",
+  "why_it_matters": "Understanding frontier model performance without safeguards provides critical data for assessing severe cyber risks, though organizations must note these evaluations do not reflect deployed behavior.",
+  "quotes": [
+    {
+      "text": "AISI evaluated GPT-6.2 Astra, GPT-6 Astra and GPT-5.6 Sol on Zero Energy, a new cyber range that aims to test whether models can autonomously discover and exploit an attack path in a threat-modelled, security design reviewed enterprise network with no intentionally planted route to compromise.",
+      "supports": "summary"
+    },
+    {
+      "text": "We tested these models with cyber safeguards disabled, so these results do not reflect performance where safeguards are engaged (e.g. in public deployment).",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides official evaluation insights from a major AI safety institute regarding advanced frontier model cyber capabilities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f985c6780a00f5392dd02a0e55aa9fe056610ceccd9e74bbb3f808e432a48ebb",
+    "textChars": 451,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:16.803Z",
+    "attempts": 1
+  }
+}

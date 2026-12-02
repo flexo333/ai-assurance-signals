@@ -1,0 +1,57 @@
+{
+  "id": "6ceb81f63199a4b7",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/content-authenticity",
+  "title": "Content authenticity and detection tools for generative AI transparency",
+  "publishedAt": "2026-12-02T10:43:32.000Z",
+  "fetchedAt": "2026-12-02T15:50:29.066Z",
+  "status": "summarised",
+  "headline": "Mistral AI releases generative output marking and watermarking tools",
+  "summary": "Mistral AI has announced the release of output marking and detection capabilities across its products and inference layer, combining imperceptible statistical watermarking with C2PA-compliant digital metadata. The features are automatically enabled for Vibe users and available via opt-in controls for API and Studio users to support content provenance and compliance. The initiative aligns with international regulatory expectations, such as the EU AI Act, regarding transparency in generative AI content.",
+  "why_it_matters": "Organisations deploying generative AI models must evaluate how provenance tools like watermarking and C2PA metadata integrate with their compliance workflows to meet emerging regulatory transparency expectations.",
+  "quotes": [
+    {
+      "text": "Today Mistral announces the availability of generative output marking and detection in its products and inference layer. Mistral relies on two complementary, but independent techniques to achieve this: metadata and watermarking.",
+      "supports": "summary"
+    },
+    {
+      "text": "Today’s output marking features help individuals and businesses detect generative AI content that comes from Mistral, in line with current regulations around the world, including but not limited to the EU AI Act, that aim to ensure the integrity of human-created content.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides practical provenance and watermarking tooling for frontier models, supporting regulatory transparency compliance but representing a vendor feature rollout rather than a direct regulatory mandate.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "28dca0708b53955ab5d517e09abf7437fb1300f258651e2ae8a947f5814088f3",
+    "textChars": 5624,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:51:58.595Z",
+    "attempts": 1
+  }
+}

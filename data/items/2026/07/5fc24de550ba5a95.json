@@ -1,0 +1,58 @@
+{
+  "id": "5fc24de550ba5a95",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/finding-cloud-misconfigurations-with-frontier-ai-a-case-study",
+  "title": "Finding Cloud Misconfigurations with Frontier AI: A Case Study",
+  "publishedAt": "2026-07-16T06:37:49.609Z",
+  "fetchedAt": "2026-12-02T15:50:46.631Z",
+  "status": "summarised",
+  "headline": "UK AISI Case Study on Finding Cloud Misconfigurations with Frontier AI",
+  "summary": "The UK AI Security Institute (AISI) conducted a two-week security sprint using frontier AI models to find misconfigurations in a staging cloud environment. Using static source code analysis, automated agentic probing, and human-in-the-loop red-teaming, the engineering team uncovered and fixed previously undiscovered critical flaws, including privilege escalation paths. The exercise demonstrated that frontier models can autonomously execute complex, multi-step attack chains, while highlighting the engineering effort required to verify findings and manage detection limits.",
+  "why_it_matters": "Organisations can use frontier AI models for defensive security and cloud misconfiguration discovery, but must invest significant human expertise to filter model noise, verify complex multi-step attack chains, and ensure monitoring systems can detect autonomous agent activity.",
+  "quotes": [
+    {
+      "text": "Over a two-week sprint, AISI's engineering, security, and cyber teams used a range of frontier models to hunt for misconfigurations in a staging version of our research and development platform. We found and fixed several real issues, including a previously undiscovered misconfiguration in our cloud environment that allowed malicious actors to impersonate other users.",
+      "supports": "summary"
+    },
+    {
+      "text": "Defenders should consult the NCSC’s “10 questions to ask when using AI models to find vulnerabilities” to ensure they are sufficiently prepared to handle and remediate any findings.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides concrete empirical evidence from a national AI safety institute on the defensive and offensive capabilities of frontier AI models in cloud environments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "cbf58b814b78dd81d156db2980477664352ed27247fe2d032024272d7d652d91",
+    "textChars": 7679,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:59:24.292Z",
+    "attempts": 1
+  }
+}

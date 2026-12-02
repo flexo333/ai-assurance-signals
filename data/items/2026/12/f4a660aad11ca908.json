@@ -1,0 +1,53 @@
+{
+  "id": "f4a660aad11ca908",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+  "title": "Voxtral Transcribe 3: Under the hood.",
+  "publishedAt": "2026-12-01T12:00:23.000Z",
+  "fetchedAt": "2026-12-02T15:50:40.048Z",
+  "status": "summarised",
+  "headline": "Mistral AI releases Voxtral Transcribe 3 speech models",
+  "summary": "Mistral AI has released the Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3 model families, achieving state-of-the-art results in multilingual transcription, diarization, and context biasing across 53 languages. The models support context biasing through keyphrases and free-form text, enabling deployment in production settings with domain-specific vocabulary without fine-tuning. Evaluation methodologies cover multilingual benchmarks, diarization metrics, and agentic transcription use cases.",
+  "why_it_matters": "Context biasing features allow practitioners to improve transcription accuracy on domain-specific terminology without requiring costly model fine-tuning.",
+  "quotes": [
+    {
+      "text": "The Small version is built on Mistral Small 4 and achieves state-of-the-art results across both transcription and diarization.",
+      "supports": "summary"
+    },
+    {
+      "text": "Context biasing allows the user to provide explicit input over how such words should be spelled and formatted.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Technical model release and evaluation report from a frontier lab, detailing performance characteristics and context-biasing capabilities for production deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "a13bc4bc282cfb09871ff5334821465befaa0d026ede12735a8752aad28a6e72",
+    "textChars": 19995,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:55:28.178Z",
+    "attempts": 2
+  }
+}

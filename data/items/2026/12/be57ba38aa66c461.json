@@ -1,0 +1,56 @@
+{
+  "id": "be57ba38aa66c461",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/our-ai-future-cant-wait-until-after-christmas-e481fc58-a8ea-437f-a759-54acf2e5a312",
+  "title": "Our AI future can’t wait until after Christmas",
+  "publishedAt": "2026-12-02T03:26:24.000Z",
+  "fetchedAt": "2026-12-02T15:50:31.926Z",
+  "status": "summarised",
+  "headline": "Call for Australian government to deliver promised AI safeguards",
+  "summary": "Media commentary urges the Australian government to deliver promised AI safeguards and regulatory certainty before the end of the year. The piece emphasises that artificial intelligence is already reshaping the national economy and cannot wait.",
+  "why_it_matters": "Organisations operating in Australia face ongoing regulatory uncertainty as they await the federal government's promised AI safeguards and governance frameworks.",
+  "quotes": [
+    {
+      "text": "The government needs to deliver the safeguards and certainty it promised before the year is out.",
+      "supports": "summary"
+    },
+    {
+      "text": "The government needs to deliver the safeguards and certainty it promised before the year is out.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "Opinion piece highlighting the need for government action on AI policy without introducing new regulatory requirements or factual details.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "62224692dfae1cea93c955e1492a58ef62b57d7e3136fa82415de1ea934b7b7d",
+    "textChars": 141,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-02T15:52:30.410Z",
+    "attempts": 1
+  }
+}

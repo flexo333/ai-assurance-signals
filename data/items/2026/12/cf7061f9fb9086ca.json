@@ -1,0 +1,58 @@
+{
+  "id": "cf7061f9fb9086ca",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/boomi-autopilot-delivers-a-new-standard-with-industry-first-autonomous-integration",
+  "title": "Boomi Autopilot Delivers a New Standard with Industry-First Autonomous Integration",
+  "publishedAt": "2026-12-02T01:33:56.750Z",
+  "fetchedAt": "2026-12-02T15:50:32.584Z",
+  "status": "summarised",
+  "headline": "Boomi Launches Autonomous Integration Solution with Guardrails",
+  "summary": "Boomi has announced Boomi Autopilot, an autonomous integration solution that uses specialised AI agents to build, test, deploy, monitor, and secure integrations. The system operates with an expanded Data Control Plane and an Agent Control Plane designed to enforce security, data loss prevention, and AI cost controls. Every implementation starts in an observe-only mode, allowing customers to maintain control over permissions, audit trails, and the pace of automation adoption.",
+  "why_it_matters": "Organisations deploying agentic AI and automated integrations must implement foundational guardrails, such as observe-only initial modes and auditable identity controls, to prevent automated actions from multiplying errors or compromising enterprise security.",
+  "quotes": [
+    {
+      "text": "Boomi Autopilot deploys specialised AI agents, working alongside an expanded Boomi Data Control Plane , to build, test, deploy, monitor, and continuously secure integrations and automations, ensuring automated actions run only on trusted data, and remain under human control.",
+      "supports": "summary"
+    },
+    {
+      "text": "Every implementation starts in observe-only mode, so customers stay in control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces a commercial product launch featuring governance guardrails and agentic controls, which is relevant for practitioner evaluation but does not constitute a regulatory or legislative mandate.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "5edeb6ce61c4e3514711abd7b0b2b8002762b6075d55585677e94ae3366fb0e6",
+    "textChars": 8169,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:58.263Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "a65a484546ff728e",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "publishedAt": "2026-12-01T17:01:46.000Z",
+  "fetchedAt": "2026-12-02T15:50:40.966Z",
+  "status": "summarised",
+  "headline": "Google DeepMind Releases CellGemma Open Model for Cellular Response",
+  "summary": "Google DeepMind has introduced CellGemma, an open foundation model designed to predict cellular responses to candidate treatments. Built on the Gemma 4 E4B architecture, the lightweight model runs locally on a single workstation GPU to help researchers virtually screen drugs and gene targets. In collaboration with academic partners, the model's predictions successfully identified candidate drugs that sensitized previously resistant tumor cells to CAR T immunotherapy in laboratory tests.",
+  "why_it_matters": "The release of lightweight open models like CellGemma democratises access to complex biological simulations, enabling researchers and life sciences organisations to conduct virtual screening locally without requiring massive cloud infrastructure.",
+  "quotes": [
+    {
+      "text": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments.",
+      "supports": "summary"
+    },
+    {
+      "text": "By releasing CellGemma under an open Apache 2.0 license, we want to put these tools directly into the hands of the scientific community.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-01",
+      "what": "Publication date of the CellGemma announcement",
+      "quote": "Dec 01, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release of an open scientific foundation model expands local biological simulation capabilities, but does not alter direct regulatory or assurance compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "811eff3a357bb517d8f127d852553bf303f3538b7fe1c32646b8f0a4dd22aefc",
+    "textChars": 7821,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:37.906Z",
+    "attempts": 1
+  }
+}

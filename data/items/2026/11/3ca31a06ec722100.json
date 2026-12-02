@@ -1,0 +1,56 @@
+{
+  "id": "3ca31a06ec722100",
+  "sourceId": "cba",
+  "sourceName": "Commonwealth Bank (Newsroom, Technology & AI)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://commbank.com.au/articles/newsroom/2026/11/data-centre-boom-business-investment-september-quarter-2026.html",
+  "title": "Data centre boom drives biggest jump in business investment in 15 years",
+  "publishedAt": "2026-11-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:41.168Z",
+  "status": "summarised",
+  "headline": "Data centre build-out drives record Australian business investment",
+  "summary": "Australian business investment rose by a record 12.2% in the September quarter, driven largely by spending on data centres and related technology equipment. Commonwealth Bank economists noted that equipment investment in the information, media and telecommunications industry surged 183.5% to $8.1bn. While recent US AI trade wobbles and community concerns have brought investment risks into focus, the strong pipeline is projected to continue.",
+  "why_it_matters": "The rapid physical and technological expansion of Australian data centres increases infrastructure demands and brings local AI development risks into sharper focus for industry practitioners.",
+  "quotes": [
+    {
+      "text": "Australia's data centre build-out drove the biggest quarterly rise in business investment in 15 years in the September quarter, with companies spending record amounts on computer equipment for data centres.",
+      "supports": "summary"
+    },
+    {
+      "text": "Ottley said recent wobbles in the US AI trade and growing community concerns in Australia had brought the risks to the build-out into sharper focus.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides macroeconomic analysis of the AI infrastructure boom in Australia, though without specific regulatory or governance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "5bcc567a69e4bd53f3f56c63950dc2fe6aa35d291863edc100d9631ac682ab0d",
+    "textChars": 4879,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:56:25.662Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "d6959970c161a0ca",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/speeches/separately-managed-accounts-balancing-growth-and-governance",
+  "title": "Separately managed accounts:  balancing growth and governance",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:32.102Z",
+  "status": "summarised",
+  "headline": "ASIC speech highlights AI forces and governance across financial markets",
+  "summary": "The Australian Securities and Investments Commission delivered a speech discussing forces reshaping the financial system, including artificial intelligence, globalisation, and capital markets. The speech primarily focused on the rapid growth and governance challenges of Separately Managed Accounts (SMAs) and vertically integrated business models. ASIC highlighted concerns regarding commercial incentives, unmanaged conflicts, sub-par performance, and compliance with best interests duties.",
+  "why_it_matters": "Financial services organisations must ensure that governance, oversight, and conflict management keep pace with rapid commercial growth and technological changes such as AI integration.",
+  "quotes": [
+    {
+      "text": "This year it comes just two weeks after the ASIC Annual Forum held in Sydney, where a lot of the discussion focused on the forces reshaping our financial system: artificial intelligence, globalisation, and the continuing evolution of capital markets.",
+      "supports": "summary"
+    },
+    {
+      "text": "The question we all need to answer is whether standards of governance, scrutiny and accountability have kept pace with that growth.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "ASIC's official address sets regulatory expectations and highlights emerging financial system risks including AI and governance across wealth management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a0afcc7c8f2328fa7f4cdbb72f59dc02cfee2b681315b531756d1135ad3c0f76",
+    "textChars": 13921,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:53:12.618Z",
+    "attempts": 1
+  }
+}

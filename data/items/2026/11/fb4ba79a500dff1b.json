@@ -1,0 +1,57 @@
+{
+  "id": "fb4ba79a500dff1b",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/why-architectural-intent-is-becoming-critical-to-software-security",
+  "title": "Why Architectural Intent is Becoming Critical to Software Security",
+  "publishedAt": "2026-11-05T01:10:12.851Z",
+  "fetchedAt": "2026-12-02T15:50:41.622Z",
+  "status": "summarised",
+  "headline": "Why Architectural Intent is Becoming Critical to Software Security",
+  "summary": "As agentic AI accelerates software development, traditional human code reviews are becoming unsustainable due to high volumes of generated code. Organisations must shift security controls upstream by establishing clear architectural principles, security guardrails, and mathematically verifiable constraints to govern AI-generated code. Developers are transitioning from line-by-line remediation to orchestrating architectural intent and designing systems where specific classes of bugs are architecturally impossible.",
+  "why_it_matters": "Organisations adopting AI code generation must shift from retrospective code reviews to upstream architectural controls, requiring developers and risk professionals to establish robust structural boundaries and security frameworks.",
+  "quotes": [
+    {
+      "text": "As agentic AI accelerates software development, traditional human code reviews risk becoming a major bottleneck. Developers must shift their focus upstream, establishing clear architectural principles and security guardrails that govern how AI-generated code is created and deployed.",
+      "supports": "summary"
+    },
+    {
+      "text": "With retrospective code reviews becoming increasingly difficult to sustain, organisations need to shift security controls further upstream. By embedding clear rules and safeguards into software architecture from the outset, developers can establish the boundaries within which AI operates, reducing the risk of vulnerabilities while preserving the productivity benefits of automated code generation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Discusses emerging software development lifecycle practices and security governance for agentic AI, though it is an opinion piece rather than binding regulation or standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "359c82171f022ba67214ef72e002d954545c53dc10406a59743c8172f7c15977",
+    "textChars": 5543,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:56:20.992Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "02aec8b53abe4b23",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "title": "Bringing dots to more people in ChatGPT",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:34.503Z",
+  "status": "summarised",
+  "headline": "OpenAI expands ChatGPT 'dots' personal assistants and privacy controls",
+  "summary": "OpenAI has expanded the availability of its 'dots' proactive AI personal assistants to ChatGPT Plus, Pro, Business, and Enterprise plans across global regions including the EEA, UK, and Switzerland. The update introduces new privacy controls, safety protections detailed in a system card, and integrations with password managers and payment wallets. Additionally, Enterprise workspaces have been given a trial period until January 13, 2027, to evaluate the tool before billing begins.",
+  "why_it_matters": "Organisations deploying autonomous assistant tools must establish robust governance frameworks to manage automated background actions, credential handling, and cross-platform data integrations.",
+  "quotes": [
+    {
+      "text": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
+      "supports": "summary"
+    },
+    {
+      "text": "That’s why we’ve built privacy, security, and safety into dots ⁠ from the ground up.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Enterprise teams can try dots at no additional charge through January 13, 2027. That gives teams time to evaluate where dots can help, understand what controls your teams need, and plan how to deploy them before billing begins on January 14.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-13",
+      "what": "Enterprise teams free trial period for dots ends",
+      "quote": "Enterprise teams can try dots at no additional charge through January 13, 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Expands agentic AI deployment and consumer privacy controls but represents a commercial product release rather than a direct regulatory mandate.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a93ef14f13562d64fa945613c1fc7d27da3439533d60cdcceac2b6612028a285",
+    "textChars": 8409,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:53:31.068Z",
+    "attempts": 1
+  }
+}

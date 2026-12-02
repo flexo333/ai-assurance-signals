@@ -1,0 +1,64 @@
+{
+  "id": "16e13c52f7cd02d4",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/our-approach-to-bioresilience",
+  "title": "Our approach to bioresilience",
+  "publishedAt": "2026-07-16T09:30:42.000Z",
+  "fetchedAt": "2026-12-02T15:50:50.125Z",
+  "status": "summarised",
+  "headline": "Google DeepMind and Isomorphic Labs publish joint bioresilience safety approach",
+  "summary": "Google DeepMind and Isomorphic Labs have outlined their joint approach to biosecurity and bioresilience, detailing a four-step safety process for models like Gemini and partnerships with government and biosecurity bodies. The framework covers model misuse prevention, detection of new outbreaks using tools like AlphaEvolve and AlphaGenome, and response measures including access to drug design engines. This work aligns with their Frontier Safety Framework to manage Chemical, Biological, Radiological, and Nuclear risks.",
+  "why_it_matters": "Frontier AI developers are increasingly formalising bioresilience frameworks and safety protocols that dictate how sensitive biological models and tools are shared with trusted government and research partners.",
+  "quotes": [
+    {
+      "text": "Today, Google DeepMind and Isomorphic Labs are sharing our joint approach to bioresilience .",
+      "supports": "summary"
+    },
+    {
+      "text": "This is a complex, long-term effort, and part of our broader approach to managing potential Chemical, Biological, Radiological and Nuclear (CBRN) risks, aligning with the proactive mitigations and rigorous evaluation protocols of our Frontier Safety Framework.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-07-16",
+      "what": "Publication date of the bioresilience approach update",
+      "quote": "July 16, 2026 Responsibility & Safety"
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Details a major frontier lab's safety framework and risk mitigation strategies for biosecurity and CBRN threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8839810237251c40a9df137a94fe38687489a3a2467cfd482cccfcc7922a5399",
+    "textChars": 4547,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:59:14.500Z",
+    "attempts": 1
+  }
+}

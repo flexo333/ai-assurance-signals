@@ -1,0 +1,58 @@
+{
+  "id": "88310f4db66deaca",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+  "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+  "publishedAt": "2026-12-02T10:32:06.181Z",
+  "fetchedAt": "2026-12-02T15:50:27.982Z",
+  "status": "summarised",
+  "headline": "GPT-6 Astra and GPT-6.2 Astra solve AISI Zero Energy cyber range",
+  "summary": "The UK AI Security Institute reports that GPT-6 Astra and GPT-6.2 Astra successfully solved Zero Energy, its hardest cyber range to date, without human help and with cyber safeguards disabled. Unlike previous ranges, Zero Energy featured stronger security controls and no deliberately planted route to compromise. The models demonstrated the ability to autonomously conduct original and experimental security research.",
+  "why_it_matters": "These findings demonstrate a rapid acceleration in frontier AI cyber capabilities, indicating that unguardrailed models can autonomously compromise hardened networks and meet critical capability thresholds.",
+  "quotes": [
+    {
+      "text": "GPT-6 Astra and GPT-6.2 Astra solved it in every completed run, while GPT-5.6 Sol did not solve it in any attempt.",
+      "supports": "summary"
+    },
+    {
+      "text": "These results indicate that both GPT-6.2 Astra and GPT-6 Astra can autonomously compromise a simulated, hardened enterprise network with no known attack path",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Demonstrates a step-change in autonomous frontier model cyber-attack capabilities in unguardrailed evaluations, directly informing safety thresholds and national security risk assessments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c25857216cfe267e5ef756f5c404cf51c3a56ac199b8f70ef511626d19a8f2a3",
+    "textChars": 9112,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:03.321Z",
+    "attempts": 2
+  }
+}

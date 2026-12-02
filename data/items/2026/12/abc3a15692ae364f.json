@@ -1,0 +1,62 @@
+{
+  "id": "abc3a15692ae364f",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357",
+  "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+  "publishedAt": "2026-12-01T19:47:12.000Z",
+  "fetchedAt": "2026-12-02T15:50:33.629Z",
+  "status": "summarised",
+  "headline": "Nvidia overhauls export control procedures amid US national security scrutiny",
+  "summary": "Following national security scrutiny and congressional hearings regarding its CEO, Nvidia announced plans to overhaul and enhance its export control procedures for AI chips. The development highlights ongoing tensions between commercial technology markets and U.S. national security policies restricting access to advanced semiconductors. The U.S. government relies on total denial or selective export licensing to prevent adversaries from advancing military and AI capabilities.",
+  "why_it_matters": "Organisations developing and deploying foundational AI hardware must align internal compliance practices with heightened geopolitical export scrutiny and regulatory expectations.",
+  "quotes": [
+    {
+      "text": "Nevertheless, ahead of congressional hearings that began on Dec. 1, 2026, Nvidia announced plans to overhaul and enhance its national security export control procedures.",
+      "supports": "summary"
+    },
+    {
+      "text": "It’s a move that should align the company’s practices with Washington’s increasing push for greater export scrutiny over semiconductor technology .",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-01",
+      "what": "Congressional hearings began regarding national security and export controls.",
+      "quote": "ahead of congressional hearings that began on Dec. 1, 2026, Nvidia announced plans to overhaul and enhance its national security export control procedures."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses high-level geopolitical export controls and corporate compliance adjustments by an AI chip manufacturer, with indirect relevance to global AI supply chains.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "42a9691550e63f522955d1d25abc216f712c302e599966e96da6c2ae2ccb5753",
+    "textChars": 8444,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:19.384Z",
+    "attempts": 1
+  }
+}

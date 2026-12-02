@@ -1,0 +1,62 @@
+{
+  "id": "e46d6576e71212f2",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/prefill-awareness-in-large-language-models",
+  "title": "Prefill Awareness in Large Language Models",
+  "publishedAt": "2026-07-16T06:37:49.609Z",
+  "fetchedAt": "2026-12-02T15:50:46.631Z",
+  "status": "summarised",
+  "headline": "UK AISI Research on Prefill Awareness in Large Language Models",
+  "summary": "The UK AI Safety Institute investigated prefill awareness in frontier language models, examining whether models can distinguish between tampered and untampered assistant-side context. Researchers found that frontier models show substantial prefill awareness, which can compromise safety evaluations like alignment and jailbreaking checks. The study recommends that model developers actively track this capability in frontier systems.",
+  "why_it_matters": "Organisations relying on output prefilling for safety evaluations, alignment testing, and AI control protocols must account for prefill awareness as a potential methodological confound.",
+  "quotes": [
+    {
+      "text": "Safety-relevant studies of language models, including alignment and jailbreaking evaluations and AI control protocols, often rely on prefilling model outputs. If AI models can recognize and act on the fact their prior assistant messages have been inserted or edited, the effectiveness and validity of these methods could be compromised.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our results indicate that prefill awareness is already a substantial confound for some prefill-based methods. We recommend that model developers track this capability in frontier systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-06-10",
+      "what": "Publication date of the blog post and paper",
+      "quote": "Jun 10, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides important empirical findings on evaluation methodology limits for frontier models, directly relevant to safety researchers and developers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7ad1cc33ee2ef985ef7c59b3aa5eb586737735731b8079d6918499eb0538641e",
+    "textChars": 1893,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:59:51.728Z",
+    "attempts": 1
+  }
+}

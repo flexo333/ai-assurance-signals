@@ -1,0 +1,56 @@
+{
+  "id": "6400feb681472530",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/forward-deployed-engineering-means",
+  "title": "What FDE means at OpenAI",
+  "publishedAt": "2026-10-22T06:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:44.804Z",
+  "status": "summarised",
+  "headline": "OpenAI outlines Forward-Deployed Engineering approach for enterprise AI",
+  "summary": "OpenAI's Forward-Deployed Engineering team works directly with enterprise customers in agriculture, semiconductors, life sciences, and accounting to close the deployment gap between model capabilities and production requirements. The team embeds with customers to build custom harnesses, test evaluations, and address capability limits alongside research teams. Successful deployments have informed core product offerings such as OpenAI Presence and the Agents API.",
+  "why_it_matters": "Organisations deploying frontier AI models in production must establish rigorous evaluation frameworks and custom harnesses to bridge the gap between benchmark capabilities and reliable real-world performance.",
+  "quotes": [
+    {
+      "text": "I founded the team in early 2025 to close what we call “the deployment gap”: the distance between what models appear capable of and what people can reliably use to do their work.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our job is to solve the customer’s problem to a standard we can stand behind in production.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides operational insight into frontier model deployment methods and enterprise integration practices, though without direct regulatory or Australian legal obligation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a406403f062ece4cfff31b7234c501f1fc356fa06fb8cbe8842db7da5c5f1b39",
+    "textChars": 11823,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:57:11.469Z",
+    "attempts": 1
+  }
+}

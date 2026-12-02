@@ -1,0 +1,58 @@
+{
+  "id": "bd189025379a4292",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/dwp-hack-data-may-not-have-been-stolen-but-the-damage-was-done-in-other-ways-298032",
+  "title": "DWP hack: data may not have been stolen, but the damage was done in other ways",
+  "publishedAt": "2026-12-02T14:57:58.000Z",
+  "fetchedAt": "2026-12-02T15:50:27.731Z",
+  "status": "summarised",
+  "headline": "DWP cyber-attack highlights public sector AI risks and legacy IT",
+  "summary": "Following a cyber-attack on the UK Department for Work and Pensions enabled by AI, officials noted that while personal data may not have been stolen, the incident disrupted public benefit portals and harmed vulnerable claimants. The attack underscores how AI can accelerate and lower the cost of attacks against government systems operating on legacy technology. Experts advocate for improved oversight, mandatory offline alternatives for digital services, and a broader focus on service continuity in public sector cybersecurity.",
+  "why_it_matters": "The incident demonstrates that public sector AI and cybersecurity incidents can cause significant harm through service disruption rather than data theft, highlighting the need for robust governance and continuity planning for government digital infrastructure.",
+  "quotes": [
+    {
+      "text": "Claimants of universal credit, the state pension and personal independence payment (Pip) have been locked out of online services for days – and the department has moved 600 extra staff on to its phone lines . Much of the harm has already happened, whether or not a single piece of data ever left DWP’s offices.",
+      "supports": "summary"
+    },
+    {
+      "text": "Public sector cybersecurity should therefore be judged on the continuity of a service to citizens – and interruptions should be reported as openly as data loss.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides substantive commentary on public sector AI risk, legacy technology vulnerabilities, and service continuity resilience following an AI-enabled cyber incident.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e1ccbb20e1a535d3683c16dc57e863029e8e3bb322da7d855bf1ea353adef082",
+    "textChars": 4421,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:51:21.429Z",
+    "attempts": 1
+  }
+}

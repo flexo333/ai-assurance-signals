@@ -1,0 +1,56 @@
+{
+  "id": "0000933aace724f2",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/News/2026/August/Worlds-toughest-solar-race-unlocks-AI-access-for-all-teams",
+  "title": "World's toughest solar race unlocks AI access for all teams",
+  "publishedAt": "2026-08-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:46.187Z",
+  "status": "summarised",
+  "headline": "Anthropic and CSIRO partner for AI in Bridgestone World Solar Challenge 2027",
+  "summary": "Anthropic has joined the Bridgestone World Solar Challenge 2027 as an Official Partner to provide competing teams with access to Claude AI models. Foundational partner CSIRO will continue to provide technical validation, scrutineering, and performance benchmarking. Teams have complete freedom in how they use the technology during research, development, and the race from Darwin to Adelaide, with no rules or mandates governing its deployment.",
+  "why_it_matters": "Organisations observing high-stakes, real-world deployments can look to the event as a unique proving ground for operational AI use in extreme environments, supported by CSIRO's technical validation.",
+  "quotes": [
+    {
+      "text": "Anthropic, the team behind Claude, will provide competitors access to Claude while foundational Scientific Partner, CSIRO, ensures rigorous technical validation — a powerhouse combination for the Bridgestone World Solar Challenge (BWSC) 2027 tech grid.",
+      "supports": "summary"
+    },
+    {
+      "text": "Through Anthropic’s generous provision of access to Claude, teams can explore a powerful new set of AI capabilities alongside CSIRO’s rigorous scientific foundation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "It represents a notable high-profile public sector and research partnership testing AI in extreme real-world conditions, though without mandatory regulatory governance rules.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a859b15d68cef1744298d7efd4a1817c1a98781e6d9e42055b6af37c2cc0fe55",
+    "textChars": 5746,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:58:39.249Z",
+    "attempts": 1
+  }
+}

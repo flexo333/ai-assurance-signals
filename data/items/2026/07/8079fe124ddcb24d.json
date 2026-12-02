@@ -1,0 +1,62 @@
+{
+  "id": "8079fe124ddcb24d",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/alignment-pretraining-ai-discourse-causes-self-fulfilling-mis-alignment",
+  "title": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+  "publishedAt": "2026-07-16T06:37:49.609Z",
+  "fetchedAt": "2026-12-02T15:50:46.631Z",
+  "status": "summarised",
+  "headline": "UK AISI research reveals AI discourse in pretraining causes self-fulfilling (mis)alignment",
+  "summary": "The UK AI Security Institute investigated how discussion of AI in pretraining corpora causally influences downstream model alignment. By pretraining 6.9B-parameter language models with varying amounts of synthetic alignment and misalignment discourse, researchers found that upsampling misalignment documents increased misaligned behaviour. Conversely, upsampling documents about aligned behaviour reduced misalignment scores from 45% to 9%, demonstrating self-fulfilling alignment that persists through post-training.",
+  "why_it_matters": "Organisations building or fine-tuning foundation models must account for pretraining data composition regarding AI discourse, as text discussing AI behaviour directly creates persistent alignment priors.",
+  "quotes": [
+    {
+      "text": "Upsampling synthetic training documents about AI misalignment leads to a notable increase in misaligned behaviour. Conversely, upsampling documents about aligned behaviour reduces misalignment scores from 45% to 9%.",
+      "supports": "summary"
+    },
+    {
+      "text": "We recommend practitioners consider pretraining for alignment alongside capabilities.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-01-15",
+      "what": "Paper publication date",
+      "quote": "Jan 15, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical evidence from a national safety institute showing pretraining data discourse dictates downstream alignment, impacting model development practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8993490df4f9d10db2dc9090eb23d15492d54ca116c6e8c87851d4af2a7d4ba0",
+    "textChars": 1375,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:59:38.519Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "38e9db117f1c26c0",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+  "title": "Securing the enterprise with AI detection and response",
+  "publishedAt": "2026-12-01T13:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:38.190Z",
+  "status": "summarised",
+  "headline": "Securing enterprise AI agents with detection and response",
+  "summary": "As organisations scale autonomous AI agents that can access internal files, CRM systems, and productivity tools, security leaders face challenges in tracking actions and permissions. Autonomous agents introduce a new risk model because they can execute chains of actions using existing user identities and tools. To manage these risks, enterprises need AI detection and response (AIDR) capabilities to discover AI usage, trace agent activity, enforce policies, and respond to threats at runtime.",
+  "why_it_matters": "Organisations deploying action-taking AI agents must implement runtime detection, investigation, and response mechanisms alongside traditional perimeter controls to manage the complex security risks of autonomous execution.",
+  "quotes": [
+    {
+      "text": "AI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk.",
+      "supports": "summary"
+    },
+    {
+      "text": "Governance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses emerging enterprise security architectures for AI agents, but serves as custom sponsored content rather than binding guidance or regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "5c2e3181c8fa3b16711487b1d3dba3247fd1c6fe583fe08ad18121e2731297c4",
+    "textChars": 2606,
+    "textSource": "feed",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:55:23.900Z",
+    "attempts": 1
+  }
+}

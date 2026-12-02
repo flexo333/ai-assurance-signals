@@ -1,0 +1,52 @@
+{
+  "id": "f428fd236726746d",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+  "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+  "publishedAt": "2026-12-02T10:46:44.000Z",
+  "fetchedAt": "2026-12-02T15:50:30.528Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It introduces technical safety and provenance infrastructure from a frontier lab, relevant for practitioners implementing AI assurance controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "74cb94f4e4465e6cb2bd40bf19cb6c0f935b2cab34f97dc3ce0029c6c95b152e",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:51:50.344Z",
+    "attempts": 2
+  }
+}

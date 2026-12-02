@@ -1,0 +1,58 @@
+{
+  "id": "6b39d16c91ef2310",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+  "title": "Technical primer: how AI is being used to build AI",
+  "publishedAt": "2026-11-30T16:31:51.730Z",
+  "fetchedAt": "2026-12-02T15:50:38.190Z",
+  "status": "summarised",
+  "headline": "UK AISI Technical Primer on AI R&D Automation and Governance Risks",
+  "summary": "The UK AI Security Institute published a technical primer examining how frontier AI labs are increasingly using AI systems to automate research and development. This growing delegation of research work—termed AI R&D automation—creates potential feedback loops that could accelerate capability advances and outpace safety testing. The primer highlights transparency gaps regarding internal model developments and outlines best practices for monitoring, risk documentation, and independent verification.",
+  "why_it_matters": "Faster AI capability growth through automated research can compress the time available to develop safety mitigations, making shared reporting standards and independent verification essential for maintaining regulatory oversight.",
+  "quotes": [
+    {
+      "text": "The full automation of this process – whereby no human intervention is needed – is often called recursive self-improvement (RSI).",
+      "supports": "summary"
+    },
+    {
+      "text": "Faster progress could bring benefits sooner. It could also shorten the time available to adapt, and bring forward capabilities that carry serious risks, such as those relevant to cyberattacks or biological misuse.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "It offers an authoritative technical analysis of recursive R&D automation risks and transparency requirements for frontier labs, which influences global regulatory expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "b636f657985e5e33a4aae35379ae306759588a8a1cc5f8ef655678274bb059f7",
+    "textChars": 12193,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:55:47.385Z",
+    "attempts": 1
+  }
+}

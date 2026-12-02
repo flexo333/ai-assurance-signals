@@ -1,0 +1,58 @@
+{
+  "id": "1a543055a02f9816",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
+  "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+  "publishedAt": "2026-10-23T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:43.547Z",
+  "status": "summarised",
+  "headline": "OpenAI and Poland's NASK partner on AI safety and security",
+  "summary": "OpenAI and Poland's NASK National Research Institute have signed an agreement to collaborate on AI safety, security, and technical research. The partnership involves NASK's AI Safety Research Center working with OpenAI to evaluate frontier AI systems, identify vulnerabilities, and strengthen safeguards. It also builds on prior work where CERT Polska used OpenAI models to discover software vulnerabilities.",
+  "why_it_matters": "International partnerships between AI developers and national safety institutes help establish common approaches to evaluating frontier capabilities and testing safeguards.",
+  "quotes": [
+    {
+      "text": "OpenAI and Poland’s NASK National Research Institute have signed an agreement to explore collaboration on AI safety, security and technical research.",
+      "supports": "summary"
+    },
+    {
+      "text": "The collaboration with NASK reflects the value of bringing national expertise into this wider effort.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "This is a bilateral research and safety partnership between an AI developer and a national research institute, expanding collaborative evaluation efforts without establishing new binding regulations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d489b32b79b200f50cb25c1519e87a67561205f11eafdb3b9aa670905fa74af1",
+    "textChars": 2480,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:56:52.931Z",
+    "attempts": 1
+  }
+}

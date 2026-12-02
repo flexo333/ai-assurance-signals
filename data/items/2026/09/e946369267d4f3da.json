@@ -1,0 +1,61 @@
+{
+  "id": "e946369267d4f3da",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/Articles/2026/September/Smarter-Solar-Farms",
+  "title": "First-of-its-kind research balances the needs of solar farms and grazing",
+  "publishedAt": "2026-09-03T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:46.186Z",
+  "status": "summarised",
+  "headline": "CSIRO and Macquarie University trial AI and satellite monitoring for solar farms",
+  "summary": "CSIRO, Macquarie University, and ACEN Australia are collaborating on a research project using satellite-based remote sensing and artificial intelligence to monitor vegetation at a New South Wales solar farm. The AI model processes hyperspectral imagery and weather data to map vegetation fire risk, moisture, and biomass. The initiative aims to help solar operators and graziers balance fire safety and livestock grazing requirements.",
+  "why_it_matters": "Using AI and remote sensing for automated environmental risk monitoring provides Australian renewable energy operators and insurers with quantitative data to manage land use and bushfire hazards.",
+  "quotes": [
+    {
+      "text": "At ACEN Australia’s New England Solar site in New South Wales, a collaboration with CSIRO and Macquarie University is using satellite‑based remote sensing and artificial intelligence (AI) to bring new precision to vegetation management, fire preparedness and day‑to‑day operations.",
+      "supports": "summary"
+    },
+    {
+      "text": "The hope is for solar farm operators to be able to visualise their site and vegetation in real time",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-03",
+      "what": "Publication date of the article",
+      "quote": "3 September 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "It describes an Australian research project applying AI and satellite monitoring to renewable energy land management, addressing operational and insurance risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b4c6dfd9d974cca6a60e7359ff04c55ce4aaa0b016c10b4c727b589a1e8d1bc2",
+    "textChars": 7144,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:58:25.529Z",
+    "attempts": 1
+  }
+}

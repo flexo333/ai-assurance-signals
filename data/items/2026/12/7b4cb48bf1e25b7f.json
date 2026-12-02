@@ -1,0 +1,53 @@
+{
+  "id": "7b4cb48bf1e25b7f",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/how-ai-data-centers-feed-on-farmland-and-the-nations-agricultural-crisis-295237",
+  "title": "How AI data centers feed on farmland and the nation’s agricultural crisis",
+  "publishedAt": "2026-12-01T13:40:27.000Z",
+  "fetchedAt": "2026-12-02T15:50:36.328Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights the broader environmental and land-use impacts of AI physical infrastructure expansion, though focused on US contexts with limited direct Australian governance mechanisms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "2ccc4deab45db74d0f034b22005cb1d305d9c1a01c282124a761c03751eff787",
+    "textChars": 6184,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:55:05.775Z",
+    "attempts": 2
+  }
+}

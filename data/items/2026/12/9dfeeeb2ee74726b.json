@@ -1,0 +1,56 @@
+{
+  "id": "9dfeeeb2ee74726b",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/aws-and-openai-deepen-partnership-as-sam-altman-gives-his-2027-predictions",
+  "title": "AWS and OpenAI deepen partnership as Sam Altman gives his 2027 predictions",
+  "publishedAt": "2026-12-02T06:38:40.798Z",
+  "fetchedAt": "2026-12-02T15:50:28.109Z",
+  "status": "summarised",
+  "headline": "AWS and OpenAI expand partnership on enterprise AI and cybersecurity",
+  "summary": "Amazon Web Services (AWS) and OpenAI have expanded their strategic partnership to focus on cybersecurity, enterprise AI development, and deploying advanced AI models into regulated environments. The collaboration includes integrating OpenAI's cybersecurity models into Amazon Bedrock and providing US$25 million in AWS credits for essential services industries to evaluate these models. Additionally, the companies will offer on-premises model deployment via AWS AI Factories for government and highly regulated organisations.",
+  "why_it_matters": "Organisations operating in regulated environments can leverage joint AWS and OpenAI engineering teams and on-premises infrastructure to meet enterprise-grade security and data sovereignty requirements.",
+  "quotes": [
+    {
+      "text": "The expanded agreement will see the two companies work together to help organisations identify and fix software vulnerabilities, accelerate the deployment of AI applications and bring advanced AI capabilities into highly regulated environments.",
+      "supports": "summary"
+    },
+    {
+      "text": "The offering targets organisations that need to keep data within their own facilities, including government agencies and businesses operating in highly regulated industries or countries with strict data sovereignty requirements.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Expands enterprise availability of frontier models and cybersecurity tools with on-premises deployment options, though primarily a commercial partnership announcement.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d4e317e9ade1953abe8c494a67d2fb681e8b1716b42d4e056f1030ef4b79f754",
+    "textChars": 5799,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:21.187Z",
+    "attempts": 1
+  }
+}

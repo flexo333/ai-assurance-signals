@@ -1,0 +1,58 @@
+{
+  "id": "d4e02ca9a1a18810",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/enterprise-frontier-safeguards",
+  "title": "Developing Enterprise Frontier Safeguards with our customers",
+  "publishedAt": "2026-09-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:46.186Z",
+  "status": "summarised",
+  "headline": "Anthropic launches Enterprise Frontier Safeguards for customer-controlled data storage",
+  "summary": "Anthropic has announced Enterprise Frontier Safeguards (EFS), a solution combining zero data retention privacy with misuse detection capabilities. EFS allows enterprise customers in regulated industries to store monitoring data on their own cloud infrastructure using their own encryption keys. The system uses automated safety monitoring to detect serious misuse without requiring human review by Anthropic employees.",
+  "why_it_matters": "Regulated organisations using frontier AI models can maintain strict data sovereignty and compliance by storing monitoring data in their own cloud infrastructure while retaining automated misuse detection.",
+  "quotes": [
+    {
+      "text": "Today we’re announcing Enterprise Frontier Safeguards (EFS), a solution that combines the privacy of zero data retention (ZDR) with state-of-the-art safeguards for detecting misuse.",
+      "supports": "summary"
+    },
+    {
+      "text": "In EFS, customers can control their data storage and management. Customers want the ability to have their data live in infrastructure they control, under their own encryption keys, access policies, and audit logging.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides enterprise and regulated customers with customer-controlled infrastructure options for monitoring frontier AI misuse and managing data retention.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b8b78e240f75fccbf3fedf6aa244b2820948a25dd702852dee8e16746314c787",
+    "textChars": 6955,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:58:29.571Z",
+    "attempts": 1
+  }
+}

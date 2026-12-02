@@ -1,0 +1,56 @@
+{
+  "id": "eadad1f228a60fbb",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/personal-finance/i-thought-i-was-talking-to-kevin-costner-woman-nearly-scammed",
+  "title": "“I thought I was talking to Kevin Costner”: Woman nearly scammed out of $100k in deepfake con",
+  "publishedAt": "2026-07-31T02:33:41.000Z",
+  "fetchedAt": "2026-12-02T15:50:46.187Z",
+  "status": "summarised",
+  "headline": "NAB warns of rising AI deepfake celebrity scams targeting Australians",
+  "summary": "National Australia Bank released insights warning that scammers are increasingly using AI-powered deepfakes and synthetic voices of celebrities and public figures to target Australians. The alert follows an incident where a bank branch employee intervened to prevent a customer from losing $100,000 after she was tricked by a sophisticated AI deepfake video call impersonating actor Kevin Costner. Bank security and fraud teams stepped in to educate the customer and stop the fraudulent account setup.",
+  "why_it_matters": "Financial institutions face growing operational risks from advanced AI-driven impersonation scams, highlighting the critical role of frontline banking staff training in detecting and mitigating sophisticated fraud.",
+  "quotes": [
+    {
+      "text": "According to new NAB insights*, scammers are increasingly using AI-powered deepfakes to impersonate global stars like Kevin Coster, Kylie Jenner and Elon Musk, as well as Aussie personalities including Eddie McGuire, Gina Rinehart, Karl Stefanovic and David ‘Kochie’ Koch, to target unsuspecting Australians.",
+      "supports": "summary"
+    },
+    {
+      "text": "Thanks to Angus’ training, he quickly recognised the hallmarks of an AI-driven scam: emotional manipulation, deepfake video calls and a request for large sums of money.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights concrete operational risks and real-world fraud incidents involving AI deepfakes in the Australian banking sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "186c599f2b64ad6ff5ecb94141958db0340af6c15d181c0a365000e78c9465ff",
+    "textChars": 2900,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:58:57.778Z",
+    "attempts": 1
+  }
+}

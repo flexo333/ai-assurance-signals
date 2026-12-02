@@ -1,0 +1,62 @@
+{
+  "id": "8abb851234dcf971",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive",
+  "title": "The Garante's recent 805M euro sanction on the ePrivacy Directive",
+  "publishedAt": "2026-11-25T15:30:31.602Z",
+  "fetchedAt": "2026-12-02T15:50:38.190Z",
+  "status": "summarised",
+  "headline": "Italy's Garante issues 805M euro fine against Meta over personalized gallery features",
+  "summary": "Italy's data protection authority, the Garante, has imposed an 805-million-euro fine against Meta in Provision No. 815. The enforcement action targets Meta's 'personalized suggestions to share from the gallery' feature, which suggests photos and videos from user phone galleries while browsing.",
+  "why_it_matters": "Organisations deploying personalized AI and media-recommendation features must ensure strict compliance with data protection and ePrivacy rules to avoid massive regulatory enforcement actions.",
+  "quotes": [
+    {
+      "text": "The penalty imposed by the Garante\nThe decision — Provision No. 815 of 13 Nov. 2026, also published by the Garante in English — focuses on Meta's feature called \"personalized suggestions to share from the gallery,\" available since 2023, which suggests photos and videos from the user's phone gallery as content ideas while the user is browsing.",
+      "supports": "summary"
+    },
+    {
+      "text": "However, a careful reading of the lengthy and detailed decision reveals many other points of interest, including certain aspects worth highlighting for companies that continually need to learn from enforcement actions to guide their strategic and operational plans in the areas of data protection and data valorization.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-13",
+      "what": "Provision No. 815 issued by the Garante",
+      "quote": "Provision No. 815 of 13 Nov. 2026, also published by the Garante in English"
+    }
+  ],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "A major European regulatory enforcement action involving AI and data features, offering strategic compliance lessons globally.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "4f3cd8a99282ea4d1fc0ffd7065a4a0fc96e8ead9c59a2bd8f85f23eb8873d0a",
+    "textChars": 1301,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:55:51.292Z",
+    "attempts": 1
+  }
+}

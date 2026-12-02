@@ -1,0 +1,62 @@
+{
+  "id": "8a3a6b050a30c2cc",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+  "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+  "publishedAt": "2026-12-01T16:58:29.000Z",
+  "fetchedAt": "2026-12-02T15:50:37.946Z",
+  "status": "summarised",
+  "headline": "Google DeepMind Releases Antigravity Scientific Literature Plugin with Provenance Controls",
+  "summary": "Google DeepMind has introduced new Scientific Literature customizations in its agentic science workbench, Antigravity, featuring automated dataset curation and citation verification. The tools are built around strict provenance and traceability, enabling users to trace extracted data points and audited claims directly to their source documents via interactive viewers. The release includes performance benchmarks and automated rate-limiting for literature retrieval across open repositories.",
+  "why_it_matters": "Provenance verification and traceability controls help organisations ensure that AI-driven research and document synthesis remain verifiable against primary sources, reducing hallucination risks.",
+  "quotes": [
+    {
+      "text": "The new customizations are built around strict provenance and traceability and aim to support scientists by enhancing human-agent collaboration",
+      "supports": "summary"
+    },
+    {
+      "text": "Provenance verification is central to agent-scientist collaboration when validating the quality of extracted data. Built-in verification deterministically checks that every curated item matches its assigned source text or figure.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-01",
+      "what": "Standard public list prices and model performance metrics published",
+      "quote": "API costs reflect standard public list prices as of Dec 1, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces new agentic workflows with provenance features for scientific research, but represents a product release rather than a binding regulatory or governance standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "60e593c57818c6a34e0ae3b657c6016341385f0d88e1047d5ced178609653709",
+    "textChars": 14562,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:42.729Z",
+    "attempts": 1
+  }
+}

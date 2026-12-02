@@ -1,0 +1,58 @@
+{
+  "id": "a3ff46d126f36059",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework",
+  "title": "Governing agentic AI: early findings from the HAIP 2.0 reporting framework",
+  "publishedAt": "2026-12-01T21:27:22.000Z",
+  "fetchedAt": "2026-12-02T15:50:32.884Z",
+  "status": "summarised",
+  "headline": "Governing Agentic AI: Insights from HAIP 2.0 Reporting Framework",
+  "summary": "An analysis of recent submissions to the Hiroshima AI Process Reporting Framework 2.0 reveals how organisations are governing agentic AI systems. Most reporting organisations now build or deploy AI agents, addressing risks through prevention, detection, and response controls. However, governance of multi-agent risks and interactions remains concentrated among a small group of organisations.",
+  "why_it_matters": "Organisations deploying agentic AI must implement structured prevention, detection, and response controls while addressing the distinct governance challenges posed by increasing autonomy and multi-agent interactions.",
+  "quotes": [
+    {
+      "text": "The latest submissions to the Hiroshima AI Process (HAIP) Reporting Framework 2.0 offer insights into how the organisations developing and using the most advanced AI systems identify, manage and communicate risks.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations are delegating different levels of autonomy to agents, balancing operational efficiency with safety and oversight. Across the lifecycle, they are implementing mechanisms to design, monitor and interrupt agent activities through three complementary layers of control: prevention, detection and response",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides early empirical insights from international reporting on how organisations govern agentic AI and multi-agent risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "ee6a35d0028e560c28a4deccc368b8f9c9a534e72518fed4250be6683774b2d3",
+    "textChars": 13119,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:07.306Z",
+    "attempts": 2
+  }
+}

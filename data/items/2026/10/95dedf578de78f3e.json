@@ -1,0 +1,57 @@
+{
+  "id": "95dedf578de78f3e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/openai-models-google-cloud",
+  "title": "OpenAI models are coming to Google Cloud",
+  "publishedAt": "2026-10-21T12:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:46.931Z",
+  "status": "summarised",
+  "headline": "OpenAI models integrate with Google Cloud Model Garden",
+  "summary": "OpenAI and Google Cloud are partnering to offer OpenAI's frontier models and Codex agentic workflows within Google Cloud's Model Garden. The integration allows enterprise customers to access these models using Google Cloud's existing data governance, access controls, and infrastructure. Purchases can be transacted via the Google Cloud Marketplace using existing spend commitments.",
+  "why_it_matters": "Regulated organisations can leverage existing cloud security controls and governance frameworks while deploying frontier AI models within their preferred infrastructure environment.",
+  "quotes": [
+    {
+      "text": "OpenAI and Google Cloud ⁠ (opens in a new window) are partnering to bring OpenAI’s frontier models and Codex ⁠ (opens in a new window) agentic workflows into Google Cloud’s Model Garden.",
+      "supports": "summary"
+    },
+    {
+      "text": "For organizations in regulated industries, deploying AI requires control over who can access sensitive data and how it is used. The integration will pair OpenAI’s frontier models with Google Cloud’s built-in access controls, centralized data governance, and high-performance infrastructure to support demanding enterprise workloads.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A major cloud provider partnership expanding enterprise deployment channels for frontier models, but introducing no new regulatory obligations or governance standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "5d6a45b841321742ea937e3c58251aa97f83af449ed537b54d1bfa1e96a11872",
+    "textChars": 2581,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:57:38.935Z",
+    "attempts": 1
+  }
+}

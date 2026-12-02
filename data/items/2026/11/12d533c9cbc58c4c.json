@@ -1,0 +1,57 @@
+{
+  "id": "12d533c9cbc58c4c",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/google-warns-of-llmjacking-as-cybercriminals-hijack-enterprise-ai-access",
+  "title": "Google warns of “LLMJacking” as cybercriminals hijack enterprise AI access",
+  "publishedAt": "2026-11-05T04:22:14.024Z",
+  "fetchedAt": "2026-12-02T15:50:41.047Z",
+  "status": "summarised",
+  "headline": "Google and Mandiant warn of LLMJacking threats targeting enterprise AI access",
+  "summary": "New research from Mandiant and Google Threat Intelligence Group reveals that cybercriminals are hijacking enterprise cloud and LLM access to power malicious operations or resell stolen compute. The report, termed LLMJacking, highlights incidents where attackers generated massive fraudulent charges exceeding US$100,000 in a single day and cumulative damages reaching US$1 million. Attackers exploit credential theft, session hijacking, and stolen API keys to access environments, bypass rate limits, and route traffic through illicit proxy gateways.",
+  "why_it_matters": "Organisations rapidly deploying enterprise AI and cloud models must secure credential pipelines, implement budget caps, and treat unauthorised enablement of AI services as a critical security event to prevent massive financial loss.",
+  "quotes": [
+    {
+      "text": "Cybercriminals are increasingly hijacking enterprises’ access to large language models (LLMs) to power their own malicious operations, or to resell that access to other threat actors, according to new research from Mandiant and Google Threat Intelligence Group (GTIG).",
+      "supports": "summary"
+    },
+    {
+      "text": "Organizations will have to closely monitor and secure the models and compute they are rapidly bringing online or they may not be the only ones using them.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Identifies a critical enterprise security and governance risk regarding AI resource theft and financial exposure, impacting risk management frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "913c6e6358109f189d8930e67043a71f15877ab2b62a6bf85e5a5a9481378b60",
+    "textChars": 4116,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:56:00.609Z",
+    "attempts": 1
+  }
+}

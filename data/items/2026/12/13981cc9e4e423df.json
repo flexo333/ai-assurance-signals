@@ -1,0 +1,58 @@
+{
+  "id": "13981cc9e4e423df",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/fully-autonomous-operations-with-datadog-s-new-bits-ai-capabilities-and-ai-control-plane",
+  "title": "Fully autonomous operations with Datadog’s New Bits AI Capabilities and AI Control Plane",
+  "publishedAt": "2026-12-02T01:50:10.624Z",
+  "fetchedAt": "2026-12-02T15:50:32.207Z",
+  "status": "summarised",
+  "headline": "Datadog Unveils Autonomous Bits AI and AI Control Plane for Governance",
+  "summary": "Datadog has announced new Bits AI capabilities designed to autonomously detect, investigate, and remediate technical issues. Alongside this, the company introduced an AI Control Plane featuring AI Guard, AI Gateway, and observability tools to help organisations monitor agent behaviour, enforce runtime policies, and control risks and costs.",
+  "why_it_matters": "Organisations deploying autonomous AI agents need centralised observability and runtime guardrails to maintain operational control and prove the reliability of their AI systems.",
+  "quotes": [
+    {
+      "text": "Datadog, Inc. (NASDAQ: DDOG), the leading AI-powered observability and security platform, today unveiled new Bits AI capabilities that enable the AI agent to autonomously detect, investigate and remediate an issue, from first alert to recovery.",
+      "supports": "summary"
+    },
+    {
+      "text": "Teams will only hand real work to agents they can see into, correct quickly, and rein in when needed. That’s where our AI Control Plane comes in to provide that level of feedback and visibility that teams need to demonstrate the true value of their AI efforts.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor product launch introducing observability and control plane features for autonomous AI agents, relevant to enterprise AI governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "87016bbe08181848eaf6553e7de9a19c347012f26e71eba49cd712a0a7f1c7b4",
+    "textChars": 4359,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:45.777Z",
+    "attempts": 1
+  }
+}

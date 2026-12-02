@@ -1,0 +1,55 @@
+{
+  "id": "9b6fcee2217c4c38",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/did-you-lie-evaluating-lie-detectors-across-model-scale-and-belief-verified-model-organisms",
+  "title": "\"Did you lie?\": Evaluating Lie Detectors across Model Scale and Belief-Verified Model Organisms",
+  "publishedAt": "2026-07-16T06:37:49.609Z",
+  "fetchedAt": "2026-12-02T15:50:46.631Z",
+  "status": "summarised",
+  "headline": "UK AISI evaluates lie detectors across model scale and belief-verified organisms",
+  "summary": "The UK AI Security Institute evaluated four lie detectors across 31 open-weight models and new reasoning model organisms with verified hidden beliefs. They found that activation- and logprob-based detectors struggle significantly on trained model organisms, while a chain-of-thought judge retained higher accuracy. The Institute concluded that current detectors cannot support high-confidence claims about model beliefs and released their datasets, organisms, and detectors.",
+  "why_it_matters": "Organisations relying on automated lie detection to audit or monitor frontier AI behaviour must account for current technological limitations in verifying hidden model beliefs.",
+  "quotes": [
+    {
+      "text": "On these testbeds we evaluate four detectors: a chain-of-thought judge, a logprob classifier, and two activation probes, including Did-You-Lie (DYL), a new method for training follow-up probes.",
+      "supports": "summary"
+    },
+    {
+      "text": "Current lie detectors therefore cannot support high-confidence claims about model beliefs, and we suggest research directions that may address some of their current limitations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical evaluation of auditing tools for frontier AI models by a major national AI safety institute.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d34565f8bdeb3c68e96dc0b1bc814bc0cbb87f3d710d5859c4279b3da53c4308",
+    "textChars": 1526,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:59:47.285Z",
+    "attempts": 1
+  }
+}

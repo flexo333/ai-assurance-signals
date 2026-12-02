@@ -1,0 +1,63 @@
+{
+  "id": "13519f9e46282537",
+  "sourceId": "microsoft-rai",
+  "sourceName": "Microsoft On the Issues (Responsible AI)",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot",
+  "title": "Legal Services Corporation and Microsoft announce one-year AI legal aid pilot",
+  "publishedAt": "2026-12-02T14:28:35.000Z",
+  "fetchedAt": "2026-12-02T15:50:30.911Z",
+  "status": "summarised",
+  "headline": "LSC and Microsoft launch one-year AI legal aid pilot",
+  "summary": "The Legal Services Corporation and Microsoft announced a one-year pilot involving seven civil legal aid organizations to test Microsoft 365 Copilot in legal and operational workflows. The initiative aims to explore responsible AI adoption, governance practices, and implementation experience while easing administrative burdens. LSC will gather feedback and implementation data to share lessons with the broader legal aid community.",
+  "why_it_matters": "The pilot provides practical insights into the governance, accuracy, and privacy practices required when deploying generative AI tools in sensitive legal settings.",
+  "quotes": [
+    {
+      "text": "Seven civil legal aid organizations will test responsible uses of Microsoft 365 Copilot and share lessons with the broader legal aid community",
+      "supports": "summary"
+    },
+    {
+      "text": "The pilot will examine where generative AI can help legal aid providers, where it cannot, what barriers organizations encounter, and what governance and implementation practices are required in settings where accuracy, confidentiality, professional judgment , and public trust are especially important.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-02",
+      "what": "Announcement of the one-year AI legal aid pilot",
+      "quote": "[Washington, DC] – [Dec. 2, 2026] – The Legal Services Corporation (LSC), with support from Microsoft, today announced a one-year pilot to explore how Microsoft 365 Copilot can be used responsibly and effectively by civil legal aid organizations."
+    }
+  ],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "A targeted pilot exploring responsible AI adoption and governance practices within legal aid organizations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2e3d5f11c7e08ceb812bd38afb008d4fd6f62101ff79ba0ac286b4eef0c7eb0a",
+    "textChars": 7273,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:51:31.145Z",
+    "attempts": 1
+  }
+}

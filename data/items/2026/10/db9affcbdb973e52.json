@@ -1,0 +1,57 @@
+{
+  "id": "db9affcbdb973e52",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/anthropic-cyber-mission",
+  "title": "Introducing the Anthropic Cyber Mission",
+  "publishedAt": "2026-10-08T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:46.186Z",
+  "status": "summarised",
+  "headline": "Anthropic Launches Cyber Mission for Critical Infrastructure and OSS Security",
+  "summary": "Anthropic has launched the Anthropic Cyber Mission, a long-term initiative providing defensive tools, research, and frontier AI models to secure critical infrastructure and open-source software. The effort includes the Critical Infrastructure Defense Program (CIDP) partnering with major security and technology providers, and the OSS Scanner service offering free model-generated security scans to open-source projects. These programs build upon lessons from Project Glasswing to help defenders verify, prioritize, and fix software vulnerabilities.",
+  "why_it_matters": "Organisations managing critical infrastructure and open-source supply chains can leverage frontier AI models and specialized programs to accelerate vulnerability scanning and patching, helping defenders address severe resource shortages and counter sophisticated cyber threats.",
+  "quotes": [
+    {
+      "text": "Today we’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on. The Cyber Mission is a new effort to support defenders with tools, research, and resources to secure their software and systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Cyber Mission is a new effort to support defenders with tools, research, and resources to secure their software and systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Major frontier lab initiative deploying advanced models and engineering support for critical infrastructure and open-source cyber defense, establishing new operational safety frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "25f0afb7ec40c00c2571569cc5a14211e60a93e72f6d4adb60c12b7eb82b161a",
+    "textChars": 10102,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:58:16.069Z",
+    "attempts": 2
+  }
+}

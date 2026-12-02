@@ -1,0 +1,56 @@
+{
+  "id": "1992d9b5961e000a",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-is-not-gutting-canadas-tech-sector-it-is-transforming-it-296205",
+  "title": "AI is not ‘gutting’ Canada’s tech sector, it is transforming it",
+  "publishedAt": "2026-12-02T13:04:42.000Z",
+  "fetchedAt": "2026-12-02T15:50:28.290Z",
+  "status": "summarised",
+  "headline": "Managing AI-driven labour market shifts and skills transitions in Canada",
+  "summary": "Media reports suggest an AI-driven hollowing out of tech sector jobs in the US, but Canadian data shows nuanced shifts rather than a sweeping decline. While software-development postings have fallen, computing infrastructure and technical employment in non-tech industries like finance have grown. The roles and skills required are evolving, with young workers bearing the brunt of displacement and technical workforces shifting towards digital capabilities.",
+  "why_it_matters": "Organisations and policymakers must proactively track AI-related job displacement and support workforce transitions to ensure displaced workers can access emerging digital opportunities.",
+  "quotes": [
+    {
+      "text": "Managing AI-related job displacement and transition is now crucial. As the employment landscape shifts, so do the skills and competencies tech workers need , and the training required to support them.",
+      "supports": "summary"
+    },
+    {
+      "text": "If there are more jobs but displaced workers cannot access them, we need to plan and support their transition into those jobs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides macroeconomic analysis of AI labour market impacts and displacement risks, though without specific regulatory or corporate compliance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "41807e5341e6f790cff6d9ea4021d390215dd4c2c6b945b61608585b8f7832a4",
+    "textChars": 6247,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:51:40.069Z",
+    "attempts": 1
+  }
+}

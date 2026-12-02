@@ -1,0 +1,61 @@
+{
+  "id": "0b88a7b174144af8",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-industry-news/manufacturing-technology/manufacturing-it-is-ahead-on-proactive-automation-but-still-needs-clearer-proof-of-ai-s-value",
+  "title": "Manufacturing IT is ahead on proactive automation, but still needs clearer proof of AI’s value",
+  "publishedAt": "2026-11-05T01:42:10.960Z",
+  "fetchedAt": "2026-12-02T15:50:41.411Z",
+  "status": "summarised",
+  "headline": "Manufacturing IT leads in proactive AI use but questions business value",
+  "summary": "Research from TeamViewer shows that manufacturing IT decision-makers frequently use proactive or partially autonomous AI to resolve technology issues, outperforming technology-sector peers in these practices. However, uncertainty regarding AI's value remains a prominent barrier to adoption for 32% of manufacturing respondents, alongside security, privacy, and risk concerns. The findings highlight a tension between high operational adoption of assistive AI and difficulties in measuring organisational-level impact.",
+  "why_it_matters": "Organisations adopting AI in industrial settings must balance high operational use of proactive automation with clear measurement of business value and management of security, privacy, and risk concerns.",
+  "quotes": [
+    {
+      "text": "Most manufacturing IT decision-makers (68%) already use proactive or partially autonomous approaches to resolving technology issues.",
+      "supports": "summary"
+    },
+    {
+      "text": "Even so, uncertainty about AI’s value or business impact remains a barrier to adoption for 32% of manufacturing IT decision-makers, compared with 16% in technology and 21% across all industries.",
+      "supports": "summary"
+    },
+    {
+      "text": "Together with security, privacy, and risk concerns (47%) and a lack of skills or training (34%), it is one of manufacturing’s three most-cited barriers.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "The item reports on survey findings regarding AI adoption trends and barriers in the manufacturing sector rather than establishing concrete regulatory obligations or operational frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "08ec17cd9bc1f35fae862fc256f14ab42819e26685206a6723ee488a8091afef",
+    "textChars": 5000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:56:14.504Z",
+    "attempts": 1
+  }
+}

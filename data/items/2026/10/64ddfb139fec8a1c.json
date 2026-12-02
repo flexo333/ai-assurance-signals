@@ -1,0 +1,53 @@
+{
+  "id": "64ddfb139fec8a1c",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+  "title": "Using thousands of AI agents to uncover new leads in biological data",
+  "publishedAt": "2026-10-21T04:50:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:49.326Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates advanced multi-agent scientific reasoning at scale, though primarily an R&D deployment rather than a regulatory or governance standard change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "74a4224445156c7f8deae710faebb03869baf7f593a5a2bc45320e235172c157",
+    "textChars": 7862,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:58:03.432Z",
+    "attempts": 2
+  }
+}

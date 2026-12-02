@@ -1,0 +1,56 @@
+{
+  "id": "de9db6f384cbc788",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities",
+  "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
+  "publishedAt": "2026-10-21T07:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:47.328Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes a notable security coordination framework for handling frontier AI-discovered vulnerabilities in critical software packages.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4fbf373beaf988afbb340491adb58e2c68ac4da9e8e9973c0a07165fb85258c6",
+    "textChars": 12586,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:57:43.908Z",
+    "attempts": 2
+  }
+}

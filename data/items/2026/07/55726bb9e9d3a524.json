@@ -1,0 +1,63 @@
+{
+  "id": "55726bb9e9d3a524",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/a-decision-theoretic-formalisation-of-steganography-with-applications-to-llm-monitoring",
+  "title": "A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring",
+  "publishedAt": "2026-07-16T06:37:49.609Z",
+  "fetchedAt": "2026-12-02T15:50:46.631Z",
+  "status": "summarised",
+  "headline": "UK AISI Proposes Decision-Theoretic Framework for Detecting LLM Steganography",
+  "summary": "The UK AI Security Institute released research proposing a decision-theoretic framework to detect and quantify steganographic capabilities in large language models. The authors introduce generalised U-information and a steganographic gap measure to infer hidden information asymmetry from agents' observable actions without needing a reference distribution. They empirically validate the formalism to show it can detect, quantify, and mitigate steganographic reasoning in LLMs.",
+  "why_it_matters": "Organisations and safety evaluators monitoring frontier models must account for how misaligned systems could use steganography to evade oversight mechanisms during deployment.",
+  "quotes": [
+    {
+      "text": "Large language models are beginning to show steganographic capabilities. Such capabilities could allow misaligned models to evade oversight mechanisms.",
+      "supports": "summary"
+    },
+    {
+      "text": "We empirically validate our formalism, and show that it can be used to detect, quantify, and mitigate steganographic reasoning in LLMs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-04-29",
+      "what": "Publication date of the paper/blog post",
+      "quote": "Apr 29, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a novel quantitative evaluation and monitoring methodology for detecting covert model evasion behaviors, relevant to advanced AI safety and assurance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "dfd9c336b33782af3a1ec78e695f665091775bf8d81ee034af8ec4a0b74d941d",
+    "textChars": 1677,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:59:32.268Z",
+    "attempts": 1
+  }
+}

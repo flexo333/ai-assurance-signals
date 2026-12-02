@@ -1,0 +1,63 @@
+{
+  "id": "0267789404d280a3",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-300mr-asic-bans-former-financial-services-group-australia-adviser-isber-durbali-for-five-years",
+  "title": "26-300MR ASIC bans former Financial Services Group Australia adviser Isber Durbali for five years",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:32.102Z",
+  "status": "summarised",
+  "headline": "ASIC warns on AI-enabled superannuation lead generation and cold calling",
+  "summary": "ASIC banned former financial adviser Isber Durbali for five years following poor advice practices involving superannuation switching and reliance on referral partners. In its release, ASIC highlighted growing concern that artificial intelligence is enabling lead generators to target consumers at scale, increasing the risk of harm. The regulator also pointed to recent publications warning licensees about lead generation risks and superannuation cold calls.",
+  "why_it_matters": "Financial services licensees utilising lead generation must heed regulatory warnings regarding artificial intelligence scaling risks and ensure rigorous oversight of referral networks.",
+  "quotes": [
+    {
+      "text": "ASIC has also published a warning to hang up on superannuation cold calls amid growing concern that artificial intelligence is enabling lead generators to target consumers at scale, increasing the risk of harm.",
+      "supports": "summary"
+    },
+    {
+      "text": "ASIC has recently published REP 845 which reviewed the use of lead generation services and warns that advice licensees who allow the use of these services may place their licence at risk.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-27",
+      "what": "The banning order took effect",
+      "quote": "The banning order took effect from 27 November 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "ASIC enforcement action highlighting specific regulatory warnings regarding the use of AI in lead generation and scale targeting within the financial advice sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "bc1506333060f950b09552aab1c8e7b905bfc95e10364a442b31c65e521c508d",
+    "textChars": 5087,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:53:16.423Z",
+    "attempts": 2
+  }
+}

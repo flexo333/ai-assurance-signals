@@ -1,0 +1,58 @@
+{
+  "id": "d84184d766b192a9",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/uk-says-ai-trial-found-more-than-1300-security-flaws-in-government-systems-630793",
+  "title": "UK says AI trial found more than 1300 security flaws in government systems",
+  "publishedAt": "2026-12-01T20:30:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:34.928Z",
+  "status": "summarised",
+  "headline": "UK AI cyber trial identifies over 1300 security flaws in government systems",
+  "summary": "A British government pilot program named Project Dromos used artificial intelligence tools to test government cyber defences, identifying more than 1300 security vulnerabilities across 18 departments. All critical weaknesses found during the trial have been remediated, and the government is now investing an additional £24 million to expand AI-powered cyber defences. Additionally, Prime Minister Andy Burnham ordered a review of government cyber defences following indications that an attack on the Department for Work and Pensions was enabled using AI tools.",
+  "why_it_matters": "Organisations leveraging AI for defensive security testing must manage the dual-use risk that threat actors can similarly exploit AI tools to enable cyberattacks against critical infrastructure.",
+  "quotes": [
+    {
+      "text": "Artificial intelligence tools used ⁠by ⁠the British government to test its cyber defences identified more than 1300 security vulnerabilities across 18 government departments, ‌a spokesperson for the Department ‌for ‌Culture, Media and Sport ‌said.",
+      "supports": "summary"
+    },
+    {
+      "text": "Prime Minister Andy Burnham said there ​were indications that a cyberattack on Britain's Department for Work and Pensions had been enabled using AI ‌tools and ⁠he ordered a ​review of government cyber defences",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates both the defensive utility and malicious dual-use risks of AI in cyber operations at a national government level.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "244f1c00a1ae6d4f3e4075a0d5d9325819c07c42e56e82b3d6eba6a5b667b713",
+    "textChars": 1290,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:14.770Z",
+    "attempts": 1
+  }
+}

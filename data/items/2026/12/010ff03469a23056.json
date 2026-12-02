@@ -1,0 +1,57 @@
+{
+  "id": "010ff03469a23056",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/smartsheet-supports-claude-auto-connect-giving-teams-instant-access-to-smartsheet-in-claude",
+  "title": "Smartsheet Supports Claude Auto-Connect, Giving Teams Instant Access to Smartsheet in Claude",
+  "publishedAt": "2026-12-02T02:24:58.241Z",
+  "fetchedAt": "2026-12-02T15:50:31.987Z",
+  "status": "summarised",
+  "headline": "Smartsheet supports Claude auto-connect with admin oversight controls",
+  "summary": "Smartsheet has announced general availability for Claude auto-connect, allowing administrators to authorize the Smartsheet connector once for entire teams or departments. The integration enforces existing role-based access policies, sharing controls, and audit logging to maintain IT oversight. Admins can control which roles receive the connector and enforce authentication via Okta or Claude.",
+  "why_it_matters": "Claude auto-connect helps IT leaders scale AI adoption across teams while retaining centralized governance and enforcing existing enterprise permissions.",
+  "quotes": [
+    {
+      "text": "Admins set up the connection once and manage permissions all in one place, so teams can work with their Smartsheet data in Claude right away without sacrificing IT oversight.",
+      "supports": "summary"
+    },
+    {
+      "text": "Claude auto-connect helps IT leaders move AI adoption beyond individual early adopters to entire teams, without sacrificing oversight.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It describes a vendor product feature enabling enterprise admin controls for AI integrations, which is relevant for IT governance but does not change regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "eeb2254a9f25e87856244d1f2a2b36a3636732e6c5fec2166170a5461c371864",
+    "textChars": 4784,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:40.303Z",
+    "attempts": 1
+  }
+}

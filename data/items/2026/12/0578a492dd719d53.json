@@ -1,0 +1,64 @@
+{
+  "id": "0578a492dd719d53",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "publishedAt": "2026-12-01T16:30:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:36.803Z",
+  "status": "summarised",
+  "headline": "OpenAI and AWS expand partnership for enterprise AI deployment and security",
+  "summary": "OpenAI and AWS are expanding their partnership to help enterprises deploy AI and strengthen cyber defences using OpenAI models on Amazon Bedrock. The collaboration includes introducing GPT-6 Cyber models for red teaming and penetration testing, offering up to $25 million in credits for essential services, and integrating AWS Continuum with OpenAI models for vulnerability prioritisation and patching. Additionally, the companies launched a joint forward-deployed engineering program and local data center deployment options for regulated entities.",
+  "why_it_matters": "Organisations adopting enterprise AI and automated cyber defences must balance operational efficiency with rigorous security controls, data sovereignty requirements, and human oversight in remediation decisions.",
+  "quotes": [
+    {
+      "text": "Eligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT‑6 Luna through Daybreak Blue to find exploitable flaws in their applications and test their defenses.",
+      "supports": "summary"
+    },
+    {
+      "text": "By automating routine discovery and remediation tasks, our engineers can focus on more complex policy and operational decisions that require human judgment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-03-31",
+      "what": "Credits expire",
+      "quote": "Credits expire March 31, 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces enterprise product integrations and cybersecurity tooling, which have operational relevance for financial institutions but do not directly alter regulatory compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "d075ef12e09f555a9851d1319faa132bab4a0c9b403972dd8a9b9bb24956a72f",
+    "textChars": 4857,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:51.542Z",
+    "attempts": 1
+  }
+}

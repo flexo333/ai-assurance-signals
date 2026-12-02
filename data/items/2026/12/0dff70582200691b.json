@@ -1,0 +1,55 @@
+{
+  "id": "0dff70582200691b",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/bipartisan-ai-holiday-is-over-violi-picks-a-fight-on-delays",
+  "title": "Bipartisan AI holiday is over; Violi picks a fight on delays",
+  "publishedAt": "2026-12-01T19:15:49.000Z",
+  "fetchedAt": "2026-12-02T15:50:35.823Z",
+  "status": "summarised",
+  "headline": "Bipartisan AI committee consensus breaks over legislative delays",
+  "summary": "The political consensus surrounding the Joint Select Committee on AI has broken down following the release of its final report. The opposition criticised the federal government for ongoing delays in drafting artificial intelligence legislation.",
+  "why_it_matters": "Delays in federal AI legislation leave Australian organisations operating without clear statutory guardrails, heightening regulatory uncertainty for risk and compliance professionals.",
+  "quotes": [
+    {
+      "text": "The bipartisanship that characterised the Joint Select Committee on AI’s (JSCAI) work has shattered just days after its final report was published, with the opposition lashing government for delays in drafting legislation.",
+      "supports": "summary"
+    },
+    {
+      "text": "Liberal committee member Aaron Violi, the Coalition spokesman on Technology and Innovation, said artificial intelligence had been a key national issue for four years, but the government had been slow to act at every turn",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Reflects political friction and delays regarding federal AI legislation in Australia, though it does not introduce new regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "ad377229146f6b44ed7b133268045dcad36e0709efd777f2401fa57dc6ee3596",
+    "textChars": 667,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:25.075Z",
+    "attempts": 1
+  }
+}

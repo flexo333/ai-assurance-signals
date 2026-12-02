@@ -1,0 +1,58 @@
+{
+  "id": "b2e80b73d3b52e75",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/social-medias-ai-chatbots-can-now-shape-our-conversations-but-researchers-struggle-to-study-what-they-are-saying-296883",
+  "title": "Social media’s AI chatbots can now shape our conversations – but researchers struggle to study what they are saying",
+  "publishedAt": "2026-12-01T16:51:09.000Z",
+  "fetchedAt": "2026-12-02T15:50:35.383Z",
+  "status": "summarised",
+  "headline": "Research barriers and transparency gaps for social media AI chatbots",
+  "summary": "Social media platforms increasingly use integrated AI chatbots to write replies and shape public and private conversations. Independent researchers struggle to study these AI interactions due to closed data access and privacy restrictions, creating a 'black box' effect. While platforms analyse these conversations internally for moderation or advertising, external oversight remains limited.",
+  "why_it_matters": "The lack of independent data access prevents researchers from auditing platform AI outputs and online harms, impacting how governments and regulators hold companies accountable.",
+  "quotes": [
+    {
+      "text": "Independent research is essential to understanding online harms, to deciding how governments respond, and to shaping the rules that hold platforms to account.",
+      "supports": "summary"
+    },
+    {
+      "text": "As platforms produce more content through AI, independent researchers need to be able to study the full range of activity hosted on them.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights a critical transparency and governance challenge for social media AI deployment, though it is an analytical commentary rather than a direct regulatory mandate.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "202f46a1d190b47f8807429a0d6d1f3fa952ae2c88d32abb8a4d2b97bf89ccae",
+    "textChars": 5664,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:47.941Z",
+    "attempts": 1
+  }
+}

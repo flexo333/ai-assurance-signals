@@ -1,0 +1,57 @@
+{
+  "id": "dd73a53e0d35702b",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/anthropics-ai-has-poked-new-holes-in-global-cyber-security-how-worried-should-we-be-298001",
+  "title": "Anthropic’s AI has poked new holes in global cyber security. How worried should we be?",
+  "publishedAt": "2026-12-02T01:18:26.000Z",
+  "fetchedAt": "2026-12-02T15:50:33.382Z",
+  "status": "summarised",
+  "headline": "Anthropic AI research exposes potential vulnerabilities in post-quantum standards",
+  "summary": "Anthropic published research describing how an unreleased version of its Claude AI discovered a theoretical method to attack two widely rolled-out post-quantum cryptography standards, ML-KEM and ML-DSA. While the company stated the method cannot currently be turned into a practical attack and poses no immediate risk, the findings reduced its confidence in the underlying mathematics. Independent cryptographers recommend continuing the transition to the new standards despite the theoretical findings.",
+  "why_it_matters": "Organisations migrating to post-quantum encryption standards must monitor evolving AI-driven attack capabilities and ensure their systems can adapt to changing cryptographic guidance.",
+  "quotes": [
+    {
+      "text": "In one of four new papers published this week, Anthropic described how a quantum computer could, in theory, attack two advanced cyber security standards using a method discovered by unreleased versions of its flagship AI tool, Claude.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations need more than one way to keep sensitive information private and verify that records are genuine, especially when those records need to remain secure for decades.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights AI's potential to undermine newly deployed post-quantum cryptography standards, directly impacting national cybersecurity guidance and institutional risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "801fddaeef10090a46cdba6892ff55377230962c0a3678d75b89cae2a1d00713",
+    "textChars": 5252,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:53:03.023Z",
+    "attempts": 1
+  }
+}

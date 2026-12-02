@@ -1,0 +1,56 @@
+{
+  "id": "f9a3b6dac6eda024",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/italys-ai-act-framework-takes-shape-what-legislative-decree-no-179-2026-means-for-organizations",
+  "title": "Italy's AI Act framework takes shape: What Legislative Decree No. 179/2026 means for organizations",
+  "publishedAt": "2026-10-26T15:54:35.628Z",
+  "fetchedAt": "2026-12-02T15:50:41.168Z",
+  "status": "summarised",
+  "headline": "Italy establishes national AI Act framework via Legislative Decree No. 179/2026",
+  "summary": "Italy's Legislative Decree No. 179 entered into force, establishing the national framework for the EU Artificial Intelligence Act. The decree designates the Agency for Digital Italy (AgID) as the notifying authority and the National Cybersecurity Agency (ACN) as the primary market surveillance authority. It assigns specific supervisory, investigative, and enforcement roles to these bodies to manage compliance and high-risk AI systems.",
+  "why_it_matters": "Organisations operating under the framework must navigate specific national supervisory authorities, conformity assessment procedures, and market surveillance powers such as unannounced inspections.",
+  "quotes": [
+    {
+      "text": "Italy's national framework for the EU Artificial Intelligence Act took a decisive step forward 23 Oct., as Legislative Decree No. 179 entered into force.",
+      "supports": "summary"
+    },
+    {
+      "text": "ACN is the main market surveillance authority for AI systems and the single point of contact with EU institutions. It holds investigative and enforcement powers, including the power to inspect testing in real-world conditions, also without prior notice.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Details national implementation of the EU AI Act, establishing important precedents for competent authorities and market surveillance powers in Europe.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "fcf6fb899075445b38f3dfda1fd3ce0f84d4cb538562dba41ec5c8837173679d",
+    "textChars": 1900,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:56:30.116Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "c4b770a1e1b581fe",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/infosys-becomes-the-world-s-first-organisation-to-achieve-cmmi-ai-maturity-aim-level-5",
+  "title": "Infosys Becomes the World’s First Organisation to Achieve CMMI AI Maturity (AIM) Level 5",
+  "publishedAt": "2026-12-02T03:19:12.621Z",
+  "fetchedAt": "2026-12-02T15:50:31.883Z",
+  "status": "summarised",
+  "headline": "Infosys achieves world first CMMI AI Maturity Level 5 assessment",
+  "summary": "Infosys has become the first organisation to reach Maturity Level 5 of the CMMI AI Maturity (AIM) Model, as assessed by Benchmarked Pty Ltd. The evaluation sampled more than 1,000 projects globally to examine how AI is governed, deployed, and measured across service lines. The milestone reflects the integration of responsible AI governance, risk management, and continuous improvement into the software engineering lifecycle.",
+  "why_it_matters": "Organisations seeking to assure enterprise AI deployments can look to structured benchmarks like the CMMI AIM model to validate their responsible AI governance, risk management, and scaling practices.",
+  "quotes": [
+    {
+      "text": "The assessment recognised Infosys’ focus on adopting mature AI practices and integrating responsible AI governance and risk management into the software engineering lifecycle through use of AI tools and platforms.",
+      "supports": "summary"
+    },
+    {
+      "text": "The milestone demonstrates Infosys’ structured approach to scaling AI across the software engineering lifecycle, with a focus on responsible governance, continuous improvement, and predictable, quality-driven outcomes.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "First global enterprise deployment of the CMMI AI Maturity Level 5 standard, though primarily a vendor milestone rather than a regulatory or legal change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c409c4ea4d9d7e0915084a2c6370f91e1b2080ce92c0631282edd50a81b5324c",
+    "textChars": 3590,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:35.333Z",
+    "attempts": 1
+  }
+}

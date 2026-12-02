@@ -1,0 +1,55 @@
+{
+  "id": "281bdc3274f4594a",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-is-writing-police-reports-but-studies-find-it-doesnt-save-time-and-can-introduce-errors-even-when-officers-review-them-295389",
+  "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
+  "publishedAt": "2026-12-01T13:40:14.000Z",
+  "fetchedAt": "2026-12-02T15:50:37.507Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights critical operational and evidentiary risks of deploying generative AI in law enforcement and criminal justice contexts.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.1",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "2f5ad171dfbc6df9c18e831a69148ae245bb40b767b764c37590b95327ecc972",
+    "textChars": 8824,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:55:14.935Z",
+    "attempts": 2
+  }
+}

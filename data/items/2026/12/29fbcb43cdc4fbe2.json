@@ -1,0 +1,57 @@
+{
+  "id": "29fbcb43cdc4fbe2",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "publishedAt": "2026-12-01T10:25:16.000Z",
+  "fetchedAt": "2026-12-02T15:50:41.842Z",
+  "status": "summarised",
+  "headline": "Anthropic lattice cryptography breakthrough poses no immediate security threat",
+  "summary": "Anthropic published research detailing a new algorithm that solves math problems underpinning post-quantum cryptography standards faster than previous methods, but only for very large key sizes. Both Anthropic and an expert panel confirmed the findings have no practical, real-world consequences for current security systems. Experts emphasized that the theoretical attack requires impossible computational power and non-existent quantum hardware, advising organisations to continue migrating to post-quantum standards.",
+  "why_it_matters": "While the finding lowers long-term confidence in structured lattices, organisations should continue their transition to post-quantum standards without delay because deferring migration exposes them to far more immediate threats.",
+  "quotes": [
+    {
+      "text": "The results do not have practical, real-world consequences for today's security systems,",
+      "supports": "summary"
+    },
+    {
+      "text": "Both Anthropic and a newly formed panel of 21 cryptography experts agree: don't slow down the switch to post-quantum standards.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Advances in AI-driven cryptographic analysis are notable for frontier risk, but the findings currently have no practical impact on production security systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "11621c50d485f7024fe73a60c96fed53982e8f00ff2feecf5435166d049cc68c",
+    "textChars": 4000,
+    "textSource": "feed",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:55:42.201Z",
+    "attempts": 1
+  }
+}

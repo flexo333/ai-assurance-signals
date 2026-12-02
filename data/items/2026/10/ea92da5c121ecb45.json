@@ -1,0 +1,54 @@
+{
+  "id": "ea92da5c121ecb45",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/building-chatgpt-ad-stack",
+  "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+  "publishedAt": "2026-10-21T07:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:47.828Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides detailed technical architecture and risk mitigation strategies for conversational AI advertising systems, though it is a proprietary vendor implementation detail rather than a formal standard or regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0618c3ae2e8290880ca8dc5d9110daeee05cb05cffcce52c73b07fb68ed37e7d",
+    "textChars": 19032,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:57:52.739Z",
+    "attempts": 2
+  }
+}

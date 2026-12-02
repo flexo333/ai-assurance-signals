@@ -1,0 +1,58 @@
+{
+  "id": "2f8b1b3f46dff15a",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/feature/frontier-ai-is-rewriting-cyber-risk-four-critical-considerations-630663",
+  "title": "Frontier AI Is Rewriting Cyber Risk: Four Critical Considerations",
+  "publishedAt": "2026-12-01T19:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:35.130Z",
+  "status": "summarised",
+  "headline": "Frontier AI and Cyber Resilience: Four Critical Considerations for Boards",
+  "summary": "Frontier AI models with advanced reasoning and software development capabilities are drastically accelerating cyber attacks, prompting warnings from Australian regulators including ASIC, APRA, and the ASD. Organisations face acute challenges around shadow AI use, supply chain dependencies on AI vendors, and compressed vulnerability remediation timelines. To meet these governance expectations, boards must demand verifiable evidence that cyber controls and fundamentals are operating effectively at machine speed.",
+  "why_it_matters": "Australian regulators expect boards to actively oversee cyber resilience and treat foreign ownership and third-party AI risks as critical governance issues, making mere assurances or static dashboards insufficient.",
+  "quotes": [
+    {
+      "text": "Regulators have noticed. In the space of a few months, the Australian Securities and Investments Commission (ASIC), the Australian Prudential Regulation Authority (APRA) and the Australian Signals Directorate (ASD) have all issued warnings.",
+      "supports": "summary"
+    },
+    {
+      "text": "It has made clear that boards need evidence their cyber basics are working, and assurances alone won't cut it. A dashboard of blocked threats won't satisfy a director who wants to know whether your controls actually work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Synthesises recent Australian regulatory expectations from ASIC, APRA, and ASD on frontier AI cyber risks for boards and risk professionals.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "b5aad9e70953cf628c4cf15c195f1fedea28b06110d7c2a94446f43e543570c0",
+    "textChars": 6077,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:28.935Z",
+    "attempts": 1
+  }
+}

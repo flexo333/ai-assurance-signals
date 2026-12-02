@@ -1,0 +1,64 @@
+{
+  "id": "34e28c5a51fcb7b7",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-matt-garmans-keynote-takes-on-trust-cost-and-security-to-get-ai-agents-out-of-the-pilot-phase",
+  "title": "AWS re:Invent 2026: Matt Garman's keynote takes on trust, cost and security to get AI agents out of the pilot phase",
+  "publishedAt": "2026-12-01T23:34:24.455Z",
+  "fetchedAt": "2026-12-02T15:50:32.884Z",
+  "status": "summarised",
+  "headline": "AWS re:Invent 2026: New governance, trust, and cost controls for AI agents",
+  "summary": "AWS CEO Matt Garman used his re:Invent 2026 keynote to announce new enterprise AI tools aimed at addressing trust, cost, and security challenges in moving AI agents from pilots to production. Key releases include the Amazon Ergo open-weight model, Bedrock Gateway for spend limits and routing, and AWS Greenlight for deterministic policy enforcement. The announcements provide technical mechanisms to help regulated organisations maintain boundary controls, audit trails, and cost governance over autonomous systems.",
+  "why_it_matters": "For Australian and New Zealand organisations navigating APRA CPS 230 operational risk requirements and Privacy Act obligations regarding automated decisions, deterministic guardrails like Greenlight and audit tools offer defensible mechanisms to transition AI agents into production safely.",
+  "quotes": [
+    {
+      "text": "AWS CEO, Matt Garman, used his re:Invent 2026 keynote to tackle the three things he says are stopping businesses from handing real work to AI agents: trust, cost and security.",
+      "supports": "summary"
+    },
+    {
+      "text": "The timing for ANZ is almost uncanny. From 10 December 2026, Australia's Privacy Act requires organisations to explain in their privacy policies when they use personal information in substantially automated decisions that significantly affect people.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Australia's Privacy Act requirements regarding explanations of substantially automated decisions take effect.",
+      "quote": "From 10 December 2026, Australia's Privacy Act requires organisations to explain in their privacy policies when they use personal information in substantially automated decisions that significantly affect people."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Introduces major cloud-native technical controls—such as deterministic policy enforcement and automated audit tracking—that directly address AI operational risk and regulatory compliance for financial institutions and regulated entities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f998715967aae6c3a09c9372cad9ef22409d89c06403418b13159596f3bf3799",
+    "textChars": 17906,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:53:39.853Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "3e87ee9a233e0b43",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+  "title": "Building the next cognitive network",
+  "publishedAt": "2026-12-01T15:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:40.265Z",
+  "status": "summarised",
+  "headline": "Mitigating silent cognitive failures in multi-agent AI systems",
+  "summary": "As organisations increasingly adopt multi-agent AI systems, research highlights the risk of silent cognitive failures where agents coordinate smoothly on the surface while reaching incorrect conclusions. To address this, open-source frameworks such as SCOPE, ACCORD, and CONCORD have been introduced to establish intent contracts, coordinate decisions, and observe reasoning traces. These tools aim to move multi-agent architectures from mere connectivity to coordinated intelligence.",
+  "why_it_matters": "Organisations deploying multi-agent AI systems must implement cognitive observability and explicit intent contracts rather than relying on standard operational monitoring, which fails to detect when agents reach a false consensus.",
+  "quotes": [
+    {
+      "text": "Without this, even connected systems can fail silently—when the systems run as designed but the reasoning breaks.",
+      "supports": "summary"
+    },
+    {
+      "text": "To understand where reasoning breaks down, a multi-agent system (MAS) must be cognitively observed, says Pandey.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces open-source observability and governance tools for multi-agent systems, though it originates from vendor-backed custom content rather than formal regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "175dfd78230b86974d0bc22266b4c128bed007cf8950a8ef36b4fc6aff280044",
+    "textChars": 7937,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:54:56.609Z",
+    "attempts": 1
+  }
+}

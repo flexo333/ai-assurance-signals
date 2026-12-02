@@ -1,0 +1,58 @@
+{
+  "id": "7b8185bb33e0bdd0",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/claude-opus-5",
+  "title": "Introducing Claude Opus 5",
+  "publishedAt": "2026-07-24T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:46.187Z",
+  "status": "summarised",
+  "headline": "Anthropic releases Claude Opus 5 with updated safety safeguards and cyber classifiers",
+  "summary": "Anthropic has released Claude Opus 5, a new AI model offering high performance on coding, knowledge work, and scientific research tasks. The release includes safety evaluations conducted with private-sector and government partners, alongside updated cyber classifiers and a Cyber Verification Program. The model's safety architecture allows vulnerability finding in source code while blocking binary-based vulnerability scanning and exploit generation.",
+  "why_it_matters": "Organisations adopting advanced models must account for updated safeguard mechanisms, such as default fallback options to previous models when requests are flagged by safety classifiers.",
+  "quotes": [
+    {
+      "text": "During pre-deployment testing, our automated behavioral audit found Opus 5 to be our most aligned model to date",
+      "supports": "summary"
+    },
+    {
+      "text": "In Claude.ai , Claude Code, and Claude Cowork, any flagged requests will fall back to Opus 4.8 by default.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release of a major frontier model with specific safety classifications and verification programs, though primarily a product launch, carries governance relevance for enterprise deployment and guardrails.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "38c9c779cce2908aa9cc17abc80a8bf165805827de76034ebd565f7c4d291de7",
+    "textChars": 8494,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:59:05.578Z",
+    "attempts": 2
+  }
+}

@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-26T01:11:33.705Z",
   "fetchedAt": "2026-11-26T02:26:50.570Z",
   "status": "summarised",
-  "headline": "Harrison.ai Releases Harrison.Rad 2 Radiology Foundation Model in Research Preview",
-  "summary": "Harrison.ai has introduced Harrison.Rad 2, a unified foundation model capable of drafting clinical reports for 2D X-ray and 3D CT studies. The model features visual grounding to link written findings to specific image locations and is currently available in a research preview. Additionally, the company launched FrontierOS, an agentic reporting system already deployed in production by a teleradiology practice.",
-  "why_it_matters": "The integration of visual grounding and human-in-the-loop verification features in clinical AI models highlights evolving standards for ensuring radiologist oversight and diagnostic accuracy in automated reporting workflows.",
+  "headline": "Harrison.ai Launches Harrison.Rad 2 Radiology Foundation Model",
+  "summary": "Global health AI company Harrison.ai has introduced Harrison.Rad 2, a unified radiology foundation model capable of drafting clinical reports for 2D x-rays and 3D CT studies. The model features visual grounding to link written statements directly to image locations and was evaluated on mock radiology fellowship exams and clinical question answering. The company also launched FrontierOS, an agentic dictation system currently deployed in active production by a US teleradiology practice.",
+  "why_it_matters": "Organisations deploying clinical AI must ensure systems maintain human oversight and rigorous validation across multiple imaging modalities and workflows.",
   "quotes": [
     {
-      "text": "Harrison.Rad 2, launched in research preview today, represents a significant leap for radiology AI research and the future of patient care and diagnosis.",
+      "text": "Harrison.Rad 2, a unified radiology foundation model that can draft clinical reports for 2D x-ray and 3D CT studies.",
       "supports": "summary"
     },
     {
-      "text": "Rather than simply drafting reports, it introduces visual grounding, linking specific written statements directly to the corresponding location on the image so clinicians can quickly and accurately review findings.",
+      "text": "With Harrison.Rad 2, we are demonstrating how a single model can reason across multiple modalities while keeping the radiologist firmly in control.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,33 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "boards",
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 2,
-    "significance_reason": "The release represents a technical advancement in clinical AI with specific features for human-in-the-loop verification, though it is currently in research preview.",
+    "significance": 3,
+    "significance_reason": "Announces a major new clinical foundation model and agentic workflow tool from a prominent Australian health-AI developer, demonstrating advanced evaluation and multimodal capabilities.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
     "sourceSha256": "f65b06bf3b9407b84e2c871e9185d9bbbb003399046432abdd6c44cd512e5870",
     "textChars": 4052,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:27:38.617Z",
-    "attempts": 1
+    "analysedAt": "2026-12-02T15:51:08.798Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

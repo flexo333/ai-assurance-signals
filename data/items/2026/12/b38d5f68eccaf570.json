@@ -1,0 +1,58 @@
+{
+  "id": "b38d5f68eccaf570",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/cloudera-introduces-maui-bringing-agentic-ai-to-enterprise-data-wherever-it-runs",
+  "title": "Cloudera Introduces Maui, Bringing Agentic AI to Enterprise Data Wherever It Runs",
+  "publishedAt": "2026-12-02T01:44:22.362Z",
+  "fetchedAt": "2026-12-02T15:50:32.102Z",
+  "status": "summarised",
+  "headline": "Cloudera launches Maui multi-agent interface for enterprise data",
+  "summary": "Cloudera has announced the general availability of Maui, a multi-agent interface designed to coordinate specialised AI agents across hybrid, on-premises, sovereign, and air-gapped data environments. The platform allows users to interact with enterprise data using natural language while operating within existing access policies and governance frameworks. Maui requires user approval before executing proposed changes and maintains security through a shared metadata and governance model.",
+  "why_it_matters": "Australian organisations managing sensitive data across on-premises and sovereign environments can deploy agentic AI workflows locally without relocating massive data volumes to the public cloud.",
+  "quotes": [
+    {
+      "text": "Maui enables users, from data engineers to business analysts, to interact with enterprise data through natural language prompts, coordinating specialised agents across Cloudera and partner services.",
+      "supports": "summary"
+    },
+    {
+      "text": "With Maui and Anywhere Cloud, we’re bringing specialised AI agents directly to where enterprise data already lives, whether that’s on-premises or in the cloud, so teams can move at AI speed without compromising governance, security, or control",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "A vendor product launch introducing hybrid governance and human-in-the-loop controls for agentic AI deployments, with direct relevance to Australian sovereign data requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "708269ddabb5b1231840015ff59040a736edb8ee7c21c05ea556800a36c588d6",
+    "textChars": 4754,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:52:50.337Z",
+    "attempts": 1
+  }
+}

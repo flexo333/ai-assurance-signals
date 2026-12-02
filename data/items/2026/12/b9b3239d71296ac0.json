@@ -1,0 +1,59 @@
+{
+  "id": "b9b3239d71296ac0",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-299mr-asic-warns-consumers-about-ai-generated-cold-calls-from-super-support-australia-and-national-super-support",
+  "title": "26-299MR ASIC warns consumers about AI-generated cold calls from Super Support Australia and National Super Support",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-02T15:50:32.102Z",
+  "status": "summarised",
+  "headline": "ASIC warns consumers over deceptive AI voice agent superannuation cold calls",
+  "summary": "The Australian Securities and Investments Commission issued a public warning notice against Spark Marketing Group for operating an AI voice agent that cold-called consumers about superannuation. The AI agent, named 'Alex', failed to voluntarily disclose its non-human nature, instead posing as a survey and free review while harvesting personal data for sale as leads. ASIC suspects this conduct breaches the ASIC Act 2001 regarding misleading or deceptive conduct.",
+  "why_it_matters": "Financial services firms must ensure their customer acquisition and lead generation channels strictly manage AI disclosure and transparency risks to avoid regulatory enforcement.",
+  "quotes": [
+    {
+      "text": "ASIC has reasonable grounds to suspect that Spark Marketing Group Pty Ltd (ACN 687 416 048) (Spark Marketing) may have engaged in misleading or deceptive conduct in contravention of s12DA(1) of the Australian Securities and Investments Commission Act 2001 (Cth) in relation to the use of artificial intelligence (AI) technology to cold-call consumers",
+      "supports": "summary"
+    },
+    {
+      "text": "ASIC is concerned that consumers may be misled that they are being called for a survey and screened for a superannuation review, when the purpose of the calls is to obtain consumers’ information to be sold as “leads”.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Direct regulatory enforcement action by ASIC targeting deceptive AI voice agents in the Australian financial services sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "23ce6c43311fd40fc2cbf50a90d53b8e3a81eb3d05575745a6e2e0f09a75ba23",
+    "textChars": 2756,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-02T15:53:26.054Z",
+    "attempts": 1
+  }
+}
