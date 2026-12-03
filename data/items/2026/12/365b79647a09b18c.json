@@ -1,0 +1,63 @@
+{
+  "id": "365b79647a09b18c",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/how-do-mathematicians-verify-a-proof-developments-in-ai-are-disrupting-a-centuries-old-process-298073",
+  "title": "How do mathematicians verify a proof? Developments in AI are disrupting a centuries-old process",
+  "publishedAt": "2026-12-03T13:38:13.000Z",
+  "fetchedAt": "2026-12-03T20:21:40.720Z",
+  "status": "summarised",
+  "headline": "AI-assisted mathematical proofs disrupt traditional verification norms",
+  "summary": "Mathematician Levent Alpöge announced he proved a generalization of the Riemann hypothesis using Anthropic's Claude chatbot, producing millions of lines of computer code that he did not fully understand. Within a day, the Lean and Mathlib communities independently verified the proof. The event sparked concerns about the premature release of proofs and the challenge of verifying AI-assisted work where authors lack a full understanding of the underlying mathematics.",
+  "why_it_matters": "Organisations adopting AI for complex technical generation must account for the governance challenge of verifying outputs when human authors or operators do not fully understand the underlying logic or methods.",
+  "quotes": [
+    {
+      "text": "Then, on Nov. 20, 2026, mathematician Levent Alpöge announced that , working with Anthropic’s AI chatbot Claude, he’d proved the conjecture.",
+      "supports": "summary"
+    },
+    {
+      "text": "Within a day of Alpöge’s announcement, the Lean and Mathlib communities had independently verified both the statement of the Riemann hypothesis and its proof. But Alpöge acknowledges releasing the proof before mastering much of its mathematics.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-20",
+      "what": "Mathematician Levent Alpöge announced he proved the conjecture using Anthropic's Claude chatbot",
+      "quote": "Then, on Nov. 20, 2026, mathematician Levent Alpöge announced that , working with Anthropic’s AI chatbot Claude, he’d proved the conjecture."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights emerging verification and assurance challenges for AI-generated complex outputs, though it is an opinion piece on an academic event rather than a regulatory or binding standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "ce1154c31614c42fe25799aa5fcdf808a1b811944bd99d6d14c966fe97036b57",
+    "textChars": 6501,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:23:56.041Z",
+    "attempts": 1
+  }
+}

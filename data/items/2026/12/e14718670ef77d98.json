@@ -1,0 +1,57 @@
+{
+  "id": "e14718670ef77d98",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/finding-logic-bugs",
+  "title": "Finding logic bugs without general-purpose bug oracles",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:48.602Z",
+  "status": "summarised",
+  "headline": "Anthropic research evaluates LLMs for finding software logic bugs",
+  "summary": "Anthropic researchers published a study evaluating how effectively large language models can discover software logic bugs without general-purpose bug oracles. The researchers tested multiple methods against a benchmark of 21 historical logic bugs and used agentic code review to find previously unknown zero-day vulnerabilities in targets including Caliptra and macOS. The findings indicate that simpler techniques, such as running an agentic code review harness, outperform complex setups like LLM-driven fuzzing or symbolic execution.",
+  "why_it_matters": "Organisations securing complex codebases can leverage autonomous LLM agent reviews to discover logic and type-safety vulnerabilities that traditional automated fuzzers and memory-safety sanitizers miss.",
+  "quotes": [
+    {
+      "text": "In this post, we describe and evaluate several ways of using LLMs to identify logic bugs.",
+      "supports": "summary"
+    },
+    {
+      "text": "We therefore recommend that defenders start by applying the simple techniques discussed below to their own codebases before investing in specialized tooling.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Evaluates technical AI capabilities and security assurance methods for bug discovery, but does not alter direct regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "fb5fb9c10c88bc20e2f2ec8f6f3100578251322cccbdd297dd0f561175a8fdd0",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:30:51.843Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "73b40e42bcde4e55",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-industry-news/strategy/sailpoint-collaborates-with-aws-to-secure-and-govern-ai-agent-identities-in-real-time",
+  "title": "SailPoint Collaborates with AWS to Secure and Govern AI Agent Identities in Real-time",
+  "publishedAt": "2026-12-03T01:32:31.620Z",
+  "fetchedAt": "2026-12-03T20:21:44.720Z",
+  "status": "summarised",
+  "headline": "SailPoint and AWS collaborate on real-time AI agent identity governance",
+  "summary": "SailPoint has announced new integrations with Amazon Web Services to secure enterprise AI adoption, manage non-human identities, and unify cloud access governance. The tooling provides runtime policy control using Amazon Bedrock AgentCore Gateway, automated AI agent discovery, and credential protection across AWS environments. These integrations aim to give security teams visibility and control over autonomous agents and their permissions.",
+  "why_it_matters": "Organisations deploying autonomous AI agents need automated runtime policy guardrails and unified identity management to maintain security and regulatory compliance as machine access scales.",
+  "quotes": [
+    {
+      "text": "SailPoint, Inc. (Nasdaq: SAIL ), a leader in enterprise identity security, today announced a suite of new integrations with Amazon Web Services (AWS) designed to secure enterprise AI adoption, manage non-human identities, and unify cloud access governance across multi-account AWS environments.",
+      "supports": "summary"
+    },
+    {
+      "text": "By combining the power and flexibility of AWS infrastructure with SailPoint’s identity security leadership, we are giving joint customers the confidence to scale autonomous agents on Amazon Bedrock while maintaining strict zero standing privilege principles.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor product integration launch providing operational controls for AI agents, but without altering baseline legal or regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ccb1e38d57b7a20077718a3d96c8d861aa9417706a9cbf31865ab2bf7acf2737",
+    "textChars": 5880,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:28:02.449Z",
+    "attempts": 1
+  }
+}

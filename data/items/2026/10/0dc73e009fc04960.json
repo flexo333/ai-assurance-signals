@@ -1,0 +1,53 @@
+{
+  "id": "0dc73e009fc04960",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/open-call-guest-investigators-life-sciences",
+  "title": "Open call for guest investigators in the life sciences",
+  "publishedAt": "2026-10-22T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:49.684Z",
+  "status": "summarised",
+  "headline": "Anthropic opens applications for guest life sciences investigators",
+  "summary": "Anthropic is inviting principal investigators from academic institutions, nonprofits, and government labs to apply as guest investigators to work with Anthropic researchers using Claude. Over an 8 to 12-week period, participants will collaborate on projects in areas such as causal human biology, drug discovery, and clinical science. Selected researchers will receive free access to Anthropic models and harnesses to produce open-source data, code, and analyses.",
+  "why_it_matters": "Organisations examining frontier AI applications in sensitive sectors like the life sciences can leverage structured research collaborations and verification programs to assess model utility and safety.",
+  "quotes": [
+    {
+      "text": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
+      "supports": "summary"
+    },
+    {
+      "text": "Scientists who would like direct access to our most capable publicly available models for biology can apply to join our Life Sciences Verification Program .",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It offers structured collaborative access to frontier models for life sciences research, but has limited direct regulatory or governance impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 4,
+    "sourceSha256": "6a394e863492902059f49eb03e65653d49bc227d161ca6ffd745cf69aef3182c",
+    "textChars": 2750,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:32:43.248Z",
+    "attempts": 2
+  }
+}

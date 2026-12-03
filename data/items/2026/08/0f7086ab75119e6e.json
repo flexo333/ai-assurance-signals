@@ -1,0 +1,58 @@
+{
+  "id": "0f7086ab75119e6e",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/Articles/2026/August/AI-bias-isnt-just-an-error-in-the-algorithm-its-a-chain-of-human-decisions",
+  "title": "AI bias isn't just an error in the algorithm. It's a chain of human decisions",
+  "publishedAt": "2026-08-20T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:52.126Z",
+  "status": "summarised",
+  "headline": "AI bias stems from human decisions across the development lifecycle",
+  "summary": "CSIRO Data61 researchers explain that AI bias is not merely a technical error but the result of a chain of human decisions made throughout the AI lifecycle. Studies show that AI models in recruitment exercises systematically favour certain demographics, reflecting historical inequalities and assumptions embedded in training data. Consequently, organisations deploying AI must implement robust governance, including assigned accountability, live system monitoring, and interdisciplinary approaches to manage risks.",
+  "why_it_matters": "Organisations adopting AI must establish stronger internal governance and accountability mechanisms—such as monitoring live systems and assigning risk review responsibilities—rather than relying solely on technical fixes for algorithmic bias.",
+  "quotes": [
+    {
+      "text": "The harms traced back to different points in the AI development lifecycle: non diverse training data, and neglected diversity and inclusion principles during design, development and deployment.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations that adopt AI also need stronger governance to monitor how the technology behaves. This could include, for example, having someone accountable for reviewing risk and responding to incidents and monitoring systems once they are live .",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides valuable framing from CSIRO Data61 on human accountability and governance in addressing AI bias, though it is commentary rather than a new standard or regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "1.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1209ca32f1056a4faca66a938675a01370b68aa4831f904a987799d26985f20b",
+    "textChars": 5392,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:34:17.622Z",
+    "attempts": 1
+  }
+}

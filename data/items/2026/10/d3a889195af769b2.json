@@ -1,0 +1,55 @@
+{
+  "id": "d3a889195af769b2",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/professional-ethical-considerations-ai-use-legal-practice",
+  "title": "Professional and Ethical Considerations for AI Use in Legal Practice",
+  "publishedAt": "2026-10-06T20:50:56.196Z",
+  "fetchedAt": "2026-12-03T20:21:52.126Z",
+  "status": "summarised",
+  "headline": "IAPP releases infographic on AI ethics and professional use in law",
+  "summary": "The International Association of Privacy Professionals published an infographic outlining professional and ethical considerations for AI use in legal practice. It maps key stakeholders, responsibilities, and decision-making factors to assist legal practitioners in navigating responsible AI deployment.",
+  "why_it_matters": "Legal and compliance professionals must carefully weigh professional duties and ethical obligations when deploying AI tools in practice.",
+  "quotes": [
+    {
+      "text": "The infographic illustrates the professional and ethical considerations associated with AI use in legal practice, including key stakeholders, responsibilities, and decision-making factors.",
+      "supports": "summary"
+    },
+    {
+      "text": "By mapping these interconnected elements, it highlights the complex environment legal professionals must navigate to use AI responsibly and effectively.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "General professional guidance infographic for legal practice with minor direct regulatory impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "81eed90f6a41f5b605c378ce9c3037d5c07f24057d5cb6ff6b560da879d10764",
+    "textChars": 907,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:34:03.316Z",
+    "attempts": 1
+  }
+}

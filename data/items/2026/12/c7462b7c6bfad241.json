@@ -1,0 +1,62 @@
+{
+  "id": "c7462b7c6bfad241",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+  "title": "Rethinking governance for AI at scale",
+  "publishedAt": "2026-12-03T14:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:40.558Z",
+  "status": "summarised",
+  "headline": "Rethinking AI governance at scale through structural integration",
+  "summary": "MIT Technology Review Insights surveyed 250 enterprise leaders across seven industries to examine AI governance preparedness, vendor requirements, and pre-deployment review rates. Mastercard chief AI and data officer Greg Ulrich highlights the need to embed supervision directly into workflows. The findings indicate that embedded AI governance is not yet universal across all sectors.",
+  "why_it_matters": "Organisations must move beyond bolted-on compliance and integrate AI governance directly into workflows by default as structural bedrock.",
+  "quotes": [
+    {
+      "text": "MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness.",
+      "supports": "summary"
+    },
+    {
+      "text": "The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-03",
+      "what": "Publication date of the article",
+      "quote": "December 3, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "This is a sponsored promotional article for a custom content report rather than a substantive new regulatory, legal, or operational framework.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "465a76cc65672059b605b8862570d8e451b9a0d278a1dd3f13ace0f9b6ca74b8",
+    "textChars": 2107,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:23:42.590Z",
+    "attempts": 1
+  }
+}

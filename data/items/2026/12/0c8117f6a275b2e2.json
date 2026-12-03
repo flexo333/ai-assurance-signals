@@ -1,0 +1,58 @@
+{
+  "id": "0c8117f6a275b2e2",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/2026-midterms",
+  "title": "Looking back on the 2026 midterms",
+  "publishedAt": "2026-12-03T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:44.998Z",
+  "status": "summarised",
+  "headline": "Anthropic reports on Claude usage and election safeguards during 2026 midterms",
+  "summary": "Anthropic analyzed user conversations on Claude.ai during the 2026 US midterms to understand how people use AI for political and voting information. The analysis showed that most users sought factual information or help comparing ballot options rather than asking the AI to make decisions. Anthropic's safety measures, including partnerships with Democracy Works and the Associated Press, directed users to reliable voting resources, while election-related abuse and policy violations remained rare.",
+  "why_it_matters": "Organisations deploying generative AI for public-facing use cases must implement robust safeguards, trusted data partnerships, and monitoring to ensure systems provide balanced information and resist political misuse during major elections.",
+  "quotes": [
+    {
+      "text": "During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse was extremely rare.",
+      "supports": "summary"
+    },
+    {
+      "text": "This underscores just how important it is for AI systems to provide accurate, even-handed, and timely information.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Provides empirical data and transparency from a frontier lab on election safeguards, usage patterns, and misuse mitigation during a major democratic event.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "5c7bc777e8e700198fabe8a706ddbcbb6930ea867a2efab95a767e0c3b3c5fd1",
+    "textChars": 8755,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:28:38.828Z",
+    "attempts": 1
+  }
+}

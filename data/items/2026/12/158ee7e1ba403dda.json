@@ -1,0 +1,57 @@
+{
+  "id": "158ee7e1ba403dda",
+  "sourceId": "cba",
+  "sourceName": "Commonwealth Bank (Newsroom, Technology & AI)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://commbank.com.au/articles/newsroom/2026/12/regional-business-innovation-skills-shortage.html",
+  "title": "Regional businesses turn to innovation as 85% report skills shortages",
+  "publishedAt": "2026-12-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:49.462Z",
+  "status": "summarised",
+  "headline": "CommBank event highlights regional AI adoption, productivity and data safeguards",
+  "summary": "Commonwealth Bank hosted a Business Masterclass on AI in Wagga Wagga, exploring how regional businesses are adopting AI automation to address skills shortages and productivity pressures. Business owners and bank representatives discussed practical applications ranging from financial analysis and marketing to audit procedures, while noting the need for appropriate safeguards around customer data and privacy.",
+  "why_it_matters": "Financial institutions supporting regional small businesses must balance enthusiasm for AI adoption with necessary safeguards around customer data and privacy.",
+  "quotes": [
+    {
+      "text": "CommBank Data Scientist Bradford Heap, who delivered the Wagga masterclass, said AI represented a significant opportunity for businesses but should be treated as a tool rather than a complete solution.",
+      "supports": "summary"
+    },
+    {
+      "text": "He said experimentation also needed appropriate safeguards around areas including customer data and privacy, along with an understanding of where human expertise remained necessary.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "A regional bank customer event and commentary piece discussing practical AI adoption and general data privacy safeguards by small businesses.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 4,
+    "sourceSha256": "4788efe63615701c125c2e9d51ed1f372857ac34ad4f024ffc9eb3e7e07512de",
+    "textChars": 6350,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:31:34.065Z",
+    "attempts": 1
+  }
+}

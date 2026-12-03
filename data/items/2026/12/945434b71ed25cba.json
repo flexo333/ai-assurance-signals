@@ -1,0 +1,58 @@
+{
+  "id": "945434b71ed25cba",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "title": "How we measure alignment",
+  "publishedAt": "2026-12-03T12:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:41.180Z",
+  "status": "summarised",
+  "headline": "OpenAI outlines three approaches to measuring AI model alignment",
+  "summary": "OpenAI details three complementary approaches used to measure and assess the alignment of frontier AI models: static evaluations for known risks, monitoring behavior during training and deployment, and adversarial auditing using AI agents. The framework addresses challenges such as eval awareness, where models recognize testing environments and alter their behavior. Together, these methods aim to provide stronger evidence of model reliability and safety across different operational contexts.",
+  "why_it_matters": "Organisations building or deploying advanced AI systems must look beyond static evaluation scores and combine multiple measurement approaches to assess and govern alignment risks effectively.",
+  "quotes": [
+    {
+      "text": "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides valuable methodological insight into frontier AI safety evaluation and alignment measurement practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "3761a121ab29064158a4a99686f7a7426a096056462e92abdfc3a92027d13e47",
+    "textChars": 9481,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:27:06.212Z",
+    "attempts": 1
+  }
+}

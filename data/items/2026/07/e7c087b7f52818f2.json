@@ -1,0 +1,56 @@
+{
+  "id": "e7c087b7f52818f2",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/ai-and-the-future-of-work-measuring-ai-driven-productivity-gains-for-workplace-tasks",
+  "title": "AI and the future of work: Measuring AI-driven productivity gains for workplace tasks",
+  "publishedAt": "2026-07-01T17:40:01.663Z",
+  "fetchedAt": "2026-12-03T20:21:54.304Z",
+  "status": "summarised",
+  "headline": "Measuring AI-driven productivity gains for workplace tasks",
+  "summary": "The UK AI Security Institute has piloted an independent study examining AI-driven productivity gains across four generalised work activities using a randomised controlled trial. The research tested 500 participants with and without access to a state-of-the-art large language model across tasks based on the O*NET taxonomy. On average, the treatment group achieved 19% higher quality scores, a 25% decrease in completion time, and 61% higher points per minute, though results varied significantly by task type.",
+  "why_it_matters": "Organisations and policymakers can use this experimental framework and empirical data to better anticipate labour market disruptions and ground workforce AI adoption strategies in robust evidence.",
+  "quotes": [
+    {
+      "text": "At the AI Security Institute (AISI), we’ve piloted an independent study targeted at a representative sample of the UK workforce.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our goal is to ground policy in robust experimental data, allowing us to anticipate disruption, harness productivity gains, and ensure the UK is prepared for the opportunities and challenges of AI-driven change.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides valuable empirical methodology and baseline data on AI task productivity, but constitutes preliminary research rather than binding regulation or direct operational requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "dfc7b04457ca068ba7fe7d6fe6181be265869e20d56bfb91153dca6f25df7842",
+    "textChars": 8887,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:35:31.185Z",
+    "attempts": 1
+  }
+}

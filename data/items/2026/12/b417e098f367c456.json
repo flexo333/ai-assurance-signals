@@ -1,0 +1,55 @@
+{
+  "id": "b417e098f367c456",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/ai-will-likely-come-under-eu-financial-supervision-regulators-say",
+  "title": "AI will likely come under EU financial supervision, regulators say",
+  "publishedAt": "2026-12-02T19:56:45.000Z",
+  "fetchedAt": "2026-12-03T20:21:48.138Z",
+  "status": "summarised",
+  "headline": "EU financial supervision may expand to AI companies, regulators warn",
+  "summary": "Regulators and central bankers have warned that artificial intelligence companies could eventually fall under European financial supervision as the technology becomes more embedded in financial markets. The remarks follow recent technology outages impacting finance firms, highlighting growing cyber disruption risks.",
+  "why_it_matters": "Local organisations operating across or interacting with European financial markets should monitor potential regulatory convergence between technology providers and financial supervision.",
+  "quotes": [
+    {
+      "text": "Artificial intelligence companies could eventually come under European financial supervision as their technology becomes increasingly embedded in financial markets, regulators and central bankers said",
+      "supports": "summary"
+    },
+    {
+      "text": "warning that cyber disruptions pose a growing risk to the industry.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Signals potential future regulatory expansion for AI firms in financial markets, though currently at the discussion and warning stage.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4b05101c909db9754db19b4583134ff57f85f7f41c97ea9edcf9cdb422183407",
+    "textChars": 689,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:29:56.387Z",
+    "attempts": 1
+  }
+}

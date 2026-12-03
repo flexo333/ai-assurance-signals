@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-25T18:00:00.000Z",
   "fetchedAt": "2026-11-25T23:33:59.560Z",
   "status": "summarised",
-  "headline": "Business and government lack clarity on AI workforce impacts",
-  "summary": "Four years into the artificial intelligence boom, corporate Australia and the federal government still do not know what the technology means for the future. Additionally, they remain uncertain about how many jobs will be lost.",
-  "why_it_matters": "The ongoing uncertainty surrounding workforce impacts highlights the need for Australian organisations to better assess and govern the broader socio-economic risks of their AI deployments.",
+  "headline": "Business and government lack clarity on AI job impacts",
+  "summary": "Four years into the AI boom, both the Australian government and corporate sector remain uncertain about the long-term implications of artificial intelligence and the potential scale of job losses. This persistent knowledge gap highlights ongoing challenges in workforce planning and strategic governance surrounding AI adoption.",
+  "why_it_matters": "Australian organisations face strategic and workforce risks as they govern AI deployments without clear forecasts of employment impacts.",
   "quotes": [
     {
       "text": "Four years into the AI boom, the government and corporate Australia still have no idea what AI means for the future and how many jobs will be lost.",
@@ -35,19 +35,23 @@
     ],
     "au_relevance": 3,
     "significance": 1,
-    "significance_reason": "General news commentary highlighting strategic uncertainty without introducing concrete regulatory obligations or operational standards.",
+    "significance_reason": "A high-level media commentary highlighting general strategic uncertainty in Australia without detailing specific regulatory or operational requirements.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "2ea0248e3e3f7f7c1ef7abecee2c4e7f0c1a0da3e8b05d64b0c411da07c2367b",
     "textChars": 147,
-    "textSource": "feed",
-    "extractMethod": null,
-    "analysedAt": "2026-11-25T23:42:27.475Z",
-    "attempts": 1
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-03T20:22:02.378Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

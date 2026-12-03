@@ -1,0 +1,57 @@
+{
+  "id": "aad6b080ca6cc33e",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/check-point-announces-integration-with-amazon-bedrock-agentcore",
+  "title": "Check Point Announces Integration with Amazon Bedrock AgentCore",
+  "publishedAt": "2026-12-02T23:28:49.142Z",
+  "fetchedAt": "2026-12-03T20:21:45.999Z",
+  "status": "summarised",
+  "headline": "Check Point Integrates AI Security with Amazon Bedrock AgentCore Policy",
+  "summary": "Check Point Software Technologies announced an integration with Amazon Bedrock AgentCore using third-party guardrails. The system allows customers to apply Check Point security detectors—including protections against prompt injection, sensitive data exposure, and harmful content—to AI agents. Enforcement is handled deterministically within AgentCore Policy outside the agent's code.",
+  "why_it_matters": "Organisations deploying action-taking AI agents can centralise security controls and enforcement across agentic workflows without embedding separate security logic into individual applications.",
+  "quotes": [
+    {
+      "text": "Check Point Software Technologies Ltd. (NASDAQ: CHKP), a pioneer and global leader of cyber security solutions, announced today its integration with Amazon Bedrock AgentCore through third party guardrails, a new capability in AgentCore Policy, now generally available.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our integration with AgentCore lets customers apply the Check Point AI security they already trust to those interactions, through centralized policy and without adding security logic to every application.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor product integration offering centralized security guardrails for AI agents, impacting technical assurance tooling rather than creating new regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "2.1",
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d9d98f6cc121c0e65fe85e26cdc6c4e463605400147c671a0ff0ad7f7bd81de8",
+    "textChars": 3114,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:28:47.520Z",
+    "attempts": 1
+  }
+}

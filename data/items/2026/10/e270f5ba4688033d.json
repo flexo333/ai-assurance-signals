@@ -1,0 +1,58 @@
+{
+  "id": "e270f5ba4688033d",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/empowering-cyber-defenders",
+  "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
+  "publishedAt": "2026-10-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:52.125Z",
+  "status": "summarised",
+  "headline": "OpenAI publishes cybersecurity blueprint for frontier AI governance",
+  "summary": "OpenAI has released a blueprint outlining concrete proposals for governments and industry to empower cyber defenders and secure frontier AI models. The framework focuses on three main areas: strengthening safety and security for advanced AI, modernizing cybersecurity for the intelligence age, and building resilient public institutions. It emphasizes the need for clearer responsibilities, shutdown controls, and independent technical assessments.",
+  "why_it_matters": "Organisations building or deploying frontier AI systems must prepare for rising expectations around model security, incident reporting, and reliable shutdown controls.",
+  "quotes": [
+    {
+      "text": "Today, we’re publishing a blueprint for empowering cyber defenders, building on our earlier cybersecurity action plan and frontier safety blueprint",
+      "supports": "summary"
+    },
+    {
+      "text": "Establish clearer responsibilities for securing frontier models and agents, detecting dangerous behavior, and maintaining reliable shutdown controls for operations under each organization’s control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It offers industry-level proposals and safety frameworks from a major lab, influencing international governance expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d0133c6931f5670d560a5e8d3336c8e9cd73929f04acfa6c0044b39896a49c03",
+    "textChars": 2031,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:33:26.432Z",
+    "attempts": 1
+  }
+}

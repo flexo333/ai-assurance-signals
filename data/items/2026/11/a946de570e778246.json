@@ -1,0 +1,56 @@
+{
+  "id": "a946de570e778246",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+  "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+  "publishedAt": "2026-11-18T21:35:43.000Z",
+  "fetchedAt": "2026-12-03T20:21:53.463Z",
+  "status": "summarised",
+  "headline": "Google DeepMind Releases Gemini 4 Live and Live Translate Models",
+  "summary": "Google DeepMind has announced Gemini 4 Live and Gemini 4 Live Translate, delivering lower-latency real-time audio experiences, proactive video capabilities, and live translation across over 70 languages. The models include custom voice replication backed by safety guardrails and use SynthID watermarking for AI-generated speech detection. Both models are rolling out across developer platforms, enterprise tools, and consumer applications.",
+  "why_it_matters": "Organisations deploying real-time voice and translation agents must manage risks related to voice replication and ensure AI-generated audio is identifiable through embedded watermarking and safety guardrails.",
+  "quotes": [
+    {
+      "text": "Gemini 4 Live and Gemini 4 Live Translate deliver faster, higher-quality, real-time audio experiences with proactive video and live translation across 70+ languages and over 2,000 expressive voices.",
+      "supports": "summary"
+    },
+    {
+      "text": "Every audio stream from Gemini 4 Live and Gemini 4 Live Translate carries an imperceptible SynthID watermark so AI-generated speech stays detectable.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces new frontier speech and video models with built-in watermarking and safety guardrails, primarily of interest to developers and AI practitioners rather than changing regulatory compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 4,
+    "sourceSha256": "ae67ed2c2bf6735cf7af09a5cb0ca169cee3bcb22df73e90e2a78ece5253f3e8",
+    "textChars": 11864,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:32:01.785Z",
+    "attempts": 1
+  }
+}

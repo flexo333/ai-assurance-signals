@@ -1,0 +1,58 @@
+{
+  "id": "9b1f66bf90ce1ba2",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-3-claude-goes-on-premises-aurora-learns-to-branch-and-swami-sivasubramanian-says-agents-are-built-on-data",
+  "title": "AWS re:Invent 2026 day 3: Claude goes on-premises, Aurora learns to branch and Swami Sivasubramanian says agents are built on data",
+  "publishedAt": "2026-12-03T07:11:07.738Z",
+  "fetchedAt": "2026-12-03T20:21:43.362Z",
+  "status": "summarised",
+  "headline": "AWS brings Claude on-premises via AI Factories for regulated industries",
+  "summary": "AWS announced at re:Invent 2026 that Anthropic's Claude models can now run inside customer data centres using AWS AI Factories with Zero Operator Access. The update includes new database branching capabilities for Amazon Aurora and the preview of Claude Managed Agents for Amazon Bedrock. These infrastructure features aim to address data sovereignty and security concerns for regulated organisations deploying AI agents.",
+  "why_it_matters": "On-premises deployment of frontier models via AI Factories provides a viable pathway for Australian government agencies and financial institutions restricted by data sovereignty rules to adopt advanced AI.",
+  "quotes": [
+    {
+      "text": "Anthropic's Claude models can now run inside a customer's own data centre through AWS AI Factories. For Australian government agencies and regulated industries, that's the announcement of the week so far.",
+      "supports": "summary"
+    },
+    {
+      "text": "Claude on-premises is the big one for ANZ. Federal agencies, Defence, health departments and banks have been the most cautious adopters of frontier AI here, mostly because of where data goes and who can see it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Introduces on-premises frontier model deployment and data governance tools directly relevant to Australian regulated entities and government agencies facing data sovereignty constraints.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2c5ee901c9b20cd42e510ea7a37e05212460468bdc5ce31bdae88d773295ac63",
+    "textChars": 14891,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:27:34.115Z",
+    "attempts": 1
+  }
+}

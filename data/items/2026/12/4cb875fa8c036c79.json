@@ -1,0 +1,53 @@
+{
+  "id": "4cb875fa8c036c79",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "publishedAt": "2026-12-03T14:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:40.403Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Demonstrates a concrete production deployment of multi-agent AI for cross-service security reviews in a major financial technology firm.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "363460aa2c0d223b564b1d8bba71bfc1ed90cdf578483af525f541624a6863bf",
+    "textChars": 6432,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:23:33.725Z",
+    "attempts": 2
+  }
+}

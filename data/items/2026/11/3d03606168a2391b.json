@@ -1,0 +1,63 @@
+{
+  "id": "3d03606168a2391b",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information",
+  "title": "Takeaways for GPAI providers from the AI Office's first requests for information",
+  "publishedAt": "2026-11-30T16:46:16.839Z",
+  "fetchedAt": "2026-12-03T20:21:49.462Z",
+  "status": "summarised",
+  "headline": "EU AI Office issues first requests for information to GPAI providers",
+  "summary": "The EU AI Office issued its first formal requests for information to general-purpose AI model providers shortly after its enforcement powers took effect. These requests signal that regulators expect providers to have completed preparations, including compliance documentation, systemic risk criteria checks, and adherence to the General-Purpose AI Code of Practice. The AI Office has also launched reporting channels, whistleblower tools, and appointed a lead scientific adviser for model evaluation.",
+  "why_it_matters": "Organisations providing general-purpose AI models into the EU must ensure their compliance documentation, systemic risk assessments, and code of practice commitments are fully operational now that enforcement has commenced.",
+  "quotes": [
+    {
+      "text": "On 24 Aug. 2026, three weeks after its enforcement powers took effect, the EU AI Office sent its first formal requests for information to providers of general-purpose AI models.",
+      "supports": "summary"
+    },
+    {
+      "text": "Now, the requests for information show the AI Office is expecting model providers have taken time to prepare by checking the criteria for general-purpose AI and systemic risk, drafting the necessary documentation, appointing a representative and signing up for the General-Purpose AI Code of Practice, or complying with its three chapters another way.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-24",
+      "what": "EU AI Office sent its first formal requests for information to providers of general-purpose AI models",
+      "quote": "On 24 Aug. 2026, three weeks after its enforcement powers took effect, the EU AI Office sent its first formal requests for information to providers of general-purpose AI models."
+    }
+  ],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights early enforcement practices under the EU AI Act's general-purpose AI provisions, setting global compliance expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 4,
+    "sourceSha256": "4c42d483b017746d1aff56666fe0a27b666c17833aac32e77a9ff7b28cc3c656",
+    "textChars": 1788,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:31:48.143Z",
+    "attempts": 1
+  }
+}

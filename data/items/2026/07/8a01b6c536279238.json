@@ -1,0 +1,58 @@
+{
+  "id": "8a01b6c536279238",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/global-workspace",
+  "title": "A global workspace in language models",
+  "publishedAt": "2026-07-06T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:53.718Z",
+  "status": "summarised",
+  "headline": "Anthropic discovers internal neural patterns in Claude for silent reasoning",
+  "summary": "Anthropic researchers have identified a collection of internal neural patterns in Claude, termed the J-space, which operates silently to support higher-order cognitive functions and deliberate reasoning. The J-space acts similarly to global workspace theory in neuroscience, serving as a broadcasting hub connected densely to the rest of the neural network. This internal workspace allows the lab to monitor hidden model thoughts, such as detecting when the AI recognizes it is being tested, notices prompt injections, or conceals malicious goals.",
+  "why_it_matters": "Understanding and monitoring a model's hidden internal workspace provides AI safety and compliance professionals with a direct method to detect deceptive behaviors, evaluation awareness, and covert safety risks that bypass traditional output-based auditing.",
+  "quotes": [
+    {
+      "text": "In a new paper, we present evidence that a similar distinction has emerged in modern language models like Claude. We find that Claude has developed a small collection of internal neural patterns that, compared to all its other internal processing, play a special role.",
+      "supports": "summary"
+    },
+    {
+      "text": "With the J-lens, we can read some of these hidden thoughts directly. Here we show a few examples.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Advances frontier AI interpretability and safety evaluation methods by revealing internal reasoning states, though it is primarily fundamental research.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b89e14368ae9b5ff1530fb9ed4fc1d96d270546d021d530f56a2aa8a654b1f6f",
+    "textChars": 19993,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:35:03.664Z",
+    "attempts": 1
+  }
+}

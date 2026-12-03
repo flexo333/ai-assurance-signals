@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-25T16:18:39.000Z",
   "fetchedAt": "2026-11-25T23:34:00.277Z",
   "status": "summarised",
-  "headline": "Assessing the Value and Governance of Business Degrees in the Age of AI",
-  "summary": "An analysis of AI in higher education examines how business schools must adapt their teaching, governance, and capability-building frameworks. The author outlines the ABC Framework—accountability, capability, and creativity—developed from an AI summit at ESCP Business School. It argues that while institutions are establishing AI rules and building technical capabilities, updating curricula to foster human judgment and critical thinking remains the slowest area of progress.",
-  "why_it_matters": "Higher education institutions and professional educators must redesign assessments to ensure students exercise genuine human judgment rather than relying on generative AI, preserving the certification value of degrees for employers.",
+  "headline": "Assessing AI in higher education and protecting human judgement",
+  "summary": "An analysis of AI in higher education argues that business schools must rethink teaching and assessment to certify human judgement rather than AI-assisted knowledge retrieval. Reporting on ESCP Business School's AI in Higher Education Summit, the author outlines an ABC framework examining institutional governance, capability building, and teaching reform. The piece highlights that while institutions are establishing governance and building technical capability on paper, curriculum reform and teaching methods lag behind.",
+  "why_it_matters": "Organisations and educational institutions must ensure that AI governance frameworks and assessments actively test human reasoning and critical judgement rather than simply relying on AI-generated outputs.",
   "quotes": [
     {
-      "text": "I built the ABC Framework to assess the 44 contributions we collected around three things a university has to do at once: governing the AI that it uses, building capability with it and rethinking teaching around human judgement.",
+      "text": "A degree is only worth what it can certify that the student, not the machine, has reasoned through, and that depends on judgement, the point where critical thinking has to lead to a decision.",
       "supports": "summary"
     },
     {
-      "text": "A degree should remain something an employer can rely on because the reasoning behind it has been shown to be the student's own.",
+      "text": "A degree should remain something an employer can rely on because the reasoning behind it has been shown to be the student’s own.",
       "supports": "why_it_matters"
     }
   ],
@@ -41,19 +41,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Offers commentary on higher education AI governance and curriculum design, but lacks direct impact on Australian regulatory compliance or institutional mandates.",
+    "significance_reason": "Provides valuable commentary on educational governance and assessing human judgement in the age of AI, though it does not impose formal regulatory or legal obligations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "bdf5019a033304426ac6c5d360e8018593cfad5a362d76c6f67b40506df95f22",
     "textChars": 8364,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:42:51.838Z",
-    "attempts": 1
+    "analysedAt": "2026-12-03T20:22:07.799Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

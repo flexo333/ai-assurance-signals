@@ -1,0 +1,58 @@
+{
+  "id": "ab8ab90bc95269e6",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/fable-safeguards-jailbreak-framework",
+  "title": "Fable 5's cyber safeguards and our jailbreak framework",
+  "publishedAt": "2026-07-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:54.304Z",
+  "status": "summarised",
+  "headline": "Anthropic releases Fable 5 cyber safeguards and draft jailbreak framework",
+  "summary": "Anthropic has published details on the cybersecurity safeguards and safety classifiers accompanying its globally deployed Claude Fable 5 model, outlining four distinct categories of dual-use cyber activities. It has also released an early draft of a Cyber Jailbreak Severity (CJS) scale—developed with Glasswing partners—to standardise how AI jailbreak severity is measured across industry and government. To gather external critique, Anthropic opened an email feedback channel and launched a HackerOne bug bounty program for security researchers.",
+  "why_it_matters": "AI safety and compliance teams must navigate complex dual-use cybersecurity risks where model safeguards balance defensive assistance against the prevention of high-risk offensive capabilities.",
+  "quotes": [
+    {
+      "text": "First, we provide more information on the cybersecurity safeguards —specifically, the safety classifiers —that we launched with the model.",
+      "supports": "summary"
+    },
+    {
+      "text": "Such a framework would allow AI developers to speak to governments (and vice versa) in consistent terms about the risks posed by each jailbreak.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a substantive technical framework and categorization model for AI dual-use cybersecurity risks and jailbreak severity, serving as an industry benchmark.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7dcd9f21569747e454d66ddfb693f1e86916a12f4ba619a64e58703c28505043",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:35:26.959Z",
+    "attempts": 1
+  }
+}

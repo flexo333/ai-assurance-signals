@@ -1,0 +1,56 @@
+{
+  "id": "1e64b36b869d8d72",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "publishedAt": "2026-12-02T01:05:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:50.044Z",
+  "status": "summarised",
+  "headline": "OpenAI and Salesforce expand partnership integrating enterprise workflows and security",
+  "summary": "OpenAI and Salesforce are expanding their partnership to integrate Salesforce sales, marketing, and revenue operations workflows into ChatGPT and Slack. The update introduces proactive AI agents called dots and voice capabilities powered by OpenAI models, while relying on existing Salesforce permissions and admin controls. Salesforce is also joining OpenAI's Daybreak program to enhance security.",
+  "why_it_matters": "Organisations extending AI into customer workflows must ensure administrative controls and existing system permissions govern data access and write actions.",
+  "quotes": [
+    {
+      "text": "We’re expanding our partnership with Salesforce to bring new sales, marketing and revenue operations workflows into ChatGPT and power more Salesforce products with OpenAI models.",
+      "supports": "summary"
+    },
+    {
+      "text": "Businesses can extend AI into customer workflows while keeping access and approvals tied to their existing systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Expands enterprise AI workflow integrations and security controls through vendor partnerships without changing overarching regulations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "87c086e63da4a4a83ac8626564d02de0d54db2521b686a5ebad2a1aef151c21f",
+    "textChars": 5456,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:30:31.237Z",
+    "attempts": 2
+  }
+}

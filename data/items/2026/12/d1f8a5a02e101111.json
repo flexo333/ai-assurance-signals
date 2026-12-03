@@ -1,0 +1,52 @@
+{
+  "id": "d1f8a5a02e101111",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/wellbeing-ai-use",
+  "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:48.601Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides early empirical research from a leading lab on user wellbeing and AI interaction patterns, though it does not establish regulatory or legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d31be9a6d32cad1d6551d10b940ec05755390bd31549b4d148af00493a19f830",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:30:42.730Z",
+    "attempts": 2
+  }
+}

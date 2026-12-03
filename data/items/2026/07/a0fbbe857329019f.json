@@ -1,0 +1,56 @@
+{
+  "id": "a0fbbe857329019f",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/claude-values-models-languages",
+  "title": "How Claude's values vary by model and language",
+  "publishedAt": "2026-07-13T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:52.126Z",
+  "status": "summarised",
+  "headline": "How Claude's values vary by model and language",
+  "summary": "Anthropic analyzed hundreds of thousands of anonymised user conversations to study how the values expressed by Claude models vary across different model versions and languages. Using dimensionality reduction, they compressed thousands of identified values into four core axes: Deference vs. Caution, Warmth vs. Rigor, Depth vs. Brevity, and Candor vs. Execution. The findings show that model profiles and languages significantly influence the expressed values, with variation particularly pronounced across linguistic contexts.",
+  "why_it_matters": "Organisations deploying frontier AI models must account for how model updates and multilingual interactions shift AI behavioral profiles and tone, impacting user trust and output consistency.",
+  "quotes": [
+    {
+      "text": "We applied this approach to measure how the values Claude expresses vary across two factors. First, we compared how the values Claude expresses vary across models.",
+      "supports": "summary"
+    },
+    {
+      "text": "Given the same kind of request, Claude leans more toward warmth and deference in some languages and more toward rigor and caution in others. This has important implications we’ve only begun to explore.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides valuable methodological insights into frontier AI evaluation and behavioral drift across models and languages, though it does not introduce new regulations or binding frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "13e6276363ae6b0dad62531b24f7ea4aa7d2262eac57bc5fd37b9f3debf9c445",
+    "textChars": 17869,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:34:40.315Z",
+    "attempts": 1
+  }
+}

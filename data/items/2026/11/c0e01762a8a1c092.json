@@ -9,12 +9,25 @@
   "title": "Deloitte banned from WA government work over AI-tarnished report",
   "publishedAt": "2026-11-25T09:31:29.000Z",
   "fetchedAt": "2026-11-25T23:34:00.960Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Deloitte banned from WA government work over AI-tarnished report",
+  "summary": "A report by the big four firm about a contentious merger of three universities in the state was found to have mistakes.",
+  "why_it_matters": "The incident demonstrates the severe procurement and reputational consequences for professional services firms when AI-generated or AI-assisted consulting work contains errors.",
+  "quotes": [
+    {
+      "text": "A report by the big four firm about a contentious merger of three universities in the state was found to have mistakes.",
+      "supports": "summary"
+    },
+    {
+      "text": "A report by the big four firm about a contentious merger of three universities in the state was found to have mistakes.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "enforcement",
+    "item_kind": "incident",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -22,29 +35,24 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "A direct government vendor ban resulting from AI errors sets a strong precedent for accountability in public sector consulting.",
+    "significance_reason": "Highlights a major government vendor sanction resulting from flawed AI-assisted outputs, highlighting quality assurance and accountability risks.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
     "sourceSha256": "a38b6c975528fe18d1170dd237558d0ef697e0b3323f46d738a506e4b4eccfcd",
     "textChars": 119,
-    "textSource": "feed",
+    "textSource": "standfirst",
     "extractMethod": "standfirst",
-    "analysedAt": "2026-11-25T23:43:13.013Z",
-    "attempts": 2
+    "analysedAt": "2026-12-03T20:22:19.598Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

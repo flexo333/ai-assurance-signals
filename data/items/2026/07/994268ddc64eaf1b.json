@@ -1,0 +1,55 @@
+{
+  "id": "994268ddc64eaf1b",
+  "sourceId": "anz",
+  "sourceName": "ANZ (Newsroom & Bluenotes)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://anz.com.au/bluenotes/2026/july/building-anz-technology-future1",
+  "title": "Building ANZ’s technology future",
+  "publishedAt": "2026-07-06T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:53.718Z",
+  "status": "summarised",
+  "headline": "ANZ outlines technology strategy amid AI and legacy challenges",
+  "summary": "ANZ's Group Chief Information Officer published a new Group Technology strategy roadmap aimed at supporting the bank's 2030 objectives. The strategy addresses industry-wide challenges including the rapid rise of artificial intelligence, cybersecurity threats, and legacy technology modernisation. The roadmap sets out nine strategic priorities focused on strengthening resilience and simplifying platforms.",
+  "why_it_matters": "Financial institutions must balance rapid AI adoption and legacy system modernisation while maintaining operational resilience and customer continuity.",
+  "quotes": [
+    {
+      "text": "Now is certainly an interesting time to step into a new CIO role as Technology divisions across the industry navigate a perfect storm of challenges including the rapid rise of artificial intelligence, increasingly sophisticated cyber security threats, and the complex work of unwinding legacy technology systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "what I can say is the path forward is about finding the balance between modernising while maintaining continuity for our customers.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides executive perspective on managing AI adoption alongside legacy modernisation at a major Australian bank, but lacks concrete operational detail on specific AI controls or deployments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f784c2a22ce7ae268245f740dafc27692a6695a1e5f8687f89f36fde19e942e7",
+    "textChars": 2368,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:35:07.598Z",
+    "attempts": 1
+  }
+}

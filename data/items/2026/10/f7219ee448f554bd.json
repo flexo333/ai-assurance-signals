@@ -1,0 +1,56 @@
+{
+  "id": "f7219ee448f554bd",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
+  "title": "AI for Science expands to foundations and institutions",
+  "publishedAt": "2026-10-28T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:49.684Z",
+  "status": "summarised",
+  "headline": "Anthropic expands AI for Science program to global institutions",
+  "summary": "Anthropic has expanded its AI for Science program by partnering with 20 international scientific foundations, research institutions, and funding bodies, providing free Claude credits and collaborative resources. The initiative includes joint projects such as developing the Model Hardware Standard for safely operating lab instruments with AI agents. Australian organizations like the Centre for Population Genomics are among the supported research initiatives.",
+  "why_it_matters": "Collaborations establishing shared standards like the Model Hardware Standard provide critical safety specifications for AI agents operating physical laboratory equipment.",
+  "quotes": [
+    {
+      "text": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program , which gives free Claude credits to researchers working on high-impact scientific projects.",
+      "supports": "summary"
+    },
+    {
+      "text": "For instance, we partnered with HHMI Janelia Research Campus to develop the Model Hardware Standard (MHS), a shared specification that lets AI agents safely operate lab instruments.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Expands access and collaborative safety standards for scientific AI agents, including Australian research bodies, but represents a corporate philanthropic and partnership announcement rather than a binding regulatory change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 4,
+    "sourceSha256": "50e2fc3b8ed1b6451547befc33031e60acf81239bc0037474475a44f44777635",
+    "textChars": 8130,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:32:29.580Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "29451cfad35c65c6",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/godaddy",
+  "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:50.726Z",
+  "status": "summarised",
+  "headline": "GoDaddy Deploys OpenAI Models for Automated Security Testing",
+  "summary": "GoDaddy has integrated OpenAI Daybreak models into an automated penetration-testing and security platform to assist with code reviews, vulnerability triage, and red teaming. The system allows security workflows to keep pace with rapid software delivery by embedding testing directly into product development and legacy system maintenance. Human oversight is maintained for decisions involving potential customer impact and irreversible actions.",
+  "why_it_matters": "Organisations looking to scale development speed can use AI-assisted testing platforms to automate security checks, provided they establish clear boundaries between automated tasks and human judgment.",
+  "quotes": [
+    {
+      "text": "To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak. The platform automates security testing for every new product or major enhancement, making testing part of product delivery.",
+      "supports": "summary"
+    },
+    {
+      "text": "GoDaddy’s teams determine where automation can act and which decisions require human judgment. Geethakumar says teams must weigh the consequences of an action, whether it can be reversed, and its potential impact on customers.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Vendor customer story describing a corporate deployment of AI for security testing, providing operational detail but lacking regulatory or systemic impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 4,
+    "sourceSha256": "9034ed6bc9aca5ae413902f2e67db40ce2ed41fd4f45275eff6e70a0011bbe1d",
+    "textChars": 3406,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:31:06.686Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "d3893f1c69cbe67f",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+  "title": "Building for two complementary modes of AI work",
+  "publishedAt": "2026-12-03T14:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:41.343Z",
+  "status": "summarised",
+  "headline": "Designing AI workflows for appropriate autonomy and safety",
+  "summary": "DevRev CTO Ahmed Bashir outlines a framework for balancing AI assistance and autonomy across a four-level hierarchy, ranging from information retrieval to cross-system coordination. The approach emphasizes intentional workflow design, granular data-access policies, audit trails, and the ability to reverse AI actions. Enterprises are urged to move beyond simple prompt engineering and human-in-the-loop reflexes toward structured frameworks that manage risk and accountability.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must establish rigorous operational guardrails, rollback mechanisms, and clear definitions of AI authority rather than relying solely on default human oversight.",
+  "quotes": [
+    {
+      "text": "Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track.",
+      "supports": "summary"
+    },
+    {
+      "text": "When customers say their AI is ‘safe,’ we like to ask, ‘Can your agent undo its mistakes?’ If the answer is no, they aren’t where they need to be.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Offers practical enterprise guidance on AI autonomy hierarchies and workflow risk management, but represents vendor-backed commentary rather than binding regulation or standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "965d30dd0763fac06043ac375d642985838dafef293da90bb1f939b120f8e46d",
+    "textChars": 8794,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:23:47.492Z",
+    "attempts": 1
+  }
+}

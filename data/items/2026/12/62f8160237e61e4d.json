@@ -1,0 +1,58 @@
+{
+  "id": "62f8160237e61e4d",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-people-news/enterprise-staff/tech-predictions-for-2027",
+  "title": "Tech Predictions for 2027",
+  "publishedAt": "2026-12-03T01:05:14.130Z",
+  "fetchedAt": "2026-12-03T20:21:45.902Z",
+  "status": "summarised",
+  "headline": "Tech Predictions for 2027: AI Governance, Sovereignty and Security",
+  "summary": "Industry leaders outline 2027 enterprise technology predictions, highlighting a shift toward stricter AI security, agentic governance, and digital sovereignty. Organisations are expected to move from token economics to outcome economics, treating context engineering and portable hybrid infrastructure as core disciplines. As autonomous agents take on operational roles, defining strict permission boundaries and least-privilege access will become critical to managing risk.",
+  "why_it_matters": "In Australia, tightening data residency rules and rising AI adoption mean boards are elevating digital sovereignty and AI operational risk to the risk register alongside cyberattacks and supply chain failures.",
+  "quotes": [
+    {
+      "text": "In 2027, every agent will need a job description: what it can see, what it can suggest and what it's allowed to touch. Shadow AI was people sharing data with tools they shouldn't. Shadow agents will be tools acting on the business without anyone signing off, and that's a different order of risk.",
+      "supports": "summary"
+    },
+    {
+      "text": "In Australia, tightening data residency regulations and accelerating AI adoption mean boards are demanding greater control over their infrastructure. Organisations require a clear path to balance data residency compliance, AI adoption, and infrastructure control without compromise.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides expert predictions on enterprise AI governance, security, and sovereignty trends for 2027, highlighting strategic planning considerations rather than direct regulatory mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9579e4901c44e10fff79a7990e6e57f579eb8f455039a17eaf3fc5d3f65d15ef",
+    "textChars": 11077,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:28:19.921Z",
+    "attempts": 1
+  }
+}

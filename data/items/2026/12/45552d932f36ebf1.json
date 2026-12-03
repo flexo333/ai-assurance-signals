@@ -1,0 +1,58 @@
+{
+  "id": "45552d932f36ebf1",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-people-news/enterprise-staff/security-predictions-2027-10-phishing-tactics-to-prepare-for-how-evasive-attackers-will-turn-trusted-systems-and-ai-against-us",
+  "title": "Security predictions 2027: 10 phishing tactics to prepare for How evasive attackers will turn trusted systems and AI against us",
+  "publishedAt": "2026-12-03T01:28:35.132Z",
+  "fetchedAt": "2026-12-03T20:21:44.825Z",
+  "status": "summarised",
+  "headline": "2027 Security Predictions: AI and Trusted Systems Targeted in Phishing",
+  "summary": "Security analysis predicts that by 2027, threat actors will increasingly leverage artificial intelligence, trusted cloud services, and compromised infrastructure to execute sophisticated, personalised phishing campaigns. Generative AI will be used for automated target profiling, near-real-time campaign adaptation, and four-fold higher click rates through polished lures. Furthermore, attackers will target organisational AI assistants via indirect prompt injections to exfiltrate data or authorise actions.",
+  "why_it_matters": "Organisations deploying AI assistants with access to internal tools or communication channels must implement strict privilege controls and require human confirmation for sensitive actions to prevent automated exploitation.",
+  "quotes": [
+    {
+      "text": "Our research shows four-fold higher click rates for AI-personalized lures compared with generic templates in 2025–2026 red-team exercises, and every major PhaaS kit now either ships with LLM integration or offers it as an add-on tier.",
+      "supports": "summary"
+    },
+    {
+      "text": "Give agents only the access they need. Require human confirmation for sending, writing, and approvals, and ensure externally supplied material is treated as untrusted content, not an instruction.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Outlines future threat trends and security control guidance regarding AI-assisted phishing and AI agent vulnerabilities, but contains no regulatory mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f928502e57ba7fc73b8f7dc985065c28be28303f6ada3f76b7d1cea35d249e73",
+    "textChars": 12420,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:28:06.478Z",
+    "attempts": 1
+  }
+}

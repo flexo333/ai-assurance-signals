@@ -1,0 +1,62 @@
+{
+  "id": "14f89e63b27efdda",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/agigs-ai-agent-aggie-wins-national-cx-award-for-turning-a-gas-meter-letter-into-a-qr-code-booking",
+  "title": "AGIG's AI agent Aggie wins national CX award for turning a gas meter letter into a QR code booking",
+  "publishedAt": "2026-12-03T06:53:10.784Z",
+  "fetchedAt": "2026-12-03T20:21:43.519Z",
+  "status": "summarised",
+  "headline": "AGIG's AI booking agent Aggie wins national customer experience award",
+  "summary": "Australian Gas Infrastructure Group deployed an AI agent named Aggie, built by Synechron on Salesforce, to handle customer gas meter change bookings via a QR code. The system checks bookings against strict scheduling rules and uses the Salesforce Einstein Trust Layer for guardrails, audit logging, and zero data retention agreements. The Customer Service Institute of Australia named it Digital Customer Experience of the Year.",
+  "why_it_matters": "The project demonstrates how Australian utilities can safely deploy customer-facing agentic AI by enforcing strict business rules and leveraging enterprise trust layers to contain risk.",
+  "quotes": [
+    {
+      "text": "The winning entry is an AI agent that books gas meter changes. It's about as unglamorous as enterprise AI gets, which is exactly why it caught my eye.",
+      "supports": "summary"
+    },
+    {
+      "text": "The solution uses Salesforce's Einstein Trust Layer for AI safeguards and audit logging.",
+      "supports": "summary"
+    },
+    {
+      "text": "Aggie is a tightly fenced agent doing one job, checking every answer against rules a scheduler would recognise, and handing the hard stuff to systems that already worked.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides a concrete, award-winning case study of a tightly-fenced production AI deployment in critical Australian infrastructure, highlighting practical risk and data governance controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d1c57a495833bd057b4949f30233fd2e868ac6458f9f39fc4c22ba2aff5c6bfe",
+    "textChars": 11000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:27:38.565Z",
+    "attempts": 1
+  }
+}

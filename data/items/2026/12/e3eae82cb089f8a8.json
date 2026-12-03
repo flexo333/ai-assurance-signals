@@ -1,0 +1,74 @@
+{
+  "id": "e3eae82cb089f8a8",
+  "sourceId": "legislation",
+  "sourceName": "Federal Register of Legislation",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://legislation.gov.au/C2026A00117",
+  "title": "Online Safety Amendment (Digital Duty of Care) Act 2026",
+  "publishedAt": "2026-12-03T04:32:34.716Z",
+  "fetchedAt": "2026-12-03T20:21:43.166Z",
+  "status": "summarised",
+  "headline": "Online Safety Amendment (Digital Duty of Care) Act 2026",
+  "summary": "The Online Safety Amendment (Digital Duty of Care) Act 2026 amends the Online Safety Act 2021 to empower the eSafety Commissioner to issue removal notices, link deletion notices, and access blocking notices against apps, websites, and hosting services predominantly designed or used for generating fake nude material. It establishes a 24-hour compliance window for removal notices and introduces civil penalties for non-compliance. The legislation also provides mechanisms for the Commissioner to waive the requirement for an initial end-user complaint under certain circumstances.",
+  "why_it_matters": "Organisations providing app distribution, hosting, or internet search engine services in Australia face strict 24-hour compliance windows and heavy civil penalties if they host or link to applications or websites designed or used to generate non-consensual deepfake content.",
+  "quotes": [
+    {
+      "text": "The Commissioner may require app distribution services and internet search engine services to take down apps or websites for end ‑ users in Australia if those apps or websites are predominantly designed, or used, for generating fake nude material.",
+      "supports": "summary"
+    },
+    {
+      "text": "The provider of an app distribution service or an internet search engine service must comply with a removal notice given under section 86B, to the extent that the provider is capable of doing so, within: (a) 24 hours after the notice was given to the provider; or (b) such longer period as the Commissioner allows. Civil penalty: 6,000 penalty units.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-02",
+      "what": "Royal Assent and commencement of sections 1 to 3",
+      "quote": "The day this Act receives the Royal Assent. 2 December 2026"
+    },
+    {
+      "date": "2026-12-03",
+      "what": "Commencement of Schedule 1 and Schedule 4",
+      "quote": "The day after this Act receives the Royal Assent. 3 December 2026"
+    },
+    {
+      "date": "2027-12-02",
+      "what": "Commencement of Schedules 2 and 3",
+      "quote": "The day after the end of the period of 12 months beginning on the day this Act receives the Royal Assent. 2 December 2027"
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 5,
+    "significance_reason": "Direct federal legislation introducing binding legal obligations, 24-hour take-down windows, and substantial civil penalties for platforms connected to generative AI misuse (fake nude material).",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "4.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6e9e648dfdbd4552fe34b430d6d7cb1b626b3c8149d49d4e6a3ec616e41328e2",
+    "textChars": 19995,
+    "textSource": "article",
+    "extractMethod": "legislation-epub",
+    "analysedAt": "2026-12-03T20:27:44.452Z",
+    "attempts": 1
+  }
+}

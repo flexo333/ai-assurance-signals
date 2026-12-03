@@ -1,0 +1,64 @@
+{
+  "id": "52a58d7844d8bf37",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-implementing-indias-digital-governance-agenda",
+  "title": "Notes from the Asia-Pacific region: Implementing India's digital governance agenda",
+  "publishedAt": "2026-12-02T20:19:01.571Z",
+  "fetchedAt": "2026-12-03T20:21:46.206Z",
+  "status": "summarised",
+  "headline": "India advances AI security auditing and responsible AI governance frameworks",
+  "summary": "India has introduced multiple regulatory developments for AI and digital governance, including CERT-In's AI Security Auditing Guidelines and TRAI's draft guidelines for Responsible AI in telecommunications. The CERT-In framework establishes a risk-tiered approach covering nine domains such as model risk, fairness, and human oversight. Additionally, MeitY released a data empowerment handbook for AI training to facilitate secure, consent-based collaboration.",
+  "why_it_matters": "The new audit guidelines provide a detailed, risk-tiered framework for verifying whether AI governance controls actually exist and operate effectively.",
+  "quotes": [
+    {
+      "text": "On 4 Nov., the Indian Computer Emergency Response Team published its Artificial Intelligence Security Auditing Guidelines . While the guidelines do not specify a commencement date per se, they are expected to be invoked and/or incorporated through applicable regulatory, contractual or audit requirements.",
+      "supports": "summary"
+    },
+    {
+      "text": "The CERT-In guidelines are important because they provide India's first highly detailed, risk-tiered framework for auditing whether AI governance controls actually exist and operate effectively.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-05-13",
+      "what": "Commencement of key provisions of the DPDPA",
+      "quote": "Note that most of the key provisions of the DPDPA, including data principal rights, data fiduciary obligations and the Data Protection Board of India's inquiry and penalty processes are scheduled to commence from 13 May 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Introduction of detailed, risk-tiered AI security auditing guidelines and responsible AI frameworks across major sectors in India.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.3",
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "55ffe3d2bb1f84ded51a284983da712a86ad6696c1f7337091c281399b6cc2a2",
+    "textChars": 9288,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:29:42.863Z",
+    "attempts": 1
+  }
+}

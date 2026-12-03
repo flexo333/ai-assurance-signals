@@ -1,0 +1,56 @@
+{
+  "id": "380eade216a6ac5e",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/nsa-warns-recent-ai-discoveries-pose-significant-threat-to-encryption",
+  "title": "NSA warns recent AI discoveries pose ‘significant threat’ to encryption",
+  "publishedAt": "2026-12-02T23:11:21.000Z",
+  "fetchedAt": "2026-12-03T20:21:46.859Z",
+  "status": "summarised",
+  "headline": "NSA warns AI discoveries pose significant threat to encryption",
+  "summary": "The US National Security Agency stated that recent discoveries by leading artificial intelligence companies present a significant threat to encryption. However, a subsequent joint statement issued with other US officials indicated that the risk is neither immediate nor widespread.",
+  "why_it_matters": "Cryptographic security vulnerabilities stemming from AI advancements require risk and compliance professionals to monitor evolving technological threats to data protection.",
+  "quotes": [
+    {
+      "text": "The US National Security Agency said on Wednesday that unspecified discoveries by leading AI companies pose a “significant threat” to encryption",
+      "supports": "summary"
+    },
+    {
+      "text": "The US National Security Agency said on Wednesday that unspecified discoveries by leading AI companies pose a “significant threat” to encryption, but a joint statement it issued with other US officials said the risk was not immediate and widespread.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights a strategic security warning from an intelligence agency regarding AI and encryption, but lacks specific operational or regulatory details.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8cea496e597cc7594ad3e7add8fa7400e2cf3b4807520faa8b5ef78d04848642",
+    "textChars": 641,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:28:56.228Z",
+    "attempts": 1
+  }
+}

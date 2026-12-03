@@ -1,0 +1,58 @@
+{
+  "id": "91612617d8d3b180",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-breakthroughs-in-maths-and-science-are-posing-existential-questions-for-scientists-298030",
+  "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
+  "publishedAt": "2026-12-03T16:02:17.000Z",
+  "fetchedAt": "2026-12-03T20:21:39.378Z",
+  "status": "summarised",
+  "headline": "AI scientific breakthroughs raise data privacy and human agency concerns for researchers",
+  "summary": "Recent AI breakthroughs in science and mathematics are driving researchers to adopt large language models to avoid falling behind. However, controversies over whether proprietary tools are training on unpublished user data have sparked privacy and data governance concerns in academia. RMIT University dean Karin Verspoor notes that while enterprise accounts offer better guardrails, many researchers lack access to them.",
+  "why_it_matters": "Universities and research institutions must secure enterprise-grade AI agreements to protect intellectual property and manage data privacy risks arising from researchers using commercial models.",
+  "quotes": [
+    {
+      "text": "Some universities have enterprise accounts, which offer more privacy and guardrails around the use of data. However, these deals are expensive and many researchers don’t have access to them, leaving some to pay for accounts themselves if they can afford it.",
+      "supports": "summary"
+    },
+    {
+      "text": "Most of the scientists are just more worried about falling behind than they are about the possibility of eavesdropping. And the solution to them is not to stop doing the science with the LLMs, but rather to make the university sign up for one of these enterprise agreements and make sure that it’s safe.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights widespread academic data privacy and governance issues surrounding researcher use of commercial AI models, featuring an Australian academic perspective.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9d8534b4ca43ea868246b9668c96d2dce44dab34919664eda8013a7d90a5c49a",
+    "textChars": 3938,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:23:14.437Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "aa8847d44cbae332",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/terminal-x",
+  "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
+  "publishedAt": "2026-10-20T07:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:52.598Z",
+  "status": "summarised",
+  "headline": "Terminal X deploys OpenAI models for auditable investment memory",
+  "summary": "Investment technology provider Terminal X uses OpenAI models, including GPT-6.1 Sol, to power agentic workflows that capture and audit private equity and credit investment reasoning. Its Capital Memory operating system encodes firm-specific investment standards into agents operating within private data rooms. An Eval Agent checks outputs against a 54-criterion rubric to grade investment recommendations and prevent mandate drift.",
+  "why_it_matters": "Financial institutions deploying agentic AI for automated decision-making must implement rigorous evaluation frameworks and audit trails to ensure outputs align with institutional risk mandates and house views.",
+  "quotes": [
+    {
+      "text": "The company’s forward-deployed engineers, former finance and investment professionals at JPMorgan and Blackstone, sit with each customer’s investment teams, design the firm’s agentic architecture, and encode how the firm invests into agents the firm owns, deployed on-premise or in its own cloud.",
+      "supports": "summary"
+    },
+    {
+      "text": "GPT-6.1 Sol’s long-context reasoning and token efficiency allow us to build deeper evaluation pipelines. This helps our Eval Agents make investment judgment measurable and auditable.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a detailed deployment case study of agentic AI workflows and automated evaluation agents in investment management, highlighting practical risk and audit controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2376bec6927c8820de05ee7294564b061c7fa793e92c79b1f563d91f14eea2c7",
+    "textChars": 5925,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:33:35.994Z",
+    "attempts": 1
+  }
+}

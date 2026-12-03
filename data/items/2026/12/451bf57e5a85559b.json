@@ -1,0 +1,58 @@
+{
+  "id": "451bf57e5a85559b",
+  "sourceId": "microsoft-rai",
+  "sourceName": "Microsoft On the Issues (Responsible AI)",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft",
+  "title": "AI for schools: What families and schools can expect from Microsoft",
+  "publishedAt": "2026-12-02T15:58:52.000Z",
+  "fetchedAt": "2026-12-03T20:21:49.684Z",
+  "status": "summarised",
+  "headline": "Microsoft Publishes AI Schools Guide and Enforceable Safety Standard",
+  "summary": "Microsoft has published a plain-language guide explaining how its education AI products work and how schools control them. The release builds on Microsoft signing an enforceable National AI Safety and Privacy Standard with the American Federation of Teachers, allowing U.S. school districts to add contractually enforceable safety commitments to their licensing agreements. The guide outlines six product commitments, covering data protection, default safety settings, and tools that keep educators in control of classroom AI use.",
+  "why_it_matters": "Contractually enforceable safety and privacy standards provide schools with verifiable mechanisms to govern AI deployments and maintain educator control over student interactions.",
+  "quotes": [
+    {
+      "text": "This fall, Microsoft became the first AI provider to sign an enforceable National AI Safety and Privacy Standard with the American Federation of Teachers. Today we are building on that commitment and publishing “ Understanding AI for Schools ” a plain-language guide that explains how our education AI products work and what control schools have over them.",
+      "supports": "summary"
+    },
+    {
+      "text": "The National AI Safety and Privacy Standard sets contractually enforceable commitments for the safety and privacy of our AI education products in schools. These are not just principles: they are commitments schools can hold us to.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes a notable precedent for contractually enforceable safety and privacy standards in education technology governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1c01a7c3cbc3ddf25ba137e79a4a4199dab6c3423767d6745a4768bb8769094b",
+    "textChars": 9706,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:30:05.975Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "d469b3da0ae18fad",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/manage-prompts-and-skills-in-studio",
+  "title": "Your Prompts and Skills need a system of record.",
+  "publishedAt": "2026-07-09T12:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:53.987Z",
+  "status": "summarised",
+  "headline": "Mistral Studio introduces system of record for prompts and skills",
+  "summary": "Mistral AI has launched a system of record within Studio to centralize the versioning, ownership, and traceability of enterprise prompts and skills. The tool provides immutable versions, audit logs, and role-based promotion paths to help organizations govern AI behavior and meet compliance requirements. It integrates observability and telemetry to link production outputs back to specific versioned assets.",
+  "why_it_matters": "Organisations deploying AI need centralized version control and audit trails for prompts and skills to ensure operational accountability and satisfy regulatory compliance expectations.",
+  "quotes": [
+    {
+      "text": "By treating prompts as production assets with immutable versions, clear ownership, and audit logs, Studio ensures AI behavior is governed, discoverable, and aligned with business policies.",
+      "supports": "summary"
+    },
+    {
+      "text": "Ungoverned prompts are a liability for the people who answer to auditors. They embed data-handling rules and policy decisions someone will eventually have to defend, and today they often live where no compliance team can see them.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces a vendor product feature for AI governance and version control, but does not alter legal or regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "567d3a7fd2548d08e9f4a4240a5d32e3520e59e146e36bc4fe1a648ca003017c",
+    "textChars": 6063,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:34:44.896Z",
+    "attempts": 1
+  }
+}

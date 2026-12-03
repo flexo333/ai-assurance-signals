@@ -1,0 +1,57 @@
+{
+  "id": "dc6294cd55031584",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/canadian-ai-research",
+  "title": "Anthropic commits $10 million to Canadian AI research",
+  "publishedAt": "2026-07-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:52.126Z",
+  "status": "summarised",
+  "headline": "Anthropic Commits $10 Million to Canadian AI Research and Safety Partnerships",
+  "summary": "Anthropic has announced a $10 million CAD commitment to Canadian research institutions to fund beneficial and responsible AI applications, including trust and safety initiatives. The funding establishes partnerships with major regional AI institutes and universities such as Amii, Mila, and the Vector Institute. The company also released economic data detailing Claude adoption trends across Canada.",
+  "why_it_matters": "Frontier lab funding and academic partnerships help shape regional AI safety research, trust frameworks, and the broader regulatory environment.",
+  "quotes": [
+    {
+      "text": "The $10 million we’re committing will fund research into beneficial and responsible applications of AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "The countries that invest the most in advanced AI over the next few years will also shape the rules that govern it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A major frontier lab establishing extensive academic and safety research partnerships internationally, though with limited direct operational impact on Australian compliance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c676f45d8bcfe438684ce049e127da669e9a4403167dce57d9beca3605b793d0",
+    "textChars": 16590,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:34:22.023Z",
+    "attempts": 2
+  }
+}

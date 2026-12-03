@@ -1,0 +1,73 @@
+{
+  "id": "920fa7fece5801f6",
+  "sourceId": "apra",
+  "sourceName": "Australian Prudential Regulation Authority",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://apra.gov.au/news-and-publications/consultation-new-reporting-standard-streamline-collection-information",
+  "title": "Consultation on a new reporting standard to streamline the collection of information on material service provider and critical operations",
+  "publishedAt": "2026-12-03T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:44.998Z",
+  "status": "summarised",
+  "headline": "APRA Consults on New Reporting Standard for Material Service Providers",
+  "summary": "The Australian Prudential Regulation Authority is consulting on a new cross-industry reporting standard, CRS 230.0, to streamline the collection of information on material service providers and critical operations. The proposal formalises the existing material service provider register template into APRA's standard reporting framework via APRA Connect. APRA proposes that the standard commence on 31 October 2027, with written submissions due by 26 February 2027.",
+  "why_it_matters": "Financial institutions must account for technology dependencies including artificial intelligence and cloud services when reporting material service provider arrangements and managing operational resilience under APRA oversight.",
+  "quotes": [
+    {
+      "text": "APRA is consulting on a new Cross-industry Reporting Standard CRS 230.0 Material Service Providers and Critical Operations (CRS 230.0), which supports the requirements of Prudential Standard CPS 230 Operational Risk Management (CPS 230).",
+      "supports": "summary"
+    },
+    {
+      "text": "Disruption arising from cyber incidents, geopolitical developments, supply-chain vulnerabilities and technology dependencies, including cloud and artificial intelligence (AI), may have broader impacts across the financial system.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-10-31",
+      "what": "CRS 230.0 commences",
+      "quote": "31 October 2027: CRS 230.0 commences;"
+    },
+    {
+      "date": "2027-12-01",
+      "what": "First annual submission due under CRS 230.0",
+      "quote": "By 1 December 2027: entities submit their first annual submission under CRS 230.0, reporting information as at 31 October 2027; and"
+    },
+    {
+      "date": "2027-02-26",
+      "what": "Written submissions close",
+      "quote": "APRA invites written submissions on the proposals set out in this letter by 26 February 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Direct regulatory consultation by APRA on operational risk and material service provider reporting standards impacting all regulated financial entities.",
+    "is_consultation": true,
+    "closing_date": "2027-02-26",
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": "APRA invites written submissions on the proposal by 26 February 2027."
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0deecf096c8415b27933766119870d2ad0f9e3d849721dc8720bb705fadc2335",
+    "textChars": 9894,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:28:33.860Z",
+    "attempts": 1
+  }
+}

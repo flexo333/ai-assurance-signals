@@ -1,0 +1,64 @@
+{
+  "id": "55d82b042da5b12e",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/personal-finance/investment-scam-ai-images-high-profile-aussies",
+  "title": "NAB warns of investment scam trend using images of high-profile Aussies, including nabtrade’s Tom Piotrowski",
+  "publishedAt": "2026-07-13T14:21:17.000Z",
+  "fetchedAt": "2026-12-03T20:21:52.126Z",
+  "status": "summarised",
+  "headline": "NAB warns of investment scams using AI and images of high-profile Australians",
+  "summary": "National Australia Bank has warned customers about a 15 per cent increase in investment scams starting on social media platforms and websites. Criminals are using digital tools and images of well-known figures, including nabtrade's Tom Piotrowski, to falsely endorse fraudulent schemes. The bank highlights that about 70 per cent of investment scam losses originate from social media platforms or websites.",
+  "why_it_matters": "Financial institutions face significant operational and consumer protection challenges as malicious actors leverage digital platforms and image-based impersonation to target retail investors.",
+  "quotes": [
+    {
+      "text": "Criminals are using social media to impersonate well-known Australians, including nabtrade’s Tom Piotrowski, to lure people into investment scams and rip them off.",
+      "supports": "summary"
+    },
+    {
+      "text": "Digital platforms use sophisticated algorithms to push content to people based on the user’s search history. For example, images of Tom were shared via social media ads and via WhatsApp to deliberately deceive people.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-09-30",
+      "what": "End of financial year period for NAB scam protection investment data",
+      "quote": "NAB prevented the loss of $385m of customers’ money, while investing over $900m to protect customers from fraud, scams, cyber and financial crime in the year to 30 September, 2025."
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights a major Australian bank's operational response and consumer warnings regarding digital image impersonation scams, though it does not introduce new regulatory mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3",
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f469cc02562b3d46ddeb90895523713a2dec1ef6e2917cdad6f640b9665b3cfc",
+    "textChars": 4833,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:34:31.554Z",
+    "attempts": 2
+  }
+}

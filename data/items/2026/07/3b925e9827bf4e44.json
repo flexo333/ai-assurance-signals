@@ -1,0 +1,57 @@
+{
+  "id": "3b925e9827bf4e44",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/more-compute-more-capability-why-ai-agent-evals-need-to-account-for-test-time-compute",
+  "title": "More compute, more capability: Why AI agent evaluations need to account for test-time compute",
+  "publishedAt": "2026-07-03T10:26:41.511Z",
+  "fetchedAt": "2026-12-03T20:21:53.987Z",
+  "status": "summarised",
+  "headline": "UK AISI research warns fixed-budget AI evaluations understate capabilities",
+  "summary": "The UK AI Security Institute published research showing that fixed-budget AI agent evaluations systematically underestimate frontier model capabilities, especially in cybersecurity and software engineering. By evaluating models across a range of test-time compute budgets rather than a single pass/fail score, AISI found that capability is best understood as a curve that rises with compute. Newer models benefit disproportionately from additional compute, and restricted-budget scores can obscure the true scale of risks.",
+  "why_it_matters": "Organisations relying on fixed-budget benchmark scores for AI deployment decisions or risk assessments risk underestimating agent capabilities and failing to anticipate the true scale of risks.",
+  "quotes": [
+    {
+      "text": "We find that fixed-budget evaluations can systematically underestimate frontier agentic capability, especially for newer models.",
+      "supports": "summary"
+    },
+    {
+      "text": "This matters for decisions about deployment, economic value, and risk: a score measured at too small a budget can make a model look less capable than it would be with more compute in realistic use.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical evidence on the limitations of fixed-budget AI benchmarking, informing how safety evaluators and risk managers measure frontier capabilities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c31a7e3828da477c27b10a7b5370a08278798ef03c237f5cd7049d3fdcfc07a3",
+    "textChars": 13094,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:35:17.090Z",
+    "attempts": 1
+  }
+}

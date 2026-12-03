@@ -1,0 +1,56 @@
+{
+  "id": "5bd1befd09e03063",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "publishedAt": "2026-12-02T08:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:49.462Z",
+  "status": "summarised",
+  "headline": "OpenAI and major tech firms issue joint statement supporting NIST post-quantum standards",
+  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have released a joint statement strongly supporting U.S. government guidance to migrate to NIST Post-Quantum Cryptography standards. The organizations are actively working to assist governments and entities in implementing this cryptographic transition across the internet.",
+  "why_it_matters": "Organisations securing large-scale AI infrastructure and model weights must align their cryptographic safeguards with emerging post-quantum standards to protect sensitive data and systems against future decryption threats.",
+  "quotes": [
+    {
+      "text": "We strongly support the guidance issued ⁠ (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+      "supports": "summary"
+    },
+    {
+      "text": "We are working to support organizations and governments in implementing this change across the internet.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "While a notable alignment of major frontier labs and tech providers on cryptographic standards, it is a high-level joint statement rather than a binding regulatory mandate or specific AI governance framework.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "89883694b3583e85ec91464956808035be7614e1bdc692dbe330bdb845869d34",
+    "textChars": 503,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:30:19.533Z",
+    "attempts": 1
+  }
+}

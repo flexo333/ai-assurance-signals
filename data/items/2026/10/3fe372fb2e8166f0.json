@@ -1,0 +1,55 @@
+{
+  "id": "3fe372fb2e8166f0",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/cloudflare-cyber",
+  "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+  "publishedAt": "2026-10-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:51.903Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a detailed case study of enterprise AI deployment in software engineering and security operations, demonstrating operational integration with human oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 4,
+    "sourceSha256": "8eaa1a560dc4c342e9e4b198c6f12fece15ae15eddb2ca582d4544d0463498b3",
+    "textChars": 4295,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:33:10.798Z",
+    "attempts": 2
+  }
+}

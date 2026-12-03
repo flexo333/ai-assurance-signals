@@ -1,0 +1,57 @@
+{
+  "id": "87557e8efffdd459",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/a-large-new-data-centre-in-the-heart-of-the-amazon-rainforest-speaks-to-ongoing-extractivist-pressure-on-brazil-297719",
+  "title": "A large new data centre in the heart of the Amazon rainforest speaks to ongoing extractivist pressure on Brazil",
+  "publishedAt": "2026-12-02T22:58:19.000Z",
+  "fetchedAt": "2026-12-03T20:21:47.040Z",
+  "status": "summarised",
+  "headline": "Environmental and regulatory concerns raised over Amazon rainforest data centre",
+  "summary": "An upcoming data centre in the Amazon region designed to process AI models highlights significant environmental challenges, including heavy energy and potable water consumption, heat islands, noise, and resource extraction dynamics. The project underscores tensions around local resource use versus the offshoring of economic value and data access by multinational technology firms. The article calls for urgent updates to artificial intelligence and internet regulations to mandate data sharing, compensation, and transparency.",
+  "why_it_matters": "The development demonstrates the tangible environmental and resource footprint of AI infrastructure, reinforcing calls for rigorous regulatory frameworks that hold transnational technology companies accountable for local impacts.",
+  "quotes": [
+    {
+      "text": "The deployment of this enormous data centre raises many concerns over its likely environmental impacts.",
+      "supports": "summary"
+    },
+    {
+      "text": "That is why it is so urgent that we discuss updated regulations for the civil framework of the internet and the use of artificial intelligence.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses broad geopolitical, environmental and regulatory governance issues surrounding AI infrastructure, though it focuses on a specific case in Brazil.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b3b28ef45a29aa9fc59f6ef94fbce6e1afb0d9189391e4d9ff0058d8dc89417a",
+    "textChars": 6997,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:29:10.538Z",
+    "attempts": 1
+  }
+}

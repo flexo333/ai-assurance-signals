@@ -1,0 +1,58 @@
+{
+  "id": "ef416d082df38a1f",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/tech-vendor-coalition-sounds-encryption-alarm-630863",
+  "title": "Tech vendor coalition sounds encryption alarm",
+  "publishedAt": "2026-12-03T20:41:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:39.103Z",
+  "status": "summarised",
+  "headline": "Tech vendor coalition warns organisations to adopt post-quantum cryptography",
+  "summary": "Major technology companies, including OpenAI, Anthropic, Cloudflare, and Google, issued a joint call urging organisations to accelerate migration to post-quantum cryptography. The warning followed statements from US agencies indicating that AI-driven discoveries pose a significant threat to cryptographic systems protecting sensitive information.",
+  "why_it_matters": "Organisations must prepare for cryptographic vulnerabilities accelerated by AI problem-solving capabilities, with global standard setters noting that regulators are struggling to keep pace.",
+  "quotes": [
+    {
+      "text": "OpenAI, Anthropic, Cloudflare and Google said in near-identical messages that they were among the group urging organisations to adopt post-quantum cryptography, a standard meant to resist potential efforts to decode encrypted data by advanced quantum computers, and \"to accelerate the migration as soon as possible.\"",
+      "supports": "summary"
+    },
+    {
+      "text": "In some of the bluntest remarks on the challenge for financial markets, Martin Moloney, deputy secretary general of the Financial Stability Board, a global standard setter for the industry, said regulators were struggling to keep pace with the rapidly evolving cyber and quantum security threats.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": true,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Major tech companies and US agencies issuing urgent warnings regarding AI-driven cryptographic vulnerabilities impacts enterprise security and risk governance globally.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "13841e92708fba1f3d78366129ab319228d4066fc9e2cd61081bb599773694f8",
+    "textChars": 5811,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:22:35.770Z",
+    "attempts": 2
+  }
+}

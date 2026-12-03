@@ -1,0 +1,70 @@
+{
+  "id": "be895ee01603bdfb",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-201mr-asic-and-apra-warn-frontier-ai-awareness-must-turn-to-action",
+  "title": "26-201MR ASIC and APRA warn frontier AI awareness must turn to action",
+  "publishedAt": "2026-08-27T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:52.126Z",
+  "status": "summarised",
+  "headline": "ASIC and APRA urge financial entities to take action on frontier AI risks",
+  "summary": "ASIC and APRA are urging financial market entities to move from awareness of frontier AI risks to decisive action following a series of joint roundtables. The regulators highlighted that frontier AI increases cyber threats, technology risks, and concentration vulnerabilities across the financial sector. Entities are advised to strengthen cyber fundamentals, board-level crisis planning, and industry collaboration.",
+  "why_it_matters": "Regulated financial institutions in Australia must ensure their boards and executives move beyond mere awareness of frontier AI risks to implement tested response plans, robust third-party risk management, and strong cyber fundamentals.",
+  "quotes": [
+    {
+      "text": "The Australian Securities and Investments Commission (ASIC) and the Australian Prudential Regulation Authority (APRA) are urging financial market entities to move from gaining awareness of risks linked to frontier AI to taking decisive action.",
+      "supports": "summary"
+    },
+    {
+      "text": "Boards and executives must move beyond awareness and ensure their organisations have well-tested response plans and understand where they are vulnerable, so they can respond effectively under pressure.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-04-30",
+      "what": "APRA called for a step-change in how banks, insurers and superannuation trustees manage AI-related risks",
+      "quote": "On 30 April 2026, APRA called for a step-change in how banks, insurers and superannuation trustees manage AI-related risks"
+    },
+    {
+      "date": "2026-05-08",
+      "what": "ASIC called on all licensees and market participants to urgently strengthen their cyber resilience measures",
+      "quote": "On 8 May 2026, ASIC called on all licensees and market participants to urgently strengthen their cyber resilience measures, as frontier AI intensifies the global cyber risk environment ( 26-092MR )."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Joint intervention by APRA and ASIC targeting the entire Australian financial sector, establishing clear expectations for board-level oversight, cyber resilience, and third-party risk management in response to frontier AI threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "09db03bf2d91671a91fc77afa89bf4c116f5f74cddd8007241578b9d8151e729",
+    "textChars": 3921,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:34:13.084Z",
+    "attempts": 1
+  }
+}

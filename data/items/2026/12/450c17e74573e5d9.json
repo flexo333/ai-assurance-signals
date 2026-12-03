@@ -1,0 +1,58 @@
+{
+  "id": "450c17e74573e5d9",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents",
+  "title": "US House subcommittee weighs AI policy options amid growing cyber incidents",
+  "publishedAt": "2026-12-03T15:04:28.647Z",
+  "fetchedAt": "2026-12-03T20:21:38.582Z",
+  "status": "summarised",
+  "headline": "US House subcommittee debates AI policy options amid cyber incidents",
+  "summary": "Members of a U.S. House oversight subcommittee examined whether existing federal laws adequately address AI-related cybersecurity incidents and rogue models or if new regulations are needed. Stakeholders discussed potential enforcement mechanisms, including FTC oversight, mandatory safeguards, independent model evaluations, and expanded incident reporting obligations.",
+  "why_it_matters": "Organisations must monitor evolving legislative debates regarding whether existing fraud and cybersecurity laws suffice or if mandatory frontier AI safeguards like independent evaluations and incident reporting will be imposed.",
+  "quotes": [
+    {
+      "text": "members of the U.S. House Committee on Oversight and Government Reform Subcommittee on Cybersecurity, Information Technology, and Government Innovation are indicating current legislation may provide appropriate AI enforcement mechanisms to tackle the growing issues.",
+      "supports": "summary"
+    },
+    {
+      "text": "Potential safeguards include testing requirements, incident reporting obligations and independent model evaluations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Congressional hearings on AI policy, liability, and mandatory safeguards signal potential legislative shifts for AI governance and oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "007f3f8364eff06bb9f82a88a8ac9e8cab7a94daaaabc078de93378eefd62852",
+    "textChars": 6125,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:23:17.924Z",
+    "attempts": 1
+  }
+}

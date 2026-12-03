@@ -1,0 +1,58 @@
+{
+  "id": "762a2da9be9c9b01",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/2026-us-midterms",
+  "title": "Preparing for the 2026 US midterms",
+  "publishedAt": "2026-10-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:52.126Z",
+  "status": "summarised",
+  "headline": "Anthropic details safeguards and evaluations for US midterms",
+  "summary": "Anthropic outlines its election safeguards and evaluation measures ahead of the US midterms to prevent political bias and misuse of its Claude models. The company analysed 250,000 conversations, partnered with independent groups to test for political bias and vulnerabilities, and integrated trusted voting data sources from Democracy Works. Additionally, Anthropic updated its usage policies and deployed new classifiers to detect multi-step misuse and foreign-state interference.",
+  "why_it_matters": "Organisations deploying frontier AI models for public-facing use cases must implement multi-step misuse classifiers and independent evaluations to address subtle vulnerabilities in political and sensitive discourse.",
+  "quotes": [
+    {
+      "text": "Today, conversations that touch broadly on politics, public policy, or social issues account for about 5.75% of all conversations in the United States on Claude.ai, our consumer app.",
+      "supports": "summary"
+    },
+    {
+      "text": "Building on these findings and our own, we've added new classifiers to better identify novel and multi-step misuse, including attempts to build fake social media accounts and news sites aimed at political discussions, or to run financially motivated election schemes.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides concrete operational insights into frontier lab safety measures, bias evaluations, and multi-step misuse classifiers for democratic processes.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8f69e1b87c070406e9ea84af961db0beff74ef0b92e09f7d12ccf78604f8de89",
+    "textChars": 10331,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:33:54.640Z",
+    "attempts": 2
+  }
+}

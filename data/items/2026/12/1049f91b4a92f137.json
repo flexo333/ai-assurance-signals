@@ -1,0 +1,57 @@
+{
+  "id": "1049f91b4a92f137",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/zscaler-extends-ai-guard-to-audio-workflows-using-nvidia-nemotron-speech",
+  "title": "Zscaler Extends AI Guard to Audio Workflows Using NVIDIA Nemotron Speech",
+  "publishedAt": "2026-12-03T03:23:05.051Z",
+  "fetchedAt": "2026-12-03T20:21:44.901Z",
+  "status": "summarised",
+  "headline": "Zscaler Extends AI Guard to Audio Workflows Using NVIDIA Nemotron Speech",
+  "summary": "Zscaler has integrated the NVIDIA Nemotron 3.5 ASR speech recognition model into its Zscaler AI Guard platform to inspect and secure audio content inline in real time. The capability aims to prevent data leaks, prompt injection, and data poisoning as employees increasingly upload recorded meetings and calls to enterprise AI tools. Customer audio and transcripts are processed entirely within the Zscaler platform to apply Zero Trust and data protection policies.",
+  "why_it_matters": "Organisations governing enterprise AI deployments must account for audio workflows as an emerging attack vector that bypasses traditional text-based safeguards when employees upload meeting recordings to AI platforms.",
+  "quotes": [
+    {
+      "text": "Zscaler, Inc , the cybersecurity platform for the AI era, today announced that Zscaler AI Guard can now securely inspect uploaded and streamed audio files in real time to identify sensitive content and prevent attackers from gaining inside information, using NVIDIA Nemotron 3.5 ASR , an open, multilingual speech recognition model.",
+      "supports": "summary"
+    },
+    {
+      "text": "By integrating NVIDIA Nemotron speech recognition with Zscaler AI Guard, we’re helping customers inspect and secure audio content inline so they can use AI more confidently and at greater scale.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor product launch introducing inline security controls for audio-based AI workflows, addressing emerging prompt injection vectors but without direct regulatory or legal obligation changes.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "477787bd711873f04a1d0563f33fac1d2356061f5227cf58c5586f084ab5d5a7",
+    "textChars": 4025,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:27:52.345Z",
+    "attempts": 1
+  }
+}

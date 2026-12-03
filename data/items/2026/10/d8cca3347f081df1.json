@@ -1,0 +1,54 @@
+{
+  "id": "d8cca3347f081df1",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-stop-the-surveillance",
+  "title": "Suing to stop the surveillance",
+  "publishedAt": "2026-10-05T19:52:57.108Z",
+  "fetchedAt": "2026-12-03T20:21:52.126Z",
+  "status": "summarised",
+  "headline": "Podcast discusses class-action lawsuits challenging biometric surveillance and Clearview AI",
+  "summary": "This podcast episode features a discussion with attorney Jay Edelson regarding class-action lawsuits filed by his firm against security company ADT, a Chicago hospital, and biometric start-up Clearview AI. The conversation also covers the status of a settlement with Facebook concerning violations of biometric privacy law.",
+  "why_it_matters": "Litigation targeting biometric surveillance and data privacy violations establishes important legal precedents for how AI-driven facial recognition and data collection practices are scrutinised and challenged in court.",
+  "quotes": [
+    {
+      "text": "Recently, Jay Edelson and his team at Edelson PC have filed three different class-action lawsuits related to unwanted surveillance: One against security company ADT, one against a Chicago hospital and another against biometric start-up Clearview AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "In this episode of The Privacy Advisor Podcast, host Angelique Carson, CIPP/US, Edelson talks about why he chose to file the suits and why he thinks they're important cases for privacy rights generally.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "A retrospective podcast discussion about privacy litigation, offering limited direct impact on current AI governance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "db1fe059f6833748115ec0650c2d2248d9829c375e3107c199e06a490929b40a",
+    "textChars": 1047,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:34:08.082Z",
+    "attempts": 1
+  }
+}

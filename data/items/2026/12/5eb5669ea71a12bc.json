@@ -1,0 +1,64 @@
+{
+  "id": "5eb5669ea71a12bc",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/the-eus-push-to-lead-in-ai-robotics-gains-steam",
+  "title": "The EU's push to lead in AI robotics gains steam",
+  "publishedAt": "2026-12-02T21:10:51.439Z",
+  "fetchedAt": "2026-12-03T20:21:46.064Z",
+  "status": "summarised",
+  "headline": "EU push for physical AI and robotics gains momentum",
+  "summary": "The European Commission has received a new set of recommendations from industry leaders proposing an action plan to position Europe as a global benchmark for physical AI and robotics. The blueprint aims to preserve human agency, accelerate industrial adoption, and leverage Europe's industrial infrastructure. The Commission is currently seeking public feedback on the recommendations.",
+  "why_it_matters": "Organisations operating in European markets must prepare for accelerated AI adoption frameworks and governance structures tailored to industrial robotics and physical AI systems.",
+  "quotes": [
+    {
+      "text": "The blueprint , which is open for public comment and comes nearly four months before its original deadline, aims to preserve human agency and names a set of \"game changers\" that it recommends the Commission should move forward, from healthcare to transportation, agriculture to defense, AI models to AI governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "With AI moving from the cloud to physical systems, he said, \"nothing will be deployed at scale if systems are not safe and secure.\"",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-22",
+      "what": "Deadline for submissions on the draft blueprint",
+      "quote": "The deadline for submissions is 22 Jan. 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Sets out a strategic regional blueprint and public consultation for physical AI and industrial robotics governance.",
+    "is_consultation": true,
+    "closing_date": "2027-01-22",
+    "risks": [
+      "5.2",
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": "The deadline for submissions is 22 Jan. 2027."
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "99dbac0528462b1132ead28557b154f567f455b286f6847cfe59d709f15de418",
+    "textChars": 9194,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:29:24.571Z",
+    "attempts": 2
+  }
+}

@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-25T10:00:00.000Z",
   "fetchedAt": "2026-11-25T23:34:02.634Z",
   "status": "summarised",
-  "headline": "AI-driven public records requests strain US government open records systems",
-  "summary": "Venture-backed startups and individuals are using AI tools to draft, scale, and analyze public records requests to harvest government data for sales signals. This surge in volume has overwhelmed understaffed local and federal agencies, prompting some US states to pass legislation allowing agencies to restrict or deny suspected AI-generated requests. Experts warn that these defensive measures risk undermining transparency for journalists, researchers, and citizens.",
-  "why_it_matters": "The influx of AI-generated and automated public records requests demonstrates how generative AI creates administrative bottlenecks in public sector compliance, driving legislative responses that may inadvertently restrict legitimate oversight and transparency.",
+  "headline": "AI-driven public records requests strain US government transparency systems",
+  "summary": "Venture-backed startups and individuals using AI are dramatically increasing the volume, length, and scope of public records requests to US government agencies to build sales signals and data products. Resource-strapped local and federal offices are struggling to process the surge, leading some states to pass legislation allowing agencies to restrict or deny suspected AI-generated requests. Transparency advocates warn these restrictions risk undermining public accountability and access for journalists and researchers.",
+  "why_it_matters": "The surge in AI-driven public records harvesting illustrates how administrative burdens and automated data scraping can provoke legislative backlashes that risk eroding transparency and public sector accountability.",
   "quotes": [
     {
       "text": "Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments.",
       "supports": "summary"
     },
     {
-      "text": "As agencies struggle to tell whether they’re dealing with a citizen, a chatbot, or a sales pipeline, some states are passing legislation that makes it easier to deny requests, possibly making public offices less transparent.",
+      "text": "As states negotiate reforms, the biggest risk is that rules built to limit bulk AI requests or sales-tech crawlers will land on everyone else: out-of-state reporters, academic researchers, immigration lawyers.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,29 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "theme": "news-commentary",
     "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 0,
     "significance": 2,
-    "significance_reason": "Highlights operational strains and emerging legislative controls surrounding AI usage in public administration, though focused on the United States.",
+    "significance_reason": "Highlights a governance challenge regarding AI-driven data collection and administrative strain on public bodies, but does not introduce specific AI mandates for regulated organisations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "9af1f0191c9fc622d270507fe619e82c1d637014e0318839052666218009751e",
     "textChars": 12633,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:42:55.998Z",
-    "attempts": 1
+    "analysedAt": "2026-12-03T20:22:13.139Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

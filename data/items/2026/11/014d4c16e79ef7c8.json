@@ -10,20 +10,16 @@
   "publishedAt": "2026-11-25T09:56:12.000Z",
   "fetchedAt": "2026-11-25T23:34:00.778Z",
   "status": "summarised",
-  "headline": "Research explores AI consciousness, moral status, and potential political voice",
-  "summary": "A new book and related research examine the philosophical implications of AI models potentially becoming conscious, possessing moral status, or developing moral agency. The discussion disentangles concepts like moral patiency and moral agency, and questions whether AI could eventually have a claim to political voice. It also addresses the challenges this poses for human-AI alignment and the attribution of responsibility for AI actions.",
-  "why_it_matters": "This commentary raises fundamental, long-term questions about AI's moral status and agency, which could significantly influence future regulatory frameworks, responsibility attribution for AI harms, and the need for cautious AI development in Australia and globally.",
+  "headline": "The Research and Governance Implications of AI Consciousness and Moral Status",
+  "summary": "AI researchers and philosophers are increasingly examining the theoretical possibility of AI models developing consciousness, moral patiency, and moral agency. While religious authorities and declarations have sought to deny AI sentience or legal personhood by fiat, scholars argue these matters cannot be settled by mere declaration. If future systems attain moral personhood, it could raise complex questions about political representation, rights, and the precautionary pace of AI development.",
+  "why_it_matters": "Organisations and policymakers must grapple with long-term governance, alignment, and moral questions surrounding future AI capabilities, ensuring that commercial incentives do not obscure the need for rigorous risk management and ethical foresight.",
   "quotes": [
     {
-      "text": "AI researchers are giving increasing attention to the idea of AI models becoming conscious.",
+      "text": "If AI also became capable of moral agency, it might one day have a claim to political voice.",
       "supports": "summary"
     },
     {
-      "text": "Philosophers distinguish two capacities relevant to moral status: moral patiency and moral agency.",
-      "supports": "summary"
-    },
-    {
-      "text": "If we cannot answer these questions before we urgently need to, we may need to develop AI more cautiously than we currently are.",
+      "text": "While the Pro-Human declaration says what we should aim to build, it cannot ensure that everyone does so.",
       "supports": "why_it_matters"
     }
   ],
@@ -38,20 +34,26 @@
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "Explores fundamental, long-term philosophical and ethical questions about AI consciousness and moral status that could shape future AI governance and societal integration.",
+    "significance": 2,
+    "significance_reason": "Discusses high-level philosophical, ethical, and governance implications of future AI consciousness and moral status, which inform long-term policy and risk discussions but do not impose immediate regulatory compliance obligations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
     "sourceSha256": "792393e9511843b5a1f9289ae4876b5550bb52866b833bfb8a7cfd221b37c6fb",
     "textChars": 8077,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:43:11.333Z",
-    "attempts": 1
+    "analysedAt": "2026-12-03T20:22:15.292Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

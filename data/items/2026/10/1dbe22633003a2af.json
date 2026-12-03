@@ -1,0 +1,55 @@
+{
+  "id": "1dbe22633003a2af",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/low-resource-programming-languages",
+  "title": "Advancing coding in low‑resource programming languages",
+  "publishedAt": "2026-10-19T12:00:00.000Z",
+  "fetchedAt": "2026-12-03T20:21:55.582Z",
+  "status": "summarised",
+  "headline": "OpenAI releases new models and evaluations for low-resource languages",
+  "summary": "OpenAI has introduced new model capabilities and evaluation benchmarks targeting low-resource programming languages like COBOL, Fortran, and Visual Basic. The company developed MultiLangBench and a COBOL migration evaluation to measure progress in building software and preserving existing behavior. Their latest models demonstrate substantial accuracy improvements and cost reductions across these benchmarks.",
+  "why_it_matters": "While improved models and benchmarks assist organisations in maintaining and modernizing legacy critical infrastructure, applying automated code migration to production software still requires expert human review.",
+  "quotes": [
+    {
+      "text": "Our latest model advances bring stronger capabilities for building and migrating software in low-resource programming languages such as COBOL, Fortran, and Visual Basic.",
+      "supports": "summary"
+    },
+    {
+      "text": "Behavior-preserving capabilities like these are useful for teams maintaining and modernizing older systems, though applying it to production software still requires expert review and testing against the system’s business rules and dependencies.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Releases new developer models and evaluation benchmarks for legacy programming languages, offering performance and cost data but no direct regulatory change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "44d3e18a1e3ec1f4f9f1d937848b341db58d1f803b2e88e05e0c80b056894ada",
+    "textChars": 6803,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:33:44.821Z",
+    "attempts": 2
+  }
+}

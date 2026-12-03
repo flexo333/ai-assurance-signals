@@ -1,0 +1,56 @@
+{
+  "id": "37a4244490060515",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/australia-needs-a-bradbury-moment-in-ai-and-open-models-can-deliver-it-0f7418c1-a495-41bf-9c83-dd1191b818c6",
+  "title": "Australia needs a Bradbury moment in AI, and open models can deliver it",
+  "publishedAt": "2026-12-02T23:18:10.000Z",
+  "fetchedAt": "2026-12-03T20:21:46.478Z",
+  "status": "summarised",
+  "headline": "Australia should back open-weight AI models to compete, argues commentary",
+  "summary": "An opinion piece argues that Australia is an underdog in the global AI landscape and should focus on backing open-weight models instead of attempting to influence closed proprietary technology giants.",
+  "why_it_matters": "The commentary highlights strategic choices for national AI adoption and policy, suggesting that prioritising open-weight models is a more viable path for Australian practitioners and policymakers than trying to shape closed systems.",
+  "quotes": [
+    {
+      "text": "Australia is clearly an underdog in AI. Our best bet is to stay on our feet by backing open-weight models rather than trying to influence the closed giants.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our best bet is to stay on our feet by backing open-weight models rather than trying to influence the closed giants.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "It is a short opinion piece discussing high-level strategy without creating new legal, regulatory, or operational assurance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "52a84428ec806011d9a3121fa78635f1d45602fa5c03da5a18ccfac98730891f",
+    "textChars": 156,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-03T20:28:51.987Z",
+    "attempts": 1
+  }
+}

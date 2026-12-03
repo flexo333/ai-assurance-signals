@@ -1,0 +1,55 @@
+{
+  "id": "87c3c2278d266f92",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/many-teachers-use-ai-for-lesson-plans-which-rarely-suggest-meaningful-uses-of-technology-for-students-295229",
+  "title": "Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students",
+  "publishedAt": "2026-12-03T13:39:45.000Z",
+  "fetchedAt": "2026-12-03T20:21:39.724Z",
+  "status": "summarised",
+  "headline": "AI-generated lesson plans rarely suggest meaningful tech use for students",
+  "summary": "An analysis of 450 AI-generated lesson plans from eight chatbots revealed that only 10% of learning activities mentioned a digital tool, app or technology. Most suggestions were limited to passive viewing of videos or slideshows rather than interactive or critical engagement. Education-specific and general chatbots similarly underutilised the potential for technology to enhance student learning.",
+  "why_it_matters": "When teachers rely on AI for lesson planning without strategic guidance, real opportunities for high-quality, technology-enhanced learning are missed.",
+  "quotes": [
+    {
+      "text": "Our 2026 analysis of 450 AI-generated lesson plans for civics and government topics showed that AI lesson plans rarely recommend that students or teachers use technology. We found that only 10% of the 3,161 learning activities from the plans mentioned a digital tool, app or technology.",
+      "supports": "summary"
+    },
+    {
+      "text": "The bottom line seems increasingly clear: If teachers use AI for lesson planning, then very real opportunities for high-quality, technology-enhanced learning will be lost.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "Highlights practical limitations and quality issues in AI-generated educational content, though it does not impose regulatory or compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "71d684f17f567b6b57e41502c35d6012ec666353b98394ab4063564034514e21",
+    "textChars": 4591,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:23:51.993Z",
+    "attempts": 1
+  }
+}

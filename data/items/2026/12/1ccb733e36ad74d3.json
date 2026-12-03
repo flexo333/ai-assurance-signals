@@ -1,0 +1,56 @@
+{
+  "id": "1ccb733e36ad74d3",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/mistral-crash-dynamics",
+  "title": "Introducing Mistral Crash Dynamics.",
+  "publishedAt": "2026-12-03T12:00:09.000Z",
+  "fetchedAt": "2026-12-03T20:21:42.839Z",
+  "status": "summarised",
+  "headline": "Mistral AI Releases Preview of Crashtral Physics Foundation Model",
+  "summary": "Mistral AI has announced an early preview of Mistral Crash Dynamics (Crashtral), a 1.5-billion-parameter physics foundation model that predicts vehicle frontal crash trajectories and structural deformation in seconds. The model is pre-trained on 40,000 full-vehicle crash simulations and its open weights are scheduled for release in January 2027. Automotive and engineering partners, including Stellantis and Tata Consultancy Services, are evaluating the model using their own crash data.",
+  "why_it_matters": "Organisations adopting foundation models for safety-critical engineering simulations must establish rigorous validation frameworks to ensure AI-driven predictions align with physical testing and safety certification standards.",
+  "quotes": [
+    {
+      "text": "Today we're announcing Mistral Crash Dynamics, aka Crashtral , our first physics foundation model and the next model in our Forged family.",
+      "supports": "summary"
+    },
+    {
+      "text": "Conventional simulation, physical testing, and engineering sign-off remain the basis for validation and certification.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces a specialized physics foundation model and its validation approach, but does not alter regulatory obligations or governance standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 4,
+    "sourceSha256": "4a4dc2e0a2a6f34bc2dd3c692204df461d2d0115bb175782b13270766eb12d9b",
+    "textChars": 19992,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:27:04.476Z",
+    "attempts": 1
+  }
+}

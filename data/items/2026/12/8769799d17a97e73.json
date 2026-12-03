@@ -1,0 +1,57 @@
+{
+  "id": "8769799d17a97e73",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/tech-companies-call-for-urgent-upgrade-to-advanced-encryption-how-worried-should-people-be-298278",
+  "title": "Tech companies call for urgent upgrade to advanced encryption – how worried should people be?",
+  "publishedAt": "2026-12-03T17:03:19.000Z",
+  "fetchedAt": "2026-12-03T20:21:38.462Z",
+  "status": "summarised",
+  "headline": "Tech companies warn of urgent need to upgrade encryption following AI developments",
+  "summary": "Eight major technology companies have issued a joint warning urging organisations to upgrade to advanced encryption as soon as possible. The warning follows US National Security Agency disclosures that frontier AI labs have privately found discoveries affecting cryptographic systems. While the US government states there is no immediate threat, experts note that AI could accelerate cryptographic vulnerabilities previously expected from quantum computing in the 2030s.",
+  "why_it_matters": "Organisations must accelerate migration plans for post-quantum and advanced cryptography to protect banking, medical, and classified data against potential AI-driven decryption threats.",
+  "quotes": [
+    {
+      "text": "Eight of the world’s biggest technology companies have issued an extraordinary joint warning that urges businesses and organisations to upgrade to advanced encryption “as soon as possible”.",
+      "supports": "summary"
+    },
+    {
+      "text": "Replacing cryptography across an organisation is a complicated and potentially lengthy undertaking, particularly when its security depends on systems and equipment supplied by dozens of other businesses.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights urgent cryptographic vulnerabilities and potential AI breakthroughs affecting global digital security and enterprise risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "48a26960b34091eccf0ad51d2feb81292d8b6926ff25d6806a263fb0d0b99624",
+    "textChars": 6121,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:22:59.066Z",
+    "attempts": 1
+  }
+}

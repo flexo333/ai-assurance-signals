@@ -1,0 +1,60 @@
+{
+  "id": "93d04618369d3d6e",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/leanstral-1-5",
+  "title": "Leanstral 1.5: Proof Abundance for All",
+  "publishedAt": "2026-07-02T13:55:54.000Z",
+  "fetchedAt": "2026-12-03T20:21:55.220Z",
+  "status": "summarised",
+  "headline": "Mistral releases Leanstral 1.5 open model for formal verification",
+  "summary": "Mistral AI has released Leanstral 1.5, a free Apache-2.0 licensed model with 6 billion active parameters designed for formal verification and agentic proof engineering in Lean 4. The model underwent a three-stage training process involving mid-training, supervised fine-tuning, and reinforcement learning with CISPO across multiturn and code agent environments. Evaluated on benchmarks including miniF2F, PutnamBench, and FATE-H/X, it demonstrates strong test-time scaling and successfully uncovered five previously unknown bugs across 57 tested repositories.",
+  "why_it_matters": "The release provides AI practitioners and developers with an open-source tool capable of rigorous formal verification and automated bug discovery in codebases, supporting safer software engineering practices.",
+  "quotes": [
+    {
+      "text": "Today, we are releasing Leanstral 1.5 , a free Apache-2.0 licensed model with 119B total and only 6B active parameters, delivering a performance upgrade that makes formal verification more powerful and accessible than ever.",
+      "supports": "summary"
+    },
+    {
+      "text": "Across 57 tested repositories, this process flagged 47 violated properties, with 11 pointing to genuine bugs—5 of them previously unreported on GitHub.",
+      "supports": "summary"
+    },
+    {
+      "text": "Leanstral’s pipeline caught it automatically, demonstrating that formal verification can already be applied to real-world codebases and find bugs that some traditional methods overlook.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Release of an open-source model for formal verification and code security testing, aiding software reliability but representing a vendor product launch.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "061ed6e7780dcd304fae120567dd22c9db7ddf6bfd9a252e348eb89e2dd5175c",
+    "textChars": 7618,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:35:21.861Z",
+    "attempts": 1
+  }
+}

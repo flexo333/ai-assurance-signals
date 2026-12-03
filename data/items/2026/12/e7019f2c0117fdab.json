@@ -1,0 +1,56 @@
+{
+  "id": "e7019f2c0117fdab",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/dell-ai-data-platform-accelerates-enterprise-ai",
+  "title": "Dell AI Data Platform Accelerates Enterprise AI",
+  "publishedAt": "2026-12-02T23:02:06.851Z",
+  "fetchedAt": "2026-12-03T20:21:46.206Z",
+  "status": "summarised",
+  "headline": "Dell updates AI Data Platform with storage-layer agent governance",
+  "summary": "Dell has announced updates to its AI Data Platform integrating NVIDIA OpenShell with Dell PowerScale and ObjectScale to enforce runtime policies and verify data requests at the storage layer. The platform adds GPU-accelerated data processing and routing to help enterprises prepare data and run queries faster for agentic AI workloads. Storage-level verification ensures agents never hold sensitive credentials while accessing enterprise data.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must implement robust storage-layer access controls and credential isolation to govern agent data interactions securely.",
+  "quotes": [
+    {
+      "text": "Dell is also announcing the integration of NVIDIA’s OpenShell Reference Architecture with Dell PowerScale and ObjectScale for policy-governed agent data access.",
+      "supports": "summary"
+    },
+    {
+      "text": "Together, they help customers control which enterprise data agents can access, keep credentials out of agent sandboxes and audit access across file and object storage.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces enterprise data platform features for agentic AI governance and storage-layer access control, which are relevant to technical risk and compliance practitioners.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1eb74da100c8e08ed015c7913588acbd5f722500dbbc2f312847939aad6e662c",
+    "textChars": 5070,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:29:01.015Z",
+    "attempts": 2
+  }
+}

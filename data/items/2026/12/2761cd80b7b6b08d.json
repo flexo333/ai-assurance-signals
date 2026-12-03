@@ -1,0 +1,63 @@
+{
+  "id": "2761cd80b7b6b08d",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/resetdatas-1m-award-targets-ai-projects-ready-to-scale",
+  "title": "ResetData’s $1m award targets AI projects ready to scale",
+  "publishedAt": "2026-12-03T07:37:26.000Z",
+  "fetchedAt": "2026-12-03T20:21:43.925Z",
+  "status": "summarised",
+  "headline": "ResetData launches $1m AI Impact Award for scaling Australian projects",
+  "summary": "ResetData has opened applications for its 2027 AI Impact Award, offering an Australian organisation $1 million in credits for sovereign AI infrastructure and support services. The initiative targets proven projects ready to scale rather than early-stage concepts. Applications close on 20 January 2027.",
+  "why_it_matters": "Australian organisations looking to scale AI projects face significant infrastructure bottlenecks, highlighting the broader policy and sovereign challenges around local IP and computing capacity.",
+  "quotes": [
+    {
+      "text": "ResetData’s 2027 AI Impact Award aims to address this gap, providing one Australian organisation with $1 million in credits to access its sovereign AI services.",
+      "supports": "summary"
+    },
+    {
+      "text": "That support matters for organisations ready to scale an AI project but are unable to build or manage the infrastructure it requires.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-20",
+      "what": "Applications close for the 2027 AI Impact Award",
+      "quote": "Applications for the 2027 AI Impact Award close on 20 January 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Announces a commercial grant and infrastructure award for scaling AI projects in Australia, alongside commentary on sovereign AI policy.",
+    "is_consultation": true,
+    "closing_date": "2027-01-20",
+    "risks": [
+      "6.1",
+      "6.4"
+    ],
+    "closing_date_quote": "Applications for the 2027 AI Impact Award close on 20 January 2027."
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4dbe56b17aee85589a933474f90cf3334a02ecbcc81f3adc3279c78db9d111c2",
+    "textChars": 4914,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:27:29.313Z",
+    "attempts": 1
+  }
+}

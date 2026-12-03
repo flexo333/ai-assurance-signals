@@ -1,0 +1,53 @@
+{
+  "id": "95e94bc33a57a6dc",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/azul-launches-ai-assistant-that-upgrades-jakarta-ee-applications-and-saves-developer-time",
+  "title": "Azul Launches AI Assistant That Upgrades Jakarta EE Applications and Saves Developer Time",
+  "publishedAt": "2026-12-02T22:50:03.985Z",
+  "fetchedAt": "2026-12-03T20:21:46.347Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor-specific AI-assisted software modernisation and code upgrade tool with provisions for self-hosted or user-selected models.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "fea7f55d4893a1febe94004a82768dd4fe9c1c9455d7fea28a5694cf309c9645",
+    "textChars": 9481,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-03T20:29:15.253Z",
+    "attempts": 2
+  }
+}
