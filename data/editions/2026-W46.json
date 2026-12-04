@@ -7,9 +7,10 @@
   "topSignals": [
     {
       "id": "aa1e34113f080f11",
-      "score": 5.695,
+      "score": 5.966,
       "also": [
-        "aa941e9da33f4ff6"
+        "aa941e9da33f4ff6",
+        "0a002c56f1b0f641"
       ]
     },
     {
@@ -23,10 +24,6 @@
     {
       "id": "0e9fb0eb84f13acf",
       "score": 3.474
-    },
-    {
-      "id": "c0744c0257c7293c",
-      "score": 2.976
     }
   ],
   "sections": [
@@ -55,6 +52,22 @@
       "overflow": 0
     },
     {
+      "id": "regulator-guidance",
+      "title": "Regulator Guidance & Enforcement",
+      "items": [
+        {
+          "id": "0a82fe78baeec366",
+          "score": 3.845
+        },
+        {
+          "id": "6a61f8adffed7158",
+          "score": 2.563
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
+    {
       "id": "public-sector",
       "title": "Public Sector AI",
       "items": [
@@ -75,6 +88,16 @@
           "score": 2.913
         },
         {
+          "id": "952d2516af2e9054",
+          "score": 2.734,
+          "also": [
+            "37e4452e64c861cf",
+            "02e9abf47eaf3fa0",
+            "c0744c0257c7293c",
+            "3ced125dc9f1dc75"
+          ]
+        },
+        {
           "id": "55cb0588b3e8436e",
           "score": 2.627
         },
@@ -87,20 +110,36 @@
           "score": 1.871
         },
         {
+          "id": "9092d5eb66f29547",
+          "score": 1.809,
+          "also": [
+            "1888274c5a3b0418"
+          ]
+        },
+        {
+          "id": "69d4d9d74efa0162",
+          "score": 1.726
+        },
+        {
           "id": "55ff14dc4213127d",
           "score": 1.526
-        },
+        }
+      ],
+      "more": [
         {
           "id": "43af641572cb998c",
           "score": 1.474
+        },
+        {
+          "id": "a0a44ed09dc9a108",
+          "score": 1.413
         },
         {
           "id": "b9840fd67063a36a",
           "score": 0.822
         }
       ],
-      "more": [],
-      "overflow": 0
+      "overflow": 3
     },
     {
       "id": "financial-services",
@@ -108,7 +147,10 @@
       "items": [
         {
           "id": "65b96c238445cded",
-          "score": 3.608
+          "score": 3.788,
+          "also": [
+            "bba597e7b67baeb2"
+          ]
         },
         {
           "id": "ba4e87c1d8ec3b1b",
@@ -117,6 +159,14 @@
         {
           "id": "275b523e8a8aa432",
           "score": 0.796
+        },
+        {
+          "id": "d82785593cf73221",
+          "score": 0.713
+        },
+        {
+          "id": "c9fdd2dd094f758b",
+          "score": 0.629
         }
       ],
       "more": [],
@@ -131,8 +181,16 @@
           "score": 2.682
         },
         {
+          "id": "e0eb19aec7710c8f",
+          "score": 2.425
+        },
+        {
           "id": "508a540c21e44dcf",
           "score": 2.269
+        },
+        {
+          "id": "03ce8b7a15798475",
+          "score": 2.174
         },
         {
           "id": "d336b8094a4e6a45",
@@ -147,19 +205,63 @@
           "score": 1.952
         },
         {
+          "id": "2d0f7fa837069351",
+          "score": 1.564
+        }
+      ],
+      "more": [
+        {
+          "id": "db217c9b871dd336",
+          "score": 1.512
+        },
+        {
+          "id": "8f7d1d8e3c1847b0",
+          "score": 1.442
+        },
+        {
+          "id": "250efbf87904f833",
+          "score": 1.385
+        },
+        {
+          "id": "fd82a7155ac40f3a",
+          "score": 1.378
+        },
+        {
+          "id": "cf6e2fcf7e37a44a",
+          "score": 1.374
+        },
+        {
           "id": "1a94810c7d36654d",
           "score": 1.364
+        },
+        {
+          "id": "07a15b7210355805",
+          "score": 1.318
+        },
+        {
+          "id": "13092e908c00b5ee",
+          "score": 1.281
         },
         {
           "id": "33dc3be4b95034f8",
           "score": 1.241
         },
         {
+          "id": "54f4e1a71b19b8e0",
+          "score": 1.228
+        },
+        {
           "id": "147bb24011e6a423",
           "score": 1.212
-        }
-      ],
-      "more": [
+        },
+        {
+          "id": "026e77283c816a47",
+          "score": 1.173
+        },
+        {
+          "id": "e9f2fa3f319f02ed",
+          "score": 1.108
+        },
         {
           "id": "b044b38a5098318b",
           "score": 1.054
@@ -173,26 +275,58 @@
           "score": 1.001
         },
         {
+          "id": "76435cddf82655f9",
+          "score": 0.996
+        },
+        {
+          "id": "ea8a941d5f203972",
+          "score": 0.976
+        },
+        {
           "id": "e1b06c6b65329822",
           "score": 0.917
+        },
+        {
+          "id": "720395cd55a866db",
+          "score": 0.791
+        },
+        {
+          "id": "cabef7edb22aaedd",
+          "score": 0.79
         },
         {
           "id": "5fc2d61902481468",
           "score": 0.757
         },
         {
+          "id": "cf8782763f6ad60e",
+          "score": 0.736
+        },
+        {
           "id": "70b7e8ec8f440669",
           "score": 0.676
+        },
+        {
+          "id": "13dfc795bb7bc0e6",
+          "score": 0.431
+        },
+        {
+          "id": "8d35819e9851b10e",
+          "score": 0.395
+        },
+        {
+          "id": "11f051776fa05cb5",
+          "score": 0.379
         }
       ],
-      "overflow": 6
+      "overflow": 27
     }
   ],
   "counts": {
-    "candidates": 35,
-    "stories": 34,
-    "summarised": 33,
-    "headlineOnly": 2
+    "candidates": 70,
+    "stories": 62,
+    "summarised": 65,
+    "headlineOnly": 5
   },
   "publishedAt": "2026-11-13T04:17:00.000Z",
   "backfilled": true

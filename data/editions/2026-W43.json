@@ -14,11 +14,39 @@
       "score": 4.493
     },
     {
-      "id": "10021f5c7f3c5a30",
-      "score": 4.245
+      "id": "68266698ff1ee460",
+      "score": 4.46
     }
   ],
   "sections": [
+    {
+      "id": "regulator-guidance",
+      "title": "Regulator Guidance & Enforcement",
+      "items": [
+        {
+          "id": "10021f5c7f3c5a30",
+          "score": 4.245
+        },
+        {
+          "id": "78f181f8edee45ab",
+          "score": 3.659
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
+    {
+      "id": "public-sector",
+      "title": "Public Sector AI",
+      "items": [
+        {
+          "id": "b72b9b30016ffccf",
+          "score": 3.233
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
     {
       "id": "frontier-labs",
       "title": "Frontier Labs",
@@ -26,6 +54,22 @@
         {
           "id": "6172089eff8b6e8a",
           "score": 2.806
+        },
+        {
+          "id": "fb3a8709085d1d40",
+          "score": 2.566
+        },
+        {
+          "id": "6a6d13ff206d066f",
+          "score": 2.542
+        },
+        {
+          "id": "6400feb681472530",
+          "score": 1.894
+        },
+        {
+          "id": "0dc73e009fc04960",
+          "score": 1.871
         },
         {
           "id": "856c26ca4c2d04bc",
@@ -36,8 +80,89 @@
           "score": 1.781
         },
         {
+          "id": "e270f5ba4688033d",
+          "score": 1.781
+        }
+      ],
+      "more": [
+        {
+          "id": "1dbe22633003a2af",
+          "score": 1.653
+        },
+        {
+          "id": "d3ccea06eed40094",
+          "score": 1.535
+        },
+        {
           "id": "8f93170faf71fda6",
           "score": 1.446
+        },
+        {
+          "id": "de9db6f384cbc788",
+          "score": 1.355
+        },
+        {
+          "id": "95dedf578de78f3e",
+          "score": 1.095
+        },
+        {
+          "id": "4c6292fc5ecba5f2",
+          "score": 1.042
+        },
+        {
+          "id": "3f1a11956436b167",
+          "score": 0.93
+        },
+        {
+          "id": "ea92da5c121ecb45",
+          "score": 0.903
+        },
+        {
+          "id": "64ddfb139fec8a1c",
+          "score": 0.899
+        },
+        {
+          "id": "3fe372fb2e8166f0",
+          "score": 0.89
+        },
+        {
+          "id": "1a543055a02f9816",
+          "score": 0.843
+        }
+      ],
+      "overflow": 11
+    },
+    {
+      "id": "financial-services",
+      "title": "Financial Services",
+      "items": [
+        {
+          "id": "aa8847d44cbae332",
+          "score": 2.579
+        },
+        {
+          "id": "d9f9f0b785d7c4a4",
+          "score": 1.828
+        },
+        {
+          "id": "9ddff5e7197c9887",
+          "score": 1.555
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
+    {
+      "id": "news-commentary",
+      "title": "News & Commentary",
+      "items": [
+        {
+          "id": "8f01bc4877857a0d",
+          "score": 1.945
+        },
+        {
+          "id": "5a83b000ae6c9a23",
+          "score": 1.329
         }
       ],
       "more": [],
@@ -45,10 +170,10 @@
     }
   ],
   "counts": {
-    "candidates": 7,
-    "stories": 7,
-    "summarised": 6,
-    "headlineOnly": 1
+    "candidates": 30,
+    "stories": 30,
+    "summarised": 24,
+    "headlineOnly": 6
   },
   "publishedAt": "2026-10-23T04:17:00.000Z",
   "backfilled": true
