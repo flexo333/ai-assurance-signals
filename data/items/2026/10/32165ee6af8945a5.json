@@ -1,0 +1,57 @@
+{
+  "id": "32165ee6af8945a5",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
+  "title": "Bringing GPT-Rosalind to academic research labs",
+  "publishedAt": "2026-10-15T19:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.109Z",
+  "status": "summarised",
+  "headline": "OpenAI launches Rosalind Academic Plan with trusted-access safety framework",
+  "summary": "OpenAI has introduced the Rosalind Academic Plan, providing academic labs with access to its specialized life sciences model, GPT-Rosalind. The program includes a mandatory trusted-access approval process that involves verifying institutional legitimacy, researcher background, and intended research use. OpenAI maintains ongoing monitoring and enforcement of safety checks for high-sensitivity use cases to prevent misuse.",
+  "why_it_matters": "The implementation of a mandatory trusted-access and safety-monitoring framework for scientific AI models highlights the growing necessity for labs to balance research flexibility with rigorous oversight of dual-use biological risks.",
+  "quotes": [
+    {
+      "text": "Through trusted access, approved researchers can use it to investigate sensitive scientific questions within safeguards designed for legitimate research.",
+      "supports": "summary"
+    },
+    {
+      "text": "Safeguards continue after activation through monitoring and enforcement. For registered high-sensitivity use cases, our safety checks account for the approved research context.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes a model for managing dual-use AI risks in scientific research through institutional verification and ongoing safety monitoring.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "44c276a67b00fe23cc3440f322dd86e5c6d81ef2cc49fdd002e5ccd35a0800f9",
+    "textChars": 6286,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:13:42.756Z",
+    "attempts": 1
+  }
+}

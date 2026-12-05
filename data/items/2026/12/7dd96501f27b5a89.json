@@ -1,0 +1,54 @@
+{
+  "id": "7dd96501f27b5a89",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "title": "Expanding AI access for California’s public servants",
+  "publishedAt": "2026-12-04T16:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:43.694Z",
+  "status": "summarised",
+  "headline": "OpenAI partners with California for public sector AI deployment",
+  "summary": "OpenAI has announced a partnership with the State of California to provide state and local government agencies with access to ChatGPT Enterprise under a statewide agreement. The agreement offers eligible agencies a zero monthly platform fee and a 50% usage discount without minimum seat counts or spending commitments. The initiative aims to reduce administrative burdens for public servants and improve government service delivery.",
+  "why_it_matters": "Organisations deploying enterprise AI tools in the public sector must consider how structured procurement frameworks and pricing concessions can accelerate adoption while managing operational integration and local community needs.",
+  "quotes": [
+    {
+      "text": "Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce.",
+      "supports": "summary"
+    },
+    {
+      "text": "Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "A major vendor public sector procurement agreement, but represents commercial deployment rather than a change in binding regulation or assurance standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "20f8c9c1de3c8433f2cfea462795e4b57d4e9e4773d4a77912b3a02e99708cca",
+    "textChars": 2634,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:09:15.776Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "c36b4d69bd224426",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/appians-product-keynote-in-sydney-ai-is-the-light-bulb-process-is-the-grid-and-the-demos-showed-the-wiring",
+  "title": "Appian's product keynote in Sydney: AI is the light bulb, process is the grid, and the demos showed the wiring",
+  "publishedAt": "2026-12-04T05:11:14.094Z",
+  "fetchedAt": "2026-12-05T02:07:45.070Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides concrete operational examples and architectural patterns for governing enterprise AI agents and automated workflows in regulated environments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "3.1",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9a2833c29625d0892fe5641266f7d0bbe75e37461cc3fcc12870bd671cb4f023",
+    "textChars": 12158,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:10:14.812Z",
+    "attempts": 2
+  }
+}

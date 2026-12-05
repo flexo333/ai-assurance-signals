@@ -1,0 +1,57 @@
+{
+  "id": "94ee28b93f9d2d83",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/block-ai-powered-security",
+  "title": "How Block is building AI-powered security with OpenAI technology",
+  "publishedAt": "2026-10-14T07:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:53.369Z",
+  "status": "summarised",
+  "headline": "Block deploys AI for automated security vulnerability discovery and remediation",
+  "summary": "Block has integrated OpenAI's Daybreak model into its security operations to automate vulnerability discovery, detection, and response. The system allows the security team to chain attack patterns, replay detection changes against production telemetry, and generate patches for identified vulnerabilities. A human-in-the-loop approach is maintained, with staff validating all AI-generated results and providing strategic context for sensitive systems.",
+  "why_it_matters": "This deployment demonstrates a practical model for scaling security operations through AI-assisted triage and red teaming while maintaining human oversight for risk management and remediation.",
+  "quotes": [
+    {
+      "text": "Block’s security team has been focused on responsibly adopting AI across workflows, whether that’s code generation or security operations.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI’s judgment is proven out in practice, Nettesheim says, “we’ll slowly ladder up the risk level to use it for more sensitive systems.”",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Provides a detailed operational case study of AI-driven security automation in a major financial services entity, including specific risk-mitigation controls like human-in-the-loop validation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "34bc7cfee8b21c111bd0ed00493d1f949ffd6bf06ed8422b982ef8689f5ea3de",
+    "textChars": 6288,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:14:15.161Z",
+    "attempts": 1
+  }
+}

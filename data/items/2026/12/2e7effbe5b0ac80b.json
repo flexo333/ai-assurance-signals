@@ -1,0 +1,64 @@
+{
+  "id": "2e7effbe5b0ac80b",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/uk-secures-latest-ai-safety-pledges-from-major-frontier-model-developers",
+  "title": "UK secures latest AI safety pledges from major frontier model developers",
+  "publishedAt": "2026-12-04T16:39:22.116Z",
+  "fetchedAt": "2026-12-05T02:07:42.388Z",
+  "status": "summarised",
+  "headline": "UK secures AI safety pledges and US sets frontier lab deadlines",
+  "summary": "Major AI developers including Anthropic, OpenAI, Nvidia, Google and Microsoft agreed to the Dumfries House Principles following a UK initiative. Meanwhile, the US White House AI task force established binding deadlines for frontier developers to launch internal safety teams, evaluation partnerships, controls and compliance committees. US senators and industry leaders also pushed for coordinated national security standards, defensive AI tooling and federal legislative action.",
+  "why_it_matters": "Organisations building or deploying frontier models face tightening expectations around verifiable safety frameworks, internal compliance committees, and mandatory disclosure or oversight timelines enforced across major jurisdictions.",
+  "quotes": [
+    {
+      "text": "Several leading AI developers agreed to 10 core principles for steering \"responsible development\" of AI following an earlier U.K. meeting with King Charles III.",
+      "supports": "summary"
+    },
+    {
+      "text": "The task force expects developers to launch internal safety teams and establish third-party evaluation partnerships by 31 Dec. while the establishment of internal controls and independent compliance review committees are due by 31 Jan. 2027.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-31",
+      "what": "Deadline for the establishment of internal controls and independent compliance review committees.",
+      "quote": "while the establishment of internal controls and independent compliance review committees are due by 31 Jan. 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Global frontier developers agreed to new safety principles and concrete compliance deadlines in the US and UK, signalling stricter expectations for model governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4117f8bf07e9dda6d1d1ae3f9361091131c899db9059e33460015770a097957b",
+    "textChars": 5042,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:09:01.553Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "90f7328566bd46b0",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/print-solutions/what-retailers-should-check-before-publishing-ai-generated-3d-product-models",
+  "title": "What retailers should check before publishing AI-generated 3D product models",
+  "publishedAt": "2026-12-04T02:24:38.929Z",
+  "fetchedAt": "2026-12-05T02:07:46.011Z",
+  "status": "summarised",
+  "headline": "Quality control requirements for AI-generated 3D product models in retail",
+  "summary": "Retailers using AI to generate 3D product models from single photographs must implement rigorous verification processes before publication. The process involves comparing generated assets against source images and inspecting models from multiple angles to identify structural or material inaccuracies. Organisations are advised to treat AI-generated models as reviewable assets rather than definitive sources of product truth.",
+  "why_it_matters": "Retailers must implement human-in-the-loop verification for AI-generated product content to prevent misleading consumers, as AI models may hallucinate structural details or misrepresent product features.",
+  "quotes": [
+    {
+      "text": "Before publishing the result, inspect the model from multiple angles and verify every purchase-relevant detail against confirmed product photographs, measurements, CAD data, or the physical item.",
+      "supports": "summary"
+    },
+    {
+      "text": "Treat the generated model as a reviewable digital asset rather than an automatic source of product truth.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides practical guidance on operational risk management for AI-generated content in retail, relevant to consumer protection standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "44a16dc446f5b2bb78324e171ccba2a9e7d7444151286131d47ece7a32323ef4",
+    "textChars": 6032,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:11:00.323Z",
+    "attempts": 1
+  }
+}

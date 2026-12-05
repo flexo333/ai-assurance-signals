@@ -11,20 +11,22 @@
   "fetchedAt": "2026-11-25T03:10:55.543Z",
   "status": "summarised",
   "headline": "Nvidia board governance and key person risk following Jensen Huang's return",
-  "summary": "Nvidia's board unanimously voted to rehire chief executive Jensen Huang shortly after his resignation over a corporate scandal, following intervention by US President Donald Trump. The reversal occurred while independent investigations into corporate espionage and upcoming congressional questioning were still underway. The situation highlights vulnerabilities in corporate board independence and the management of key person risk.",
-  "why_it_matters": "For company directors and risk professionals, the Nvidia case demonstrates how external political pressure can compromise board independence and undermine internal governance safeguards during major AI leadership crises.",
+  "summary": "Nvidia's board reversed its decision to remove chief executive Jensen Huang after a government intervention, raising questions about board independence and key person risk. The board brought Huang back before completing investigations into corporate conduct and national security concerns, highlighting weaknesses in corporate governance. This follows previous governance friction at other major technology companies such as OpenAI.",
+  "why_it_matters": "Corporate governance failures and key person risks at foundational artificial intelligence hardware providers have direct implications for institutional investors and superannuation funds protecting long-term savings globally, including in Australia.",
   "quotes": [
     {
       "text": "Earlier this month, Huang resigned as president, chief executive officer and a member of Nvidia’s board, in the wake of a bombshell scandal involving affairs and alleged corporate espionage.",
       "supports": "summary"
     },
     {
-      "text": "For the sake of protecting millions of people’s long-term savings, retirement funds and others representing shareholders should be advocating for better governance than we’ve seen at Nvidia so far.",
+      "text": "This matters well beyond Silicon Valley. Many retirement funds around the world own shares in Nvidia. For the sake of protecting millions of people’s long-term savings, retirement funds and others representing shareholders should be advocating for better governance than we’ve seen at Nvidia so far.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -32,19 +34,23 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Highlights critical systemic weaknesses in board independence, key person risk, and governance oversight within foundational AI ecosystem companies.",
+    "significance_reason": "Highlights critical governance, board independence, and key person risks at a systemic AI hardware provider, affecting institutional investors globally.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 1,
-    "sourceSha256": "34d27243bba6403ca4f3af19a731e6f48a3a2aad75ebce1b70799b96ee9477f3",
-    "textChars": 5600,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8526e10c949dcd6136fb24c37aa970b16d8593be6260975e310ea039b7f2315d",
+    "textChars": 5604,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T03:11:36.858Z",
-    "attempts": 1
+    "analysedAt": "2026-12-05T02:08:23.555Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

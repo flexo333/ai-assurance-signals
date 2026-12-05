@@ -1,0 +1,57 @@
+{
+  "id": "5353509a7b8dce79",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-day-4-attacks-on-ai-systems-jump-800-and-awss-honeypots-catch-an-ai-agent-breaking-in-within-13-minutes",
+  "title": "AWS re:Invent 2026 day 4: attacks on AI systems jump 800%, and AWS's honeypots catch an AI agent breaking in within 13 minutes",
+  "publishedAt": "2026-12-04T02:17:20.578Z",
+  "fetchedAt": "2026-12-05T02:07:46.306Z",
+  "status": "summarised",
+  "headline": "AWS reports 800% rise in AI-targeted exploits and details autonomous agent attack",
+  "summary": "AWS threat intelligence data reveals that attempts to exploit AI systems increased by approximately 800% between the first and third quarters of 2026. A case study demonstrated an autonomous AI agent compromising a decoy server in under 13 minutes, performing credential theft and data mapping without syntax errors. In response, AWS has introduced new security features, including 'Security Threat Check' for Bedrock Guardrails and on-premises deployment options for Claude to assist regulated organisations in managing AI risks.",
+  "why_it_matters": "The rapid speed of AI-driven attacks necessitates that Australian organisations treat AI infrastructure as high-risk production assets, requiring immediate implementation of authentication, network isolation, and rigorous vetting of third-party agent tools to meet regulatory expectations like APRA's CPS 234.",
+  "quotes": [
+    {
+      "text": "Attempts to exploit known vulnerabilities in AI software rose from roughly 680,000 in the first quarter of 2026 to 6.2 million in the third quarter.",
+      "supports": "summary"
+    },
+    {
+      "text": "If a newly exposed AI system can expect its first visit from an attacker within 107 minutes, the window between \"we'll lock it down next sprint\" and \"we've been breached\" is gone.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Provides critical threat intelligence on the speed and nature of AI-specific cyberattacks, directly impacting how organisations must secure AI deployments to comply with Australian regulatory standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "89b8e547c4ada9b0d1b942f910e568741a9bbb5899d126836c13acc078da4e7a",
+    "textChars": 16238,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:11:06.242Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "94eadcab22c41e35",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/sullivan-cromwell",
+  "title": "Sullivan & Cromwell brings legal expertise into agreement review",
+  "publishedAt": "2026-10-15T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:50.945Z",
+  "status": "summarised",
+  "headline": "Sullivan & Cromwell deploys AI-based agreement review tool",
+  "summary": "Sullivan & Cromwell has developed 'Agreement Analyzer,' an AI tool that integrates firm precedents, negotiating playbooks, and ChatGPT Enterprise to assist lawyers in reviewing complex legal agreements. The tool uses an adversarial multi-agent process to identify potential issues, market deviations, and risk allocation, providing lawyers with a memorandum and proposed tracked changes. The system is designed to maintain human oversight, requiring lawyers to inspect, adapt, or reject the AI-generated findings.",
+  "why_it_matters": "The implementation of an adversarial multi-agent review process highlights a practical approach to managing AI reliability and transparency in high-stakes professional services by requiring verifiable sources for AI-generated claims.",
+  "quotes": [
+    {
+      "text": "The results distinguish findings supported after challenge by other agents, dismissed findings, and unverified issues retained with qualifications.",
+      "supports": "summary"
+    },
+    {
+      "text": "Savva emphasizes that what makes an AI tool’s output trustworthy is full transparency. “If an AI tool makes a claim about market practice, you need to be able to see the source of that information,” he says.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a specific firm-level deployment of an AI tool for legal review, demonstrating an operational approach to AI transparency and human-in-the-loop verification.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0beaa949392b83b2b4769e8c94dcdca0fa886fff95a11eb353f19662ad723e47",
+    "textChars": 3577,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:13:50.884Z",
+    "attempts": 1
+  }
+}

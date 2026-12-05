@@ -1,0 +1,57 @@
+{
+  "id": "48aaa45ad8f359e6",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/ai-financial-advisers-are-coming-is-australia-ready-04c4ab3f-2bfb-4bb5-8c19-ef6b2a8b2bc6",
+  "title": "AI financial advisers are coming: is Australia ready?",
+  "publishedAt": "2026-12-04T18:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:43.309Z",
+  "status": "summarised",
+  "headline": "AI financial advisers are coming: is Australia ready?",
+  "summary": "Capital Brief explores the risks and opportunities of rising artificial intelligence adoption amid a declining number of financial advisers in Australia. The piece examines how the industry is navigating the shift toward automated advice.",
+  "why_it_matters": "Financial institutions and practitioners must carefully manage the compliance, governance and consumer protection risks of deploying AI in financial advice.",
+  "quotes": [
+    {
+      "text": "The number of financial advisers in Australia has plummeted, while AI use is through the roof.",
+      "supports": "summary"
+    },
+    {
+      "text": "We explore the risks and opportunities.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "General media commentary on financial AI advisory trends without detailed regulatory or operational frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "be91c31d178a031913ca95f8457e4edc7314c409d284f8d476c16a2ede5b257f",
+    "textChars": 134,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-05T02:08:55.205Z",
+    "attempts": 1
+  }
+}

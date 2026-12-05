@@ -1,0 +1,55 @@
+{
+  "id": "b7440025fcd554bc",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/technology-ai/a-call-to-think-bigger-about-data-ai",
+  "title": "A call to think bigger about Data & AI",
+  "publishedAt": "2026-07-13T14:05:20.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.110Z",
+  "status": "summarised",
+  "headline": "NAB Chief Data & Analytics Officer highlights data and AI strategy",
+  "summary": "National Australia Bank's Chief Data & Analytics Officer Christian Nelissen spoke at the bank's Data & AI month about shifting data usage from basic reporting to active problem-solving and hyperpersonalisation. Mr Nelissen noted that successful generative AI relies on strong underlying data foundations, such as the bank's central data lake and Customer Brain intelligence engine. Leadership emphasized that business units are increasingly bringing forward use cases, placing data at the centre of growth, risk, and customer experience.",
+  "why_it_matters": "For Australian financial institutions, the deployment of generative AI and customer intelligence engines like NAB's Customer Brain requires robust underlying data foundations and cross-business engagement to move from insight to impact.",
+  "quotes": [
+    {
+      "text": "Everyone wants to jump into GenAI, but you still need good data to draw out the best insights",
+      "supports": "summary"
+    },
+    {
+      "text": "Now, it’s front and centre of how we think about growth, risk, and customer experience.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides an internal corporate perspective on data foundations and GenAI deployment in an Australian major bank, but lacks detailed operational risk or assurance mechanics.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "45f9993c793f9be915cd4572e4dda7285de1037d17a5504b27a469d83320e721",
+    "textChars": 3904,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:15:29.531Z",
+    "attempts": 1
+  }
+}

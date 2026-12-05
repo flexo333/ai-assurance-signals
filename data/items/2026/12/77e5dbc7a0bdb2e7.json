@@ -1,0 +1,58 @@
+{
+  "id": "77e5dbc7a0bdb2e7",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/aws-re-invent-2026-wrap-ai-agents-get-a-home-a-budget-a-rulebook-and-a-security-guard",
+  "title": "AWS re:Invent 2026 wrap: AI agents get a home, a budget, a rulebook and a security guard",
+  "publishedAt": "2026-12-04T03:43:51.834Z",
+  "fetchedAt": "2026-12-05T02:07:45.912Z",
+  "status": "summarised",
+  "headline": "AWS introduces AI agent governance, security and sovereignty tools at re:Invent 2026",
+  "summary": "AWS announced a suite of new tools at re:Invent 2026 designed to transition AI agents from pilot phases to production environments. Key releases include AWS Greenlight for enforcing business rules, Amazon Bedrock Gateway for cost and access control, and on-premises deployment options for frontier models like Claude. The company also highlighted security advancements, including Zero Operator Access and automated threat detection, in response to rising attacks on AI infrastructure.",
+  "why_it_matters": "These tools provide critical technical controls for Australian organisations to address regulatory requirements under the Privacy Act and APRA standards by enabling more auditable, explainable, and sovereign AI deployments.",
+  "quotes": [
+    {
+      "text": "AWS Greenlight, also in preview, turns plain-language business rules into mathematically enforced guardrails that agents can't see or change.",
+      "supports": "summary"
+    },
+    {
+      "text": "Greenlight, IAM for agents, AWS Assurance and Aurora's masked database branches are all tools that can help make AI systems explainable and auditable.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The release of specific guardrail, sovereignty, and auditability tools directly addresses the compliance needs of highly regulated Australian sectors like banking and government.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d81d1de76d5a9339e5c417f322a90dc261aca1bec934e7445f175fa15d2cf2f6",
+    "textChars": 11230,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:10:54.444Z",
+    "attempts": 1
+  }
+}

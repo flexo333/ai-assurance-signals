@@ -1,0 +1,55 @@
+{
+  "id": "11eb64c4d8d287de",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/companies-urged-to-bring-forward-cyber-overhauls-as-ai-threats-grow-20261204-p61jvq",
+  "title": "Companies urged to bring forward cyber overhauls as AI threats grow",
+  "publishedAt": "2026-12-04T20:16:52.000Z",
+  "fetchedAt": "2026-12-05T02:07:42.388Z",
+  "status": "summarised",
+  "headline": "Companies urged to bring forward cyber overhauls as AI threats grow",
+  "summary": "Major Australian companies state that recent warnings from global technology giants highlight the necessity of transitioning to less vulnerable technology systems. This response is prompted by growing artificial intelligence security threats.",
+  "why_it_matters": "Australian organisations face increasing pressure to overhaul their cyber architectures to address growing AI-driven security threats.",
+  "quotes": [
+    {
+      "text": "Major Australian companies say the latest warning from the global tech giants reinforces the need to move towards less vulnerable technology.",
+      "supports": "summary"
+    },
+    {
+      "text": "Major Australian companies say the latest warning from the global tech giants reinforces the need to move towards less vulnerable technology.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights industry reaction to growing AI-related security threats among major Australian firms, though details are limited by the source length.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "94e5fbc4cf764c6c15e2c121ca9ad6740637cdb8eec75acafcf9f0b1d08c612d",
+    "textChars": 141,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-05T02:08:46.769Z",
+    "attempts": 2
+  }
+}

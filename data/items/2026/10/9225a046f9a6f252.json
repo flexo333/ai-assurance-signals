@@ -1,0 +1,56 @@
+{
+  "id": "9225a046f9a6f252",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-voice-intelligence-industry",
+  "title": "The rise of the voice intelligence industry: A conversation with Joseph Turow",
+  "publishedAt": "2026-10-05T19:51:33.788Z",
+  "fetchedAt": "2026-12-05T02:07:52.109Z",
+  "status": "summarised",
+  "headline": "Privacy and fairness risks in the emerging voice intelligence industry",
+  "summary": "The voice intelligence industry is increasingly using AI to enable personalized marketing and consumer profiling through voice analysis. This technology is being deployed in consumer products and call centres, raising significant concerns regarding privacy, safety, and fairness. Experts are calling for policy makers and privacy professionals to critically evaluate the implications of these developments.",
+  "why_it_matters": "Organisations deploying voice-based AI must proactively address the privacy and fairness risks inherent in using voice analysis for profiling and marketing to ensure compliance and maintain consumer trust.",
+  "quotes": [
+    {
+      "text": "Joseph Turow describes what he calls the “voice intelligence industry” and how artificial intelligence is enabling personalized marketing and profiling through voice analysis.",
+      "supports": "summary"
+    },
+    {
+      "text": "the potential privacy, safety and fairness issues will need some thinking.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights emerging privacy and fairness risks associated with voice-based AI profiling that are relevant to broader AI governance discussions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "406a222af951f50fec1f13ec085d15a43600ff5f7dc196d837208d68306efd33",
+    "textChars": 1386,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:14:42.993Z",
+    "attempts": 1
+  }
+}

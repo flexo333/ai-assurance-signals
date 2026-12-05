@@ -1,0 +1,67 @@
+{
+  "id": "517ad7037284a5fa",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations",
+  "title": "HPE accelerates secure, self-driving networking with new agentic AI and security innovations",
+  "publishedAt": "2026-12-04T04:52:56.537Z",
+  "fetchedAt": "2026-12-05T02:07:45.575Z",
+  "status": "summarised",
+  "headline": "HPE expands self-driving network capabilities with agentic AI harness and guardrails",
+  "summary": "Hewlett Packard Enterprise has announced networking portfolio updates featuring the HPE Marvis agentic harness, designed to reason, coordinate specialised AI agents, and execute autonomous network actions. The system relies on policy-based guardrails and operator approvals to govern autonomous operations across campus, branch, and data centre environments. Additionally, HPE introduced new edge access switches embedding small language models for local intelligence and security enforcement.",
+  "why_it_matters": "For Australian organisations managing complex distributed infrastructure, adopting autonomous agentic AI networking requires clear policy-based guardrails and verified outcomes to keep human IT teams in control while automating issue resolution.",
+  "quotes": [
+    {
+      "text": "The new HPE Marvis agentic harness enables the HPE Self-Driving Network to reason, coordinate specialised agents and tools, and safely execute trusted autonomous actions across the enterprise.",
+      "supports": "summary"
+    },
+    {
+      "text": "Policy-based guardrails govern autonomous actions and operator approvals, helping turn customer-specific network intelligence into trusted actions.",
+      "supports": "summary"
+    },
+    {
+      "text": "The HPE Self-Driving Network meets these demands with trusted autonomy, governed by clear guardrails and verified outcomes that keep customers firmly in control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-10-31",
+      "what": "HPEFS 0% promotional financing offer availability ends",
+      "quote": "The offer applies to eligible HPE Networking CX switches and HPE Networking EX switches. The new HPEFS 0% promotional financing offer is currently available in 33 countries on five-year contracts through October 31, 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Announces enterprise networking product features incorporating autonomous agentic AI and policy guardrails, relevant to IT and network risk management rather than changing core regulatory or legal compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b24e3e5e31f54958a066082fd49753ee39934a0610e097ebde134e46299dac0b",
+    "textChars": 9502,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:10:44.457Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "367dc77723f1e40b",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/a-view-from-dc-everyone-is-talking-about-recursive-self-improvement",
+  "title": "A view from DC: Everyone is talking about recursive self-improvement",
+  "publishedAt": "2026-12-04T14:39:50.067Z",
+  "fetchedAt": "2026-12-05T02:07:42.389Z",
+  "status": "summarised",
+  "headline": "Policy Shift Focuses on Recursive Self-Improvement in Frontier AI",
+  "summary": "Recent policy conversations and legislative proposals are shifting away from regulating static frontier AI models toward addressing recursive self-improvement. Government reports and new bills in the United States propose mechanisms such as automated R&D disclosures, emergency shutdown protocols, continuous oversight, and development speed limits to manage rapidly advancing AI systems.",
+  "why_it_matters": "Organisations must prepare for an evolving regulatory landscape that targets the rate of AI development and recursive self-improvement rather than relying solely on pre-deployment artifact evaluations.",
+  "quotes": [
+    {
+      "text": "The California report adds to a shift in the emphasis within the policy conversation about catastrophic risks away from the discrete releases of frontier or foundation models and toward \"recursive self-improvement\" as one major flag for heightened risks in advanced models.",
+      "supports": "summary"
+    },
+    {
+      "text": "This new wave of proposed regulatory mechanisms focus on the rate of development rather than the artifact being developed, theoretically building odometers and speed limits into the development cycle, even as RSI remains a loosely defined concept.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-18",
+      "what": "Release of the California governor's expert report titled AI Safety in 2026 and Beyond",
+      "quote": "On 18 Nov., the governor's experts released their report, AI Safety in 2026 and Beyond ."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights a major emerging policy focus on recursive self-improvement and new regulatory mechanisms like speed limits and kill switches, though it remains commentary rather than enacted law.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7b60f68c6f34805bfbbdffd298cae7713d50f9bbad0a9289f952056f4a58e739",
+    "textChars": 9607,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:09:25.811Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "edf74dffa9cdbf45",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs",
+  "title": "HPE advances agentic AI with NVIDIA to give enterprises control over AI agents, data, and token costs",
+  "publishedAt": "2026-12-04T04:56:25.150Z",
+  "fetchedAt": "2026-12-05T02:07:45.768Z",
+  "status": "summarised",
+  "headline": "HPE expands AI Factory with NVIDIA for enterprise governance and agentic control",
+  "summary": "HPE announced enhancements to its AI Factory with NVIDIA portfolio to help enterprises govern and operate autonomous AI at scale. The updates introduce hybrid model routing, dedicated CPU execution tiers for sandboxed agent tasks, token-based metering, and policy-driven controls. These features enable organisations to manage agent permissions, secure sensitive data, and monitor infrastructure consumption costs.",
+  "why_it_matters": "For Australian businesses scaling AI into production, establishing clear limits on agent actions and tracking token consumption are vital operational controls for managing cost and governance risks.",
+  "quotes": [
+    {
+      "text": "The enhancements give organisations greater control over where inference runs and what AI agents can do, while helping operators manage the infrastructure and token costs associated with those workloads.",
+      "supports": "summary"
+    },
+    {
+      "text": "By combining these efficiencies with clear limits on what AI agents can do and which tools and data they can access, we’re helping businesses build secure, scalable and commercially viable AI operations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides enterprise tooling and governance features for agentic AI deployments, but is primarily a vendor product announcement.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7ee79cef50c5c6405a26b7cc22df696cd833690480aa81eb4169a1db468b7e37",
+    "textChars": 12766,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:10:39.686Z",
+    "attempts": 1
+  }
+}

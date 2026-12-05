@@ -1,0 +1,64 @@
+{
+  "id": "7407678c0d7b9d3b",
+  "sourceId": "fmf",
+  "sourceName": "Frontier Model Forum",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments",
+  "title": "Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments",
+  "publishedAt": "2026-12-04T14:51:25.000Z",
+  "fetchedAt": "2026-12-05T02:07:46.111Z",
+  "status": "summarised",
+  "headline": "Frontier Model Forum Establishes Technical Committee for Accord Commitments",
+  "summary": "The Frontier Model Forum has established a Technical Committee involving major AI labs to advance best practices and standards for implementing voluntary commitments on frontier safety. Working groups will address robust internal controls, internal assurance, external assessments, and independent board oversight. Additionally, an independent committee of each signatory’s board will meet by January 31, 2027 to review progress.",
+  "why_it_matters": "The initiative establishes cross-industry standards and practical guidance for operationalizing rigorous internal and external AI safety controls, providing clear benchmarks for organisations managing frontier risks.",
+  "quotes": [
+    {
+      "text": "The Frontier Model Forum (FMF) is pleased to announce it has established a Committee to convene the signatories of the White House Accord on Super Intelligence and Joint Commitment on Frontier Responsibilities.",
+      "supports": "summary"
+    },
+    {
+      "text": "A consistent industry approach to monitoring model capabilities and preventing such risks provides organizations with clear standards of accountability, making safety measures easier to apply effectively, easier for the public to understand, and harder to weaken over time.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-31",
+      "what": "An independent committee of each signatory’s board will meet to review progress in implementing the Accord’s commitments and oversee work addressing frontier risks.",
+      "quote": "As one foundational step, an independent committee of each signatory’s board will meet by January 31, 2027 to review progress in implementing the Accord’s commitments and oversee work addressing frontier risks."
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Major frontier labs are collaborating via a technical committee to operationalise voluntary safety commitments, creating baseline industry standards for internal controls and external assessments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "6.4",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9538e5e65cbd6937d249c66db99bc948dcbf6b9789e6a00bc84731ccf36292ff",
+    "textChars": 3944,
+    "textSource": "feed",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:09:20.150Z",
+    "attempts": 1
+  }
+}

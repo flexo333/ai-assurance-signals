@@ -1,0 +1,56 @@
+{
+  "id": "4d11ab3dd20e05f8",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/rubrik-launches-ai-powered-blast-radius-investigation-for-aws",
+  "title": "Rubrik Launches AI-Powered Blast Radius Investigation for AWS",
+  "publishedAt": "2026-12-02T22:38:27.390Z",
+  "fetchedAt": "2026-12-05T02:07:46.412Z",
+  "status": "summarised",
+  "headline": "Rubrik launches AI-powered identity-based blast radius investigation for AWS",
+  "summary": "Rubrik has announced a new AI-powered capability for AWS designed to identify the scope of cyberattacks involving compromised identities. The tool maps impacted resources and generates automated recovery plans to assist cloud and security teams in incident response. It aims to replace manual log analysis by providing visibility into unauthorized changes and identifying clean restore points.",
+  "why_it_matters": "This tool demonstrates the shift toward using AI for automated incident scoping and remediation in cloud environments, which can reduce the operational risk and downtime associated with identity-based cyberattacks.",
+  "quotes": [
+    {
+      "text": "Delivered through Rubrik AI, cloud and security teams can pinpoint unauthorised changes by compromised identities, map impacted resources, and generate an actionable recovery plan.",
+      "supports": "summary"
+    },
+    {
+      "text": "Reduce manual overhead with Rubrik AI, which builds a tailored, step-by-step recovery plan based on the blast radius.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a product launch providing AI-assisted security tooling for incident response, which is relevant to operational risk management but does not change regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "22be89f8554e44401ae53f0a6aabb499584382fbe380c08583633e92fb19dcca",
+    "textChars": 2709,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:12:11.364Z",
+    "attempts": 1
+  }
+}

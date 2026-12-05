@@ -1,0 +1,58 @@
+{
+  "id": "67dd2a1f01826404",
+  "sourceId": "oecd-ai",
+  "sourceName": "OECD.AI",
+  "authority": "official",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://oecd.ai/en/wonk/how-can-policymakers-manage-ai-risks-under-uncertainty",
+  "title": "How can policymakers manage AI risks under uncertainty?",
+  "publishedAt": "2026-12-04T16:10:29.000Z",
+  "fetchedAt": "2026-12-05T02:07:42.388Z",
+  "status": "summarised",
+  "headline": "Managing AI risks under uncertainty: A policy guide",
+  "summary": "Traditional risk assessment methods struggle with emerging AI risks due to limited historical evidence, rapid capability evolution, and unpredictable real-world behaviour. A new guide proposes shifting from predicting probabilities to building resilience across model, individual, societal, and international layers. Policymakers can combine tools such as binding laws, soft law, experimental instruments, and economic incentives depending on the severity and reversibility of potential harms.",
+  "why_it_matters": "When prediction is difficult, resilience becomes an essential guardrail, requiring organisations and policymakers to adopt layered defences, continuous monitoring, and adaptive planning rather than waiting for conclusive data.",
+  "quotes": [
+    {
+      "text": "how can governments manage AI risks when they cannot reliably predict their probability, timing and severity?",
+      "supports": "summary"
+    },
+    {
+      "text": "When prediction is difficult, resilience becomes an essential guardrail.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines a comprehensive international framework for governing AI risks under high uncertainty across multiple intervention layers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1b8e81f9f88aff0c71b96c81f6ee430722b3e523ab68762f9b2f42b8615b7303",
+    "textChars": 12296,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:09:05.090Z",
+    "attempts": 2
+  }
+}

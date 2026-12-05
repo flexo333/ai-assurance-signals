@@ -1,0 +1,65 @@
+{
+  "id": "3d3601b58b6f38b7",
+  "sourceId": "apra",
+  "sourceName": "Australian Prudential Regulation Authority",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://apra.gov.au/news-and-publications/apra-and-asic-release-notes-superannuation-ceo-roundtables-october-2026",
+  "title": "APRA and ASIC release notes on Superannuation CEO Roundtables – October 2026",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:45.912Z",
+  "status": "summarised",
+  "headline": "APRA and ASIC discuss frontier AI risks with superannuation CEOs",
+  "summary": "APRA and ASIC have released notes from two Superannuation CEO Roundtables held in October 2026. The sessions included discussions on cyber risk and frontier artificial intelligence among other industry priorities.",
+  "why_it_matters": "The inclusion of frontier AI as a specific agenda item alongside cyber risk signals that Australian financial regulators are prioritising the oversight of advanced AI adoption within the superannuation sector.",
+  "quotes": [
+    {
+      "text": "Attendees discussed geopolitical risk and crisis preparedness, cyber risk and frontier artificial intelligence (AI), third-party resilience",
+      "supports": "summary"
+    },
+    {
+      "text": "Attendees discussed geopolitical risk and crisis preparedness, cyber risk and frontier artificial intelligence (AI), third-party resilience",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-28",
+      "what": "Second Superannuation CEO Roundtable",
+      "quote": "held on 22 and 28 October 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Direct engagement between major financial regulators and industry CEOs on frontier AI indicates emerging supervisory expectations for the superannuation sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "bb029a5046ae61f407c1e6664598c5a093c00fc288941198318eaacad8d87881",
+    "textChars": 1391,
+    "textSource": "article",
+    "extractMethod": "main-text",
+    "analysedAt": "2026-12-05T02:11:26.659Z",
+    "attempts": 2
+  }
+}

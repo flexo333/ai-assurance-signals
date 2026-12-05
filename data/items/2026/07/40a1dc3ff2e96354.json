@@ -1,0 +1,55 @@
+{
+  "id": "40a1dc3ff2e96354",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/technology-ai/nab-dives-into-40-hours-of-data-ai-learning-this-august",
+  "title": "From Curious to Confident: NAB Dives into 40+ Hours of Data & AI Learning this August",
+  "publishedAt": "2026-07-13T14:08:06.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.110Z",
+  "status": "summarised",
+  "headline": "NAB runs bank-wide Data & AI literacy program focusing on safe and responsible use",
+  "summary": "NAB is hosting its fourth annual Data & AI month in August, offering 40 hours of learning across 19 working days for its employees. The programme covers ethical data practices, real-time customer personalization, and safe and responsible tool usage. Over 38,000 employees are invited to participate in sessions delivered alongside platform partners like Databricks, AWS, and Microsoft.",
+  "why_it_matters": "Financial institutions scaling internal AI literacy programmes must integrate safe and responsible tool usage alongside technical upskilling for thousands of employees.",
+  "quotes": [
+    {
+      "text": "This August, 40 hours of learning will be delivered across 19 working days, with sessions exploring how different tools can improve customer experiences, while being used safely and responsibly.",
+      "supports": "summary"
+    },
+    {
+      "text": "“History shows us the pattern: from printing presses to electrification to the dot-com boom, every major leap has created new skills and roles.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "Internal corporate training initiative by an Australian bank, lacking new regulatory mandates or strict deployment specifics.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "5e9b3c3b4bc962d318f83736f4ea5cbbe0636bcf1e21071efa6acd0911d9bb19",
+    "textChars": 3429,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:15:21.041Z",
+    "attempts": 1
+  }
+}

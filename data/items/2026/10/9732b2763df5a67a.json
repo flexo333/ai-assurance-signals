@@ -1,0 +1,57 @@
+{
+  "id": "9732b2763df5a67a",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/itau-generative-ai",
+  "title": "How Itaú is building generative AI for its entire customer base",
+  "publishedAt": "2026-10-16T19:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:48.428Z",
+  "status": "summarised",
+  "headline": "Itaú builds IARA governance and orchestration platform for AI deployment",
+  "summary": "Brazilian bank Itaú has developed a governance and orchestration platform named IARA to manage AI model access, cost control, and responsible AI policy enforcement across its operations. The platform supports internal legal document processing and a customer-facing conversational AI, ia.i, which integrates financial context for 70 million customers. The bank uses a multi-model approach to balance latency, cost, and reasoning requirements while maintaining regulatory compliance.",
+  "why_it_matters": "The implementation of a centralized orchestration layer demonstrates how highly regulated financial institutions can scale AI deployments while maintaining oversight, observability, and adherence to internal responsible AI policies.",
+  "quotes": [
+    {
+      "text": "IARA — a governance and orchestration platform that gives teams controlled access to different models in line with internal policies.",
+      "supports": "summary"
+    },
+    {
+      "text": "IARA is a fundamental platform, because it ensures we can have governance and observability in a highly regulated environment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Provides a concrete, large-scale operational case study of AI governance and orchestration in a highly regulated financial services environment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b35fc2304a4766a162a2f03b830e8dfa5abe0be6fd0b0cc0aa0a466968979a5a",
+    "textChars": 8594,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:13:19.949Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "390e8774f25e2586",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/Articles/2026/August/Robot-glossary",
+  "title": "From robot to human-in-the-loop: robotics terms explained",
+  "publishedAt": "2026-08-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.110Z",
+  "status": "summarised",
+  "headline": "CSIRO publishes glossary of robotics and AI concepts for responsible oversight",
+  "summary": "CSIRO has released a glossary defining key robotics and AI terms, including autonomy, machine learning, and human-in-the-loop systems. The document outlines how these technologies are applied across industries like agriculture and environmental monitoring. It emphasises that human oversight remains essential for ensuring that robotic and AI systems are deployed safely and ethically.",
+  "why_it_matters": "Defining clear distinctions between human-in-the-loop and human-on-the-loop systems is critical for organisations establishing governance frameworks to ensure accountability and appropriate human intervention in autonomous operations.",
+  "quotes": [
+    {
+      "text": "People define mission objectives, monitor progress and remain accountable for outcomes, helping ensure robotics and AI systems are used safely, ethically and responsibly.",
+      "supports": "summary"
+    },
+    {
+      "text": "Human-in-the-loop (HITL) systems keep people involved in important decisions, even when AI or robotic systems perform much of the work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "Provides foundational definitions for AI and robotics governance terminology within an Australian context.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "54094003012a33657439e78a6ae2e6f1ed93eec1ccd39023b9c890bbe475b253",
+    "textChars": 10563,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:15:04.806Z",
+    "attempts": 1
+  }
+}

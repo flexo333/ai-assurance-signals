@@ -1,0 +1,55 @@
+{
+  "id": "9dc5f91ff969efcb",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/anthropics-breakthrough-calls-for-hybrid-encryption",
+  "title": "Anthropic's breakthrough calls for hybrid encryption",
+  "publishedAt": "2026-12-04T01:03:32.688Z",
+  "fetchedAt": "2026-12-05T02:07:46.155Z",
+  "status": "summarised",
+  "headline": "ExpressVPN advocates hybrid encryption following Anthropic post-quantum research",
+  "summary": "Following recent research by Anthropic regarding potential encryption vulnerabilities, ExpressVPN has urged organisations to adopt hybrid encryption. This approach combines established classical encryption methods with new post-quantum standards to mitigate risks. The company notes that while the research is theoretical and not currently practical, it highlights the need for proactive security measures against future quantum computing capabilities.",
+  "why_it_matters": "Organisations must consider the long-term security of sensitive data, as attackers may harvest encrypted traffic today to decrypt it once quantum computing capabilities advance.",
+  "quotes": [
+    {
+      "text": "ExpressVPN has welcomed calls from government bodies – including the ASD – to accelerate post-quantum cryptography (PQC) following Anthropic’s theoretical data encryption breakthrough.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations need to move now because of what happens later. Someone can record encrypted traffic today and wait until they have the tools to crack it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights a shift in cybersecurity standards and government-backed guidance regarding post-quantum cryptography in response to AI-accelerated research.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c63a63a16c1106790056997d97e35acf06ca38d35fbb9d93a8e297cd9b5a73ea",
+    "textChars": 2196,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:11:15.614Z",
+    "attempts": 1
+  }
+}

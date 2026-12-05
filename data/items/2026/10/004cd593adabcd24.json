@@ -1,0 +1,56 @@
+{
+  "id": "004cd593adabcd24",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/sentinelone",
+  "title": "SentinelOne cuts malware analysis from weeks to hours",
+  "publishedAt": "2026-10-14T12:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.407Z",
+  "status": "summarised",
+  "headline": "SentinelOne uses OpenAI Daybreak for automated malware reverse engineering",
+  "summary": "SentinelOne has integrated OpenAI's Daybreak model to automate the reverse engineering of malware, reducing analysis time from weeks to approximately eight hours. This deployment allows the security team to investigate a higher volume of samples and identify connections between threats more effectively. The company maintains human oversight for critical architectural decisions while automating routine analysis tasks.",
+  "why_it_matters": "The deployment demonstrates a practical model for balancing AI-driven efficiency in cybersecurity operations with human accountability for high-stakes architectural changes.",
+  "quotes": [
+    {
+      "text": "Something that would’ve taken a top-flight researcher four or six weeks to do, AI is now doing at human-level output in something like eight hours.",
+      "supports": "summary"
+    },
+    {
+      "text": "The only thing that can’t be automated is accountability",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a specific vendor-customer deployment case study demonstrating operational efficiency gains in cybersecurity, rather than a broad governance or regulatory development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0474052e5683c0d4d8a4a4811c208cbf154e484fe9d77bd5757439dd44ce972e",
+    "textChars": 3507,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:14:07.017Z",
+    "attempts": 1
+  }
+}

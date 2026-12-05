@@ -1,0 +1,57 @@
+{
+  "id": "905427db5ebaff31",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/Articles/2026/July/Dr-Doug-Hilton-speech-to-National-Press-Club",
+  "title": "Dr Doug Hilton at the National Press Club",
+  "publishedAt": "2026-07-29T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.110Z",
+  "status": "summarised",
+  "headline": "CSIRO CEO highlights AI opportunities and risks in national address",
+  "summary": "In a speech at the National Press Club, CSIRO Chief Executive Dr Doug Hilton addressed the national challenges and choices surrounding the rise of artificial intelligence. He noted that while AI has the potential to super-charge productivity, it could also dash valued things on the rocks if not managed carefully. He emphasized the need to chart a course that builds Australian capability and resilience using Australian data.",
+  "why_it_matters": "Organisations must navigate the rise of AI by building Australian capability and resilience, using local data for domestic benefit while safeguarding human creativity and social cohesion.",
+  "quotes": [
+    {
+      "text": "Nor will our success in navigating the rise of AI. We are being drawn to AI, like sailors to the Sirens. AI has the potential to super-charge productivity and open incredible possibilities that were difficult to imagine only a few years ago. But in the process, it could dash the very things we value on the rocks.",
+      "supports": "summary"
+    },
+    {
+      "text": "We must chart a course that builds Australian capability and resilience, using Australian data for Australian benefit, all the while protecting what we value most – human creativity and social cohesion.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "High-level national commentary from the head of Australia's national science agency regarding strategic AI risks and opportunities, but without binding regulatory or technical specifications.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.1",
+      "6.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "76a9e201f6e441a0a3a67b074957c3edb58d0456887c272a2c8ca9f1ed01b720",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:15:15.318Z",
+    "attempts": 1
+  }
+}

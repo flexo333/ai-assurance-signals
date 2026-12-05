@@ -1,0 +1,58 @@
+{
+  "id": "6e69e73d94364069",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "title": "Measuring model capabilities for pacing the frontier",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:45.912Z",
+  "status": "summarised",
+  "headline": "Anthropic proposes multi-metric approach for pacing frontier AI development",
+  "summary": "Anthropic's Chief Science Officer argues that using pretraining loss alone to pace AI development is insufficient and potentially risky. The article suggests that while loss is a useful research tool, it fails to capture capability gains from reinforcement learning and could incentivize labs to shift toward riskier training methods. Anthropic recommends a combined approach using aggregate capability metrics, direct monitoring of evasion capabilities, and oversight of AI-assisted research.",
+  "why_it_matters": "For organisations governing AI, this analysis highlights that relying on a single metric like pretraining loss for safety thresholds may create perverse incentives, necessitating a more holistic, multi-layered assurance framework that includes independent evaluation and monitoring of agentic behaviors.",
+  "quotes": [
+    {
+      "text": "A pacing regime will ultimately need to combine several measures and methods, to mitigate all these risks at the same time",
+      "supports": "summary"
+    },
+    {
+      "text": "If we bottleneck progress on pretraining loss alone (until our ability to understand and monitor AI behavior improves), then AI developers may shift their effort to RL or other directions instead, with potentially risky results.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides critical industry-led perspective on the limitations of current AI safety metrics and proposes a more robust framework for governing frontier model development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "15e00a26ed3cc0331edf67119ddbfdabffc3f9de2df1c3339e7924b7a007c096",
+    "textChars": 19998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:11:57.707Z",
+    "attempts": 1
+  }
+}

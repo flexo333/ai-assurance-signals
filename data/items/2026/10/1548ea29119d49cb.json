@@ -1,0 +1,63 @@
+{
+  "id": "1548ea29119d49cb",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-238mr-asic-annual-forum-2026-explores-how-australia-can-stay-ahead-of-the-next-wave-of-global-change",
+  "title": "26-238MR ASIC Annual Forum 2026 explores how Australia can stay ahead of the next wave of global change",
+  "publishedAt": "2026-10-12T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.109Z",
+  "status": "summarised",
+  "headline": "ASIC Annual Forum 2026 to address AI and market transformation",
+  "summary": "The Australian Securities and Investments Commission (ASIC) has announced the program for its 2026 Annual Forum, scheduled for 17 and 18 November in Sydney. The event will feature a dedicated session on how AI, digital assets, and increased market interconnection are reshaping financial operations. The forum aims to explore strategies for maintaining financial system integrity and consumer confidence amidst rapid technological innovation.",
+  "why_it_matters": "The inclusion of AI in the forum's core agenda signals that ASIC is prioritising the oversight of AI-driven market changes, which will likely inform future regulatory expectations for financial institutions.",
+  "quotes": [
+    {
+      "text": "A session examining how digital assets, retail participation, AI and the growing interconnection of Australian and global markets are changing the way markets operate",
+      "supports": "summary"
+    },
+    {
+      "text": "Economic pressures, geopolitical uncertainty, and rapid technological innovation are reshaping our financial system and our markets.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-18",
+      "what": "ASIC Annual Forum 2026 end date",
+      "quote": "The ASIC Annual Forum 2026 will be held on 17 and 18 November at ICC Sydney."
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The forum is a key venue for the regulator to signal its focus on AI, though the announcement itself is an event program rather than new guidance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "68ffa26ecff610f9e022c7bedda50e8451b8d2219dff8d324a7243c7140ac02c",
+    "textChars": 3382,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:14:25.084Z",
+    "attempts": 1
+  }
+}

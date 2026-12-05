@@ -1,0 +1,58 @@
+{
+  "id": "8dd50a858ea4f0a8",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/nsas-post-quantum-alarm-is-really-about-ai-says-entrusts-greg-wetmore",
+  "title": "NSA's post-quantum alarm is really about AI, says Entrust's Greg Wetmore",
+  "publishedAt": "2026-12-04T04:59:57.137Z",
+  "fetchedAt": "2026-12-05T02:07:45.510Z",
+  "status": "summarised",
+  "headline": "NSA and Tech Giants Warn AI Accelerates Cryptographic Risks",
+  "summary": "The US National Security Agency and major technology companies have issued urgent warnings that frontier AI models are accelerating the analysis of current cryptography. Experts suggest organisations must plan for post-AI cryptography alongside post-quantum standards. Australian bodies, including the Australian Signals Directorate and AISA, emphasise the urgency of transitioning to quantum-resistant cryptography.",
+  "why_it_matters": "Australian organisations must accelerate cryptographic asset inventories and transition plans in line with ASD milestones to address AI-driven cryptanalytic threats to sensitive systems.",
+  "quotes": [
+    {
+      "text": "The US National Security Agency (NSA) has told the owners, operators and vendors of America's most sensitive networks to \"immediately accelerate the transition to post-quantum cryptography (PQC).\"",
+      "supports": "summary"
+    },
+    {
+      "text": "The Australian Information Security Association (AISA) made the same point today, calling on boards and executives to prioritise transition planning in line with ASD's end-of-2026 deadline.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Directly impacts security and compliance timelines for Australian government and critical infrastructure organisations under ASD directives.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a5a032d4ede2564a066320901d4a336e57fb89e672285a9caf833bc6e1e438bb",
+    "textChars": 19997,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:10:24.870Z",
+    "attempts": 2
+  }
+}

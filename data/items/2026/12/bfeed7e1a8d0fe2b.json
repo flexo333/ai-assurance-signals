@@ -1,0 +1,56 @@
+{
+  "id": "bfeed7e1a8d0fe2b",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/news-items/asic-warns-against-lomixone",
+  "title": "ASIC warns against LomixOne",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:45.912Z",
+  "status": "summarised",
+  "headline": "ASIC warns of AI-enabled investment scam platform LomixOne",
+  "summary": "ASIC has issued a warning against LomixOne, a suspected investment scam platform that uses deceptive tactics to solicit funds from consumers. The regulator notes that the platform employs methods similar to those described in its 'Journey of an AI investment scam' guidance, including the use of fake news articles, videos, and reviews to create a veneer of legitimacy. ASIC has taken action to remove the associated website and added the entity to its Investor Alert List.",
+  "why_it_matters": "Financial institutions must be aware that scammers are increasingly using AI-generated content to legitimise fraudulent platforms, necessitating enhanced customer education and robust fraud detection controls.",
+  "quotes": [
+    {
+      "text": "ASIC has described the Journey of an AI investment scam on Moneysmart that includes similar features to this consumer warning.",
+      "supports": "summary"
+    },
+    {
+      "text": "For example, there may be fake positive news articles, fake videos and fake positive reviews when you search online for ‘LomixOne’. This material is purposely designed to legitimise the platform.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights the active use of AI in financial scams and the regulator's ongoing enforcement response to protect consumers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a405a3af1c5dc8fddd32cf8934c1610ebaa6747ba6ec6bffc086c9f922ff7251",
+    "textChars": 2793,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:11:40.661Z",
+    "attempts": 1
+  }
+}

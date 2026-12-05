@@ -1,0 +1,57 @@
+{
+  "id": "9d86e21523afed3f",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/eu-member-states-finalize-digital-omnibus-negotiating-stance",
+  "title": "EU member states finalize Digital Omnibus negotiating stance",
+  "publishedAt": "2026-10-22T01:53:17.632Z",
+  "fetchedAt": "2026-12-05T02:07:46.505Z",
+  "status": "summarised",
+  "headline": "EU Council finalizes negotiating position on Digital Omnibus including AI training rules",
+  "summary": "The Council of the European Union has agreed on its negotiating position for the Digital Omnibus, a proposal aimed at simplifying digital regulations including the GDPR and ePrivacy Directive. The mandate includes new safeguards for using sensitive data in biometric verification and AI model training. It also provides clarifications regarding the lawful grounds for processing personal data for AI training purposes.",
+  "why_it_matters": "Organisations training AI models in the EU will face new, specific compliance requirements regarding the use of sensitive data and lawful processing grounds, which may influence global AI data governance standards.",
+  "quotes": [
+    {
+      "text": "Among the other proposed GDPR amendments in the council's mandate are new safeguards on sensitive data to allow its use in biometric verification and artificial intelligence model training.",
+      "supports": "summary"
+    },
+    {
+      "text": "Member states also introduced \"clarifications on the lawful ground for processing personal data and need to maintain appropriate safeguards\" in the context of AI training data.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The Digital Omnibus proposes significant amendments to the GDPR concerning AI training data and sensitive information, which will impact the regulatory landscape for AI developers operating in or with the EU.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e8e89aacb100f8642f60a0cbdc620c9328bb4ca3889a78245f4c2124730e5273",
+    "textChars": 4926,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:13:16.517Z",
+    "attempts": 1
+  }
+}

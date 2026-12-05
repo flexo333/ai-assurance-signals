@@ -1,0 +1,56 @@
+{
+  "id": "df02515558d27dba",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/agencies-told-to-accelerate-security-responses-after-ai-breach",
+  "title": "Agencies told to accelerate security responses after AI breach",
+  "publishedAt": "2026-12-04T20:49:16.000Z",
+  "fetchedAt": "2026-12-05T02:07:44.085Z",
+  "status": "summarised",
+  "headline": "Federal agencies must accelerate patching and scanning after AI breach",
+  "summary": "Federal agencies are required to scan systems more frequently and patch vulnerabilities within hours following the OpenAI Medicare breach. The updated cybersecurity rules respond to growing use of AI-enabled offensive security tools by nation states, which increases exploitation risks and shortens response times.",
+  "why_it_matters": "Organisations must tighten their vulnerability management and incident response windows as the deployment of AI-enabled offensive tooling by threat actors accelerates the speed of attacks.",
+  "quotes": [
+    {
+      "text": "Federal agencies will be required to scan their systems more often and patch vulnerabilities within hours under the first update to the government’s cybersecurity manual since the OpenAI Medicare breach.",
+      "supports": "summary"
+    },
+    {
+      "text": "The updated rulebook, which agencies are required to follow, comes as the use of AI-enabled offensive security tools by nation states grows, making it easier to exploit weaknesses in systems and giving agencies less time to respond.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Mandates faster vulnerability scanning and patching for federal agencies in direct response to an AI-related security breach, reflecting a significant tightening of government cybersecurity standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e740960714d866b9431554346b781c55b87f6ae3e23036ce722dbfac084058b3",
+    "textChars": 674,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:08:36.462Z",
+    "attempts": 1
+  }
+}

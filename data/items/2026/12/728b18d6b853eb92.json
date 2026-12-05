@@ -1,0 +1,56 @@
+{
+  "id": "728b18d6b853eb92",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-iapp-canada-did-the-security-standard-just-change",
+  "title": "Notes from the IAPP Canada: Did the security standard just change?",
+  "publishedAt": "2026-12-04T13:24:07.823Z",
+  "fetchedAt": "2026-12-05T02:07:42.389Z",
+  "status": "summarised",
+  "headline": "AI and post-quantum cryptography warnings raise Canadian compliance questions",
+  "summary": "Major technology companies recently called for an accelerated transition to post-quantum cryptography following U.S. government disclosures that AI advances had produced cryptographic discoveries. While not an immediate emergency, Canadian authorities and privacy experts note that this development impacts expectations around reasonable cybersecurity safeguards under emerging federal privacy legislation such as Bill C-36. Organisations are advised to inventory vulnerable cryptography, assess suppliers, and establish documented migration plans.",
+  "why_it_matters": "As AI advances accelerate technological threats, Canadian organisations must review whether their security measures and compliance frameworks keep pace with evolving cryptographic vulnerabilities to avoid substantial financial penalties.",
+  "quotes": [
+    {
+      "text": "New warnings about AI and encryption raise a difficult question for Canadian businesses: what does reasonable cybersecurity require as threats evolve, and is Bill C-36 ready?",
+      "supports": "summary"
+    },
+    {
+      "text": "A new threat warning doesn't necessarily require immediate deployment of new security measures, but it may change what reasonable preparation demands.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Discusses general legal and security implications of AI-accelerated cryptographic threats for privacy compliance, without establishing new direct binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "09569ecac31650a720f920ac623cc19ebe51efc467c593d1afeffee7dd210efe",
+    "textChars": 14366,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:09:34.641Z",
+    "attempts": 1
+  }
+}

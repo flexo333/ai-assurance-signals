@@ -1,0 +1,65 @@
+{
+  "id": "80b48c7d830d60f1",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-308mr-asic-bans-former-venture-egg-adviser-clint-groenmeyer-for-seven-years",
+  "title": "26-308MR ASIC bans former Venture Egg adviser Clint Groenmeyer for seven years",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:45.912Z",
+  "status": "summarised",
+  "headline": "ASIC bans financial adviser for misleading conduct involving automated lead generation",
+  "summary": "ASIC has banned a former financial adviser for seven years for providing inappropriate advice and making false statements regarding superannuation switches. The investigation highlighted that the adviser's firm used third-party lead generation services and paraplanners, leaving the adviser with insufficient time to exercise professional judgment. ASIC noted that artificial intelligence is increasingly being used by lead generators to target consumers at scale, heightening the risk of financial harm.",
+  "why_it_matters": "Financial services firms must ensure that their reliance on third-party lead generation and automated advice processes does not bypass the human oversight and professional judgment required to meet best-interest obligations.",
+  "quotes": [
+    {
+      "text": "ASIC has also published a warning to hang up on superannuation cold calls amid growing concern that artificial intelligence is enabling lead generators to target consumers at scale, increasing the risk of harm.",
+      "supports": "summary"
+    },
+    {
+      "text": "ASIC found that Mr Groenmeyer was brought into the advice process shortly before it was time to provide the advice and that Mr Groenmeyer had limited or no time to review the work or to bring his professional judgment to bear on that work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-30",
+      "what": "The banning order took effect",
+      "quote": "The banning order took effect from 30 November 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights regulatory scrutiny on the intersection of automated lead generation, third-party advice models, and the failure of human oversight in financial services.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3",
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "edf78271eb2527fcfe11f32dcc1429e993ffd062a24f69497ff0e9e2a66c6b68",
+    "textChars": 4496,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:11:36.692Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "9ca31dd5380ae224",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/a-view-from-dc-the-state-enforcement-playbook-is-already-spreading-beyond-social-media",
+  "title": "A view from DC: The state enforcement playbook is already spreading beyond social media",
+  "publishedAt": "2026-10-23T13:06:50.136Z",
+  "fetchedAt": "2026-12-05T02:07:46.505Z",
+  "status": "summarised",
+  "headline": "US State Attorneys General File Coordinated Lawsuits Against OpenAI",
+  "summary": "Attorneys general from eight U.S. states have filed coordinated lawsuits against OpenAI, alleging violations of consumer protection laws regarding AI safety, marketing, and the protection of minors. The complaints include claims of deceptive trade practices, failure to implement adequate age verification, and the use of dark patterns to foster user dependency. These actions follow similar litigation trends and coincide with civil investigative demands issued to OpenAI and Anthropic by the U.S. Federal Trade Commission.",
+  "why_it_matters": "The shift toward aggressive state-level litigation using consumer protection and privacy statutes signals a new enforcement environment where AI developers face potential injunctions, data deletion orders, and significant financial penalties for failing to meet safety and transparency standards.",
+  "quotes": [
+    {
+      "text": "According to the states, OpenAI violated unfair and deceptive trade practices laws by publicly marketing ChatGPT and related products as safe while accelerating safety testing, allowing harms to minors to proliferate and generally failing to properly set consumer expectations.",
+      "supports": "summary"
+    },
+    {
+      "text": "They are seeking civil penalties, data deletion and injunctions that could halt advanced AI testing until specific safeguards are met.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The coordinated legal strategy by multiple state regulators sets a significant precedent for how consumer protection and privacy laws are being applied to AI development, safety claims, and data practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "2.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e4f92310e439b59f5b51da177487eaa02a3e30407d3ebed8c3b0df95883538d8",
+    "textChars": 7972,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:13:05.493Z",
+    "attempts": 1
+  }
+}

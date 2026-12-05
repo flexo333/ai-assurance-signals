@@ -1,0 +1,56 @@
+{
+  "id": "0d630511641b1c25",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/enabling-independent-research",
+  "title": "Enabling independent research on how people use Claude",
+  "publishedAt": "2026-08-26T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.110Z",
+  "status": "summarised",
+  "headline": "Anthropic pilots external access to Claude usage data for independent research",
+  "summary": "Anthropic has piloted a program allowing external research institutions to conduct independent studies on Claude usage data using a privacy-preserving tool called Anthropic Insights. Three research groups analyzed approximately 250,000 conversations to study human-AI collaboration, user sentiment, and productivity gains. The initiative aims to increase transparency regarding real-world AI usage while maintaining strict user privacy and research independence.",
+  "why_it_matters": "This pilot demonstrates a model for providing external researchers with access to proprietary usage data, which is essential for independent oversight and understanding the societal impacts of AI deployment.",
+  "quotes": [
+    {
+      "text": "This spring, we piloted a program in which three external research institutions designed and ran their own studies on Claude usage data through Anthropic Insights",
+      "supports": "summary"
+    },
+    {
+      "text": "Real oversight needs external researchers asking their own questions of real-world usage data and publishing what they find independently.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes a precedent for how AI labs can provide controlled, privacy-preserving access to usage data for independent academic and safety research.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a9bbda5b8940407e52d602c36086827d878339a276aeb189cc0095b353756d85",
+    "textChars": 12111,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:14:50.949Z",
+    "attempts": 1
+  }
+}

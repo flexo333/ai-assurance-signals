@@ -1,0 +1,57 @@
+{
+  "id": "66bd59db35103c78",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/snowflake-delivers-the-foundation-for-autonomous-data-engineering-powering-the-agentic-enterprise-with-trusted-live-data",
+  "title": "Snowflake Delivers the Foundation for Autonomous Data Engineering, Powering the Agentic Enterprise with Trusted, Live Data",
+  "publishedAt": "2026-11-05T00:50:54.283Z",
+  "fetchedAt": "2026-12-05T02:07:47.092Z",
+  "status": "summarised",
+  "headline": "Snowflake introduces autonomous data engineering and real-time analytics for AI agents",
+  "summary": "Snowflake has announced new autonomous data engineering tools, including CoCo Cloud Agents and Automations, designed to automate the maintenance and repair of data pipelines. These tools allow engineers to set guidelines and guardrails for AI agents that monitor pipeline health and propose fixes. Additionally, the platform provides real-time analytics capabilities to ensure AI agents operate on live, governed data.",
+  "why_it_matters": "By integrating governance policies directly into autonomous data engineering workflows, organisations can reduce the risk of AI agents acting on stale or unverified data while maintaining human oversight of production changes.",
+  "quotes": [
+    {
+      "text": "Autonomous data engineering puts AI agents to work on the recurring tasks of building, running, and fixing data pipelines, with engineers deciding what goes into production.",
+      "supports": "summary"
+    },
+    {
+      "text": "Because it runs inside Snowflake, it works with an organisation's lineage, catalog, and governance policies, giving it the context that a general-purpose coding assistant doesn't have.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "The platform provides specific operational controls for managing AI agent pipelines and data governance, which are critical for financial institutions managing high-volume, regulated data.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ec90fe85d7870106737c6bd3091c10dc8bf337387fd6a1a8ffffa5855bd6af82",
+    "textChars": 12784,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:12:51.850Z",
+    "attempts": 1
+  }
+}

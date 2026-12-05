@@ -1,0 +1,56 @@
+{
+  "id": "8cc1837ba6892f6f",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash",
+  "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+  "publishedAt": "2026-06-30T16:02:40.000Z",
+  "fetchedAt": "2026-12-05T02:07:55.512Z",
+  "status": "summarised",
+  "headline": "Google Releases Nano Banana 2 Lite and Gemini Omni Flash Models",
+  "summary": "Google DeepMind has released Nano Banana 2 Lite, a fast and cost-efficient image generation model, alongside Gemini Omni Flash for video generation and conversational editing. Both models are available via Google AI Studio, the Gemini API, and the Gemini Enterprise Agent Platform. The release includes built-in SynthID watermarking to support AI content verification across Google surfaces.",
+  "why_it_matters": "Organisations deploying generative media tools must evaluate how new model releases integrate platform safety features such as watermarking to assure content transparency.",
+  "quotes": [
+    {
+      "text": "Today, we’re making it faster and easier to experiment, refine and scale your ideas with two major releases: Introducing Nano Banana 2 Lite: Our fastest, most cost-efficient image model in the Nano Banana family yet, built for high throughput, speed and scale.",
+      "supports": "summary"
+    },
+    {
+      "text": "Built on Google’s secure infrastructure, Gemini Omni and Nano Banana 2 Lite use SynthID watermarking. You can verify AI content through the Gemini app, Gemini in Chrome or Search.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Standard commercial product release by a frontier lab, notable for introducing new media generation capabilities and watermarking integration rather than new governance rules.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a42851863f77c685480768c3c2e5940a823d6f5a932a56b018b80e3f09346d76",
+    "textChars": 8446,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:15:39.371Z",
+    "attempts": 1
+  }
+}

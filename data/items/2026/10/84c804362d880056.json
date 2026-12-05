@@ -1,0 +1,57 @@
+{
+  "id": "84c804362d880056",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-privacy-ai-ethics-democracy",
+  "title": "Carissa Véliz on privacy, AI ethics and democracy",
+  "publishedAt": "2026-10-05T19:52:23.825Z",
+  "fetchedAt": "2026-12-05T02:07:52.109Z",
+  "status": "summarised",
+  "headline": "Carissa Véliz on the intersection of privacy, AI ethics and democracy",
+  "summary": "This podcast episode explores the relationship between AI, big data, and privacy, highlighting how ubiquitous data collection and personalization impact individual self-determination. It discusses the societal effects of these technologies, including the potential to fracture shared reality and influence democratic processes. The discussion draws on the work of Carissa Véliz, an associate professor at the University of Oxford's Institute for Ethics in AI.",
+  "why_it_matters": "The discussion underscores the critical role of privacy as a foundational element for maintaining individual autonomy and democratic integrity in an era of pervasive AI-driven data collection.",
+  "quotes": [
+    {
+      "text": "Ubiquitous data collection, social networks, personalized ads and biometric systems engender massive societal effects that alter individual self-determination, fracture shared reality and even sway democratic elections.",
+      "supports": "summary"
+    },
+    {
+      "text": "the importance privacy plays in society.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "This is an academic and commentary-based discussion on the societal implications of AI and privacy, rather than a specific regulatory or operational development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.2",
+      "4.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "bfe6ac17f13857fce9ffdb1e63c623e5b5e15d65952a214861881fff0c5aef67",
+    "textChars": 1287,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:14:29.931Z",
+    "attempts": 1
+  }
+}

@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-25T01:09:08.392Z",
   "fetchedAt": "2026-11-25T03:10:53.944Z",
   "status": "summarised",
-  "headline": "Salesforce Contact Centre launches in ANZ with native AI agents",
-  "summary": "Salesforce has announced the general availability of its Salesforce Contact Centre in Australia and New Zealand, combining voice, digital channels, CRM data, and job-ready AI agents into a single platform. The system features Fin, an AI agent for customer service, alongside governance tools providing IT and service leaders visibility over both AI and human interactions. Local availability began on 24 November 2026 with built-in data residency and regulatory compliance features.",
-  "why_it_matters": "Organisations deploying customer-facing AI agents must unify underlying customer data and maintain transparent oversight of both automated and human workflows to meet operational and regulatory expectations.",
+  "headline": "Salesforce Contact Centre generally available in Australia and New Zealand",
+  "summary": "Salesforce has announced the general availability of its Contact Centre platform in Australia and New Zealand, integrating voice, digital channels, CRM data, and AI agents into a single system. The platform features Fin, an AI customer service agent, and provides IT and service leaders with tools to govern and monitor AI and human service interactions. Local availability includes built-in data residency and regulatory compliance features.",
+  "why_it_matters": "For Australian organisations deploying customer service AI, unified data platforms are promoted as essential for providing visibility and governance over autonomous agent handoffs and customer records.",
   "quotes": [
     {
       "text": "Salesforce, the world’s #1 CRM, today announced the general availability of Salesforce Contact Centre in Australia and New Zealand, a native contact centre that puts job-ready AI agents, human reps, voice, digital channels and CRM data on one platform, so service teams can move from AI pilots to measurable results.",
@@ -26,7 +26,7 @@
   "dates_mentioned": [
     {
       "date": "2026-11-24",
-      "what": "General availability of Salesforce Contact Centre in Australia and New Zealand",
+      "what": "Salesforce Contact Centre general availability in Australia and New Zealand",
       "quote": "Salesforce Contact Centre is generally available in Australia and New Zealand from 24 November 2026."
     }
   ],
@@ -41,19 +41,20 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "It represents a commercial product launch of agentic AI tooling in the Australian market with built-in governance and data residency features, rather than a new regulatory mandate.",
+    "significance_reason": "A major vendor product launch introducing CRM-integrated AI agents into the Australian and New Zealand market, featuring native governance and data residency controls.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "3c536f39d957cb38b2e23ea0bc5e45c467d76d74546fccd019b1caf7e11e4bd1",
     "textChars": 6431,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:37:22.037Z",
+    "analysedAt": "2026-12-05T02:08:28.289Z",
     "attempts": 1,
     "via": "recheck"
   }

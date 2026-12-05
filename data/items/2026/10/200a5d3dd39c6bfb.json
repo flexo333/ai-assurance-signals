@@ -1,0 +1,57 @@
+{
+  "id": "200a5d3dd39c6bfb",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/the-eus-next-chapter-in-ai-is-agentic",
+  "title": "The EU’s next chapter in AI is agentic",
+  "publishedAt": "2026-10-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:53.688Z",
+  "status": "summarised",
+  "headline": "OpenAI report on agentic AI adoption trends across European Union businesses",
+  "summary": "OpenAI's economic research report indicates that agentic AI usage now accounts for over half of output tokens among its EU enterprise customers. The data shows an eightfold increase in weekly active users of agentic tools among EU small and medium businesses since May 2026. The report highlights significant disparities in AI adoption intensity between EU member states and a productivity gap compared to global frontier firms.",
+  "why_it_matters": "The shift toward agentic AI workflows requires organisations to reassess their operational risk frameworks as AI systems move from passive information retrieval to autonomous task execution.",
+  "quotes": [
+    {
+      "text": "More than half of the AI use among our EU enterprise and business customers now involves these tools, and the number of small business users has grown 8x across the region.",
+      "supports": "summary"
+    },
+    {
+      "text": "People are moving beyond asking questions to using agents to carry out tasks from planning through completion.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides empirical data on the shift toward agentic AI workflows, which has implications for how organisations govern autonomous system risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "91f6911500156ee92a672c6c7093a068d569d224e8bdd716a11c5a1e1ad21c48",
+    "textChars": 3036,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:14:20.634Z",
+    "attempts": 1
+  }
+}

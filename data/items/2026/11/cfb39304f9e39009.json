@@ -1,0 +1,58 @@
+{
+  "id": "cfb39304f9e39009",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/how-researchers-use-claude",
+  "title": "How scientists use Claude",
+  "publishedAt": "2026-11-05T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:46.505Z",
+  "status": "summarised",
+  "headline": "Anthropic study on AI in science highlights productivity and oversight risks",
+  "summary": "Using privacy-preserving methods, Anthropic researchers analysed over 207,000 Claude and Claude Code sessions to examine how scientists use AI across various research tasks. The study found that AI use is concentrated in formal sciences and computational subfields, primarily for data analysis and writing, while physical and lab-based sciences see less adoption due to physical bottlenecks. The report models potential scenarios where AI significantly accelerates scientific output, but notes that less human oversight could lead to the pursuit of dangerous or unethical research.",
+  "why_it_matters": "Organisations governing and assuring AI in scientific and research settings must account for the risks of reduced human oversight, which could lead to the pursuit of dangerous or unethical research.",
+  "quotes": [
+    {
+      "text": "Using privacy-preserving methods, we study 207,000 Claude and Claude Code research sessions to understand how Claude is used across scientific fields and research tasks.",
+      "supports": "summary"
+    },
+    {
+      "text": "Less human oversight could lead to the pursuit of dangerous or unethical research.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical data on AI usage patterns, productivity impacts, and governance risks in scientific research from a leading frontier lab.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "770166a80be5367060d90e17ebb7a1bb07ff84ae9ff83e6bd77754287eb303f6",
+    "textChars": 20001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:12:57.591Z",
+    "attempts": 1
+  }
+}

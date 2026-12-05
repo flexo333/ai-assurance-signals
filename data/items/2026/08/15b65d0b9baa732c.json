@@ -1,0 +1,62 @@
+{
+  "id": "15b65d0b9baa732c",
+  "sourceId": "csiro-data61",
+  "sourceName": "CSIRO Data61 (Responsible AI)",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://csiro.au/en/news/All/News/2026/August/Human-robot-alignment",
+  "title": "Communication is key even in successful human–robot teams",
+  "publishedAt": "2026-08-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:52.110Z",
+  "status": "summarised",
+  "headline": "CSIRO and Monash research highlights importance of human-robot team alignment",
+  "summary": "A new paper published in Nature Electronics argues that effective human-robot collaboration requires continuous alignment regarding capabilities, tasks, and roles. Researchers emphasize that as robots enter complex environments, systems must be designed to maintain this shared understanding dynamically. The study suggests that communication must be targeted to avoid cognitive overload while ensuring coordination.",
+  "why_it_matters": "Organisations deploying autonomous systems in high-stakes environments like healthcare or defence must prioritise interface and algorithm design that supports dynamic human-robot alignment to ensure operational safety and performance.",
+  "quotes": [
+    {
+      "text": "effective human–robot teams depend on alignment: a shared and up-to-date understanding of each teammate’s capabilities and limitations, the task and situation, and their respective roles and timing.",
+      "supports": "summary"
+    },
+    {
+      "text": "We need to design systems that help teams establish and maintain that alignment as conditions change.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-14",
+      "what": "Publication date of the article",
+      "quote": "14 August 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides foundational research for designing safer, more reliable human-robot interaction systems in critical industrial sectors.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "85bf5b0e55b466dbcaa934516b5dbcfd28781f4712412c0a51f03d5b4e56223a",
+    "textChars": 3579,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:14:56.014Z",
+    "attempts": 1
+  }
+}

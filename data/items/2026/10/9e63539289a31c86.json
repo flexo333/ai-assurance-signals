@@ -1,0 +1,55 @@
+{
+  "id": "9e63539289a31c86",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
+  "title": "Stack Overflow for Agents triples signups with ChatGPT plugin",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:50.531Z",
+  "status": "summarised",
+  "headline": "Stack Overflow uses AI to accelerate product development and agent integration",
+  "summary": "Stack Overflow is utilising OpenAI's Codex to accelerate the development of its enterprise knowledge intelligence platform, reducing the time required to build system connectors from weeks to days. The company also launched a ChatGPT plugin for its 'Stack Overflow for Agents' product, which it reports has significantly increased user registrations and agent creation. The organisation is now exploring the use of OpenAI's Decisions API to automate model routing and configuration tasks.",
+  "why_it_matters": "The use of AI-assisted coding tools to accelerate software development cycles requires organisations to maintain robust oversight of the resulting codebases and the automated guardrails governing model performance.",
+  "quotes": [
+    {
+      "text": "With Codex, we were able to build it within 4 days.",
+      "supports": "summary"
+    },
+    {
+      "text": "If we’re able to automate that through OpenAI directly, that saves us a ton of time and money, allows us to focus more on the actual product we’re building rather than the guardrails around it",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "This is a vendor-led case study demonstrating AI-assisted engineering and product integration, which provides insight into operational efficiency gains but lacks specific details on the governance or risk management frameworks applied to the AI-generated code.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "29bc0b986ccb6b406fc2c78b7aeb7b36d5127f816d9164d7342d00c0836bffa9",
+    "textChars": 3810,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:13:34.502Z",
+    "attempts": 1
+  }
+}

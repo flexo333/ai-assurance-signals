@@ -1,0 +1,56 @@
+{
+  "id": "86dbfdb5b436c283",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/grupo-boticario",
+  "title": "How Grupo Boticário uses AI to strengthen human connections",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:48.773Z",
+  "status": "summarised",
+  "headline": "Grupo Boticário deploys proprietary AI agent platform for reseller and customer support",
+  "summary": "Grupo Boticário has implemented a proprietary agent orchestration platform using foundation models to support its retail and direct sales ecosystem. The system manages over 30 agents for the reseller journey, handling tasks from lead qualification to operational support. Business teams directly manage prompts and conduct A/B testing to ensure service quality and continuous improvement.",
+  "why_it_matters": "The deployment demonstrates a governance model where business units, rather than technical teams, manage AI prompts to ensure alignment with customer needs and operational rules, while using dedicated agents to validate the effectiveness of other agents.",
+  "quotes": [
+    {
+      "text": "The reseller journey alone has more than 30 agents, covering everything from registration and the first order to day-to-day operational support—alongside agents dedicated to validating the content and effectiveness of responses, ensuring continuous improvement of the solution.",
+      "supports": "summary"
+    },
+    {
+      "text": "It was not always this way. When the first agents were built years ago, prompts were the technology team’s responsibility—a more technical task in unfamiliar territory. Results were good, but the group saw value in continuous iteration: optimizing prompts every day and running A/B tests between approaches.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a practical case study on internal AI governance, prompt management, and agent validation, though it is a corporate case study rather than a regulatory or policy development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8698402755166b1753e1bdf3e82c430b74ca9f50bf66ad833245b91b75823f4e",
+    "textChars": 9513,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:13:24.424Z",
+    "attempts": 1
+  }
+}

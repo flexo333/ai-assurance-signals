@@ -1,0 +1,64 @@
+{
+  "id": "4cb410eec76a91d9",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/you-do-not-have-a-choice-nices-darren-rushworth-on-the-agent-wave-about-to-hit-australian-businesses",
+  "title": "\"You do not have a choice\": NiCE's Darren Rushworth on the agent wave about to hit Australian businesses.",
+  "publishedAt": "2026-12-04T12:05:39.374Z",
+  "fetchedAt": "2026-12-05T02:07:42.914Z",
+  "status": "summarised",
+  "headline": "Managing agentic AI in customer service: NiCE executives on enterprise risks",
+  "summary": "An interview with NiCE international executives at NiCE World Sydney 2026 explores the rapid growth of agentic AI in customer service and the operational challenges of scaling autonomous agents. While basic chatbots can be built quickly, enterprise deployment requires robust governance, safety guardrails, quality management, and orchestration platforms. Executives noted that Australian enterprises show some reticence toward adoption compared to international peers, risking competitive disadvantage.",
+  "why_it_matters": "Organisations deploying customer-facing AI agents must implement comprehensive governance platforms to handle quality management, performance monitoring, safety guardrails, and escalation paths to humans.",
+  "quotes": [
+    {
+      "text": "The growing use of AI by companies and customers raises the question of how businesses and CX leaders must respond. Should they build their own solutions?",
+      "supports": "summary"
+    },
+    {
+      "text": "\"How do you do quality management on AI agents? How do you do performance management? How do you train or coach them? Or how do you create feedback loops?\"",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-09-08",
+      "what": "NiCE closes acquisition of Cognigy",
+      "quote": "NiCE closes acquisition of Cognigy, 8 September 2025"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides industry commentary and operational insights on deploying agentic AI in customer service, highlighting enterprise governance and scaling challenges for Australian businesses.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d4c782b394c11586f309ed68e5ece3c3e0ab60e484ef4e1d24fd56336370ce4a",
+    "textChars": 11547,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:09:37.144Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "fc8597fa87449ead",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/news-items/asic-and-apra-host-super-ceos-to-discuss-emerging-issues-and-investment-governance-reforms",
+  "title": "ASIC and APRA host super CEOs to discuss emerging issues and investment governance reforms",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-05T02:07:45.912Z",
+  "status": "summarised",
+  "headline": "ASIC and APRA discuss frontier AI risks with superannuation CEOs",
+  "summary": "ASIC and APRA held roundtable discussions with superannuation chief executive officers in October 2026. The meetings covered several emerging issues, including the risks associated with frontier artificial intelligence.",
+  "why_it_matters": "The inclusion of frontier AI in high-level regulatory roundtables indicates that Australian financial regulators are prioritising the governance of advanced AI models within the superannuation sector.",
+  "quotes": [
+    {
+      "text": "Attendees discussed geopolitical preparedness, cyber risk and frontier artificial intelligence (AI), and third-party resilience",
+      "supports": "summary"
+    },
+    {
+      "text": "The regulators jointly hosted superannuation chief executive officers representing a broad cross-section of the industry.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-28",
+      "what": "Roundtable meeting date",
+      "quote": "held on 22 and 28 October 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Direct engagement between federal financial regulators and industry leaders on frontier AI risks signals emerging supervisory expectations for the superannuation sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "00573bbbdb91b30ce456e581b5f026b5cbcfdea776efae0788c44a3eab61d483",
+    "textChars": 506,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-05T02:11:46.496Z",
+    "attempts": 2
+  }
+}
