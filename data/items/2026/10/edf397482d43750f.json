@@ -1,0 +1,56 @@
+{
+  "id": "edf397482d43750f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-people-news/people-moves/ai-coding-has-real-potential-to-open-doors-for-developers-with-disabilities-but-accessibility-isnt-automatic",
+  "title": "AI coding has real potential to open doors for developers with disabilities - but accessibility isn't automatic",
+  "publishedAt": "2026-10-29T22:19:20.265Z",
+  "fetchedAt": "2026-12-06T01:17:53.739Z",
+  "status": "summarised",
+  "headline": "AI coding assistants and accessibility: insights from GitHub",
+  "summary": "GitHub head of accessibility Ed Summers highlights that natural-language development can open software creation to people with disabilities, but notes that tools and generated outputs are not automatically accessible. Research discussed shows that baseline AI models have low accessibility pass rates, which can be improved through explicit instructions and developer awareness.",
+  "why_it_matters": "Organisations deploying AI coding assistants must deliberately incorporate accessibility expectations into their development instructions and workflows rather than assuming AI agents will generate accessible code by default.",
+  "quotes": [
+    {
+      "text": "The findings show that guidance can materially change the output. Further, it also means well-intentioned developers can't assume an agent will infer accessibility expectations or provide them out-of-the-box, but for now, at least, teams must make such expectations part of their development instructions.",
+      "supports": "summary"
+    },
+    {
+      "text": "The tools to make software accessible and the know-how about what's needed are less of an issue now than the actual deliberate thought to make software accessible from the beginning.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses operational challenges and mitigation strategies for ensuring AI-generated code meets accessibility standards, relevant to software assurance practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.3",
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "590edb0cd93ea84fca081dd869afd7f8e79a62049888317292f74779526fd245",
+    "textChars": 7178,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:20:31.034Z",
+    "attempts": 2
+  }
+}

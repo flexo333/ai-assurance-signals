@@ -1,0 +1,54 @@
+{
+  "id": "138f8fbf64952c3e",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/s1-sec",
+  "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+  "publishedAt": "2026-10-26T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "summarised",
+  "headline": "Anthropic files Form S-1 with SEC for proposed initial public offering",
+  "summary": "Anthropic has filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission for a proposed initial public offering of its Class A common stock. The company intends to list its stock on the Nasdaq Global Select Market under the ticker symbol ANT. The share amount and price range have not yet been determined, and the registration statement is not yet effective.",
+  "why_it_matters": "The public disclosures accompanying an AI lab's IPO filing provide valuable visibility into corporate governance structures, risk disclosures, and financial operations for organizations tracking frontier AI developments.",
+  "quotes": [
+    {
+      "text": "Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.",
+      "supports": "summary"
+    },
+    {
+      "text": "A registration statement relating to these securities has been filed with the SEC but has not yet become effective.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "An IPO filing by a major frontier AI lab is a significant corporate milestone, but it does not directly alter regulatory or assurance obligations for external organisations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "40b191135a1697653f30083fcf972a9d81475a2517eeae0277fa1e86cad8d08a",
+    "textChars": 1467,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:20:53.968Z",
+    "attempts": 1
+  }
+}

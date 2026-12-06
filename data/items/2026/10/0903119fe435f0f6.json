@@ -1,0 +1,58 @@
+{
+  "id": "0903119fe435f0f6",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-key-developments-in-indias-digital-policy-landscape",
+  "title": "Notes from the Asia-Pacific region: Key developments in India's digital policy landscape",
+  "publishedAt": "2026-10-21T19:46:52.272Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "summarised",
+  "headline": "India advances AI governance consultation, advertising guidelines and telecom rules",
+  "summary": "Recent developments in India span AI governance consultation plans, the Advertising Standards Council of India's risk-based synthetic content guidelines, and telecom regulations leveraging AI to detect spam. Additionally, the Supreme Court is engaging with deepfake litigation, and automated decision-making in electoral processes is facing judicial scrutiny.",
+  "why_it_matters": "Organisations deploying AI in India face an expanding patchwork of risk-based advertising rules, upcoming regulatory consultations, and heightened judicial scrutiny of automated decision-making systems.",
+  "quotes": [
+    {
+      "text": "Union Minister for Electronics and Information Technology Ashwini Vaishnaw said 8 Oct. that the government planned to release a consultation paper on AI regulation within a month.",
+      "supports": "summary"
+    },
+    {
+      "text": "The guidelines are interesting because they frame AI disclosure in terms of consumer impact rather than treating every use of AI as equivalent.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Multiple significant developments in Indian AI policy, advertising guidelines, and judicial scrutiny of automated systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "04aa4ab3f8519d08e1a24375c3cd00ba9f722fc3544bf29e1f70d1d4a2005e70",
+    "textChars": 10040,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:20:59.197Z",
+    "attempts": 2
+  }
+}

@@ -37,7 +37,10 @@
     "significance_reason": "Provides a detailed technical case study from a major frontier lab on using AI agents for large-scale production code migration and automated verification.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "7.3"
+    ]
   },
   "provenance": {
     "model": "models/gemini-flash-lite-latest",
@@ -48,5 +51,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-25T23:43:52.943Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 4,
+    "keptOver": "headline-only",
+    "at": "2026-12-06T01:18:08.721Z"
   }
 }

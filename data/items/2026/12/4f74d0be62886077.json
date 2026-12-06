@@ -1,0 +1,58 @@
+{
+  "id": "4f74d0be62886077",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "publishedAt": "2026-12-05T09:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:52.438Z",
+  "status": "summarised",
+  "headline": "OpenAI and Anthropic disclose cryptographic weaknesses found by AI models",
+  "summary": "Researchers at OpenAI and Anthropic independently discovered fundamental mathematical weaknesses in internet cryptography while testing unreleased AI models. The companies reported these findings to the US government and are accelerating the post-quantum migration of their own systems to the first half of 2027. Both labs have restricted access to the findings, increased safeguards around their models, and tightened security to prevent the creation of new attacks.",
+  "why_it_matters": "Organisations must monitor frontier model capabilities regarding cryptographic analysis and accelerate their own transition to post-quantum standards.",
+  "quotes": [
+    {
+      "text": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+      "supports": "summary"
+    },
+    {
+      "text": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Frontier AI labs discovering fundamental cryptographic weaknesses during pre-release model testing highlights emerging security and capability risks that impact global infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "347b089eaa80681f425312d9d2e62d212949f4d99badd317870c82d7d9b621c4",
+    "textChars": 2159,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:18:36.199Z",
+    "attempts": 1
+  }
+}

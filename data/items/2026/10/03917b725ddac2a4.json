@@ -1,0 +1,58 @@
+{
+  "id": "03917b725ddac2a4",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/discovering-vulnerabilities-with-claude",
+  "title": "Discovering and exploiting vulnerabilities in critical, real-world software with Claude",
+  "publishedAt": "2026-10-27T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "summarised",
+  "headline": "Anthropic research model discovers critical real-world software exploits",
+  "summary": "Anthropic researchers used an unreleased internal AI model to find and exploit critical vulnerabilities in widely used software, including Chrome, Safari, Android, Windows, and Linux. The model successfully created sophisticated, multi-step exploit chains leading to remote code execution, denial of service, and lock screen bypasses with little to no user interaction. All discovered vulnerabilities were reported to the affected vendors under coordinated vulnerability disclosure.",
+  "why_it_matters": "Frontier models can now autonomously discover and combine multiple vulnerabilities into working exploits, making advanced cyber capabilities accessible with little human involvement and highlighting the urgent need for organisations to enhance their defensive code scanning.",
+  "quotes": [
+    {
+      "text": "Over the past few months, we’ve used an unreleased, internal research model to find critical vulnerabilities in some of the world’s most widely used software, such as browsers and operating systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "Frontier models have the ability to discover and combine multiple vulnerabilities into a working exploit. These skills have historically been the domain of few specialist teams with expertise in these targets.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Demonstrates advanced frontier model cyber capabilities and dual-use risks involving real-world vulnerability discovery and exploit generation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d72102e6e511ecf847736fa82c90c6ae4e39aff19860bd140788952216bfb2c4",
+    "textChars": 11882,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:20:40.394Z",
+    "attempts": 1
+  }
+}

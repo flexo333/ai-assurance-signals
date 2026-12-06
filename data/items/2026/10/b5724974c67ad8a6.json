@@ -1,0 +1,57 @@
+{
+  "id": "b5724974c67ad8a6",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/when-a-voice-becomes-data-how-voiceprint-litigation-informs-the-design-of-data-governance-controls",
+  "title": "When a voice becomes data: How voiceprint litigation informs the design of data governance controls",
+  "publishedAt": "2026-10-16T19:36:04.971Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "summarised",
+  "headline": "Biometric litigation highlights data governance controls for AI voice data",
+  "summary": "Recent class-action lawsuits in Illinois allege that publicly available recordings were used to derive voiceprints and develop AI systems without required statutory notice, consent, retention policies, or safeguards. The litigation highlights the need for organizations to implement system-level tracking showing how voice data enters, moves through, and leaves their systems. Compliance teams should shift from static consent to issue-informed, active life cycle governance to manage long-tailed risks.",
+  "why_it_matters": "Organisations utilizing voice recordings for AI development must implement rigorous provenance and life cycle governance controls to manage biometric regulatory risks and prevent unauthorized model repurposing.",
+  "quotes": [
+    {
+      "text": "In May 2026, Illinois voice professionals filed nine related putative class-action lawsuits alleging that publicly available recordings were used to derive voiceprints and develop voice-enabled or generative artificial intelligence systems without notice, written release, retention policies or safeguards required by the Illinois Biometric Information Privacy Act.",
+      "supports": "summary"
+    },
+    {
+      "text": "To manage the \" long tailed risks \" where voice recordings are repurposed years later for AI development, compliance teams should move from static consent toward issue-informed, active life cycle governance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses international litigation trends regarding biometric data use in AI development, providing general lessons for data governance rather than establishing a direct Australian legal obligation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8956452f69cebe8bb7fa009ccc9454a99fb04e80b86047a635511c3a9928d5dd",
+    "textChars": 1703,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:21:31.106Z",
+    "attempts": 1
+  }
+}

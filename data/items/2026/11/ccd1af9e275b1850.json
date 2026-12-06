@@ -1,0 +1,52 @@
+{
+  "id": "ccd1af9e275b1850",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/claude-electronics-design",
+  "title": "Claude can design electronic prototypes from start to finish",
+  "publishedAt": "2026-11-09T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:51.522Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates advanced frontier model capabilities in hardware design and autonomous engineering workflows, relevant to technical risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2158c1c74b6e21ed301304cf64cce0019143e300ef3d9c676cacf9070b411f5f",
+    "textChars": 10846,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:18:45.403Z",
+    "attempts": 2
+  }
+}

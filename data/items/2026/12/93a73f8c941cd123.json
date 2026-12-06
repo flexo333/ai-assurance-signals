@@ -1,0 +1,58 @@
+{
+  "id": "93a73f8c941cd123",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/joint-statement-cryptography",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "publishedAt": "2026-12-05T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:51.522Z",
+  "status": "summarised",
+  "headline": "Anthropic and OpenAI disclose AI-discovered cryptographic weaknesses",
+  "summary": "Researchers at Anthropic and OpenAI discovered mathematical weaknesses in current internet cryptography while testing unreleased AI models. Both labs reported the findings to the US government and are accelerating their own migration to post-quantum cryptography to the first half of 2027. The companies have restricted access to their findings and enhanced safeguards on their models to prevent misuse.",
+  "why_it_matters": "Organisations must accelerate their transition to post-quantum cryptography as frontier AI models demonstrate the capability to uncover fundamental mathematical vulnerabilities in standard security protocols.",
+  "quotes": [
+    {
+      "text": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
+      "supports": "summary"
+    },
+    {
+      "text": "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Demonstrates frontier AI models discovering critical cryptographic vulnerabilities, prompting major labs to accelerate post-quantum migration and tighten model security controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a4f977da1fc20838aae5faf2e2c10641d28213eae63d8aef802d8a1eb3bbbfd3",
+    "textChars": 2056,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:18:40.794Z",
+    "attempts": 1
+  }
+}

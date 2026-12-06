@@ -1,0 +1,57 @@
+{
+  "id": "7e4582d64f85560e",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/teaching-ai-to-build-scientific-models",
+  "title": "Teaching AI to build scientific models",
+  "publishedAt": "2026-11-06T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:51.522Z",
+  "status": "summarised",
+  "headline": "Teaching AI to build scientific models and ensure robust interpretation",
+  "summary": "This article explores how AI systems are increasingly involved in the three steps of scientific modeling: building models, constraining parameters, and interpreting the results. It highlights that instead of relying on a single AI-generated best-fit model, researchers should utilize distributions of plausible models to ensure robust scientific insight and avoid false certainty. The piece examines how large-scale AI modeling in domains like neuroscience mirrors practices in climate science and particle physics.",
+  "why_it_matters": "Organisations deploying AI for complex modeling or automated discovery must avoid over-relying on single-output AI solutions and instead demand full distributions of plausible models to properly understand risks and uncertainties.",
+  "quotes": [
+    {
+      "text": "An AI system that merely hands you the model might give you an answer, but it does not give you understanding.",
+      "supports": "summary"
+    },
+    {
+      "text": "A single model cannot tell us which of its parts are actually constrained by the data, so it's easy to read meaning into parts that are not.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses methodological best practices for scientific AI modeling, emphasizing epistemic rigor over single-point outputs, though without immediate regulatory or direct Australian mandate implications.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a32bb85434bac2a6e50b621346cfd2b7f2987e371eddb11eb71ce2f2b7a48aa8",
+    "textChars": 19440,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:18:54.596Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "9f484b499296a3d6",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/splunk-tackles-ai-s-trust-gap-as-australian-businesses-count-the-cost-of-agents",
+  "title": "Splunk tackles AI’s trust gap as Australian businesses count the cost of agents",
+  "publishedAt": "2026-11-05T00:07:50.118Z",
+  "fetchedAt": "2026-12-06T01:17:51.959Z",
+  "status": "summarised",
+  "headline": "Splunk expands agent observability and evaluation for Australian enterprises",
+  "summary": "Splunk is combining its observability stack with Cisco and Galileo technologies to offer token spending controls, agent evaluation, and guardrails for Australian businesses. The tooling addresses enterprise hesitation by moving beyond uptime to assess whether AI agents operate reliably, within policy, and at an acceptable cost. Executives note that simply tracking AI expenditure is insufficient without context on task quality and workflow outcomes.",
+  "why_it_matters": "Organisations deploying AI agents need operational visibility and evaluation frameworks that tie token consumption and cost directly to task quality and policy compliance before scaling into production.",
+  "quotes": [
+    {
+      "text": "The Splunk executives sat down to speak with iTWire recently, and the conversations reveal a shift in the enterprise AI discussion: simply demonstrating capability is increasingly giving way to actually proving an agent can operate reliably, within policy, and at an acceptable cost.",
+      "supports": "summary"
+    },
+    {
+      "text": "It means the test of a successful deployment is not simply whether the app or agent runs, but now whether it can deliver useful work repeatedly, at a defensible cost, and with enough visibility and control for the business to trust it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-04",
+      "what": "Both capabilities [Machine Data Lake and Catalog] have been generally available in Sydney",
+      "quote": "Both capabilities have been generally available in Sydney since 4 August 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Vendor product capabilities for AI observability and cost control, though practically useful, do not change regulatory or compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c81259107697d506d53c1d6dbf35e1f44f9ee287d740d393b3c2ff04198d9b86",
+    "textChars": 8483,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:19:17.712Z",
+    "attempts": 1
+  }
+}

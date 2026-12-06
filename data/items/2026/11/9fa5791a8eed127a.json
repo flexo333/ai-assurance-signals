@@ -1,0 +1,62 @@
+{
+  "id": "9fa5791a8eed127a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/the-ai-scale-trap-why-89-of-enterprises-are-forced-to-redesign-ai-use-cases-amid-rising-costs",
+  "title": "The AI Scale Trap: Why 89% of Enterprises Are Forced to Redesign AI Use Cases Amid Rising Costs",
+  "publishedAt": "2026-11-05T00:36:40.747Z",
+  "fetchedAt": "2026-12-06T01:17:51.666Z",
+  "status": "summarised",
+  "headline": "Cloudera Report: Rising Costs and Governance Constraints Shape AI Scale",
+  "summary": "Cloudera's 2026 State of Enterprise AI report reveals that rising costs, compliance demands, and data sovereignty requirements are forcing enterprises to redesign AI use cases and workloads. Globally, 89 percent of respondents have limited or redesigned use cases due to token consumption, and 75 percent cite governance as a constraint on scaling AI. In Australia, 82 percent report that governance and compliance constrain their ability to scale AI.",
+  "why_it_matters": "Australian organisations must focus on precision investment, robust data governance, and clear value metrics as rising compliance demands and sovereignty rules reshape the path from AI pilot to production.",
+  "quotes": [
+    {
+      "text": "Nearly nine in ten (89%) respondents have already limited or redesigned AI use cases because of rising token consumption.",
+      "supports": "summary"
+    },
+    {
+      "text": "At the same time, governance and compliance are constraining scale for 82% of Australian respondents, while data residency and sovereignty requirements influence workload placement for 74%.",
+      "supports": "summary"
+    },
+    {
+      "text": "Success is no longer about spending more, but about investing with precision: backing high-value use cases, fortifying data governance, and defining clear metrics from day one.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Survey findings highlight operational friction, governance bottlenecks, and economic pressures in scaling enterprise AI, providing useful context for risk professionals.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9739e2c790f8639873b84816a8e0739ff4f9fd2c092e1111dbb499ee47b6ebf2",
+    "textChars": 4916,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:19:13.357Z",
+    "attempts": 1
+  }
+}

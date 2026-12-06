@@ -1,0 +1,58 @@
+{
+  "id": "3114d30922d18c40",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/ghosts-on-the-network-apac-s-ai-agents-are-operating-unseen-and-unaccountable",
+  "title": "Ghosts on the Network: APAC’s AI Agents Are Operating Unseen and Unaccountable",
+  "publishedAt": "2026-10-30T00:13:08.472Z",
+  "fetchedAt": "2026-12-06T01:17:53.522Z",
+  "status": "summarised",
+  "headline": "APAC Research Shows 95% of Deployed AI Agents Operate Unsupervised",
+  "summary": "New research from SailPoint indicates that autonomous AI agents are operating without supervision in 95% of APAC organisations that have deployed them. While 85% of APAC enterprises run AI agents in production, only 5% use purpose-built security tools to govern agent access, with 68% relying on manual or ad hoc management processes.",
+  "why_it_matters": "Organisations must treat agent ownership and oversight as a mandatory condition of deployment to meet tightening regulatory expectations under Australian Privacy Act reforms and APRA CPS 234.",
+  "quotes": [
+    {
+      "text": "New findings from the SailPoint Horizons of Identity Security Report reveal that a new class of semi-autonomous, highly capable but largely ungoverned non-human identities is now operating across Asia Pacific, making decisions, accessing data and holding credentials with no one watching.",
+      "supports": "summary"
+    },
+    {
+      "text": "ANZ enterprises need to treat agent ownership and oversight as a condition of deployment, not something to sort out afterwards. Organisations must discover every agent in their environment, automate its identity lifecycle and grant permissions only when required.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights widespread lack of AI agent governance and non-human identity controls across APAC enterprises, directly intersecting with Australian regulatory frameworks like APRA CPS 234.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "adaa4e5ba3fd76942e81f12d80a54d6e8d9572d97ede6d446706e310cbfd6388",
+    "textChars": 2238,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:20:17.327Z",
+    "attempts": 1
+  }
+}

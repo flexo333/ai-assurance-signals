@@ -1,0 +1,54 @@
+{
+  "id": "7bdd666b8d62b4e8",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-ai-act-to-dsa",
+  "title": "From the AI Act to the DSA: Catching up on the EU's digital agenda",
+  "publishedAt": "2026-10-05T19:51:10.205Z",
+  "fetchedAt": "2026-12-06T01:17:58.338Z",
+  "status": "summarised",
+  "headline": "Overview of the EU's evolving digital regulatory framework",
+  "summary": "The EU is implementing a suite of new digital regulations as part of its Digital Single Market strategy. This legislative agenda includes the AI Act, alongside the Data Act, Data Governance Act, Digital Markets Act, and Digital Services Act. These frameworks aim to regulate data flows while addressing concerns such as hate speech and misinformation.",
+  "why_it_matters": "Australian organisations operating in the EU must prepare for a complex new set of compliance requirements that extend beyond traditional privacy obligations.",
+  "quotes": [
+    {
+      "text": "Through an ambitious line of proposed laws — including the Data Act, Data Governance Act, Digital Markets Act, Digital Services Act and the AI Act — the EU is poised to place a slew of new requirements for companies doing business in the region.",
+      "supports": "summary"
+    },
+    {
+      "text": "Though not all privacy-related, privacy pros should be paying attention to this space.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a high-level overview of the EU's legislative landscape which informs global compliance standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "bc88132d3ca6e7f6e6b691425113c30f0628da949a02ee9f212b9634d1da8060",
+    "textChars": 1306,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:23:08.022Z",
+    "attempts": 1
+  }
+}

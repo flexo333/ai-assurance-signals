@@ -1,0 +1,57 @@
+{
+  "id": "f57eff9c23a4454b",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
+  "title": "Advancing computer use with Ironclad",
+  "publishedAt": "2026-10-06T10:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:18:00.305Z",
+  "status": "summarised",
+  "headline": "OpenAI partners with Ironclad to train AI agents on complex legal contracting workflows",
+  "summary": "OpenAI is collaborating with software company Ironclad to train and evaluate AI models on complex professional tasks, such as configuring legal agreements and procurement processes. Researchers used 11 representative business tasks and hosted software environments to refine model performance through reinforcement learning. The initiative aims to improve the ability of AI agents to execute multi-step workflows while adhering to specific business rules and requirements.",
+  "why_it_matters": "This collaboration highlights the shift toward using domain-specific, high-stakes professional workflows to evaluate and improve frontier model reliability, underscoring the ongoing necessity of human oversight in automated contracting.",
+  "quotes": [
+    {
+      "text": "We’re exploring how to train models to understand a company’s business rules, execute multi-step workflows, and verify that their work meets the original requirements.",
+      "supports": "summary"
+    },
+    {
+      "text": "This underscores why human oversight still matters as agents get better at complex contracting tasks, and why a full contracting platform remains essential.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The research demonstrates a methodology for evaluating AI agent reliability in complex, rule-based professional environments, which is relevant for assurance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9c865032b0093d627dc6e2f2e8a4a7761ad7f86deb67f879e166f6c163da49ee",
+    "textChars": 5973,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:23:05.988Z",
+    "attempts": 1
+  }
+}

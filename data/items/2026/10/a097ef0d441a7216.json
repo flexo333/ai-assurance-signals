@@ -1,0 +1,57 @@
+{
+  "id": "a097ef0d441a7216",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/gpt-6-for-everyone",
+  "title": "GPT-6 and Intelligent UI for everyone",
+  "publishedAt": "2026-10-07T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:59.381Z",
+  "status": "summarised",
+  "headline": "OpenAI releases GPT-6 with Intelligent UI and updated safety training",
+  "summary": "OpenAI has launched GPT-6 for ChatGPT, introducing 'Intelligent UI' which allows the model to generate interactive components like forms, charts, and tools directly within conversations. The update also features improved reasoning capabilities that allow the model to interleave thinking with answering to reduce latency. OpenAI states that GPT-6 includes updated safety training to better resist adversarial attacks and mitigate risks related to cyberattacks and biological threats.",
+  "why_it_matters": "The integration of dynamic, model-generated user interfaces and agentic reasoning capabilities increases the complexity of AI safety monitoring and requires organisations to evaluate the risks of automated, interactive content generation in their own AI deployments.",
+  "quotes": [
+    {
+      "text": "We updated its safety training based on lessons from real-world use to strengthen protections against high-risk misuse involving cyberattacks, biological threats, and violence.",
+      "supports": "summary"
+    },
+    {
+      "text": "Instead of fitting every question into the same conversational format, ChatGPT can combine UI, data, and actions to create entirely new ways for people to explore, understand, and interact with information.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a product release of a frontier model; while it includes safety updates, it does not constitute a new regulatory or governance framework.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "44c0f4b0fcaab6524d656bb03ff2795e58912aeeac6b09873205b5e7fc08ba6f",
+    "textChars": 7302,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:22:37.845Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "c3091eb8a19c5c1d",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/check-point-secures-ai-scale-traffic-for-neoclouds-sovereign-ai-and-the-enterprise-with-new-maestro-hyperscale-orchestrator",
+  "title": "Check Point Secures AI-Scale Traffic for Neoclouds, Sovereign AI and the Enterprise with New Maestro Hyperscale Orchestrator",
+  "publishedAt": "2026-10-30T00:17:06.938Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "summarised",
+  "headline": "Check Point launches MHO 200 to secure AI data centre traffic",
+  "summary": "Check Point Software Technologies has announced the Maestro Hyperscale Orchestrator 200, a next-generation hardware and orchestration tool designed to help enterprises, neoclouds and governments inspect encrypted AI traffic in data centres. The system aims to provide threat prevention capacity alongside 400GbE ports to support AI workloads without compromising network speed. It integrates with NVIDIA BlueField data processing units for private and sovereign AI infrastructure.",
+  "why_it_matters": "Organisations building AI infrastructure need network security platforms that can elastically scale threat prevention for heavy AI workloads without forcing compromises between performance and security.",
+  "quotes": [
+    {
+      "text": "Check Point Software Technologies Ltd. (NASDAQ: CHKP), a pioneer and global leader in cyber security solutions, today announced the next-generation Maestro Hyperscale Orchestrator (MHO) 200, helping neoclouds, telcos, governments and enterprises inspect fast-growing, largely encrypted AI traffic and other communications in the data centre without trading security for speed.",
+      "supports": "summary"
+    },
+    {
+      "text": "\"Organisations should not have to choose between inspecting that traffic and keeping it moving. Security platforms that can scale threat prevention elastically, without overprovisioning hardware, will be essential for neoclouds, telcos and enterprises building AI infrastructure.\"",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor product launch for network hardware and security orchestration targeting AI data centres, which does not change regulatory or legal compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0b0f86f5f9ec0a884c5e2369f8518208720ff03aa66e39ea899cadaa04294d29",
+    "textChars": 5152,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:20:08.212Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "570fe3204556675e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/sophos",
+  "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
+  "publishedAt": "2026-10-09T07:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:55.642Z",
+  "status": "summarised",
+  "headline": "Sophos integrates OpenAI Daybreak for automated threat investigation",
+  "summary": "Sophos has integrated OpenAI's Daybreak programme into its Sophos Fusion cyber defence system to automate threat investigation and response workflows. Using investigation and planning agents, the company reduced its average case response time from 38 minutes to 89 seconds while automating roughly half of its Managed Detection and Response cases. The system incorporates three operating modes—Notify, Collaborate, and Authorise—to maintain human oversight over potentially destructive security actions.",
+  "why_it_matters": "Organisations deploying high-autonomy security agents must establish strict operational boundaries and human-in-the-loop controls to ensure potentially destructive automated actions receive appropriate oversight.",
+  "quotes": [
+    {
+      "text": "An investigation agent gathers the customer context, detections, indicators of compromise (IoCs) and relevant threat intelligence for each case.",
+      "supports": "summary"
+    },
+    {
+      "text": "Anything we don’t feel comfortable with an agent handling gets passed off for human judgement",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates a large-scale operational security deployment using agentic AI with human oversight controls, but functions primarily as a vendor case study.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6d2d556e27a0ccc65a7823d7da592729913842c855bc05232e412118779392c5",
+    "textChars": 5009,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:21:53.873Z",
+    "attempts": 1
+  }
+}

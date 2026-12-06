@@ -1,0 +1,55 @@
+{
+  "id": "6479dceae20c23c3",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-privacy-ai-governance-mike-hintze",
+  "title": "The state of privacy and digital governance: A conversation with Mike Hintze",
+  "publishedAt": "2026-10-16T15:14:33.176Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "summarised",
+  "headline": "Podcast discussion on AI governance and privacy compliance",
+  "summary": "The IAPP Editorial Director and a Seattle-based legal partner discussed emerging digital governance challenges at a global conference in Seattle. Topics included keeping up with new legislation, health data privacy, international data transfers, and the expanding role of AI in the legal profession. The conversation highlights the increasing complexity that organizations face in managing compliance across evolving regulatory landscapes.",
+  "why_it_matters": "Organisations must navigate an increasingly complex compliance landscape as privacy and AI governance regulations continue to expand globally.",
+  "quotes": [
+    {
+      "text": "The worlds of privacy, AI governance and digital regulation are evolving faster than ever. U.S. states continue to consider new legislation and pass new laws, regulators are expanding their focus and organizations are working to make sense of a compliance landscape that grows more complicated every year.",
+      "supports": "summary"
+    },
+    {
+      "text": "Together, they discuss a variety of issues digital governance pros are facing, from keeping up with emerging legislation, children's online safety, health data privacy, international data transfers, the growing role of AI in the legal profession and what that means for young professionals.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "General commentary on conference topics without specific regulatory or operational requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "223d441a1285c03eea956e0ddc6172ba64f9d34c13624b603693af0a0d465b5e",
+    "textChars": 975,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:21:35.474Z",
+    "attempts": 1
+  }
+}

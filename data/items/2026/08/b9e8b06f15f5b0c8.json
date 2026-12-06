@@ -1,0 +1,55 @@
+{
+  "id": "b9e8b06f15f5b0c8",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/privacy-enhancing-technology-resource-repository",
+  "title": "PETs resource repository",
+  "publishedAt": "2026-08-19T19:13:59.770Z",
+  "fetchedAt": "2026-12-06T01:17:58.339Z",
+  "status": "summarised",
+  "headline": "IAPP launches curated repository for privacy-enhancing technologies",
+  "summary": "The IAPP has launched a resource repository dedicated to privacy-enhancing technologies (PETs) to support their development and adoption. The collection includes both policy-focused and technical materials sourced from the IAPP and trusted third parties. It aims to assist professionals working in privacy, AI governance, and digital responsibility in moving PETs from research to practice.",
+  "why_it_matters": "This repository provides a centralised reference point for practitioners seeking to implement technical controls that support AI governance and data privacy compliance.",
+  "quotes": [
+    {
+      "text": "This PET repository is the home of IAPP research content and resources to support the continued development and adoption of these techniques.",
+      "supports": "summary"
+    },
+    {
+      "text": "This repository hosts a curated set of PET resources from trusted third-party sources to support education, deployment and continued maturity from research to practice.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a useful industry-standard resource for privacy engineering, though it is a reference collection rather than a regulatory or mandatory framework.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "47d416657fae2ba1098a7cda9e5c1459cf89e4daecabf2bc4a1131e70395535b",
+    "textChars": 1539,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:23:40.196Z",
+    "attempts": 1
+  }
+}

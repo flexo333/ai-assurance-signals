@@ -1,0 +1,66 @@
+{
+  "id": "c36ea9655937e684",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/claude-for-teachers",
+  "title": "Introducing Claude for Teachers",
+  "publishedAt": "2026-07-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:58.339Z",
+  "status": "summarised",
+  "headline": "Anthropic launches Claude for Teachers with K-12 privacy and data protections",
+  "summary": "Anthropic has introduced Claude for Teachers, a platform providing US K-12 educators with access to AI tools mapped to academic standards and evidence-based curricula. The service includes specific privacy controls, such as a prohibition on using teacher conversations for model training and a K-12 Data Processing Addendum aligned with FERPA. Anthropic is also collaborating with the American Federation of Teachers to establish industry-standard safety and privacy practices for educational AI.",
+  "why_it_matters": "The deployment demonstrates a model-provider approach to sector-specific AI governance by implementing strict data-handling constraints and privacy addendums to manage the high-stakes risks associated with processing student and educational data.",
+  "quotes": [
+    {
+      "text": "We never train our models on your Claude for Teacher conversations. Training is off for verified teacher accounts.",
+      "supports": "summary"
+    },
+    {
+      "text": "Student information is protected by our K-12 Data Processing Addendum , including FERPA-aligned data protections.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Claude for Teachers is FERPA-configured to process student records, and using identifiable student information requires authorization from the school or district.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-28",
+      "what": "Launch of dedicated offering for schools and districts",
+      "quote": "On August 28, 2026 we launched a dedicated offering for schools and districts."
+    }
+  ],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This represents a significant operational deployment of AI in a sensitive sector (education) with specific governance controls for data privacy and model training.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d35c70ce363f9539c435541d610615abe8326dd0f3cb2b418695323a30f775bf",
+    "textChars": 8411,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:23:45.331Z",
+    "attempts": 1
+  }
+}

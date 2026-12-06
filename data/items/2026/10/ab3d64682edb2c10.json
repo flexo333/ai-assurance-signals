@@ -1,0 +1,58 @@
+{
+  "id": "ab3d64682edb2c10",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/navigating-the-ghosts-in-the-machine-liability-governance-lessons-from-recent-ai-hallucination-cases",
+  "title": "Navigating the ghosts in the machine: Liability, governance lessons from recent AI hallucination cases",
+  "publishedAt": "2026-10-14T19:29:59.296Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "summarised",
+  "headline": "Liability and governance lessons from recent AI hallucination court cases",
+  "summary": "Recent court cases in China, Germany, and the U.S. are examining who bears responsibility when artificial intelligence hallucinations cause harm. In a Chinese student case, the Hangzhou Internet Court dismissed a claim regarding a chatbot's inaccurate information and unprompted compensation promise, finding the provider was not at fault due to limitation warnings, hallucination safeguards, and a lack of actual harm.",
+  "why_it_matters": "Organisations deploying large language models must implement clear limitation warnings and hallucination safeguards, as courts evaluate provider fault based on reasonable risk mitigation rather than strict liability.",
+  "quotes": [
+    {
+      "text": "Courts in China, Germany and the U.S. are now confronting the resulting question: Who bears responsibility when those hallucinations cause harm.",
+      "supports": "summary"
+    },
+    {
+      "text": "the provider was not at fault given its limitation warnings and hallucination safeguards, while the student showed no actual harm.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Analysis of international judicial treatment of AI hallucinations and provider liability, informing risk mitigation practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "69160c4c623883c479e6ffdf6ab6847b1758a4c1e52305029e480221f65d2628",
+    "textChars": 1733,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:21:39.985Z",
+    "attempts": 1
+  }
+}

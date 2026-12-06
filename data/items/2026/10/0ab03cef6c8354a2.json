@@ -1,0 +1,55 @@
+{
+  "id": "0ab03cef6c8354a2",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-intelligence/new-relic-change-tracking-brings-headless-intelligent-observability-directly-into-github-copilot-empowering-developers-to-ship-code-with-confidence",
+  "title": "New Relic Change Tracking Brings Headless Intelligent Observability Directly into GitHub Copilot, Empowering Developers to Ship Code with Confidence",
+  "publishedAt": "2026-10-29T23:46:33.608Z",
+  "fetchedAt": "2026-12-06T01:17:53.643Z",
+  "status": "summarised",
+  "headline": "New Relic Integrates Observability and Telemetry into GitHub Copilot",
+  "summary": "New Relic has announced a suite of integrations for GitHub Copilot that bring continuous telemetry directly into developer workflows. The tools link AI-generated code deployments to production performance, connect an SRE agent to GitHub using the Model Context Protocol, and provide visibility into coding agent efficiency.",
+  "why_it_matters": "Engineering teams can use real-time telemetry and pre-merge checks to address production incidents associated with AI-generated code.",
+  "quotes": [
+    {
+      "text": "New Relic’s 2026 State of AI Coding found that while 94% of leaders rated AI-generated code as higher quality at review time, 78% reported more incidents after deployment.",
+      "supports": "summary"
+    },
+    {
+      "text": "New Relic Change Tracking for GitHub Copilot solves this by connecting production telemetry directly with developers’ deployment workflows to minimise manual triage and speed up review cycles, helping engineers stay focused on their work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor product release introducing observability and telemetry tooling for AI coding assistants.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6fcdd5d677f75db281b8c2014d2b85febcdde75617ca0ddba6ea55d0ed4259d2",
+    "textChars": 4598,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:20:26.242Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "3e323611542e427a",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-eu-ai-act-tudorache",
+  "title": "The EU AI Act: A discussion with MEP and co-rapporteur Dragoș Tudorache",
+  "publishedAt": "2026-10-05T19:50:48.153Z",
+  "fetchedAt": "2026-12-06T01:17:58.338Z",
+  "status": "summarised",
+  "headline": "Overview of the proposed EU AI Act with co-rapporteur Dragoș Tudorache",
+  "summary": "The proposed EU AI Act aims to establish the world's first comprehensive, horizontal regulation for artificial intelligence. The legislation is currently under consideration by the Council of the European Union and the European Parliament. Discussions surrounding the proposal focus on its risk-based framework and its intersection with existing regulations like the GDPR.",
+  "why_it_matters": "As the first comprehensive horizontal AI regulation, the EU AI Act serves as a critical global benchmark for organisations developing or deploying AI systems, influencing compliance expectations for privacy and data protection professionals.",
+  "quotes": [
+    {
+      "text": "If passed, this would be the world’s first comprehensive, horizontal regulation of AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "we discussed the risk-framework for the proposal, how the legislation will intersect with existing regulations, like the GDPR, current sticking points with stakeholders and what this means for privacy and data protection professionals.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 5,
+    "significance_reason": "The EU AI Act is a foundational piece of global AI legislation that sets the standard for international regulatory approaches to AI governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "96e48b65381caca32ae442090c25b46ed7add7b800891b64fa33375336005d27",
+    "textChars": 980,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:23:13.287Z",
+    "attempts": 1
+  }
+}

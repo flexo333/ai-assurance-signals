@@ -1,0 +1,56 @@
+{
+  "id": "fcd927d1b155c747",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/from-orbit-to-enterprise-the-next-tabular-ai-frontier-for-sap-and-hpe",
+  "title": "From Orbit to Enterprise: The Next Tabular AI Frontier for SAP and HPE",
+  "publishedAt": "2026-10-30T04:00:48.043Z",
+  "fetchedAt": "2026-12-06T01:17:53.237Z",
+  "status": "summarised",
+  "headline": "SAP Tabular AI Foundation Model Deployed on ISS Edge Compute",
+  "summary": "SAP has announced the planned deployment of its SAP-RPT tabular AI foundation model on the HPE Spaceborne Computer-2 aboard the International Space Station by early 2027. The model will handle real-time anomaly triage, predict mission-critical failures from structured telemetry data, and generate explainable health reports under severe operational constraints. SAP highlights that proving the model in space validates its reliability for enterprise supply chain and operational risk use cases on Earth.",
+  "why_it_matters": "Demonstrating high-reliability edge AI under extreme constraints provides a technical proof point for organisations looking to deploy automated predictive models in mission-critical enterprise environments.",
+  "quotes": [
+    {
+      "text": "SAP announced the planned deployment of SAP-RPT, a tabular AI foundation model, on HPE Spaceborne Computer-2 aboard the International Space Station (ISS), one of the most significant edge-compute validations of an enterprise AI model to date.",
+      "supports": "summary"
+    },
+    {
+      "text": "If a foundation model can predict mission-critical failures in orbit, under radiation, energy, and connectivity constraints, imagine what it can do for a global enterprise.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "While an edge deployment in space is technologically notable, it is vendor-driven company news and a future roadmap item rather than a regulatory or direct compliance obligation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "fc40dce5eaac9865d636ef550b824aa39b28f0b0a6cde5dd2b6ab406ad03b866",
+    "textChars": 4873,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:19:59.142Z",
+    "attempts": 1
+  }
+}

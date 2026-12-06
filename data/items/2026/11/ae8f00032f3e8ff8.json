@@ -1,0 +1,58 @@
+{
+  "id": "ae8f00032f3e8ff8",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-intelligence/how-open-source-ai-agents-skills-and-mcp-servers-are-reshaping-cybersecurity-defense",
+  "title": "How open source AI agents, skills, and MCP servers are reshaping cybersecurity defense",
+  "publishedAt": "2026-11-01T22:53:36.403Z",
+  "fetchedAt": "2026-12-06T01:17:52.540Z",
+  "status": "summarised",
+  "headline": "Open source AI agents and MCP servers in cybersecurity defense",
+  "summary": "Open source AI agents, Model Context Protocol servers, and reusable skills are helping cybersecurity teams standardize connections across disparate security tools. Projects demonstrated at Black Hat USA 2026 highlight how modular components can be shared and adapted rather than built from scratch. However, security teams must still evaluate provenance, apply least privilege, and enforce human approval for high-impact actions.",
+  "why_it_matters": "Before deploying multi-component AI agents, organisations must implement strict access controls, logging, and human-in-the-loop approvals to manage the risks introduced by combining third-party code and integrations.",
+  "quotes": [
+    {
+      "text": "Before deploying an agent, teams need to understand where it came from, what it can access, and what actions it is allowed to perform.",
+      "supports": "summary"
+    },
+    {
+      "text": "High-impact actions, especially changes to production systems, should require human approval.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides practical analysis on securing and governing open-source AI agents and MCP servers in cybersecurity operations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "80cfdae6ae0c904f93fc8735c5f3ac38d84bbd9a41d3d2b42a43bf16766820af",
+    "textChars": 7966,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:19:54.372Z",
+    "attempts": 1
+  }
+}

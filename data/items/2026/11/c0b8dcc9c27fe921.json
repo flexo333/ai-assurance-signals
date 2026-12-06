@@ -1,0 +1,55 @@
+{
+  "id": "c0b8dcc9c27fe921",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/investigating-vault-particles-with-claude",
+  "title": "Investigating vault particles with Claude",
+  "publishedAt": "2026-11-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:51.523Z",
+  "status": "summarised",
+  "headline": "Anthropic reports biology research accelerated by Claude AI assistant",
+  "summary": "Anthropic researchers used Claude to assist in identifying, isolating, and mapping the structure of vault particles from prokaryotic cells and bacteriophages. The AI tool searched databases, designed DNA constructs, optimized separation methods, and processed cryo-electron microscopy data. The project demonstrated how frontier AI models can accelerate biological discovery while highlighting areas where the model made errors requiring human correction.",
+  "why_it_matters": "Organisations adopting AI for automated scientific research and laboratory workflows must implement rigorous human oversight to catch model errors and incorrect protocols that can derail physical experiments.",
+  "quotes": [
+    {
+      "text": "Under our direction, Claude searched protein databases, designed the DNA constructs, optimized the isolation method, and processed the microscopy data.",
+      "supports": "summary"
+    },
+    {
+      "text": "In areas we knew well, we caught mistakes quickly, but they cost us time in areas we didn’t.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates frontier AI capabilities and failure modes in biological research, relevant to AI safety and autonomous scientific agent oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4ff28d607e47531f4bfb557160a991d7375bf41be49f92c0059643113cf7ec4f",
+    "textChars": 14737,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:19:26.696Z",
+    "attempts": 1
+  }
+}

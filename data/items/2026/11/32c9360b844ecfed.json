@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-24T23:53:43.993Z",
   "fetchedAt": "2026-11-25T03:10:54.244Z",
   "status": "summarised",
-  "headline": "DXC launches AI-driven code security service using Claude Mythos",
-  "summary": "DXC Technology has launched Frontier Code Assurance, a managed cybersecurity service that uses Anthropic’s Claude Mythos AI model to identify, validate, and remediate software vulnerabilities. The service combines AI-driven vulnerability discovery with human cybersecurity specialists to rank business impact and provide a prioritised remediation roadmap. It builds on an existing partnership announced in June 2026 and is available immediately.",
-  "why_it_matters": "Organisations adopting AI for vulnerability discovery must pair automated model outputs with specialist human oversight to prioritise remediation and maintain auditable evidence for mission-critical software.",
+  "headline": "DXC launches Claude Mythos-based code security assurance service",
+  "summary": "DXC Technology has launched Frontier Code Assurance, a managed cybersecurity service powered by Anthropic's Claude Mythos AI model. The service identifies software vulnerabilities, which are then validated by DXC specialists, ranked by business impact, and addressed with a prioritised remediation roadmap.",
+  "why_it_matters": "Organisations adopting AI-driven code analysis tools must pair automated vulnerability discovery with human specialist validation and structured remediation workflows to manage security risks effectively.",
   "quotes": [
     {
       "text": "DXC Technology (NYSE: DXC), a leading enterprise technology and innovation partner, today launched DXC Frontier Code Assurance, a cybersecurity service that uses Anthropic’s Claude Mythos AI model to help enterprises find, validate, and help remediate vulnerabilities in mission-critical software.",
       "supports": "summary"
     },
     {
-      "text": "As AI accelerates the discovery of vulnerabilities, the bottleneck has shifted from finding flaws to prioritising and executing the remediation path. Frontier Code Assurance is built for that challenge.",
+      "text": "Frontier Code Assurance can find flaws traditional scanners miss, validated by DXC cybersecurity specialists and ranked by business impact, and delivers a prioritised remediation roadmap with auditable evidence at every step.",
       "supports": "why_it_matters"
     }
   ],
@@ -29,24 +29,28 @@
     "is_financial_services": false,
     "theme": "news-commentary",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Vendor product launch introducing an AI-assisted code security and remediation service without specific regulatory or compliance mandate changes.",
+    "significance_reason": "It introduces a commercial AI-based code security assurance offering for enterprises, but represents vendor product news rather than a regulatory mandate.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 4,
     "sourceSha256": "001519457a0c74d5db8b6f37fdb547cfe197eee311d524a54f94a5e614850b35",
     "textChars": 2114,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:37:26.040Z",
+    "analysedAt": "2026-12-06T01:18:12.937Z",
     "attempts": 1,
     "via": "recheck"
   }

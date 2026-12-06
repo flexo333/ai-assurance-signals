@@ -1,0 +1,56 @@
+{
+  "id": "6611c0bbb29138a7",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/how-to-build-a-reliable-privacy-consent-verification-process",
+  "title": "How to build a reliable privacy consent verification process",
+  "publishedAt": "2026-10-01T14:52:27.512Z",
+  "fetchedAt": "2026-12-06T01:17:58.338Z",
+  "status": "summarised",
+  "headline": "Using AI and automation for privacy consent verification",
+  "summary": "Recent research indicates that many organisations struggle to verify that their consent management platforms effectively block unauthorized scripts or honor privacy signals. A webinar by Feroot outlines best practices for conducting website consent audits, including cataloging scripts and testing across various parameters. The session also covers how AI and automation can be leveraged to accelerate testing and maintain ongoing compliance as websites evolve.",
+  "why_it_matters": "Automating consent verification processes through AI can help organisations bridge the gap between deploying privacy tools and ensuring they actually function as intended in complex digital environments.",
+  "quotes": [
+    {
+      "text": "We'll close with ways to use AI and automation to accelerate testing, evidence collection and ongoing verification, helping your team maintain thorough coverage as your website changes.",
+      "supports": "summary"
+    },
+    {
+      "text": "Having a consent management platform in place doesn't guarantee your website honors visitors' choices, delivers on your privacy promises or meets regulatory requirements.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "This is a vendor-led webinar promoting the use of AI for compliance testing, rather than a formal regulatory or standards development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6c0b8e0b08480023bbc49e928cf739c1d227140473ea0d4c2997c84be107c950",
+    "textChars": 1417,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:23:18.131Z",
+    "attempts": 1
+  }
+}

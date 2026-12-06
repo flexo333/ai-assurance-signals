@@ -1,0 +1,58 @@
+{
+  "id": "5ab2fa6ade8750e1",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-232mr-asic-releases-2026-27-supervisory-priorities-to-support-better-regulation-and-give-industry-greater-certainty",
+  "title": "26-232MR ASIC releases 2026–27 supervisory priorities to support better regulation and give industry greater certainty",
+  "publishedAt": "2026-09-30T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:58.338Z",
+  "status": "summarised",
+  "headline": "ASIC identifies AI in customer-facing activities as a 2026-27 supervisory priority",
+  "summary": "ASIC has released its supervisory priorities for 2026-27, which include a specific focus on the use of AI in customer-facing activities within the banking sector. This initiative aims to provide regulated entities with greater transparency and early visibility of planned regulatory activities. The priorities were developed in coordination with other regulators to reduce duplication and support the Council of Financial Regulators' Better Regulation Roadmap.",
+  "why_it_matters": "Financial institutions should prepare for increased regulatory scrutiny of their customer-facing AI deployments, as ASIC has explicitly signalled this as a priority area for the 2026-27 period.",
+  "quotes": [
+    {
+      "text": "Banking sector: ASIC will review the use of AI in customer-facing activities and will review lender conduct practices, such as incentives, referrer arrangements, and broker oversight.",
+      "supports": "summary"
+    },
+    {
+      "text": "We encourage boards and executives to carefully consider the issues highlighted in the letters so they can plan, allocate resources and focus attention accordingly,",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "ASIC has formally identified AI in customer-facing roles as a specific supervisory priority for the banking sector, signalling imminent regulatory focus and potential for future enforcement or guidance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "365d529169cf0383561c43a022db93668de27a93c50d82168ceb30247b0376a8",
+    "textChars": 4661,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:23:26.235Z",
+    "attempts": 1
+  }
+}

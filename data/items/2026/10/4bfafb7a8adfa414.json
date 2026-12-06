@@ -1,0 +1,57 @@
+{
+  "id": "4bfafb7a8adfa414",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/claude-shaped-science",
+  "title": "Claude-shaped science",
+  "publishedAt": "2026-10-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:58.338Z",
+  "status": "summarised",
+  "headline": "Framework for managing agentic AI in scientific research and data analysis",
+  "summary": "A researcher developed 'BootLoops', an open-source software harness designed to improve the reliability and utility of agentic AI models in scientific research. By treating AI as a collaborator with specific strengths in coding and data parsing rather than a general scientist, the framework facilitates the systematic verification of AI-generated results. The approach involves iterative expert validation to ensure that AI-identified research problems and solutions are scientifically significant.",
+  "why_it_matters": "Establishing rigorous human-in-the-loop verification and modular harnesses is essential for organisations deploying agentic AI to ensure scientific integrity and mitigate the risks of model hallucination or over-reliance.",
+  "quotes": [
+    {
+      "text": "BootLoops functions as a kind of harness for the LLM, much like Claude Code or Claude Science is a harness for Claude, or Codex is a harness for GPT.",
+      "supports": "summary"
+    },
+    {
+      "text": "Giving Claude clear and rigid standards for what success looks like can help with this.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a practical methodology for managing agentic AI reliability in technical research, though it is not a formal regulatory or industry standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a822062fac6d3fc630a0c55687340e7e353518cfaf8e4e9c6d6293bb281b32a7",
+    "textChars": 19994,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:23:21.908Z",
+    "attempts": 1
+  }
+}

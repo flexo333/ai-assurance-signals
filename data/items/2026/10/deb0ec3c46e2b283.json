@@ -1,0 +1,59 @@
+{
+  "id": "deb0ec3c46e2b283",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/dont-count-coppa-out-from-privacy-statute-to-safety-tool",
+  "title": "Don't count COPPA out: From privacy statute to safety tool",
+  "publishedAt": "2026-10-08T19:35:13.233Z",
+  "fetchedAt": "2026-12-06T01:17:53.643Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Highlights a major strategic shift in how US regulators repurpose foundational privacy legislation to govern AI-driven age estimation and recommender systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "4.3",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    },
+    {
+      "found": true,
+      "supports": "summary"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4bf320ee0e325741cd13bd348bd2ca982d369850f01358abe857b571ac323cdc",
+    "textChars": 9938,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:21:58.755Z",
+    "attempts": 2
+  }
+}

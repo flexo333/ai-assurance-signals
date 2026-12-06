@@ -1,0 +1,57 @@
+{
+  "id": "86f3cc373bd875ee",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/expanding-partnership-gsa",
+  "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+  "publishedAt": "2026-10-27T00:00:00.000Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "summarised",
+  "headline": "Anthropic expands GSA partnership to offer government agencies Claude discounts",
+  "summary": "Anthropic expanded its partnership with the US General Services Administration through an agreement providing government entities a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. The arrangement applies to federal, state, local, tribal, and territorial governments without requiring a minimum spend commitment. The initiative also introduces dedicated support programs to assist public sector agencies with implementation and best practices.",
+  "why_it_matters": "Public sector adoption of AI tools under strict security frameworks like FedRAMP High demonstrates how government agencies are scaling deployment for sensitive unclassified work, code modernization, and cybersecurity defense.",
+  "quotes": [
+    {
+      "text": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
+      "supports": "summary"
+    },
+    {
+      "text": "Claude for Government, which delivers Claude's coding and agentic work capabilities and provides near-feature parity with commercial offerings at a FedRAMP High authorization level, was made generally available on September 30.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "A major vendor expanding public sector procurement and discount frameworks, though primarily a commercial and product distribution development rather than a new regulatory mandate.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9d54a8293aa216f829ed84dc10fdfc3b14eeb32c9de5c2c30f222b318c51118e",
+    "textChars": 3967,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:20:45.099Z",
+    "attempts": 2
+  }
+}

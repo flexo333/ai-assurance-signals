@@ -1,0 +1,55 @@
+{
+  "id": "58e10aefca394de1",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/thought-for-the-week-preparing-for-ai-incidents",
+  "title": "Thought for the week: Preparing for AI incidents",
+  "publishedAt": "2026-10-19T14:16:52.697Z",
+  "fetchedAt": "2026-12-06T01:17:53.302Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides practical guidance and framework references for updating corporate incident response plans to address AI-specific risks, though it is primarily commentary and analysis.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "2.2",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "5cda09c5ce19c848e56f4347ec310f42fcd5d93e1fce174921a0d918cc109eca",
+    "textChars": 6871,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-06T01:21:21.579Z",
+    "attempts": 2
+  }
+}
