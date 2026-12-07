@@ -1,0 +1,55 @@
+{
+  "id": "811c75122e9646c1",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-where-candidates-stand-on-privacy-and-ai-governance",
+  "title": "Presidential election 2024: Where the candidates stand on privacy and AI governance",
+  "publishedAt": "2026-10-05T16:14:31.462Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "U.S. 2024 Presidential Election: Candidate Positions on Privacy and AI",
+  "summary": "A podcast from the International Association of Privacy Professionals examines the potential privacy and artificial intelligence governance policy positions of Vice President Kamala Harris and former president Donald Trump. The discussion explores insights on each campaign's approach to the administrative state, international data transfers, and related regulatory issues.",
+  "why_it_matters": "Understanding potential shifts in U.S. federal policy and administrative priorities helps international organisations anticipate changes in cross-border data flows and AI governance standards.",
+  "quotes": [
+    {
+      "text": "we decided to take a look at the possible policy positions of each campaign with regard to privacy and artificial intelligence governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "to gain his insight on each camp's policy positions, from the administrative state to international data transfers and beyond.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "General election commentary providing broad policy analysis without specific regulatory requirements or operational standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "72ce6a8e717e014509e9b3363991b4770507e1a2dab5142cd68d40d6e5d62e03",
+    "textChars": 769,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:36:05.283Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "c38af6e5cae43e23",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/practical-guide-building-gpt-6",
+  "title": "A model guide for the GPT-6 family",
+  "publishedAt": "2026-10-02T16:15:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:45.666Z",
+  "status": "summarised",
+  "headline": "OpenAI publishes model guide for GPT-6 family production deployments",
+  "summary": "OpenAI has released a model guide for the GPT-6 family detailing production best practices, model selection tradeoffs, prompt engineering, and long-running agent workflows. The guide covers techniques such as caching, compaction, reasoning effort adjustment, and managing asynchronous or multi-agent tasks. It also provides operational advice on implementing decision boundaries and monitoring behavior before deployment.",
+  "why_it_matters": "Organisations deploying advanced foundation models must implement structured controls, such as clear decision boundaries and pre-deployment testing, to safely manage autonomous agent behavior in production.",
+  "quotes": [
+    {
+      "text": "Before deploying, there are several checks and best practices you’ll want to put into place.",
+      "supports": "summary"
+    },
+    {
+      "text": "Set decision boundaries: State which actions can proceed independently and which require approval, replacing blanket “always ask” rules with clear boundaries.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides practical guidance and engineering best practices for deploying advanced LLMs and agentic workflows, though it is vendor-specific technical documentation rather than binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e9657fe63b303c65c782f13bd64810b62ac72b3460d6a0f7bb16d33c3faf1779",
+    "textChars": 9070,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:36:46.579Z",
+    "attempts": 2
+  }
+}

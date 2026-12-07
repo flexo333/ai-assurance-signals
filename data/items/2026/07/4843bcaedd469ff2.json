@@ -1,0 +1,58 @@
+{
+  "id": "4843bcaedd469ff2",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/discovering-cryptographic-weaknesses",
+  "title": "Discovering cryptographic weaknesses with Claude",
+  "publishedAt": "2026-07-28T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.565Z",
+  "status": "summarised",
+  "headline": "Anthropic AI discovers cryptographic vulnerabilities in test ciphers",
+  "summary": "Researchers at Anthropic used the Claude Mythos Preview model to discover improved mathematical attacks against the HAWK post-quantum digital signature scheme and a reduced-round version of AES. The model operated largely autonomously or with agentic harnesses over periods of days or weeks to generate the findings. Anthropic confirmed that neither discovery affects current production systems and followed responsible disclosure procedures. The lab also released a benchmark called CryptanalysisBench in partnership with academic institutions.",
+  "why_it_matters": "Frontier AI models demonstrated the capability to perform expert-level cryptanalysis and discover algorithmic flaws, highlighting the need for organizations to stress-test their cryptographic standards and security architectures against advanced AI capabilities.",
+  "quotes": [
+    {
+      "text": "Using Claude Mythos Preview, researchers at Anthropic have discovered improved ways to attack cryptographic algorithms (the mathematical methods used to keep online data private).",
+      "supports": "summary"
+    },
+    {
+      "text": "Nevertheless, both results show the potential for frontier AI models to help discover flaws in important cryptographic algorithms, both before and after real-world deployment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates frontier AI capability in discovering advanced cryptographic vulnerabilities autonomously, signaling a shift in security risk profiles for cryptographic systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "de0e54bcb8d5f80f50dd69f71f1ebd649720dd99fa06d3b258bea167373a87af",
+    "textChars": 19995,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:23.519Z",
+    "attempts": 1
+  }
+}

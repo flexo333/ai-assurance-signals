@@ -1,0 +1,56 @@
+{
+  "id": "a4620519db7c22c8",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-630916",
+  "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+  "publishedAt": "2026-12-06T20:38:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:43.734Z",
+  "status": "summarised",
+  "headline": "Meta reports 1.5 million teen accounts removed under Australian social media ban",
+  "summary": "Meta announced it has removed over 1.5 million Australian teen accounts on Facebook and Instagram since the under-16 social media ban took effect in December 2025. The company stated it used proactive AI enforcement measures and improved re-registration blocks to comply with the legislation. The internet regulator previously criticised big tech platforms for insufficient compliance.",
+  "why_it_matters": "Organisations deploying automated enforcement tools for regulatory compliance must demonstrate their effectiveness to oversight bodies.",
+  "quotes": [
+    {
+      "text": "Facebook and Instagram owner ⁠Meta has removed more than 1.5 million Australian teen social media accounts since the country's landmark ban took effect ‌last year.",
+      "supports": "summary"
+    },
+    {
+      "text": "It had also boosted efforts to remove breaching accounts, with measures such as \"proactive AI enforcement\", easier reporting for parents, and stronger efforts to block teens from ​registering again, the company said.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights practical enforcement and compliance challenges for major platforms under landmark Australian digital legislation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d2b09776cbc1bd6f4347779eb4b326264dddc59defa32bb0aa42160184c6873a",
+    "textChars": 1431,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:32:59.176Z",
+    "attempts": 2
+  }
+}

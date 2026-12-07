@@ -1,0 +1,53 @@
+{
+  "id": "2d8e70fb45cef747",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
+  "title": "Building advertising for the way people use AI",
+  "publishedAt": "2026-10-05T10:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:46.648Z",
+  "status": "summarised",
+  "headline": "OpenAI Expands ChatGPT Ads, Measurement Tools, and Brand Suitability Evals",
+  "summary": "OpenAI is introducing a visual ad format in ChatGPT, expanding measurement integrations, and developing brand suitability evaluation pilots with DoubleVerify and Integral Ad Science. The placement guardrails and automated reviews are designed to keep ads out of unsuitable contexts while preserving user privacy.",
+  "why_it_matters": "Organisations deploying or interacting with AI platforms must navigate emerging advertising ecosystems that incorporate automated review, human oversight, and independent brand suitability evaluations.",
+  "quotes": [
+    {
+      "text": "OpenAI’s advertising policies and guardrails are designed to protect users, preserve trust, and give brands confidence in their ad placements.",
+      "supports": "summary"
+    },
+    {
+      "text": "We’re also developing brand suitability evaluation pilots with DoubleVerify (DV) and Integral Ad Science (IAS) to help advertisers build a better understanding of the ads environment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces ad formats and third-party brand suitability evaluations for a major AI platform, with limited direct regulatory or governance impact beyond standard platform policies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b8793b2f8f5551f33ab40707a49c43f9bfc5c510bfa0b3dded7fbc17ade677ce",
+    "textChars": 6514,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:36:42.078Z",
+    "attempts": 1
+  }
+}

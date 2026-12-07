@@ -1,0 +1,58 @@
+{
+  "id": "124ff4171fb9464e",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/ai-agents-expose-growing-gaps-in-enterprise-identity-security-says-sailpoint",
+  "title": "AI Agents Expose Growing Gaps in Enterprise Identity Security, Says SailPoint",
+  "publishedAt": "2026-12-07T01:27:36.960Z",
+  "fetchedAt": "2026-12-07T01:31:41.888Z",
+  "status": "summarised",
+  "headline": "AI Agents Expose Identity Security and Governance Gaps in ANZ",
+  "summary": "Research from SailPoint indicates that while 85% of organisations across Asia Pacific are deploying AI in production, security controls and governance practices are failing to keep pace. Non-human identities and fast-moving AI agents are creating significant visibility and access management challenges, with traditional periodic reviews proving inadequate. SailPoint recommends a three-stage approach covering discovery, governance via least privilege, and real-time protection.",
+  "why_it_matters": "Organisations deploying AI agents must extend their identity governance frameworks beyond human users to inventory, govern, and monitor non-human identities in real time.",
+  "quotes": [
+    {
+      "text": "Lam said one of the main findings in the research is that 85% of respondents across Asia Pacific are deploying AI in production, yet the security tools and practices needed to manage the associated risks are not keeping pace with adoption.",
+      "supports": "summary"
+    },
+    {
+      "text": "Lam said the underlying principles of identity security remained unchanged, but organisations needed to extend their governance frameworks to cover non-human identities while introducing the ability to detect and respond to suspicious activity as it happens.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides empirical regional data on the gap between AI deployment speed and identity security controls, highlighting governance challenges for non-human agentic identities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6a5558cfa27783a5a067c8ebf0027c289038ce7a1f9021af377bde315497cb65",
+    "textChars": 5866,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:32:22.296Z",
+    "attempts": 1
+  }
+}

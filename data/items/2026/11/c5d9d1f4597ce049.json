@@ -47,7 +47,8 @@
     "significance_reason": "Vendor-led awards program highlighting open source AI security solutions, relevant for practitioners.",
     "is_consultation": true,
     "closing_date": "2026-12-04",
-    "closing_date_quote": "Nominations are open now until December 4, 2026, at 11:59 p.m. ET."
+    "closing_date_quote": "Nominations are open now until December 4, 2026, at 11:59 p.m. ET.",
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-2.5-flash",
@@ -59,5 +60,10 @@
     "analysedAt": "2026-11-25T23:37:35.644Z",
     "attempts": 2,
     "via": "recheck"
+  },
+  "recheck": {
+    "promptVersion": 4,
+    "keptOver": "irrelevant",
+    "at": "2026-12-07T01:32:12.298Z"
   }
 }

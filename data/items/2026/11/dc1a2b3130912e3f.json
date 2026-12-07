@@ -11,8 +11,8 @@
   "fetchedAt": "2026-11-25T08:18:08.194Z",
   "status": "summarised",
   "headline": "Tech giants face audits and disclosure under AI safety blueprint",
-  "summary": "An AI committee has proposed broad changes to copyright laws. It has also made sweeping recommendations for what would be world-leading safety regulations.",
-  "why_it_matters": "Organisations must monitor potential major shifts in copyright law and safety regulations as new world-leading AI frameworks are proposed.",
+  "summary": "An AI committee has proposed broad changes to copyright laws and made sweeping recommendations for world-leading safety regulations. These measures include audits and disclosure requirements for major technology companies.",
+  "why_it_matters": "Organisations operating in Australia must monitor these proposed world-leading safety regulations and copyright changes as they signal significant new compliance and governance obligations for major technology deployers.",
   "quotes": [
     {
       "text": "The AI committee has proposed broad changes to copyright laws and made sweeping recommendations for what would be world-leading safety regulations.",
@@ -25,6 +25,8 @@
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -32,20 +34,24 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Proposes sweeping safety regulations and copyright law changes affecting major tech deployment.",
+    "significance": 4,
+    "significance_reason": "Proposes major safety regulations and copyright law changes with direct implications for AI governance and compliance in Australia.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
     "sourceSha256": "5e0c49cb72bc4b5c9da52926a27226f35ba136b8dd905e74d6dde224a889ad5a",
     "textChars": 147,
     "textSource": "standfirst",
     "extractMethod": "standfirst",
-    "analysedAt": "2026-11-25T08:19:07.414Z",
-    "attempts": 1
+    "analysedAt": "2026-12-07T01:31:58.999Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

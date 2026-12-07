@@ -1,0 +1,74 @@
+{
+  "id": "e03884a0e7a51b38",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-220mr-art-amends-asic-s-permanent-ban-made-against-noel-northcott",
+  "title": "26-220MR ART amends ASIC’s permanent ban made against Noel Northcott",
+  "publishedAt": "2026-09-18T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.564Z",
+  "status": "summarised",
+  "headline": "ART amends ASIC permanent ban on FX trading algorithm operator to ten years",
+  "summary": "The Administrative Review Tribunal varied ASIC's permanent ban against Noel Northcott to a 10-year period, following findings that he made false statements regarding investment performance after using algorithms for foreign exchange trading. The original investigation concerned the Noon Investment Fund and the Quant Fund, which suffered significant losses while misleading statements were sent to clients.",
+  "why_it_matters": "Financial services professionals using algorithms to manage client funds must maintain rigorous operational transparency and accurate reporting, as misleading investors regarding algorithmic trading performance attracts severe regulatory bans and enforcement action.",
+  "quotes": [
+    {
+      "text": "The Administrative Review Tribunal ( ART ) has varied ASIC’s decision to permanently ban Noel Northcott from providing financial services and carrying on a financial services business. ASIC found that Mr Northcott had made false or misleading statements to clients about the performance of their investments, after he used algorithms to conduct foreign exchange trading with their money.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Noon Investment Fund was found to have lost approximately $11.3 million of consumer funds, while Mr Northcott had been sending false monthly account statements to clients stating their investments had increased.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-07",
+      "what": "ART varied the banning from permanent to a period of 10 years",
+      "quote": "The ART varied the banning on 7 September 2026 from permanent to a period of 10 years."
+    },
+    {
+      "date": "2035-04-27",
+      "what": "Mr Northcott will be eligible to provide financial services independently",
+      "quote": "Mr Northcott will be eligible to provide financial services independently from 27 April 2035."
+    },
+    {
+      "date": "2025-04-28",
+      "what": "ASIC permanently banned Mr Northcott in regard to his involvement in the Noon Investment Fund and the Quant Fund",
+      "quote": "On 28 April 2025, ASIC permanently banned Mr Northcott in regard to his involvement in the Noon Investment Fund and the Quant Fund, in which Mr Northcott used algorithms to conduct foreign exchange trading with investors’ money ( 25-241MR )."
+    }
+  ],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights direct regulatory enforcement by ASIC against deceptive practices involving algorithmic trading and managed funds in Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "65c7ff1f499e2aff4274db0898767017aed0630f6f3bdcc1272da9618b5c406b",
+    "textChars": 2115,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:14.359Z",
+    "attempts": 2
+  }
+}

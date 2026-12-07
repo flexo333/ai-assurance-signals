@@ -1,0 +1,57 @@
+{
+  "id": "37585f2a179b1bb5",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/is-ai-in-gaming-ok-only-if-your-studio-is-large-enough-to-get-away-with-it-296832",
+  "title": "Is AI in gaming OK? Only if your studio is large enough to get away with it",
+  "publishedAt": "2026-12-06T19:11:32.000Z",
+  "fetchedAt": "2026-12-07T01:31:42.907Z",
+  "status": "summarised",
+  "headline": "Indie game studio faces backlash over undisclosed AI use in development",
+  "summary": "Australian indie studio House House faced severe public backlash and negative reviews after disclosing that AI chatbots were used to help solve coding issues in their game Big Walk. While large studios often weather similar controversies, smaller developers face higher risks regarding transparency, fanbase expectations, and community trust. Meanwhile, various platforms and festivals are enforcing mandatory AI-use disclosures and restrictions.",
+  "why_it_matters": "Organisations deploying generative AI must navigate stakeholder expectations around transparency and community values, as lack of disclosure can trigger severe reputational damage and commercial rejection.",
+  "quotes": [
+    {
+      "text": "Early in November, Australian indie studio House House revealed it had used AI when developing its most recent title, Big Walk, released in August. Backlash from the game’s fanbase was swift, with many questioning why the disclosure took as long as it did, and renouncing the game.",
+      "supports": "summary"
+    },
+    {
+      "text": "The difference is that a large studio can handle some bad press; an indie studio can’t. House House are a team of four who have released just three games in the past ten years. Each release is crucial for survival.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights reputational and transparency risks for Australian creators adopting AI, though it reports on industry commentary rather than establishing new regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c84b11c6558262b861eca973f2657bfc09e03853ad9c107dac10b31b9916e253",
+    "textChars": 5297,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:33:13.162Z",
+    "attempts": 1
+  }
+}

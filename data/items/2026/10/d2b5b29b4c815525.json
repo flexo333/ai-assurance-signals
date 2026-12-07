@@ -1,0 +1,58 @@
+{
+  "id": "d2b5b29b4c815525",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/eu-text-provenance",
+  "title": "Our approach to EU text provenance rules",
+  "publishedAt": "2026-10-05T15:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:47.287Z",
+  "status": "summarised",
+  "headline": "OpenAI announces text watermarking approach to meet EU AI Act requirements",
+  "summary": "OpenAI is rolling out text watermarking for ChatGPT and Codex users in the European Union and offering opt-in watermarking for global API customers to comply with EU AI Act rules. The company's textGrain technology embeds an invisible statistical signal in word choices, though detection remains constrained by text length and editing. Due to false positives and limitations, initial detector access is restricted to approved researchers and expert organisations.",
+  "why_it_matters": "Organisations deploying generative AI must navigate the technical limits and error rates of text watermarking when designing compliance workflows for regulatory transparency mandates.",
+  "quotes": [
+    {
+      "text": "Today, we’re sharing our approach to text watermarking in response to the EU AI Act, and how it fits into our broader work.",
+      "supports": "summary"
+    },
+    {
+      "text": "These limitations contribute to our decision to provide initial detector access only to approved researchers and expert organizations, who can help us evaluate reliability and responsible uses.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines major industry compliance mechanisms for EU AI Act text provenance rules, offering insights for global AI governance and technical limits.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "77c401646a0d1f8851daf3373153a0e5f40e4c4e591ab86800af88c4c55f6f44",
+    "textChars": 8840,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:36:33.138Z",
+    "attempts": 2
+  }
+}

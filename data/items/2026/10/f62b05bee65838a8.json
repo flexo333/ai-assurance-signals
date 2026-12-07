@@ -1,0 +1,60 @@
+{
+  "id": "f62b05bee65838a8",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/enterprise-solutions/github-announces-new-copilot-fusion-and-copilot-projects-giving-you-smart-self-managing-agentic-developers-with-token-cost-control",
+  "title": "GitHub announces new Copilot Fusion and Copilot Projects giving you smart, self-managing agentic developers with token cost control",
+  "publishedAt": "2026-10-29T06:13:47.025Z",
+  "fetchedAt": "2026-12-07T01:31:43.111Z",
+  "status": "summarised",
+  "headline": "GitHub introduces agentic coding platform with model routing and governance features",
+  "summary": "GitHub has launched Copilot Fusion and Copilot Projects, new features designed to coordinate multiple AI agents and models for software development workflows. Copilot Fusion enables automated model selection and multi-model critique processes to balance cost and performance. Copilot Projects allows developers to manage complex tasks across multiple repositories and documents, with a focus on enterprise-grade software delivery and governance.",
+  "why_it_matters": "The platform's focus on multi-agent orchestration and model critique processes highlights a shift toward automated governance in software development, requiring organisations to ensure that agentic workflows remain transparent and aligned with internal quality and security standards.",
+  "quotes": [
+    {
+      "text": "However, the more difficult enterprise problem is getting software into production, and more than that, software you trust in its behaviour and governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "Its execution patterns include a single model completing a task, a cascade that can escalate a draft to a stronger model, and a critique process in which other models review a draft before revision.",
+      "supports": "summary"
+    },
+    {
+      "text": "GitHub VP APAC Sharryn Napier humorously commented it's like not letting one model correct its own homework, or even allowing someone to audit their own tax return.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Introduces new agentic workflow capabilities and automated model critique patterns that impact how organisations manage AI-assisted software development and governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "47ee32fc74834615d4e02f5f4e7d23bd303dad5c1ee97c69ff52a2bec923355f",
+    "textChars": 7931,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:33:55.587Z",
+    "attempts": 1
+  }
+}

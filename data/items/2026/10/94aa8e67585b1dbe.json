@@ -1,0 +1,61 @@
+{
+  "id": "94aa8e67585b1dbe",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/guidewire-delivers-the-open-secure-and-complete-core-platform-for-agentic-insurance",
+  "title": "Guidewire Delivers the Open, Secure, and Complete Core Platform for Agentic Insurance",
+  "publishedAt": "2026-10-28T22:50:46.126Z",
+  "fetchedAt": "2026-12-07T01:31:44.272Z",
+  "status": "summarised",
+  "headline": "Guidewire launches platform for agentic insurance with integrated governance controls",
+  "summary": "Guidewire has introduced a platform approach to agentic insurance, integrating AI agents directly into its core insurance lifecycle applications. The platform includes an 'Agentic Framework' that allows insurers to select models, enforce guardrails, evaluate agent behaviour, and monitor operational costs. It aims to transition insurers from isolated AI experiments to governed, production-ready deployments by embedding agents within existing data and workflows.",
+  "why_it_matters": "For Australian insurers, this development highlights the shift toward embedding AI governance and auditability directly into core operational platforms rather than treating AI as a separate, external tool.",
+  "quotes": [
+    {
+      "text": "The platform’s controls enforce those boundaries with consistent security and a clear audit trail that remains current and secure through ongoing updates.",
+      "supports": "summary"
+    },
+    {
+      "text": "By connecting agents to core data and processes, Guidewire gives insurers a practical path to deploy them in production with the controls they need.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Agentic Framework . Insurers can use Guidewire-developed agents or build their own, select the model for each task, enforce guardrails, evaluate behaviour, and monitor costs.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "This is a product launch providing operational AI governance tooling for the insurance sector, which is relevant to risk management practices in financial services.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "080765f957d2e2debdfc6a0770ca3ef80e4a52cb34d0e44f72ac432dd37de288",
+    "textChars": 7873,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:34:16.054Z",
+    "attempts": 1
+  }
+}

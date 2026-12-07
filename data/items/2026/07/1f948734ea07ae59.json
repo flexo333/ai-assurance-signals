@@ -1,0 +1,58 @@
+{
+  "id": "1f948734ea07ae59",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/claude-plays-robotics",
+  "title": "How Claude performs on robotics tasks",
+  "publishedAt": "2026-07-09T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.565Z",
+  "status": "summarised",
+  "headline": "Anthropic evaluates frontier model performance on robotics tasks",
+  "summary": "Anthropic tested several language models on various robot bodies and control interfaces to evaluate capabilities in classic control, locomotion, and manipulation. The evaluation examined direct joint control, programmatic controller writing, reinforcement learning, and high-level supervision of pretrained policies. Results indicate that while direct low-level control remains difficult and error-prone, models perform significantly better when supervising pretrained policies or using high-level abstractions.",
+  "why_it_matters": "As frontier models gain tangible capabilities to act on the physical world through robotic systems, developers and risk practitioners must account for the safety risks of embodied AI and the growing need for robust assurance mechanisms.",
+  "quotes": [
+    {
+      "text": "We tested models’ performance in three areas: on classic control problems (like balancing a pendulum), locomotion and navigation (getting legged robots to balance, walk, and move through space), and manipulation (using a robotic arm to grasp and move objects).",
+      "supports": "summary"
+    },
+    {
+      "text": "This has important implications for the safe development and deployment of language models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides empirical evaluation research from a frontier lab regarding physical embodiment capabilities and safety implications, but does not introduce specific regulatory obligations or standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "884015cbe6a189abff68e2060a9b03645a0e84625322d870d8cdc744dfcd4153",
+    "textChars": 19994,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:37.271Z",
+    "attempts": 1
+  }
+}

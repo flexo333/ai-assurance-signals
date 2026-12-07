@@ -1,0 +1,74 @@
+{
+  "id": "1ba10f977203a64f",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/a-view-from-dc-time-is-running-out-to-prepare-for-privacy-audits",
+  "title": "A view from DC: Time is running out to prepare for privacy audits",
+  "publishedAt": "2026-10-16T14:29:30.125Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "California accelerates AI auditor regulation and cybersecurity compliance timelines",
+  "summary": "California has fast-tracked regulatory deadlines for independent AI verification organizations and auditor registries following an executive order from Governor Gavin Newsom. The state is also considering enhanced oversight measures, including mandatory third-party verification of safety frameworks and onsite monitoring at frontier labs. Meanwhile, organizations must prepare for upcoming CCPA cybersecurity audit requirements, with initial compliance deadlines beginning in January 2027.",
+  "why_it_matters": "Organisations must urgently conduct gap analyses and ensure internal audit independence to meet impending regulatory audit requirements and evolving AI oversight standards.",
+  "quotes": [
+    {
+      "text": "Instead of California's GovOps agency having until 1 Jan. 2028 to promulgate regulations for independent verification organizations, as required under SB 813, the agency must now do so by 1 May 2027.",
+      "supports": "summary"
+    },
+    {
+      "text": "The panel highlighted the urgent need to conduct gap analyses against existing cyber programs so that any needed remediation is conducted over the next year, rather than showing up on your first audit report.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-05-01",
+      "what": "Deadline for GovOps agency to promulgate regulations for independent verification organizations",
+      "quote": "the agency must now do so by 1 May 2027."
+    },
+    {
+      "date": "2027-01-01",
+      "what": "Start date for CCPA cybersecurity audit requirements",
+      "quote": "For tens of thousands of organizations, the clock starts running for the CCPA cybersecurity audit requirements , 1 Jan. 2027."
+    },
+    {
+      "date": "2028-04-01",
+      "what": "Deadline for executive management to sign certification",
+      "quote": "so that a member of executive management can sign their name to a certification by 1 April 2028"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Significant acceleration of regulatory oversight and audit requirements for AI and cybersecurity in a major jurisdiction, setting a precedent for global compliance expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "09f388cb4ecff7dbaea18a1e16814e2aa8f2c5dcff8a582dcc9b772a0e5959a5",
+    "textChars": 6235,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:34:46.349Z",
+    "attempts": 2
+  }
+}

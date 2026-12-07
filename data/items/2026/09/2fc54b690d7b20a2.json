@@ -1,0 +1,58 @@
+{
+  "id": "2fc54b690d7b20a2",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
+  "title": "Towards safety cases for frontier AI training",
+  "publishedAt": "2026-09-28T19:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:51.308Z",
+  "status": "summarised",
+  "headline": "OpenAI Proposes Safety Case Framework for Frontier AI Training",
+  "summary": "OpenAI has published initial guidelines for structured safety documentation before conducting frontier reinforcement learning training runs. The proposed framework covers technical safeguards across alignment training, containment, and monitoring, as well as operational guidelines and incident investigation practices. The organization shares these practices to make its thinking transparent and invite community feedback.",
+  "why_it_matters": "Organisations developing or governing frontier AI systems should review these guidelines to establish structured, evidence-based safety cases and rigorous technical safeguards before initiating high-risk training runs.",
+  "quotes": [
+    {
+      "text": "We believe we are entering a new era in which structured safety documentation should be required before continuing any frontier reinforcement learning training run.",
+      "supports": "summary"
+    },
+    {
+      "text": "Safety cases should cover three aspects of the technical stack: alignment training, containment, and monitoring.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Sets out detailed expectations for frontier AI safety cases and technical safeguards from a major lab, influencing industry risk management standards.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "18199103cec84ce8dd75a293b3ab7a5d332f617e1c7766c4f5b46438612ce399",
+    "textChars": 10477,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:37:55.750Z",
+    "attempts": 1
+  }
+}

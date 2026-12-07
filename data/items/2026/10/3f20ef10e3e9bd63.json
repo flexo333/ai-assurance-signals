@@ -1,0 +1,57 @@
+{
+  "id": "3f20ef10e3e9bd63",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/expectations-for-the-future",
+  "title": "Working at the frontier shapes expectations for the future",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "Anthropic reports on internal AI adoption and workforce impact",
+  "summary": "Anthropic has released two reports detailing how AI agent adoption has shifted its internal hiring and operational productivity. The company observed a decline in junior and technical roles alongside a significant increase in AI agent activity, with agents working more hours than employees by March 2026. The research also highlights a divergence in expectations between Anthropic staff and the general public regarding the future capabilities of AI in the workplace.",
+  "why_it_matters": "As AI labs shift toward agent-heavy operational models, organisations must prepare for new governance challenges related to monitoring AI output and managing the resulting human-AI labour dynamics.",
+  "quotes": [
+    {
+      "text": "By March 2026, agents worked more hours than employees. By August, there were six times more agents than employees at Anthropic, and productivity increased.",
+      "supports": "summary"
+    },
+    {
+      "text": "All this acceleration means that, increasingly, the bottleneck is human attention. As a result, employees spend more time building ways to better monitor work their agents are doing.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides empirical data on AI-driven workforce transformation and agent-based productivity, serving as a potential indicator for future operational risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2e039cd105b7b01b53768ceea51e1f4761f5f2226c328841b1064c1d8321240b",
+    "textChars": 3335,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:02.746Z",
+    "attempts": 1
+  }
+}

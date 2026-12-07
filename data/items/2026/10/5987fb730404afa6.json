@@ -1,0 +1,55 @@
+{
+  "id": "5987fb730404afa6",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-us-state-ai-legislation-2025",
+  "title": "US state AI legislation in 2025: A discussion with Connecticut state Sen. James Maroney",
+  "publishedAt": "2026-10-05T16:14:09.041Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "US state-level AI and privacy legislation expected to proliferate in 2025",
+  "summary": "With federal artificial intelligence governance and safety legislation unlikely under a divided Congress and a deregulatory administration, state-level bills are expected to proliferate in 2025. Connecticut state Senator James Maroney, who helped craft his state's privacy law, is currently working on new AI legislation and participating in the Future of Privacy Forum's Multistate AI Policymaker Working Group. The working group brings together bipartisan state lawmakers to foster a shared understanding of emerging technologies and policy issues.",
+  "why_it_matters": "As subnational jurisdictions increasingly step into the regulatory vacuum left by federal inaction, compliance and risk professionals operating across multiple regions must prepare for a fragmented patchwork of state-level AI and privacy mandates.",
+  "quotes": [
+    {
+      "text": "That means state-level privacy and AI bills will proliferate in 2025. Connecticut was the fifth U.S. state to pass a comprehensive privacy law, and Connecticut state Sen. James Maroney, D-Conn., played a large role in crafting his state's bill.",
+      "supports": "summary"
+    },
+    {
+      "text": "The same likely goes for federal artificial intelligence governance and safety legislation with a divided Congress and executive branch that promotes a deregulatory posture.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "Discusses legislative trends in US state jurisdictions with no direct connection to Australian practice.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4c280b932aaac28912d4a936499a2e9b78dabce9e74a9cdb7e6b586dbfb63e07",
+    "textChars": 1145,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:36:19.224Z",
+    "attempts": 1
+  }
+}

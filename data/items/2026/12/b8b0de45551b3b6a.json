@@ -1,0 +1,55 @@
+{
+  "id": "b8b0de45551b3b6a",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
+  "title": "Human babies are better than AI at learning language",
+  "publishedAt": "2026-12-06T19:11:20.000Z",
+  "fetchedAt": "2026-12-07T01:31:42.750Z",
+  "status": "summarised",
+  "headline": "BabyLM Challenge highlights fundamental data and learning limits in AI models",
+  "summary": "The fourth annual BabyLM Challenge tested artificial intelligence models trained on a limited dataset of 100 million words to evaluate their language learning efficiency compared to children. Results showed that current AI models struggle to achieve human-like language learning efficiency without massive data inputs or unrealistic training loops. Furthermore, models scoring higher on tests displayed increasingly un-human-like patterns in problem-solving.",
+  "why_it_matters": "Understanding the fundamental efficiency limits and un-human-like reasoning of neural networks helps organisations realistically assess the technical risks, data requirements, and reliability of deploying language models.",
+  "quotes": [
+    {
+      "text": "The short answer is no; it would be far more efficient to just have a baby.",
+      "supports": "summary"
+    },
+    {
+      "text": "Perhaps the most interesting finding was that the better an AI scored on the tests, the less human-like it was in terms of what problems it found easy or difficult",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides valuable evaluation research on fundamental model scaling and efficiency limits, but does not alter direct regulatory or legal compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "def3386ac14ddf25a15ab8bf57ab78f323314b1e16ba65202ed6bb9c01d6f599",
+    "textChars": 6133,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:33:17.411Z",
+    "attempts": 1
+  }
+}

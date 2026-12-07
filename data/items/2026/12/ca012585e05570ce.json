@@ -1,0 +1,58 @@
+{
+  "id": "ca012585e05570ce",
+  "sourceId": "afr-financial-services",
+  "sourceName": "Australian Financial Review (Banking & Finance)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": true,
+  "url": "https://afr.com/companies/financial-services/banks-prepare-defences-against-an-ai-attack-triggering-a-run-20261207-p61iwy",
+  "title": "Banks prepare defences against an AI attack triggering a run",
+  "publishedAt": "2026-12-06T18:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:42.491Z",
+  "status": "summarised",
+  "headline": "Australian banks prepare war plan against AI-amplified solvency rumours",
+  "summary": "The Australian Bankers' Association has developed a war plan to protect lenders from malicious social media campaigns amplified by AI. This initiative aims to defend against false rumours regarding bank solvency.",
+  "why_it_matters": "Australian financial institutions must account for adversarial AI tactics like automated disinformation campaigns when designing operational resilience and incident response frameworks.",
+  "quotes": [
+    {
+      "text": "The ABA has developed a war plan to protect lenders from a malicious social media campaign, amplified by AI, spreading false rumours about bank solvency.",
+      "supports": "summary"
+    },
+    {
+      "text": "The ABA has developed a war plan to protect lenders from a malicious social media campaign, amplified by AI, spreading false rumours about bank solvency.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Reflects coordinated industry-level defensive planning by Australian banks against AI-driven disinformation risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "63b5196a5d6133101d0f94dbf9f0aac7a7ca5b02a7b44006553095dfe27f039f",
+    "textChars": 153,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-07T01:33:26.465Z",
+    "attempts": 1
+  }
+}

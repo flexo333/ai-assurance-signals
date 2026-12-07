@@ -1,0 +1,58 @@
+{
+  "id": "1f31ac85052b4843",
+  "sourceId": "nsw-digital",
+  "sourceName": "Digital NSW (AI Assurance Framework)",
+  "authority": "official",
+  "jurisdiction": "AU-NSW",
+  "paywalled": false,
+  "url": "https://nsw.gov.au/nsw-government/digital-nsw/resource-library/chatbot-prompt-essentials",
+  "title": "Chatbot prompt essentials",
+  "publishedAt": "2026-07-03T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.565Z",
+  "status": "summarised",
+  "headline": "NSW Government Chatbot Prompt Essentials and AI Assurance Reminder",
+  "summary": "Digital NSW published guidance on crafting effective chatbot prompts for government work alongside a reminder that NSW Government projects using AI must adhere to the NSW AI Assurance Framework. The resource introduces practical prompting techniques for public sector staff while noting it does not cover advanced prompt engineering.",
+  "why_it_matters": "NSW public sector practitioners must ensure any AI projects or chatbot deployments comply with the mandatory NSW AI Assurance Framework.",
+  "quotes": [
+    {
+      "text": "NSW Government projects that use AI tools in their development must adhere to the NSW AI Assurance Framework .",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "In this resource, you’ll learn how to unlock the full potential of Generative Artificial Intelligence (AI) chatbots like ChatGPT, Bard, and Bing with expert prompt techniques.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2023-10-30",
+      "what": "Publication date of the article",
+      "quote": "This content was published on 30 October 2023 and may not reflect current AI tools and prompting practices."
+    }
+  ],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "It is an introductory prompt guide for public sector staff that reiterates existing compliance obligations under the NSW AI Assurance Framework without introducing new mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "29b01c179b4b8f92ca3762e652562f43f1662ced702a91fd98b7e217c9233a99",
+    "textChars": 1307,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:59.970Z",
+    "attempts": 1
+  }
+}

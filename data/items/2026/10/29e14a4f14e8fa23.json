@@ -1,0 +1,58 @@
+{
+  "id": "29e14a4f14e8fa23",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-china-hong-kong-advance-ai-security-data-accountability",
+  "title": "Notes from the Asia-Pacific region: China, Hong Kong advance AI security, data accountability",
+  "publishedAt": "2026-10-15T14:19:17.583Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "China and Hong Kong advance AI security and accountability frameworks",
+  "summary": "Mainland China has released draft security guidelines for intelligent agents and a national policy promoting AI adoption alongside risk monitoring. Hong Kong has announced plans to develop AI agent safety guidelines and is reviewing legal liability for AI-related harm. Both jurisdictions are increasingly focusing on operational control, data protection, and accountability for AI-driven outcomes.",
+  "why_it_matters": "Organisations operating in or with these regions must shift focus from model output reliability to demonstrating active operational control over AI agent permissions and high-risk activities.",
+  "quotes": [
+    {
+      "text": "The important question is no longer just whether an AI model produces reliable answers, but whether the business can control what the AI system is allowed to do.",
+      "supports": "summary"
+    },
+    {
+      "text": "Who is responsible if an AI agent makes an unauthorized transaction, discloses confidential information or causes financial loss? Can the business demonstrate that it has taken reasonable steps to prevent such incidents?",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights evolving regulatory expectations for AI agent oversight and legal liability in major Asian markets, relevant for multinational compliance.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "18dbddbb31a0a44cf28252d1dea55246a237065d4180aec25585dadd8312f28f",
+    "textChars": 6395,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:11.826Z",
+    "attempts": 1
+  }
+}

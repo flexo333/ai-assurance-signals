@@ -1,0 +1,58 @@
+{
+  "id": "7b892346f66ff218",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/ai-attacks-force-banks-to-rethink-the-human-in-the-loop-04a2f88b-72f9-4521-bef7-0aefbd248fd8",
+  "title": "AI attacks force banks to rethink the human in the loop",
+  "publishedAt": "2026-12-07T01:25:46.000Z",
+  "fetchedAt": "2026-12-07T01:31:41.783Z",
+  "status": "summarised",
+  "headline": "Banks rethink human-in-the-loop oversight amid machine-speed AI cyber threats",
+  "summary": "Banks are reconsidering how to balance automated security responses with human accountability. The shift is driven by cyber threats moving at machine speed, where traditional human oversight can introduce dangerous delays.",
+  "why_it_matters": "Financial institutions must evaluate how to maintain effective governance and accountability over automated systems without compromising operational speed during cyber incidents.",
+  "quotes": [
+    {
+      "text": "Banks are rethinking how to balance automated responses with human accountability when oversight can mean dangerous delays.",
+      "supports": "summary"
+    },
+    {
+      "text": "Cyber threats now move at machine speed.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights an emerging operational governance challenge for banks regarding automated response speeds versus human accountability, though based on brief commentary.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9ff989027723c7410870624546e28b54a0a32c7ecd9745fee36a7b80b99626b7",
+    "textChars": 164,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-07T01:32:26.595Z",
+    "attempts": 1
+  }
+}

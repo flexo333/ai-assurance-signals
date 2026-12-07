@@ -1,0 +1,59 @@
+{
+  "id": "0adf5bb2a473897d",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
+  "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
+  "publishedAt": "2026-09-28T07:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:50.948Z",
+  "status": "summarised",
+  "headline": "Lenfest Institute expands AI fellowship program with OpenAI support",
+  "summary": "The Lenfest Institute for Journalism announced the next phase of its AI Collaborative and Fellowship Program, backed by a $5 million commitment and additional software credits and engineering support from OpenAI. The program embeds full-time AI technologists into news organizations to drive business and editorial innovation while developing responsible AI guardrails and policies. The expansion aims to scale successful projects into reusable tools and frameworks for the broader news industry.",
+  "why_it_matters": "Organisations adopting AI can look to embedded engineering models and collaborative peer networks as practical ways to build internal trust, establish safety guardrails, and develop reusable governance resources.",
+  "quotes": [
+    {
+      "text": "The program will expand with a new $5 million commitment from OpenAI, along with up to $5 million in software credits and engineering support.",
+      "supports": "summary"
+    },
+    {
+      "text": "The next phase of the Collaborative and Fellowship Program is an opportunity for more news enterprises to intentionally experiment with AI under the highest editorial standards and with human news judgment at the forefront.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-28",
+      "what": "Joint announcement of the expanded Lenfest AI Collaborative and Fellowship Program",
+      "quote": "The following was issued as a joint announcement on Monday, September 28, 2026, from the Lenfest Institute for Journalism and OpenAI."
+    }
+  ],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Expands a notable grant and fellowship model for embedding AI technologists and developing shared safety practices within journalism, but does not alter regulatory or legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "169e4701df3d2e5fde5e7be17b64ee534aa5695f2001d29c36ca43a22f7c8c24",
+    "textChars": 9514,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:00.627Z",
+    "attempts": 1
+  }
+}

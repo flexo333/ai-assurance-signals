@@ -1,0 +1,56 @@
+{
+  "id": "6f01638ecc3eaf2e",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-assessing-ai-risks-and-impact",
+  "title": "Assessing AI risks and impact: A conversation with NIST's Reva Schwartz",
+  "publishedAt": "2026-10-05T16:14:44.999Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "NIST's ARIA program focuses on sociotechnical testing and evaluation of AI",
+  "summary": "The U.S. National Institute for Standards and Technology launched the Assessing Risks and Impacts of AI program to advance sociotechnical testing and evaluation. The program aims to develop methods, guidelines, tools, and metrics to quantify how AI systems operate in real-world contexts. NIST research scientist Reva Schwartz leads the initiative following her work on the NIST AI Risk Management Framework.",
+  "why_it_matters": "Organisations building or deploying AI can expect new scalable guidelines, metrics, and sociotechnical methodologies from NIST to help quantify and manage real-world AI risks.",
+  "quotes": [
+    {
+      "text": "In May 2024, the U.S. National Institute for Standards and Technology launched a new program called ARIA, which is short for Assessing Risks and Impacts of AI. The aim of the program is to advance sociotechnical testing and evaluation of artificial intelligence by developing methods to quantify how a given system works within real-world contexts.",
+      "supports": "summary"
+    },
+    {
+      "text": "Potential outputs include scalable guidelines, tools, methodologies and metrics.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses the scope and objectives of NIST's ARIA program, informing practitioners of forthcoming evaluation methodologies and guidelines.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9563e5f17c44b8f91df7e6eb507a2eb677f4a35236ff444aef15adee3fd5abd5",
+    "textChars": 1293,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:36:00.794Z",
+    "attempts": 1
+  }
+}

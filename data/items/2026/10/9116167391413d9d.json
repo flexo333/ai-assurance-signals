@@ -1,0 +1,58 @@
+{
+  "id": "9116167391413d9d",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/cybersecurity-awareness-the-importance-of-getting-the-basics-right",
+  "title": "Cybersecurity Awareness: The Importance of Getting the Basics Right",
+  "publishedAt": "2026-10-28T22:34:25.341Z",
+  "fetchedAt": "2026-12-07T01:31:44.510Z",
+  "status": "summarised",
+  "headline": "Establishing foundational data and accountability controls for AI adoption",
+  "summary": "This commentary argues that effective AI adoption requires robust data classification, access controls, and clear accountability frameworks. It emphasises that organisations must treat AI governance as an extension of existing cybersecurity disciplines rather than a separate activity. The author highlights the need for proportionate risk assessments and active monitoring to manage both security and operational risks.",
+  "why_it_matters": "For Australian organisations, integrating AI-specific governance with established frameworks like the ASD Essential Eight is essential to managing the risks of unauthorised data access and unintended AI behaviour.",
+  "quotes": [
+    {
+      "text": "What matters is the data beneath it, who is accountable for it, and how well governance keeps pace with experimentation.",
+      "supports": "summary"
+    },
+    {
+      "text": "The ASD Essential Eight provides a valuable cybersecurity baseline for organisations of any size, although it should sit alongside AI-specific governance, privacy and risk-management controls.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides practical guidance on integrating AI governance with existing Australian cybersecurity standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1ab4c35b76823f67cc18846050b55ccdaca6cda4a36715c39db1ffead412f42c",
+    "textChars": 3186,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:34:24.867Z",
+    "attempts": 1
+  }
+}

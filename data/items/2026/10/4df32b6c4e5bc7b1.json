@@ -1,0 +1,50 @@
+{
+  "id": "4df32b6c4e5bc7b1",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-ai-governance-brenda-leong-andrew-burt",
+  "title": "AI governance with Brenda Leong and Andrew Burt",
+  "publishedAt": "2026-10-05T16:12:58.443Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "General podcast discussion on AI governance practices without specific new regulatory requirements or frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": []
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4deae6db8b827e5b099b26b8858486f4ae2248ff0da6e4f89231bc92f06433aa",
+    "textChars": 1178,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:36:23.914Z",
+    "attempts": 2
+  }
+}

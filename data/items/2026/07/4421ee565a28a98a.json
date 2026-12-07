@@ -1,0 +1,57 @@
+{
+  "id": "4421ee565a28a98a",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/technology-ai/growth-in-ai-jobs-offers-window-into-careers-of-the-future-at-nab",
+  "title": "Growth in AI jobs offers window into careers of the future at NAB",
+  "publishedAt": "2026-07-02T04:59:37.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.565Z",
+  "status": "summarised",
+  "headline": "NAB outlines AI workforce strategy and governance approach",
+  "summary": "NAB is expanding its AI workforce by hiring for both technical and non-technical roles, including product managers and strategists, to support AI adoption. The bank emphasises a governance culture where AI is deployed only after testing confirms it provides safe benefits to customers and colleagues. This strategy includes the appointment of a Chief AI Officer and a focus on internal capability development and AI literacy.",
+  "why_it_matters": "The bank's focus on 'safe' deployment and the integration of governance skills into non-technical roles highlights the operational necessity of embedding risk management across all business functions, rather than treating AI as a purely technical domain.",
+  "quotes": [
+    {
+      "text": "Our AI culture is very simple – we use it where testing shows we can offer our customers and colleagues a benefit - safely",
+      "supports": "summary"
+    },
+    {
+      "text": "Ms Tran is an example of the market springing up for non-technical AI-related roles, as more AI use cases are validated, driving demand for strategy, implementation, adoption and governance skills.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides insight into how a major Australian financial institution is structuring its internal AI governance and workforce capability to manage operational risk.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "23d29ca73e5287929ed6616700ba0930bc16f70d3cfa6d192ea631102e29fdfb",
+    "textChars": 4568,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:39:19.717Z",
+    "attempts": 1
+  }
+}

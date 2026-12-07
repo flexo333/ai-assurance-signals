@@ -1,0 +1,57 @@
+{
+  "id": "fb1e5df798dfaef7",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/zenzap-vs-lindy-vs-viktor-comparing-ai-agents-for-work",
+  "title": "Zenzap vs Lindy vs Viktor: Comparing AI Agents for Work",
+  "publishedAt": "2026-10-28T20:09:55.677Z",
+  "fetchedAt": "2026-12-07T01:31:45.110Z",
+  "status": "summarised",
+  "headline": "Comparing AI Agent Platforms for Enterprise Workflow Automation and Governance",
+  "summary": "This article evaluates three AI agent platforms—Zenzap, Lindy, and Viktor—based on their ability to automate recurring enterprise workflows. It assesses each tool against criteria including workflow integration, multi-agent collaboration, autonomous scheduling, and administrative control. The analysis highlights the importance of granular access permissions, approval workflows, and data security policies when deploying AI agents in a corporate environment.",
+  "why_it_matters": "For organisations, selecting AI agent platforms requires balancing operational utility with robust governance controls, specifically regarding data ownership, model training policies, and the ability to enforce approval hierarchies for automated actions.",
+  "quotes": [
+    {
+      "text": "The best AI agents for work handle whole workflows, give each job its own AI agent, work with people and other AI agents, start work on their own, and stay under company control.",
+      "supports": "summary"
+    },
+    {
+      "text": "You make sure AI agents are secure by choosing a platform with approvals for actions, admin control over who builds AI agents and what each AI agent can access, and a clear policy that company data isn't used to train AI models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a framework for evaluating the governance and security features of AI agent platforms, which is relevant for risk professionals assessing third-party AI tools.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "5bf06265807055813efed421f2b68ed3a5d9b9f47b4b3edb62906c3f32d033f0",
+    "textChars": 10166,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:34:39.074Z",
+    "attempts": 1
+  }
+}

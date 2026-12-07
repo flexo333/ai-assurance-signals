@@ -1,0 +1,65 @@
+{
+  "id": "b4296d711aeb1472",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-226mr-asic-strengthens-ai-trading-safeguards-and-streamlines-market-integrity-rules",
+  "title": "26-226MR ASIC strengthens AI trading safeguards and streamlines market integrity rules",
+  "publishedAt": "2026-09-24T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.534Z",
+  "status": "summarised",
+  "headline": "ASIC strengthens AI trading safeguards and updates Market Integrity Rules",
+  "summary": "ASIC is strengthening safeguards for automated and AI-enabled trading by updating its Market Integrity Rules. The reforms introduce stricter gatekeeper controls requiring participants to test, monitor, and govern trading systems and algorithms. Additionally, ASIC is consulting on updated regulatory guidance to help industry transition before the rules take effect in 2028.",
+  "why_it_matters": "Australian financial market participants must prepare to overhaul their algorithmic trading governance, testing, and monitoring frameworks to comply with enhanced ASIC Market Integrity Rules by 2028.",
+  "quotes": [
+    {
+      "text": "ASIC is strengthening safeguards for automated and AI-enabled trading while streamlining regulatory requirements for securities and futures market participants under incoming changes to its Market Integrity Rules (MIRs).",
+      "supports": "summary"
+    },
+    {
+      "text": "These reforms strengthen the controls they must have in place to test, monitor and govern trading systems and algorithms, helping protect the integrity and resilience of Australian markets as technology and AI continue to evolve.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-05",
+      "what": "Submissions close for consultation on RG 265 and RG 266",
+      "quote": "Submissions should be sent to markets.consultation@asic.gov.au by 5pm (AEDT) on 5 November 2026 ."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Direct regulatory intervention by ASIC tightening mandatory AI and algorithmic trading governance and testing requirements for financial market participants.",
+    "is_consultation": true,
+    "closing_date": "2026-11-05",
+    "risks": [
+      "3.1",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": "Submissions should be sent to markets.consultation@asic.gov.au by 5pm (AEDT) on 5 November 2026 ."
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "9f4158b08c05ab59bb724a4e9a9d318785475977d8c4fbc2acc97352b7e91999",
+    "textChars": 5379,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:05.224Z",
+    "attempts": 1
+  }
+}

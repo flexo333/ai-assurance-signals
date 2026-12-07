@@ -1,0 +1,55 @@
+{
+  "id": "2c4f2670eb380174",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-privacy-litigation-trends",
+  "title": "Privacy litigation trends: A discussion with Darren Abernethy",
+  "publishedAt": "2026-10-05T16:14:52.587Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "Privacy litigation trends involving online tracking and AI chatbots",
+  "summary": "A podcast discussion highlights rising privacy litigation trends driven by the plaintiff’s bar exploring novel legal theories. These trends involve online tracking technologies such as chatbots, session replay tools, pixels, and software development kits. Legal experts discuss how these developments impact data privacy and compliance practices.",
+  "why_it_matters": "Organisations deploying online chatbots and tracking tools face increasing litigation risks from novel plaintiff theories that compliance professionals must monitor.",
+  "quotes": [
+    {
+      "text": "privacy litigation is also on the rise and the plaintiff’s bar has explored some novel theories, particularly around the use of online tracking technologies.",
+      "supports": "summary"
+    },
+    {
+      "text": "Greenberg Traurig Shareholder Darren Abernethy advises clients in the advertising technology, data privacy and cybersecurity spaces and is familiar with these recent litigation trends involving theories related to pen registers, chatbots, session replay, Meta pixels, software development kits and the Video Privacy Protection Act.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "General commentary on US privacy litigation trends involving chatbots and tracking tools, with no direct Australian regulatory or legal impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e178b4197ff94b2ce5391977e30f318236ac787793e0f1bd956978bdfff732f7",
+    "textChars": 1254,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:56.155Z",
+    "attempts": 1
+  }
+}

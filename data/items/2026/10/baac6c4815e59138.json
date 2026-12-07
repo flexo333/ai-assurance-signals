@@ -1,0 +1,55 @@
+{
+  "id": "baac6c4815e59138",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-privacy-data-protection-2023-review",
+  "title": "Privacy and data protection in 2023: A year in review with Joe Jones",
+  "publishedAt": "2026-10-05T16:15:11.885Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "IAPP Review of 2023 Privacy, Enforcement and AI Governance Developments",
+  "summary": "This podcast episode reviews major developments in privacy, enforcement, and AI governance from 2023. IAPP Editorial Director Jedidiah Bracy and Research & Insights Director Joe Jones discuss key milestones, including the rise of AI governance alongside major data protection updates.",
+  "why_it_matters": "Organisations tracking regulatory trends must note how AI governance rapidly emerged alongside traditional privacy frameworks as a major compliance priority during 2023.",
+  "quotes": [
+    {
+      "text": "In this Privacy Advisor Podcast episode, Joe Jones reviews major 2023 developments in privacy, enforcement and AI governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "From a finalized EU-U.S. Data Privacy Framework, to major enforcement actions on Big Tech companies, to a panoply of new data protection laws in India and at least seven U.S. states, to the dramatic rise of AI governance, 2023 was as robust as ever.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "This is a retrospective commentary on 2023 trends without specific new regulatory requirements or operational guidance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "00e7027dfcb5786143a89e90d92520fff3b5ff2783dc4fe37bbba9cc61896b35",
+    "textChars": 1236,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:37.519Z",
+    "attempts": 1
+  }
+}

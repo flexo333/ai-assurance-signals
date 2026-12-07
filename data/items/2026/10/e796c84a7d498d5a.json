@@ -1,0 +1,58 @@
+{
+  "id": "e796c84a7d498d5a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/australian-cybersecurity-teams-under-pressure-as-ai-exposes-skills-gaps-and-drives-head-count-reduction",
+  "title": "Australian Cybersecurity Teams Under Pressure as AI Exposes Skills Gaps and Drives Head Count Reduction",
+  "publishedAt": "2026-10-28T23:12:42.871Z",
+  "fetchedAt": "2026-12-07T01:31:43.992Z",
+  "status": "summarised",
+  "headline": "Australian Cybersecurity Teams Face AI-Driven Skills Gaps and Workforce Shifts",
+  "summary": "A Barracuda Networks study of 200 Australian organisations reveals that 68% of security teams lack skills to manage AI-related risks. Concurrently, 45% of surveyed organisations have replaced or eliminated entry-level security roles with AI, while 64% report overall security headcount reductions linked to AI adoption. Despite these shifts, most organisations maintain a shared decision-making model where humans retain responsibility for final incident response judgements.",
+  "why_it_matters": "The shift toward AI-driven automation in security operations necessitates that Australian organisations formalise AI governance and upskilling pathways to address critical gaps in strategic leadership and risk management.",
+  "quotes": [
+    {
+      "text": "68% cite gaps related to AI risks and 68% in advanced identity and phishing threats.",
+      "supports": "summary"
+    },
+    {
+      "text": "Two-thirds (67%) reported skills needs in strategic security leadership, including AI governance and translating technical risk into business impact.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights a systemic shift in cybersecurity workforce composition and governance requirements due to AI adoption in Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "577cdd1063f2d0bc2e7c805f8ef2540de818bde15c824440199655693b98c5e6",
+    "textChars": 4236,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:34:10.969Z",
+    "attempts": 1
+  }
+}

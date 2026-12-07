@@ -1,0 +1,56 @@
+{
+  "id": "882596cbc7639eb4",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/chatham-financial",
+  "title": "Chatham scales its capital markets expertise with OpenAI",
+  "publishedAt": "2026-10-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:46.911Z",
+  "status": "summarised",
+  "headline": "Chatham Financial adopts OpenAI models for governed capital markets workflows",
+  "summary": "Chatham Financial is utilising OpenAI models and Codex to build internal tools and client-facing applications across its operations, including its capital markets operating system Chatham Onyx and a trade validation reengineering service. The firm reports that an application developed with Codex reduced trade validation review time from approximately 30 minutes to under four minutes while comparing results against experienced reviewers. Chatham maintains professional oversight and controls to ensure accuracy, security, and accountability as it scales its AI adoption.",
+  "why_it_matters": "Financial and capital markets institutions can use structured workflow reengineering and AI-built applications to accelerate operational tasks like trade validation, provided they maintain rigorous performance testing against expert reviewers and keep appropriate professional oversight.",
+  "quotes": [
+    {
+      "text": "Using Codex, Chatham developed a trade validation application that gathers supporting transaction evidence, compares key terms, and flags discrepancies for review. Chatham is comparing the app’s results with those of experienced reviewers.",
+      "supports": "summary"
+    },
+    {
+      "text": "“Codex is helping our teams turn product vision into working capabilities more quickly, while our standards for accuracy, security, and accountability remain the same.” —John DeGuenther, Chief Technology Officer, Chatham Financial",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a concrete enterprise deployment case study of AI integration and software reengineering in capital markets, demonstrating operational controls and validation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f14dc249a12a3b8b4f31209d3fae188e242f63375f43c3aea44e689a6f9aae07",
+    "textChars": 5615,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:36:56.090Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "e7ff49d5cb834835",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/your-thoughts-on-ai",
+  "title": "What do you want from AI?",
+  "publishedAt": "2026-09-29T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:47.870Z",
+  "status": "summarised",
+  "headline": "Anthropic Public Consultation on AI Societal Impacts and Public Feedback Study",
+  "summary": "Anthropic has launched a public interview study inviting Claude users to share experiences, positive and negative impacts, and expectations for AI development. Participants can choose to make their complete, unedited interview publicly available to inform global researchers, policymakers, and future public records. The study runs from September 29 to October 6, 2026, building upon a previous December 2025 consultation.",
+  "why_it_matters": "Gathering public feedback directly informs frontier AI lab research agendas and helps policymakers understand societal impacts, though organizations must weigh privacy risks when participating in public AI data sharing.",
+  "quotes": [
+    {
+      "text": "This study will run from September 29 to October 6, 2026, and is open to Free, Pro, and Max users on Claude and Claude Code whose accounts are at least two weeks old.",
+      "supports": "summary"
+    },
+    {
+      "text": "Your perspective will be heard not just by us, but by anyone interested in studying and improving AI. We want anyone to be able to study how AI is impacting people and how AI development should progress.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-29",
+      "what": "Study opening date",
+      "quote": "This study will run from September 29 to October 6, 2026, and is open to Free, Pro, and Max users on Claude and Claude Code whose accounts are at least two weeks old."
+    },
+    {
+      "date": "2026-10-06",
+      "what": "Study closing date",
+      "quote": "This study will run from September 29 to October 6, 2026, and is open to Free, Pro, and Max users on Claude and Claude Code whose accounts are at least two weeks old."
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides public input gathering methodology for frontier AI impacts, but is limited to Claude users rather than being a formal regulatory or binding framework.",
+    "is_consultation": true,
+    "closing_date": "2026-10-06",
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": "This study will run from September 29 to October 6, 2026, and is open to Free, Pro, and Max users on Claude and Claude Code whose accounts are at least two weeks old."
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "db4c97ae85fe556e7267f271b3389f59f94486db2cd4083ca9c1ae83c0d571d1",
+    "textChars": 8553,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:37:42.354Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "c1cb0d9ae09d9e88",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/speeches/the-case-for-private-credit-standards-if-not-why-not",
+  "title": "The case for private credit standards: if not, why not?",
+  "publishedAt": "2026-09-22T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.564Z",
+  "status": "summarised",
+  "headline": "ASIC Speech Highlights AI Caused Capex Supercycle Debt Risks",
+  "summary": "The Australian Securities and Investments Commission has highlighted risks in private credit driven in part by the financing needs of the artificial intelligence infrastructure boom. ASIC noted that creators, hyperscalers, chip makers, cloud providers and data centre operators are turning to debt and equity markets to fund the capital expenditure supercycle. The regulator warned that as corporate bond markets face pressure, private capital will see increased demand, reinforcing the need for robust governance and underwriting standards.",
+  "why_it_matters": "Organisations investing in or exposed to infrastructure funding for artificial intelligence must ensure rigorous risk management and governance as debt-driven capital expenditure expands.",
+  "quotes": [
+    {
+      "text": "The giants of the AI chain - from creators and hyperscalers to chip makers, cloud providers and data centre operators - are turning to debt and equity markets to fund the capex supercycle, driving up expectations of hundreds of billions of dollars in future bond issuance.",
+      "supports": "summary"
+    },
+    {
+      "text": "When there is too much inconsistency in standards in a market of this scale, ASIC will maintain and continue to sharpen our focus on the sector.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "ASIC speech linking AI infrastructure debt financing to broader private credit risks and regulatory expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7ee0d7c91959eaa9c25de14ce9e18d32df0b9912fd75c4aa8a6db21f0c4e1073",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:09.594Z",
+    "attempts": 1
+  }
+}

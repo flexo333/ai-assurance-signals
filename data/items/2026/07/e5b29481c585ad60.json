@@ -1,0 +1,64 @@
+{
+  "id": "e5b29481c585ad60",
+  "sourceId": "nsw-digital",
+  "sourceName": "Digital NSW (AI Assurance Framework)",
+  "authority": "official",
+  "jurisdiction": "AU-NSW",
+  "paywalled": false,
+  "url": "https://nsw.gov.au/nsw-government/digital-nsw/resource-library/guide-to-using-ai-agents-nsw-government",
+  "title": "Guide to using AI Agents in NSW Government",
+  "publishedAt": "2026-07-06T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.565Z",
+  "status": "summarised",
+  "headline": "Digital NSW releases guidance on using AI agents in government",
+  "summary": "Digital NSW published a guide to help agencies safely and responsibly use Agentic AI. The resource provides instructions for setting ownership and guardrails, running safe pilots, and understanding the unique risks of the technology.",
+  "why_it_matters": "NSW public sector agencies must align their AI agent deployments with this official guidance and integrate it alongside existing risk, privacy, and cyber security policies.",
+  "quotes": [
+    {
+      "text": "This guide supports agencies to safely and responsibly use Agentic AI. It provides guidance to support them to: consider their policy position identify potential use cases set clear ownership and guardrails before launch run safe pilots and plan carefully when scaling to production understand the unique risks of this emerging technology.",
+      "supports": "summary"
+    },
+    {
+      "text": "Apply the guidance within your agency context. Use the guidance with your agency’s risk, privacy and cyber security policies and any relevant Commonwealth laws.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-10-20",
+      "what": "Publication date of the AI agents guidance",
+      "quote": "This content was published on 20 October 2025 and may not reflect current guidance."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Sets mandatory or expected governance, risk, and pilot guardrails for all NSW Government agencies deploying agentic AI systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1958b14e0dc05902d5beac2f08408ad8124bc7e19c110f7353426d758a687068",
+    "textChars": 1247,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:51.870Z",
+    "attempts": 1
+  }
+}

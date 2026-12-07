@@ -1,0 +1,56 @@
+{
+  "id": "8af17cb81236563f",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-regulating-ai-uk",
+  "title": "Regulating AI in the UK: A conversation with Lord Holmes",
+  "publishedAt": "2026-10-05T16:15:05.329Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "Regulating AI in the UK: A conversation with Lord Holmes",
+  "summary": "Lord Holmes introduced a private members' bill in the UK Parliament proposing the regulation of artificial intelligence. The bill received its second reading in the House of Lords on 22 March following the UK's previous AI Safety Summit and context-based regulatory approach.",
+  "why_it_matters": "Compliance professionals must monitor how jurisdictions like the UK develop alternative private members' bills and context-based frameworks alongside comprehensive statutes like the EU AI Act.",
+  "quotes": [
+    {
+      "text": "Lord Holmes, a member of the influential House of Lords Select Committee on Science and Technology, introduced a private members' bill late in 2023 that proposes the regulation of AI, which also received a second reading in the House of Lords 22 March.",
+      "supports": "summary"
+    },
+    {
+      "text": "Lord Holmes spoke of AI's power at a recent IAPP conference in London. While there, IAPP Editorial Director Jedidiah Bracy caught up with Lord Holmes to learn more about his Artificial Intelligence (Regulation) Bill and what he sees as the right approach to guiding the powers of this burgeoning technology.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses legislative developments and regulatory approaches in the UK but is a podcast interview and overview rather than a binding enactment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c069fa66c0484bb78b9fa041fb632b1c90c739b69c8c7b31410e9b3aaea296c8",
+    "textChars": 1199,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:42.300Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "e85034f464ec176b",
+  "sourceId": "nsw-digital",
+  "sourceName": "Digital NSW (AI Assurance Framework)",
+  "authority": "official",
+  "jurisdiction": "AU-NSW",
+  "paywalled": false,
+  "url": "https://nsw.gov.au/nsw-government/digital-nsw/resource-library/cyber-security-nsw-gen-ai",
+  "title": "Cyber Security NSW Generative Artificial Intelligence (AI)",
+  "publishedAt": "2026-07-06T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.565Z",
+  "status": "summarised",
+  "headline": "Cyber Security NSW GenAI End User Guidance Updated",
+  "summary": "Cyber Security NSW has updated its guidance document advising and guiding NSW Government end users on public Generative AI tools. The resource provides official direction from Digital NSW regarding public AI tool usage. The downloadable PDF was last updated on 29 June 2026.",
+  "why_it_matters": "Organisations operating within or supplying the NSW Government must align their AI usage practices with official state cybersecurity and generative AI guidance.",
+  "quotes": [
+    {
+      "text": "Advising and guiding end users in NSW Government on public Generative AI tools.",
+      "supports": "summary"
+    },
+    {
+      "text": "Cyber Security NSW generative artificial intelligence end user guidance",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-06-29",
+      "what": "File last updated on 29 June 2026",
+      "quote": "File last updated on: 29 June 2026."
+    },
+    {
+      "date": "2023-08-28",
+      "what": "Publication Date",
+      "quote": "Publication Date: 28 August 2023"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides public sector operational guidance for NSW Government agencies on using public generative AI tools.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "cd68e63bc922a135bb5c44fe0f88703967fe95c11b12d0b0e6e1fa57d8ff7bae",
+    "textChars": 541,
+    "textSource": "article",
+    "extractMethod": "main-text",
+    "analysedAt": "2026-12-07T01:38:55.874Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "6298f5026cda1fc3",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/enterprise-solutions/human-judgment-is-the-scarce-resource-in-ai-software-development-says-github-cto",
+  "title": "Human judgment is the scarce resource in AI software development says GitHub CTO",
+  "publishedAt": "2026-10-29T21:51:32.073Z",
+  "fetchedAt": "2026-12-07T01:31:43.008Z",
+  "status": "summarised",
+  "headline": "GitHub introduces AI agent controls for code review and automated merging",
+  "summary": "GitHub has introduced new AI agent orchestration capabilities, including automated code merging and independent review agents, to its Copilot platform. The features allow organisations to configure autonomous workflows while maintaining control over file path restrictions and review effort. GitHub executives emphasise that these tools require organisations to define governance frameworks based on their specific risk appetite and the potential impact of code changes.",
+  "why_it_matters": "Organisations must establish clear internal policies to determine which software changes are suitable for AI-driven automation versus those requiring human oversight to manage operational and security risks.",
+  "quotes": [
+    {
+      "text": "Fedorov also highlighted the importance of distinguishing changes by their potential impact and thus deciding some changes are ok to hand over to AI to evaluate and merge, while others may require human approval, based on your organisational requirements, governance, and risk appetite.",
+      "supports": "summary"
+    },
+    {
+      "text": "these controls mean organisations must think about how much autonomy suits their software and its risks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "The item describes new product features for AI-assisted software development that require organisations to implement internal governance and risk management controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8f2289771145bc30cc0d976353dad96613d28d89e77a515c56f012f441b6bcfd",
+    "textChars": 7588,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:33:48.721Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "d6b9f5e651b1891e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+  "title": "Introducing GPT-6.1 Sol",
+  "publishedAt": "2026-09-29T17:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:50.371Z",
+  "status": "summarised",
+  "headline": "OpenAI releases GPT-6.1 Sol with alignment and cost updates",
+  "summary": "OpenAI has introduced GPT-6.1 Sol, an upgraded model that approaches higher-tier performance on coding, document comprehension, and agentic workflows at a reduced cost. The release includes evaluation results covering software engineering, scientific tasks, factual accuracy, and alignment evaluations. It is made available to various user tiers and through developer APIs.",
+  "why_it_matters": "Organisations deploying agentic workflows must review model-specific alignment evaluations and system cards to understand improvements in respecting user constraints and transparency.",
+  "quotes": [
+    {
+      "text": "We’re introducing GPT-6.1 Sol , an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices.",
+      "supports": "summary"
+    },
+    {
+      "text": "GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Model release with benchmark and alignment details for developers and risk practitioners, but primarily a product announcement.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b60741eb0d7a7f0bb7f7a1df7e0c10780c285635227ec62be701e1b7e7cd2981",
+    "textChars": 4762,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:37:27.951Z",
+    "attempts": 2
+  }
+}

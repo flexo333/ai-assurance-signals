@@ -1,0 +1,50 @@
+{
+  "id": "061338e668ed6974",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
+  "title": "Helping small businesses put AI to work",
+  "publishedAt": "2026-09-30T10:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:48.971Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "A vendor training partnership and capability report for small businesses with limited regulatory or governance impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": []
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f06ae9f207ffe491a640e0d423032c789623d32cd725f0e2be1aa29e2b37a2f8",
+    "textChars": 6195,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:37:19.082Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "4eeeb5fa854db788",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-eu-ai-act-political-deal",
+  "title": "The EU AI Act's political deal and what's next",
+  "publishedAt": "2026-10-05T16:15:22.644Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "EU reaches political agreement on comprehensive AI regulation",
+  "summary": "The European Union has reached a political agreement on the EU AI Act, marking the world's first comprehensive regulation for artificial intelligence. The legislation adopts a risk-based, horizontal approach that establishes significant requirements for organisations involved in the design, deployment, or use of AI systems.",
+  "why_it_matters": "The EU AI Act sets a global regulatory benchmark that will likely influence international compliance standards and impact Australian organisations operating within the European market.",
+  "quotes": [
+    {
+      "text": "the European Union finally came to a political agreement 8 Dec. on what will be the world's first comprehensive regulation of artificial intelligence.",
+      "supports": "summary"
+    },
+    {
+      "text": "The EU AI Act will be a risk-based, horizontal regulation with far-reaching provisions for companies and organizations using, designing or deploying AI systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 5,
+    "significance_reason": "The EU AI Act is the first comprehensive, horizontal AI law globally and serves as a primary reference point for international AI governance and compliance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ba3548e9266bdf9aad1ebbcc27055bee9b77650f9090902a35609cd87c3a4dc2",
+    "textChars": 1294,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:36.011Z",
+    "attempts": 1
+  }
+}

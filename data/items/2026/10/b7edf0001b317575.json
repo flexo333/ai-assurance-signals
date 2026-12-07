@@ -1,0 +1,55 @@
+{
+  "id": "b7edf0001b317575",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/ecdsa-curve-origins",
+  "title": "Claude reveals ECDSA curve origins",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "Anthropic research model identifies origins of NIST elliptic curve cryptography seeds",
+  "summary": "Anthropic researchers used an internal AI model to determine the generation method for seeds used in NIST elliptic curve cryptography standards. The investigation revealed that the seeds were generated using a standard C library pseudorandom number generator initialized with Unix timestamps, rather than a complex or potentially malicious process. This discovery resolves a long-standing cryptographic mystery regarding the provenance of these parameters.",
+  "why_it_matters": "The ability of AI to reverse-engineer cryptographic parameters demonstrates its potential for auditing and verifying the integrity of security standards, increasing confidence that widely used curves lack intentional backdoors.",
+  "quotes": [
+    {
+      "text": "In under half an hour , Claude discovered the origins of the NIST P-192, P-224, P-256, P-384, and P-521 seeds.",
+      "supports": "summary"
+    },
+    {
+      "text": "These findings make that much less plausible. The seeds were generated in a very simple way: a common pseudorandom number generator initialized from the clock, which anyone can now reproduce.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The research provides significant assurance regarding the integrity of foundational cryptographic standards used globally, including in Australian financial and government systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d8120029690d59b1cc0b7c41adc07cb1fcdb0d8987aaa15e3dd368aee260a5b0",
+    "textChars": 10262,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:07.052Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "7c44599912c70531",
+  "sourceId": "nsw-digital",
+  "sourceName": "Digital NSW (AI Assurance Framework)",
+  "authority": "official",
+  "jurisdiction": "AU-NSW",
+  "paywalled": false,
+  "url": "https://nsw.gov.au/nsw-government/digital-nsw/resource-library/identifying-ai-guidance",
+  "title": "NSW AI Assessment Framework Identifying AI guidance",
+  "publishedAt": "2026-07-06T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.565Z",
+  "status": "summarised",
+  "headline": "Digital NSW publishes Identifying AI guidance under AI governance framework",
+  "summary": "Digital NSW published a guide titled Identifying AI guidance as part of the NSW Government Artificial Intelligence Governance and risk resources. The document provides official guidance for identifying artificial intelligence applications within the public sector. The resource was originally published on 17 December 2024.",
+  "why_it_matters": "Public sector agencies operating in New South Wales must align their identification and assurance of artificial intelligence systems with official state government governance frameworks and risk resources.",
+  "quotes": [
+    {
+      "text": "This content was published on 17 December 2024 and may not reflect current guidance.",
+      "supports": "summary"
+    },
+    {
+      "text": "NSW Government Artificial Intelligence Governance and risk",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2024-12-17",
+      "what": "Publication date of the Identifying AI guidance resource",
+      "quote": "This content was published on 17 December 2024 and may not reflect current guidance."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides foundational public sector guidance for identifying AI systems within New South Wales government operations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4975385abdb64c24e7bc27132514d3fe507e904d5de698c0d7c6969ddd5fff95",
+    "textChars": 456,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:38:41.888Z",
+    "attempts": 2
+  }
+}

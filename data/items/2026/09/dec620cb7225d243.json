@@ -1,0 +1,64 @@
+{
+  "id": "dec620cb7225d243",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-dots",
+  "title": "Introducing dots",
+  "publishedAt": "2026-09-29T00:00:00.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.326Z",
+  "status": "summarised",
+  "headline": "OpenAI introduces 'dots' autonomous AI agents with safety and access controls",
+  "summary": "OpenAI has announced the rollout of 'dots', always-on autonomous AI agents powered by frontier models like GPT-6 Astra and GPT-6.1 Terra. These agents operate via their own cloud computers and connected applications to perform background tasks, manage workflows, and integrate with enterprise systems. The release includes built-in security safeguards, monitoring systems, user permission controls, and auto-review features to manage risks associated with autonomous execution.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must establish robust access controls, continuous monitoring, and clear human-in-the-loop approval mechanisms to manage operational and security risks.",
+  "quotes": [
+    {
+      "text": "Security safeguards built into dots help defend against malicious instructions and monitor for potentially harmful behavior. If our monitoring system detects a safety concern, it can pause or stop the dot’s work.",
+      "supports": "summary"
+    },
+    {
+      "text": "You choose which apps dots can access and can manage their permissions through your existing ChatGPT app controls.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-03",
+      "what": "Update expanding family of frontier models powering dots to include GPT-6.1 Terra",
+      "quote": "Update on November 3, 2026: We’re expanding the family of frontier models that power dots to include GPT‑6.1 Terra."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduction of autonomous AI agent products with new security controls and enterprise deployment options, though primarily a vendor product release.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f1bcd662494ab78d2b810b688d943125047cf6546956a415713b8f9eb40d1979",
+    "textChars": 8698,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:37:46.700Z",
+    "attempts": 1
+  }
+}

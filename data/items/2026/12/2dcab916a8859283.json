@@ -1,0 +1,54 @@
+{
+  "id": "2dcab916a8859283",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/is-i-t-making-us-poor-and-will-ai-save-the-day",
+  "title": "Is I.T. making us poor? And will \"AI\" save the day?",
+  "publishedAt": "2026-12-06T22:52:30.957Z",
+  "fetchedAt": "2026-12-07T01:31:41.988Z",
+  "status": "summarised",
+  "headline": "Opinion on AI's role in addressing economic productivity and corporate legacy systems",
+  "summary": "An opinion piece discusses the stagnation of economic productivity and the rise of corporate bureaucracy and cybersecurity friction. It questions whether AI will act as a cure by helping to interrogate, comprehend, and recast messy corporate records and legacy systems from the early IT age.",
+  "why_it_matters": "Organisations facing productivity stagnation and legacy system debt may use AI to process and modernise historical corporate records, though the technology also introduces communication clutter and friction.",
+  "quotes": [
+    {
+      "text": "On the positive side, the messy melange of antediluvian corporate records and systems, some of them from the earliest decades of the I.T. age, can now be reasonably interrogated, comprehended and recast.",
+      "supports": "summary"
+    },
+    {
+      "text": "On the positive side, the messy melange of antediluvian corporate records and systems, some of them from the earliest decades of the I.T. age, can now be reasonably interrogated, comprehended and recast.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "General opinion commentary on economic productivity and AI potential without direct regulatory or governance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "54e3be485d34f5928f602f728244d56133a43753884a7c657ac36d694f8bead6",
+    "textChars": 2635,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:32:45.206Z",
+    "attempts": 1
+  }
+}

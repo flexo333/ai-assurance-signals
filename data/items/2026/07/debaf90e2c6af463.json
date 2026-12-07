@@ -1,0 +1,59 @@
+{
+  "id": "debaf90e2c6af463",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/nab-updates/nab-chair-addresses-the-aicd-australian-governance-summit-2026",
+  "title": "NAB Chair addresses the AICD Australian Governance Summit 2026",
+  "publishedAt": "2026-07-02T07:15:35.000Z",
+  "fetchedAt": "2026-12-07T01:31:49.565Z",
+  "status": "summarised",
+  "headline": "NAB Chair highlights AI governance and accountability challenges at AICD Summit",
+  "summary": "NAB's Chair addressed the AICD Australian Governance Summit 2026, discussing the economic transition and the integration of artificial intelligence in banking. The Chair raised key governance questions around managing AI agents similarly to personnel, ensuring compliance, and integrating them into accountability frameworks. The remarks emphasized that strong governance and risk management must accompany technological adoption.",
+  "why_it_matters": "Financial institutions adopting autonomous AI agents must establish robust governance, compliance, and performance management frameworks that align with existing accountability obligations.",
+  "quotes": [
+    {
+      "text": "I’ve just come back from a Board discussion last week that got us thinking about how we manage an AI agent as we would a person.",
+      "supports": "summary"
+    },
+    {
+      "text": "How do we ensure that they meet their compliance obligations? How do we performance manage an AI agent? How do we fit the AI agent into our accountability framework? These are some of the governance challenges.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "A major Australian bank chair publicly detailing board-level deliberations on AI agent accountability and governance highlights emerging regulatory and operational expectations for the financial sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6463710ee655fbd378e1d09905ccd3a6c700852160fced7cec38e07d9a300ac4",
+    "textChars": 12934,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:39:14.055Z",
+    "attempts": 1
+  }
+}

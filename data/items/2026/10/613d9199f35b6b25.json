@@ -1,0 +1,64 @@
+{
+  "id": "613d9199f35b6b25",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-ai-risk-management-framework",
+  "title": "NIST's Reva Schwartz on the new AI Risk Management Framework",
+  "publishedAt": "2026-10-05T16:16:29.443Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "NIST releases AI Risk Management Framework 1.0",
+  "summary": "The U.S. National Institute of Standards and Technology (NIST) has released the AI Risk Management Framework 1.0. The framework is designed as a voluntary resource to assist organisations in managing risks associated with the design, development, deployment, and use of AI systems.",
+  "why_it_matters": "The NIST framework provides a foundational structure for organisations to operationalise responsible AI practices and manage systemic risks, serving as a key reference point for global AI governance standards.",
+  "quotes": [
+    {
+      "text": "the NIST released the AI Risk Management Framework 1.0 along with supplementary documents to help organizations.",
+      "supports": "summary"
+    },
+    {
+      "text": "create a voluntary resource for organizations designing, developing, deploying or using AI systems to manage risk and promote the responsible development of AI systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2023-02-24",
+      "what": "Publication date of the podcast",
+      "quote": "Published 24 Feb. 2023"
+    }
+  ],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The NIST AI RMF is a globally influential standard that informs AI governance practices and risk management strategies for organisations worldwide.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "09d006173b1606126359c3e625a2ba08db7db43b2b7f591cbcac8f931ff7a92c",
+    "textChars": 1405,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:15.766Z",
+    "attempts": 1
+  }
+}

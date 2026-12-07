@@ -1,0 +1,62 @@
+{
+  "id": "03ce733687dc0784",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/google-mozilla-to-ditch-cryptographic-standard-after-nsa-warning",
+  "title": "Google, Mozilla to ditch cryptographic standard after NSA warning",
+  "publishedAt": "2026-12-06T07:21:28.000Z",
+  "fetchedAt": "2026-12-07T01:31:44.947Z",
+  "status": "summarised",
+  "headline": "Google and Mozilla deprecate cryptographic standard following NSA AI threat warning",
+  "summary": "Google and Mozilla are phasing out a widely used cryptographic standard based on elliptic-curve cryptography. This decision follows a warning from the US National Security Agency regarding unspecified AI-driven discoveries that pose a significant threat to current encryption methods.",
+  "why_it_matters": "The warning highlights that rapid advancements in AI capabilities may render existing security standards obsolete, necessitating urgent review of cryptographic infrastructure by Australian organisations.",
+  "quotes": [
+    {
+      "text": "Google and Mozilla said on Friday they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a “significant threat” to encryption.",
+      "supports": "summary"
+    },
+    {
+      "text": "unspecified AI-driven discoveries posed a “significant threat” to encryption.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-06",
+      "what": "Date of announcement",
+      "quote": "6 December 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The potential obsolescence of widely used cryptographic standards due to AI advancements has systemic implications for data security and risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0ab87e898ba29c360da8b3c34504f1a9189869d04afe83ca7b635d5c587686db",
+    "textChars": 707,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:33:32.665Z",
+    "attempts": 1
+  }
+}

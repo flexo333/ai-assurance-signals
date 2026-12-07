@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-24T20:52:35.908Z",
   "fetchedAt": "2026-11-25T03:10:54.761Z",
   "status": "summarised",
-  "headline": "2027 AI security, governance and access control trends in Australia",
-  "summary": "Industry commentary outlines 2027 enterprise predictions regarding AI code generation, data governance, and shifting cybersecurity risks across Australia. Organisations will increasingly rely on AI agents for data engineering and application building while facing new internal threats where AI assistants and legitimate credentials are manipulated by attackers. Executives note that regulatory approaches are evolving, with Australia strengthening oversight of AI-related security risks and organisations demanding tighter control over autonomous AI identities.",
-  "why_it_matters": "Australian organisations deploying autonomous AI agents must establish rigorous identity controls, enforce least-privilege access, and appoint clear human accountability to prevent AI tools from becoming internal security vectors.",
+  "headline": "2027 AI Trends and Governance Predictions for Australian Business",
+  "summary": "Industry commentators forecast that by 2027, maturing AI strategies will see agents writing data engineering code and operating across enterprise systems, creating new internal attack surfaces and governance challenges. Businesses will need to certify AI-built applications, enforce least-privilege access for machine identities, and establish clear human accountability. Regulatory oversight and security controls in Australia and across the Asia-Pacific region are expected to tighten as autonomous agents move into core operations.",
+  "why_it_matters": "Organisations must prepare to govern autonomous AI agents and machine identities at deployment speed by applying strict least-privilege access controls and establishing clear lines of human accountability.",
   "quotes": [
     {
-      "text": "Singapore has introduced an agentic AI governance framework, while Australia is strengthening oversight of AI-related security risks.",
+      "text": "In 2027, a large number of companies will reach the point where AI writes and repairs all of their data engineering code, and humans approve the pull requests.",
       "supports": "summary"
     },
     {
@@ -25,27 +25,35 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "policy-legislation",
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Provides forward-looking industry predictions and regulatory observations on AI security risks and agentic governance for Australian enterprises.",
+    "significance": 2,
+    "significance_reason": "It offers expert predictions and commentary on future AI governance and cybersecurity trends for 2027 without introducing binding legal mandates.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
     "sourceSha256": "cab93e5d825b20d809f07ce809ff087f0e63d481202419793958ca7e1c7da48f",
     "textChars": 8585,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T03:12:54.453Z",
-    "attempts": 1
+    "analysedAt": "2026-12-07T01:32:08.926Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

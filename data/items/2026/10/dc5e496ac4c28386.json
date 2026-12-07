@@ -1,0 +1,55 @@
+{
+  "id": "dc5e496ac4c28386",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-workplace-privacy-law",
+  "title": "The ins and outs of workplace privacy law: A chat with Zoe Argento",
+  "publishedAt": "2026-10-05T16:16:22.865Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "Workplace privacy and AI oversight challenges",
+  "summary": "This discussion highlights the increasing complexity of managing employee data privacy alongside evolving labor laws. It specifically addresses emerging challenges for privacy professionals, including the integration of artificial intelligence in the workplace and associated surveillance issues.",
+  "why_it_matters": "Organisations must integrate AI-specific privacy controls into their broader workplace data governance frameworks to manage the regulatory pressure surrounding employee monitoring and data handling.",
+  "quotes": [
+    {
+      "text": "IAPP Editorial Director Jedidiah Bracy, CIPP, recently caught up with Argento to discuss some of the pressing trends in workplace privacy, including CPRA obligations, workplace surveillance and artificial intelligence issues",
+      "supports": "summary"
+    },
+    {
+      "text": "companies must protect their employee data as well. Navigating complex employee privacy and labor laws in the U.S., for example, can be challenging",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights the intersection of AI and workplace privacy, a growing area of concern for compliance professionals.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "26f9343da58905d549b6cc8a512b14107d5da516ad42f158b6a3ba62e46f641b",
+    "textChars": 879,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:35:20.334Z",
+    "attempts": 1
+  }
+}

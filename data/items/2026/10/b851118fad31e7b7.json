@@ -1,0 +1,57 @@
+{
+  "id": "b851118fad31e7b7",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/dell-technologies-strengthens-cybersecurity-and-resilience-across-ai-environments-identity-and-infrastructure",
+  "title": "Dell Technologies Strengthens Cybersecurity and Resilience Across AI Environments, Identity and Infrastructure",
+  "publishedAt": "2026-10-28T22:41:19.731Z",
+  "fetchedAt": "2026-12-07T01:31:44.366Z",
+  "status": "summarised",
+  "headline": "Dell Technologies expands cybersecurity and resilience services for AI environments",
+  "summary": "Dell Technologies has introduced new services and capabilities aimed at securing AI infrastructure, including security hardening and resilience operations for AI workloads. The offerings include a conversational AI assistant for managing cyber resilience and expert-led assessments to identify configuration risks in AI environments. These tools are designed to help organisations protect critical AI applications and maintain operational continuity.",
+  "why_it_matters": "As AI environments concentrate sensitive data and introduce unique attack surfaces, organisations require specialised resilience strategies to manage the specific security risks associated with AI deployments.",
+  "quotes": [
+    {
+      "text": "Dell is expanding its Services portfolio and PowerProtect capabilities to strengthen cybersecurity for AI environments and simplify cyber resilience operations.",
+      "supports": "summary"
+    },
+    {
+      "text": "AI environments have become high-value targets, concentrating sensitive data while introducing new attack surfaces that most cybersecurity strategies weren't built to address.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "This is a product announcement providing security tooling for AI infrastructure, which assists in operational risk management but does not constitute a regulatory or policy shift.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "49e2b7b08e2c73308a4873516459f7dac7ca08c9a07fa4cf8f2b8cd1af8209ce",
+    "textChars": 7390,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:34:22.991Z",
+    "attempts": 1
+  }
+}

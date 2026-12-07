@@ -1,0 +1,56 @@
+{
+  "id": "c90cfa25969bf4a3",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-intelligence/ai-shopping-recommendations-put-product-data-under-scrutiny",
+  "title": "AI shopping recommendations put product data under scrutiny",
+  "publishedAt": "2026-10-28T22:23:06.771Z",
+  "fetchedAt": "2026-12-07T01:31:44.607Z",
+  "status": "summarised",
+  "headline": "Retailers urged to improve product data quality for AI-driven shopping recommendations",
+  "summary": "A survey by Blue Yonder indicates that 32% of Australian consumers have purchased products based on AI recommendations, with 45% of that group reporting a return within the past year. The findings highlight a potential mismatch between product data designed for search engines and the descriptive requirements of AI assistants. Retailers are encouraged to review product information to ensure it supports accurate purchasing decisions and reduces return rates.",
+  "why_it_matters": "Retailers must ensure the integrity and quality of underlying product data to mitigate the risk of AI-driven consumer dissatisfaction and operational inefficiencies caused by inaccurate recommendations.",
+  "quotes": [
+    {
+      "text": "An AI assistant is only as good as the product information it can find, and most product data was written for a search bar, not for a machine suggesting products for someone",
+      "supports": "summary"
+    },
+    {
+      "text": "Consumers are being asked to rely on a recommendation, but the retailer remains responsible for describing its merchandise accurately and delivering the purchase experience it promises.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights operational risks and data quality requirements for businesses deploying AI in customer-facing retail applications.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6ebb12a148633208bf2617e1d8cb9c15c0bc8b6f3067b1314c2ef338f8535149",
+    "textChars": 3764,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:34:34.720Z",
+    "attempts": 1
+  }
+}

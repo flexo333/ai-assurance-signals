@@ -1,0 +1,64 @@
+{
+  "id": "4ad63b018904a41c",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/the-ai-pitch-boards-are-waiting-for",
+  "title": "The AI pitch boards are waiting for",
+  "publishedAt": "2026-12-06T23:58:09.807Z",
+  "fetchedAt": "2026-12-07T01:31:42.491Z",
+  "status": "summarised",
+  "headline": "What boards look for in AI pitches: data readiness and governance",
+  "summary": "This opinion piece highlights that while many Australian organisations run active AI initiatives, boards remain sceptical due to integration challenges, data governance gaps, and difficulties measuring ROI. It stresses that successful pitches require robust data readiness, clear integration plans, and runtime governance, particularly as organisations shift toward agentic AI. It also notes upcoming Australian Privacy Act transparency requirements for automated decisions starting in December 2026.",
+  "why_it_matters": "Australian organisations must establish formal AI-specific data governance and runtime controls to secure board approval and comply with OAIC guidance and Privacy Act obligations regarding automated decisions.",
+  "quotes": [
+    {
+      "text": "From 10 December 2026, organisations covered by the Privacy Act must explain in their privacy policies how personal information is used in automated decisions made or substantially informed by software that could significantly affect people’s rights or interests.",
+      "supports": "summary"
+    },
+    {
+      "text": "Governance has to move from a policy document into the runtime environment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Privacy Act obligations take effect requiring organisations to explain in privacy policies how personal information is used in automated decisions",
+      "quote": "From 10 December 2026, organisations covered by the Privacy Act must explain in their privacy policies how personal information is used in automated decisions made or substantially informed by software that could significantly affect people’s rights or interests."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides practical commentary on board expectations, data governance, and upcoming Australian privacy obligations for automated decisions, but is an opinion piece rather than binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "62ef4072b7935422cf5e053541fb98060320a8095a3012520597a94c32dc8a3f",
+    "textChars": 5182,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-07T01:32:36.520Z",
+    "attempts": 1
+  }
+}
