@@ -26,6 +26,7 @@ const groundedDates = (a, text) => ({
 const classificationOf = (a) => ({
   item_kind: a.item_kind,
   is_financial_services: a.is_financial_services,
+  jurisdictions: a.jurisdictions,
   theme: a.theme,
   audiences: a.audiences,
   au_relevance: a.au_relevance,

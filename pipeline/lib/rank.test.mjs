@@ -210,3 +210,28 @@ test("#31: significant deployments can reach Top Signals; vendor stories never d
   const fs = ed.sections.find((s) => s.id === "financial-services");
   assert.deepEqual(new Set(fs.items.map((r) => r.id)), new Set(["narrow", "aws"]));
 });
+
+test("v5: subject jurisdiction, not the outlet's, drives the AU boost and AU sections", async () => {
+  const { subjectJurisdictions, concernsAustralia, auRelevanceFor } = await import("./rank.js");
+  // An Australian outlet's report on the EU AI Act.
+  const euStory = mk("eu", { authority: "news", classification: { significance: 3, au_relevance: 3, jurisdictions: ["EU"] } });
+  const auStory = mk("au", { authority: "news", classification: { significance: 3, au_relevance: 3, jurisdictions: ["AU", "EU"] } });
+  const untagged = mk("old", { authority: "news", classification: { significance: 3, au_relevance: 3 } });
+  assert.deepEqual(subjectJurisdictions(euStory), ["EU"]);
+  assert.deepEqual(subjectJurisdictions(untagged), ["AU"]); // falls back to the source's
+  assert.deepEqual(subjectJurisdictions(mk("x", { jurisdiction: "INTL", classification: { jurisdictions: [] } })), ["INTL"]);
+  assert.equal(concernsAustralia(euStory), false);
+  assert.equal(concernsAustralia(auStory), true);
+  assert.equal(auRelevanceFor(euStory), 1); // capped: not about Australia
+  assert.equal(auRelevanceFor(auStory), 3);
+  assert.equal(auRelevanceFor(untagged), 3); // untagged items keep the model's score
+  assert.ok(score(auStory, NOW) > score(euStory, NOW));
+  assert.equal(score(auStory, NOW), score(untagged, NOW));
+
+  // Sections: an AU-sourced official item about another jurisdiction is International.
+  const reg = (j) => mk("r", { classification: { significance: 3, au_relevance: 1, theme: "policy-legislation", item_kind: "legislation", jurisdictions: j } });
+  assert.equal(sectionFor(reg(["EU"])), "international");
+  assert.equal(sectionFor(reg(["AU"])), "policy-legislation");
+  // A foreign source's item about Australia goes to the Australian section.
+  assert.equal(sectionFor(mk("s", { jurisdiction: "UK", classification: { theme: "regulator-guidance", jurisdictions: ["AU"] } })), "regulator-guidance");
+});

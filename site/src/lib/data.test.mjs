@@ -107,3 +107,25 @@ test("riskStories: publishable items tagged with the id, newest first; missing r
   assert.deepEqual(riskStories("9.9", data), []);
   assert.ok(!hasRisk(items[4], "2.2"));
 });
+
+test("v5: jurisdiction stories use the subject jurisdiction, falling back to the source's", async () => {
+  const { jurisdictionStories, jurisdictionOverview, progressGroupOf } = await import("./data.js");
+  const it = (id, jurisdiction, cls = {}) => ({ id, status: "summarised", authority: "news", jurisdiction, publishedAt: `2026-11-${id.length + 10}T00:00:00Z`, classification: cls });
+  const items = [
+    it("eu", "AU-federal", { jurisdictions: ["EU"], item_kind: "legislation" }), // AU outlet on the EU AI Act
+    it("both", "AU-federal", { jurisdictions: ["AU", "EU"], item_kind: "regulator-guidance" }),
+    it("old", "AU-federal", { item_kind: "commentary" }), // untagged: by source
+    it("irr", "EU", { jurisdictions: ["EU"] }),
+  ];
+  items[3].status = "irrelevant";
+  const data = { items, itemsById: new Map(items.map((i) => [i.id, i])), alsoOf: new Map(), leadOf: new Map() };
+  assert.deepEqual(jurisdictionStories("EU", data).map((s) => s.lead.id), ["both", "eu"]);
+  assert.deepEqual(jurisdictionStories("AU", data).map((s) => s.lead.id), ["both", "old"]);
+  assert.equal(progressGroupOf(items[0]), "law");
+  assert.equal(progressGroupOf(items[2]), "other");
+  const au = jurisdictionOverview(data).find((j) => j.code === "AU");
+  assert.deepEqual(au.counts, { law: 0, guidance: 1, policy: 0, standards: 0, other: 1 });
+  assert.equal(au.untagged, 1);
+  assert.equal(au.slug, "au");
+  assert.equal(jurisdictionOverview(data).some((j) => j.code === "US"), false);
+});

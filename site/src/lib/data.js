@@ -5,7 +5,8 @@ import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { parse } from "yaml";
 // Pure pipeline module: the edition's sections and how items are placed in them.
-import { SECTIONS, sectionFor, regulatorySectionFor } from "../../../pipeline/lib/rank.js";
+import { SECTIONS, sectionFor, regulatorySectionFor, subjectJurisdictions } from "../../../pipeline/lib/rank.js";
+import { JURISDICTIONS } from "../../../pipeline/lib/prompt.js";
 
 const ROOT = resolve(process.cwd(), "..");
 const DATA = join(ROOT, "data");
@@ -259,3 +260,62 @@ export const hasRisk = (item, id) => (item.classification?.risks || []).includes
 
 /** Publishable stories with any item tagged with risk `id`, newest first (grouped like other pages). */
 export const riskStories = (id, data) => storiesWhere((i) => hasRisk(i, id), data);
+
+// ── Jurisdictions (prompt v5) ────────────────────────────────────────────
+// The jurisdictions an item is ABOUT (classification.jurisdictions), not its
+// outlet's. Items analysed before v5 fall back to their source's jurisdiction
+// (pipeline/lib/rank.js subjectJurisdictions) until a re-check tags them.
+export { JURISDICTIONS, subjectJurisdictions };
+
+export const JURISDICTION_LABEL = {
+  AU: "Australia",
+  NZ: "New Zealand",
+  US: "United States",
+  CA: "Canada",
+  UK: "United Kingdom",
+  EU: "European Union",
+  SG: "Singapore",
+  HK: "Hong Kong",
+  JP: "Japan",
+  KR: "South Korea",
+  CN: "China",
+  IN: "India",
+  INTL: "International & multilateral",
+  OTHER: "Other jurisdictions",
+};
+
+/** "AU" → "au", for /jurisdictions/<slug>/. */
+export const jurisdictionSlug = (code) => String(code).toLowerCase();
+
+/** Kinds of progress a jurisdiction makes, by the lead item's item_kind. */
+export const PROGRESS_GROUPS = [
+  { id: "law", title: "Law & regulation", kinds: ["legislation", "regulation"] },
+  { id: "guidance", title: "Regulator guidance & enforcement", kinds: ["regulator-guidance", "enforcement"] },
+  { id: "policy", title: "Government policy & consultations", kinds: ["government-policy", "consultation"] },
+  { id: "standards", title: "Standards, frameworks & evaluations", kinds: ["standard", "safety-framework", "evaluation-research"] },
+  { id: "other", title: "Deployments, incidents & commentary", kinds: [] },
+];
+
+export const progressGroupOf = (item) => {
+  const kind = item.classification?.item_kind;
+  return (PROGRESS_GROUPS.find((g) => g.kinds.includes(kind)) || PROGRESS_GROUPS.at(-1)).id;
+};
+
+/** Publishable stories with any item about jurisdiction `code`, newest first, each with its progress group. */
+export const jurisdictionStories = (code, data) =>
+  storiesWhere((i) => subjectJurisdictions(i).includes(code), data).map((s) => ({ ...s, group: progressGroupOf(s.lead) }));
+
+/**
+ * Per-jurisdiction overview: story counts by progress group, the latest story
+ * date, and how many stories are still placed by their source's jurisdiction
+ * (untagged). Jurisdictions with no stories are left out.
+ */
+export function jurisdictionOverview(data) {
+  return JURISDICTIONS.map((code) => {
+    const stories = jurisdictionStories(code, data);
+    const counts = Object.fromEntries(PROGRESS_GROUPS.map((g) => [g.id, stories.filter((s) => s.group === g.id).length]));
+    const latest = stories[0] ? stories[0].lead.publishedAt || stories[0].lead.fetchedAt : null;
+    const untagged = stories.filter((s) => !s.lead.classification?.jurisdictions?.length).length;
+    return { code, slug: jurisdictionSlug(code), name: JURISDICTION_LABEL[code], total: stories.length, counts, latest, untagged };
+  }).filter((j) => j.total > 0);
+}

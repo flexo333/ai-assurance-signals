@@ -97,10 +97,12 @@ const RANK = { summarised: 2, "headline-only": 1 };
  * The record to store for a re-check. A re-check never downgrades a published
  * item: when the new analysis ranks lower (summarised > headline-only > the
  * rest), the stored item is kept as it was, with only the new risks tags (#55)
- * added and `recheck` marking it done for this prompt version.
+ * and subject jurisdictions (v5) added, and `recheck` marking it done for this
+ * prompt version.
  */
 export function mergeRecheck(prev, next, { promptVersion, now = new Date().toISOString() }) {
   if (!prev || (RANK[next.status] ?? 0) >= (RANK[prev.status] ?? 0)) return next;
   const risks = next.classification?.risks ?? prev.classification?.risks ?? [];
-  return { ...prev, classification: { ...prev.classification, risks }, recheck: { promptVersion, keptOver: next.status, at: now } };
+  const jurisdictions = next.classification?.jurisdictions ?? prev.classification?.jurisdictions;
+  return { ...prev, classification: { ...prev.classification, risks, ...(jurisdictions ? { jurisdictions } : {}) }, recheck: { promptVersion, keptOver: next.status, at: now } };
 }

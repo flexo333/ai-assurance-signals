@@ -1,0 +1,26 @@
+---
+import Base from "../../layouts/Base.astro";
+import ItemCard from "../../components/ItemCard.astro";
+import { loadAll, jurisdictionOverview, jurisdictionStories, PROGRESS_GROUPS } from "../../lib/data.js";
+export function getStaticPaths() {
+  return jurisdictionOverview(loadAll()).map((j: any) => ({ params: { slug: j.slug }, props: { j } }));
+}
+const { j } = Astro.props;
+const stories = jurisdictionStories(j.code, loadAll());
+const groups = PROGRESS_GROUPS.map((g) => ({ ...g, list: stories.filter((s: any) => s.group === g.id) })).filter((g) => g.list.length);
+---
+<Base title={j.name} description={`AI assurance and governance progress in ${j.name}: law, regulator guidance, policy and standards.`}>
+  <p class="kicker"><a href="/jurisdictions/">By jurisdiction</a></p>
+  <h1>{j.name}</h1>
+  <p class="muted">{stories.length} {stories.length === 1 ? "story" : "stories"} about {j.name}, newest first within each kind of development. Coverage of the same story is grouped under the highest-authority grounded source.</p>
+  {j.untagged > 0 && <p class="muted small">{j.untagged} of these {j.untagged === 1 ? "was" : "were"} analysed before jurisdictions were tagged and {j.untagged === 1 ? "is" : "are"} placed by {j.untagged === 1 ? "its" : "their"} source's jurisdiction until re-analysed.</p>}
+  <nav class="muted small" aria-label="Groups">
+    {groups.map((g, k) => <>{k > 0 && " · "}<a href={`#${g.id}`}>{g.title}</a> ({g.list.length})</>)}
+  </nav>
+  {groups.map((g) => (
+    <section id={g.id}>
+      <h2>{g.title}</h2>
+      {g.list.map((s: any) => <ItemCard item={s.lead} also={s.also} />)}
+    </section>
+  ))}
+</Base>

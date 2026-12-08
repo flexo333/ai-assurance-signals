@@ -100,3 +100,13 @@ test("#55: mergeRecheck never downgrades a published item, but adds its risks", 
   assert.deepEqual(keptIrr.classification.risks, []);
   assert.deepEqual(pickRechecks([{ ...keptIrr, sourceId: "itnews", url: "u" }], sources, { limit: 5, promptVersion: 4 }), []); // not picked again
 });
+
+test("v5: mergeRecheck keeps a published item but adds its subject jurisdictions", () => {
+  const prev = { id: "x", status: "summarised", classification: { theme: "international", risks: ["2.2"] }, provenance: { promptVersion: 4 } };
+  const next = { id: "x", status: "headline-only", classification: { theme: "international", risks: ["2.2"], jurisdictions: ["EU"] }, provenance: { promptVersion: 5 } };
+  const kept = mergeRecheck(prev, next, { promptVersion: 5, now: "2026-12-08T00:00:00Z" });
+  assert.equal(kept.status, "summarised");
+  assert.deepEqual(kept.classification.jurisdictions, ["EU"]);
+  const keptIrr = mergeRecheck(prev, { id: "x", status: "irrelevant" }, { promptVersion: 5 });
+  assert.equal("jurisdictions" in keptIrr.classification, false);
+});
