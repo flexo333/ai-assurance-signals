@@ -1,0 +1,63 @@
+{
+  "id": "abcffa08eb2e8c76",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/on-copyright-ask-not-what-artists-can-do-for-silicon-valley",
+  "title": "On copyright, ask not what artists can do for Silicon Valley",
+  "publishedAt": "2026-12-07T08:41:33.000Z",
+  "fetchedAt": "2026-12-08T06:35:59.819Z",
+  "status": "summarised",
+  "headline": "Australia's AI copyright policy debate stalls amid pressures",
+  "summary": "Australia's policy approach to AI and copyright has stalled following three years of the Copyright and Artificial Intelligence Reference Group without resolution. The author argues that policymakers are overly accommodating to tech sector demands for exemptions, creating market uncertainty for creative works. Strengthening copyright and requiring licensed datasets is presented as essential to provide clean title, insurable outputs, and economic return.",
+  "why_it_matters": "Uncertainty surrounding copyright and training data leaves Australian creative industries exposed to legal risk and diminishes the commercial value of AI-generated work, requiring clearer protections for creators.",
+  "quotes": [
+    {
+      "text": "Last week marks three years since the then Attorney-General, Mark Dreyfus, announced the Copyright and Artificial Intelligence Reference Group (CAIRG).",
+      "supports": "summary"
+    },
+    {
+      "text": "Financing, insurance and distribution all depend on knowing what went into a piece of content and who holds the rights.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-07",
+      "what": "Publication date of the commentary article",
+      "quote": "Posted on 7 December 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides industry commentary on Australian AI copyright policy and the ongoing deliberations of the Copyright and Artificial Intelligence Reference Group.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "658327de7722d795862b3ad760daf22e841ff482a273e8ff8300f7adc5d75aab",
+    "textChars": 6998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:40:06.041Z",
+    "attempts": 1
+  }
+}

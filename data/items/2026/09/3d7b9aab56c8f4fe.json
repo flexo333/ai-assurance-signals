@@ -1,0 +1,63 @@
+{
+  "id": "3d7b9aab56c8f4fe",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-mentalhealthbench",
+  "title": "Introducing MentalHealthBench",
+  "publishedAt": "2026-09-23T10:00:00.000Z",
+  "fetchedAt": "2026-12-08T06:36:07.095Z",
+  "status": "summarised",
+  "headline": "OpenAI Introduces MentalHealthBench Open Evaluation Benchmark",
+  "summary": "OpenAI has released MentalHealthBench, a new open benchmark co-created with over 80 licensed mental health experts from 22 countries to evaluate how AI systems respond in realistic mental health conversations. The benchmark assesses models across non-acute, high-acuity, and emergency scenarios using expert-derived rubrics and automated graders. Results show the performance of various frontier models on these mental health behaviors.",
+  "why_it_matters": "The release of expert-informed evaluation benchmarks provides AI developers and researchers with standardized tools to measure model safety and alignment in sensitive mental health applications.",
+  "quotes": [
+    {
+      "text": "We’re introducing MentalHealthBench, a new open benchmark for measuring how AI systems respond in realistic mental health conversations. MentalHealthBench was co-created with a global cohort of more than 80 licensed mental health experts from 22 countries.",
+      "supports": "summary"
+    },
+    {
+      "text": "MentalHealthBench gives experts, researchers, and developers a shared tool for evaluating safe, useful AI support across mental health situations. By releasing it openly, we invite the community to examine its methods, identify gaps in existing models, and work towards improving future models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-23",
+      "what": "Newest evaluated model from each provider",
+      "quote": "Recent frontier models on MentalHealthBench. Error bars show 95% confidence intervals. *Newest evaluated model from each provider (as of September 23, 2026)."
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Introduction of a prominent multi-country expert-backed open evaluation benchmark for sensitive AI use cases.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b20ce7acdc4f8b936af90f56517acb2ed43746955dea84522086daabc82d851a",
+    "textChars": 10253,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:46:53.904Z",
+    "attempts": 2
+  }
+}

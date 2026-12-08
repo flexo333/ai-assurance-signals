@@ -1,0 +1,54 @@
+{
+  "id": "13df5422602c1423",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-transatlantic-data-flows-the-cbpr-and-ai",
+  "title": "Trans-Atlantic data flows, the CBPR and AI: A conversation with the International Trade Administration's Bill Guidera",
+  "publishedAt": "2026-10-05T16:00:03.659Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "International Trade Administration's role in AI and cross-border data policy",
+  "summary": "The U.S. International Trade Administration (ITA) is actively involved in overseeing the EU-U.S. Data Privacy Framework and the Global Cross-Border Privacy Rules Forum. Deputy Assistant Secretary Bill Guidera leads efforts to establish policy conditions for U.S. digital and service industries, including work related to artificial intelligence. The ITA continues to manage international data flow frameworks amidst ongoing legal challenges.",
+  "why_it_matters": "For Australian organisations, the ITA's work on international data frameworks and AI policy provides critical context for navigating global compliance requirements and cross-border data transfer mechanisms.",
+  "quotes": [
+    {
+      "text": "The team plays a significant role in administering and overseeing the DPF and plays a key leadership role on behalf of the U.S. in the Global Cross-Border Privacy Rules Forum.",
+      "supports": "summary"
+    },
+    {
+      "text": "IAPP Editorial Director Jedidiah Bracy caught up with Guidera to discuss how the DPF is faring, the Latombe legal challenge to the framework, as well as the latest updates to the CBPR Forum, recent reciprocal trade agreements with Argentina and Bangladesh, and the ITA's work in artificial intelligence.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides insight into the regulatory and policy landscape for international data flows and AI, which impacts global compliance strategies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d6f097788e5eae01d152bb14b78607f4373efcdfde86ff84582c33e558560443",
+    "textChars": 1213,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:44:11.569Z",
+    "attempts": 1
+  }
+}

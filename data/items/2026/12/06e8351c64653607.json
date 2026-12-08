@@ -1,0 +1,58 @@
+{
+  "id": "06e8351c64653607",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-can-sound-like-an-expert-scientist-but-does-it-actually-know-what-its-talking-about-297312",
+  "title": "AI can sound like an expert scientist – but does it actually know what it’s talking about?",
+  "publishedAt": "2026-12-07T16:17:16.000Z",
+  "fetchedAt": "2026-12-08T06:35:57.437Z",
+  "status": "summarised",
+  "headline": "Assessing the risks of AI-generated science and verification challenges",
+  "summary": "Recent studies highlight challenges in verifying AI-generated scientific claims and mathematics proofs. Researchers demonstrated that large language models lack practical tacit knowledge, fail basic real-world sensibility checks, and can be easily manipulated via custom instructions to produce convincing misinformation. This raises questions about automated scientific review feedback loops and the preservation of human expertise.",
+  "why_it_matters": "Organisations adopting AI for research and technical evaluation must maintain rigorous human oversight, as models can fluently generate plausible but incorrect scientific claims.",
+  "quotes": [
+    {
+      "text": "Researchers at King’s College London and Cambridge recently challenged aspects of OpenAI’s claimed progress on the famous Navier-Stokes mathematical problem . They found differences between the argument presented to readers and the version checked by computer.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI becomes more involved in producing and evaluating scientific research, the human expertise that makes science trustworthy needs to be preserved.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights conceptual limitations and verification risks of using AI in complex research, but provides commentary rather than new regulation or mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d7f45b433ec9bc02e472b13af0dc6806f7b366cabb7c66d3f1c964fc0f3f45be",
+    "textChars": 6196,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:39:26.921Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "9be62d8d9f51942e",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/327557-ai-ambitions-face-workforce-readiness-challenges",
+  "title": "AI ambitions face workforce readiness challenges",
+  "publishedAt": "2026-12-07T21:54:35.000Z",
+  "fetchedAt": "2026-12-08T06:35:57.858Z",
+  "status": "summarised",
+  "headline": "Public sector AI ambitions constrained by workforce gaps and legacy tech",
+  "summary": "Industry leaders warned at The Mandarin Live’s Future Ready Public Service conference that the public sector must address workforce capability gaps, legacy technology, and cybersecurity risks. WA government chief information officer Greg Italiano noted that while public servants are using AI for productivity, applying it to complex services remains challenging.",
+  "why_it_matters": "Organisations seeking to deploy AI in government service delivery must actively address underlying workforce capability gaps and legacy technology constraints before attempting complex transformations.",
+  "quotes": [
+    {
+      "text": "The public sector must overcome workforce capability gaps, ageing technology, and cybersecurity risks to realise AI’s potential in frontline government services, industry leaders have warned.",
+      "supports": "summary"
+    },
+    {
+      "text": "However, while public servants were increasingly using AI to improve productivity, the greater challenge was applying the technology to complex government services.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-08",
+      "what": "Publication date of the article",
+      "quote": "Dec 8, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights key operational and workforce readiness challenges facing public sector AI adoption in Australia, though without specific regulatory or binding frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e2e16373db6d05a9047030062c4888c3e2f7e683b5adebc3cf96e4a2af595c19",
+    "textChars": 847,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:38:42.221Z",
+    "attempts": 1
+  }
+}

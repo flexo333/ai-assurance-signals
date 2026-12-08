@@ -1,0 +1,56 @@
+{
+  "id": "76ab05cb994c68a5",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/nvidia-openai-microsoft-to-make-ai-agents-interoperable-630952",
+  "title": "Nvidia, OpenAI, Microsoft to make AI agents interoperable",
+  "publishedAt": "2026-12-07T20:52:00.000Z",
+  "fetchedAt": "2026-12-08T06:35:55.999Z",
+  "status": "summarised",
+  "headline": "Nvidia, OpenAI and Microsoft form consortium for AI agent interoperability",
+  "summary": "Nvidia, Microsoft, OpenAI and productivity startup Notion are forming a consortium to help users exchange data between different artificial intelligence agents. The initiative aims to address the current isolation of AI agents by expanding support for standards that allow data and context to be shared across platforms.",
+  "why_it_matters": "Organisations deploying multi-agent AI systems must monitor emerging interoperability standards and data-sharing protocols to manage operational and privacy risks effectively.",
+  "quotes": [
+    {
+      "text": "Nvidia, Microsoft and ⁠OpenAI are ⁠forming a consortium to help users exchange data between different artificial intelligence agents, according ‌to a letter posted ‌on ‌the initiative's website.",
+      "supports": "summary"
+    },
+    {
+      "text": "The letter said not all data needs to be ​shared, noting that conversation histories, memories and personalisation may reasonably stay private within ‌an agent ⁠or platform.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Industry consortium formation signals potential future standards for agent interoperability, though operational impact depends on broad adoption.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a0111bb8e96d2d4815705028c66a18f69a8f1b94d55eb995504718dad080ce17",
+    "textChars": 1027,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:38:47.874Z",
+    "attempts": 2
+  }
+}

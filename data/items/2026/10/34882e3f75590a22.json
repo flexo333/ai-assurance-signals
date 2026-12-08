@@ -1,0 +1,55 @@
+{
+  "id": "34882e3f75590a22",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-what-makes-an-ai-governance-professional",
+  "title": "What makes an AI governance professional: A discussion with Ashley Casovan",
+  "publishedAt": "2026-10-05T16:13:23.409Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "IAPP discusses skills and competencies for AI governance professionals",
+  "summary": "The IAPP's AI Governance Center is developing a skills competency framework for AI governance professionals following the expansion of its mission to include artificial intelligence governance. Led by Managing Director Ashley Casovan, the center is also working on AI governance training, certification, a forthcoming textbook, and global conferences.",
+  "why_it_matters": "Organisations looking to build internal capability can expect emerging professional standards and competency frameworks to help define the roles and training required for effective AI risk management.",
+  "quotes": [
+    {
+      "text": "She is currently drafting a skills competency framework for AI governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "The mission expansion took place a year after the IAPP hired Ashley Casovan to lead its first-ever AI Governance Center.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses professional development and competency frameworks for AI governance, which informs industry practice but imposes no direct legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "d37d96e89349d1257e05af95b00f58192e08c32398ff24a31ceea822c2ab3121",
+    "textChars": 1122,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:43:30.041Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "7a1cd32307fdcbaa",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/employment-at-anthropic",
+  "title": "How employment is changing at Anthropic",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "Employment and work organization shifts under high AI adoption at Anthropic",
+  "summary": "An internal study at Anthropic examines how extensive AI agent deployment has reshaped work organization, hiring patterns, and productivity. The report finds that interactive AI agent hours outnumber human hours six to one, while hiring for junior technical positions has slowed. Productivity has increased across both technical and non-technical roles, turning human attention and oversight into key operational bottlenecks.",
+  "why_it_matters": "Organisations adopting advanced AI agents must prepare for significant shifts in workforce composition, where human roles increasingly pivot from direct execution to oversight, process design, and internal governance.",
+  "quotes": [
+    {
+      "text": "By August interactive AI agent hours outnumbered employees’ six to one.",
+      "supports": "summary"
+    },
+    {
+      "text": "Anthropic has responded to these changes by setting up an early warning system to track jobs at risk of disruption, and as jobs evolve the company has prioritized internal redeployments.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical frontier evidence on how advanced AI agents alter employment structures, productivity, and human oversight bottlenecks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "91cd44b54ce16621b649bf1fc674fc44f22d8eec7d541c76c508c117d8629871",
+    "textChars": 19996,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:41:47.678Z",
+    "attempts": 1
+  }
+}

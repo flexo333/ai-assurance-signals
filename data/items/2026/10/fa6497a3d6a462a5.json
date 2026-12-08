@@ -1,0 +1,58 @@
+{
+  "id": "fa6497a3d6a462a5",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/el-desaf-o-de-la-gobernanza-de-la-ia-en-chile",
+  "title": "El desafío de la gobernanza de la IA en Chile",
+  "publishedAt": "2026-10-13T14:38:51.698Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "AI Governance and Regulatory Challenges in Chile",
+  "summary": "As Chile navigates pending AI legislation and data protection reforms, organisations are adopting internal AI governance strategies despite the lack of binding rules. The shift from human-decision support to autonomous AI agents increases risks tied to system interactions rather than mere output hallucinations. Organisations are advised to implement standards such as ISO/IEC 42001, establish cross-functional AI policies, map risks, and conduct third-party reviews to mitigate shadow AI and ensure continuous improvement.",
+  "why_it_matters": "In the absence of finalised national regulation, organisations can use frameworks like ISO/IEC 42001 and internal policies to manage expanding autonomous AI risks and coordinate data protection and cybersecurity measures.",
+  "quotes": [
+    {
+      "text": "Sin perjuicio de ello, la falta de una regulación en la materia no ha impedido que las organizaciones avancen en incorporar diversos sistemas de IA en sus procesos internos, por lo que contar con una “gobernanza de la IA” en las organizaciones se vuelve un asunto estratégico.",
+      "supports": "summary"
+    },
+    {
+      "text": "En este sentido, una de las primeras tareas que debería realizar una organización es adoptar buenas prácticas como la norma ISO/IEC 42001 sobre sistemas de gestión de IA.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Provides a practical overview of implementing ISO/IEC 42001 and managing autonomous AI agent risks in jurisdictions with developing regulatory environments, though it is general commentary rather than a binding legal update.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "14138c2f46edb49a702a79909213e2e5c72d3fc90d2c39398a90d39fce3b4958",
+    "textChars": 4476,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:42:08.702Z",
+    "attempts": 1
+  }
+}

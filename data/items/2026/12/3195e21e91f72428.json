@@ -1,0 +1,53 @@
+{
+  "id": "3195e21e91f72428",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/social-science-rct",
+  "title": "Can coding agents accelerate social science?",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "fetchedAt": "2026-12-08T06:35:58.700Z",
+  "status": "summarised",
+  "headline": "Randomized Trial Evaluates Impact of AI Coding Agents on Social Science Research",
+  "summary": "Researchers conducted a randomized controlled trial giving quantitative social scientists free access to Claude Code to measure its effect on productivity. The study found that treated researchers started 14 percent more empirical research projects and increased their use of AI for data cleaning and robustness checks. However, they did not submit or post significantly more papers than the control group after six months, and their research quality scores showed no detectable difference.",
+  "why_it_matters": "Understanding how AI coding agents affect knowledge work productivity helps organizations evaluate the operational utility and workflow integration requirements of deploying agentic AI tools.",
+  "quotes": [
+    {
+      "text": "In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity.",
+      "supports": "summary"
+    },
+    {
+      "text": "This study also provides a rare evaluation of the impact of AI coding agents on productivity in knowledge work other than software engineering.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides empirical evidence on agentic AI productivity and workflow integration in knowledge work, but does not alter direct regulatory or governance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "701a39b6158fd529ad4d9c426bb56353aba28db46fed8cd684bd570f571b8b63",
+    "textChars": 19998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:40:55.294Z",
+    "attempts": 1
+  }
+}

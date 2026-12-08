@@ -1,0 +1,57 @@
+{
+  "id": "a594d0208da197c0",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/soon-the-tax-office-will-have-to-tell-businesses-more-about-how-it-uses-ai-but-theres-a-catch-296679",
+  "title": "Soon, the tax office will have to tell businesses more about how it uses AI. But there’s a catch",
+  "publishedAt": "2026-12-07T02:49:20.000Z",
+  "fetchedAt": "2026-12-08T06:35:58.700Z",
+  "status": "summarised",
+  "headline": "New Privacy Act Rules Require ATO to Disclose AI Use, But Not Individual Explanations",
+  "summary": "From December 10, amendments to the Privacy Act will legally require the Australian Taxation Office and other organisations to explain in their privacy policies how they use computer programs for significant decisions. However, the legislation does not give individual taxpayers the right to know when an AI model has flagged their specific return or why. The ATO states that decisions adversely affecting taxpayers' rights always involve human oversight.",
+  "why_it_matters": "While new transparency rules require high-level disclosures from the ATO about its 43 production AI models, the lack of an individual right to explanation creates significant procedural fairness challenges when taxpayers must disprove automated tax assessments.",
+  "quotes": [
+    {
+      "text": "From December 10, amendments to the Privacy Act passed in 2024 will require government agencies to explain in their privacy policies how they use computer programs to make decisions about people.",
+      "supports": "summary"
+    },
+    {
+      "text": "A human still makes the final call, and the officer will tell her which claims are in question. But nothing requires the ATO to tell her why the model picked her, or which businesses she was compared with. Yet, she is the one who must prove the ATO wrong.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights a major compliance change under Australian privacy law affecting government and large organisations using automated decision-making, while exposing critical gaps in procedural fairness for tax audits.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "69e50db9e8b4cedebb8e63ad33202dcd609e3485122775f753700c0a7addbd24",
+    "textChars": 5865,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:40:43.067Z",
+    "attempts": 1
+  }
+}

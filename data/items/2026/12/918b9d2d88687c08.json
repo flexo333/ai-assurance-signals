@@ -1,0 +1,55 @@
+{
+  "id": "918b9d2d88687c08",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+  "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+  "publishedAt": "2026-12-07T18:28:21.000Z",
+  "fetchedAt": "2026-12-08T06:35:58.200Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights critical vulnerabilities in communication and trust during AI-driven technical security incidents affecting core infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "3.1",
+      "6.5"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "too-long",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "acf9644f2e3de543961efd0ed19b44c64f70571fab0aac070ed14efa9b8932e2",
+    "textChars": 4622,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:39:18.047Z",
+    "attempts": 2
+  }
+}

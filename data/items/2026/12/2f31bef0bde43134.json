@@ -1,0 +1,58 @@
+{
+  "id": "2f31bef0bde43134",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/us-nsa-weighs-restrictions-on-ai-powered-cryptography-work-630964",
+  "title": "US NSA weighs restrictions on AI-powered cryptography work",
+  "publishedAt": "2026-12-08T03:05:00.000Z",
+  "fetchedAt": "2026-12-08T06:35:56.241Z",
+  "status": "summarised",
+  "headline": "US NSA weighs restrictions on AI-powered cryptography work",
+  "summary": "The US National Security Agency is considering sweeping restrictions on AI-powered cryptography research by AI companies due to concerns over AI finding encryption weaknesses. Potential rules include requiring US security clearances for sensitive cryptography work and giving the agency a first look at code-breaking findings. Google, OpenAI and Anthropic have already paused such research at the NSA's request.",
+  "why_it_matters": "Proposed restrictions on AI-backed code-breaking and cryptographic research could significantly alter how sensitive AI development is conducted and overseen, raising national security and global competitiveness questions for AI labs.",
+  "quotes": [
+    {
+      "text": "The United States National Security Agency (NSA) is weighing sweeping restrictions on AI-powered cryptography research by AI companies, ⁠amid mounting concern over ⁠the ability of AI to find weaknesses in the encryption algorithms that underpin the digital economy.",
+      "supports": "summary"
+    },
+    {
+      "text": "If the US government does attempt to require security clearances for AI-backed code-breaking work, it would represent the most stringent US restriction on cryptographic technology since the 1990s, when ​the American government tried and ultimately failed to impose controls on the use and export of many advanced ⁠encryption programs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "It highlights potential major US national security restrictions on foundational AI research capabilities, impacting frontier labs and global compliance norms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "73d13088a0f3202b7b22b3d726da6edb17ffb863f4d5117875e27c13a589302b",
+    "textChars": 6320,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:37:44.230Z",
+    "attempts": 2
+  }
+}

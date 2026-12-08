@@ -1,0 +1,57 @@
+{
+  "id": "1cc22144088b7815",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks",
+  "title": "Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks",
+  "publishedAt": "2026-12-07T15:26:39.425Z",
+  "fetchedAt": "2026-12-08T06:35:56.877Z",
+  "status": "summarised",
+  "headline": "Public policy approaches to address AI-fueled cyberattacks and ransomware",
+  "summary": "An IAPP opinion piece discusses recent UK proposed legislation prohibiting ransomware payments and mandating cyber incident reporting. It also explores broader public policy ideas to counter AI-fueled cyber threats, such as tax credits for AI-enhanced cyber defense tools, liability safe harbors, reporting harmonization, and government-driven public key infrastructure.",
+  "why_it_matters": "Organisations facing AI-driven cyberattacks must monitor emerging public policy proposals like payment bans, liability safe harbors, and reporting obligations that impact incident response and risk management strategies.",
+  "quotes": [
+    {
+      "text": "On 3 Dec., the U.K. government proposed legislation that would prohibit public sector bodies and operators of critical national infrastructure, such as hospitals, schools, power companies and railway operators, from making ransomware payments.",
+      "supports": "summary"
+    },
+    {
+      "text": "All industry verticals are currently slammed with the sharp increase in AI-fueled cyber threats.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "An expert commentary exploring high-level public policy concepts and international legislative trends concerning AI-fueled cyberattacks and ransomware payments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "4.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f406f5546349bfa9e48a28dd5a99a375f7a1df11768e62106e1d8fcfaa4f81e1",
+    "textChars": 5014,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:39:41.936Z",
+    "attempts": 1
+  }
+}

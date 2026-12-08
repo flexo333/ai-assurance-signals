@@ -1,0 +1,56 @@
+{
+  "id": "bc6cabd224d47df1",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-proposed-eu-digital-omnibus-for-ai",
+  "title": "Former AI Act negotiator Laura Caroli on the proposed EU Digital Omnibus for AI",
+  "publishedAt": "2026-10-05T16:11:13.695Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "Former EU AI Act negotiator discusses proposed Digital Omnibus changes",
+  "summary": "Former EU AI Act lead negotiator Laura Caroli examines the European Commission's proposed Digital Omnibus package on the AI Act. The package, unveiled on 19 November, proposes significant changes including a potential delay to the regulation of high-risk AI systems.",
+  "why_it_matters": "Proposed delays and modifications to high-risk AI rules in major jurisdictions like the EU directly influence global compliance baselines and strategic planning for organisations deploying automated systems.",
+  "quotes": [
+    {
+      "text": "the other proposes significant changes to the recently minted EU AI Act, including a proposed delay to the regulation of so-called high-risk AI systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "In this Privacy Advisor Podcast episode, former EU AI Act negotiator Laura Caroli examines the proposed Digital Omnibus changes to the AI Act, including a possible delay for high-risk AI rules, and how negotiations may unfold.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides expert commentary on proposed legislative amendments to a major international AI regulation, though it is a podcast discussion rather than a binding regulatory change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6e5b9260805d97857f71e4294b7012cfd4b5d5a7dc1490aace4efd925b9f3942",
+    "textChars": 1514,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:43:46.322Z",
+    "attempts": 1
+  }
+}

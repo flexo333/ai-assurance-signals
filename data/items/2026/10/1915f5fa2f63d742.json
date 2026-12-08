@@ -1,0 +1,57 @@
+{
+  "id": "1915f5fa2f63d742",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/mind-the-gap-ic-sets-expectations-for-ai-model-developers-how-this-differs-from-the-edpb",
+  "title": "Mind the gap: IC sets expectations for AI model developers, how this differs from the EDPB",
+  "publishedAt": "2026-10-14T14:27:26.199Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "UK IC sets AI developer expectations and compares approaches with EDPB",
+  "summary": "The U.K. Information Commission published an update detailing commitments from major foundation model providers and laid out new expectations for generative AI developers. It also opened a call for evidence regarding future considerations for agentic AI. The update compares U.K. approaches with those of the European Data Protection Board across five key topics, including transparency, lawful basis, data subject rights, models and personal data, and special category data.",
+  "why_it_matters": "Organisations developing foundation models must navigate differing regulatory interpretations between U.K. and EU authorities, particularly regarding how incidental collection of special category data is handled under data protection laws.",
+  "quotes": [
+    {
+      "text": "The U.K. Information Commission published 8 Oct. an update on its work with the largest foundation model providers, hailing a number of commitments regarding data protection improvements.",
+      "supports": "summary"
+    },
+    {
+      "text": "Several of the IC's expectations address issues also considered by the European Data Protection Board, allowing for a comparison of the U.K. and EU approaches.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines specific regulatory expectations and divergence between major jurisdictions regarding foundation models and privacy compliance.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "d313083d87bf976f16483095994562ce2d13972180defc78eaf4dbb7b43b73dc",
+    "textChars": 1940,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:41:49.793Z",
+    "attempts": 2
+  }
+}

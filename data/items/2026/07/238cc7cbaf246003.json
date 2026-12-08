@@ -1,0 +1,58 @@
+{
+  "id": "238cc7cbaf246003",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/project-pilot",
+  "title": "Project Pilot: Can AI models fly drones?",
+  "publishedAt": "2026-07-24T00:00:00.000Z",
+  "fetchedAt": "2026-12-08T06:36:05.097Z",
+  "status": "summarised",
+  "headline": "Anthropic evaluates frontier AI model capabilities in autonomous drone control",
+  "summary": "Anthropic and Andon Labs developed a new benchmark, Drone-Bench, to assess frontier AI models' ability to autonomously control quad-rotor drones for locate-and-follow surveillance tasks. The evaluation decomposed the objective into five sub-tasks—reconstruct, localize, navigate, detect, and follow—tested across 15 models. Findings show that newer models are increasingly able to meet or exceed human-AI team baselines in specific sub-tasks, though consistency and complex integration remain limited.",
+  "why_it_matters": "As AI models approach capability and reliability thresholds in controlling physical hardware like drones, organisations will face commercial pressure to reduce human oversight, making deliberate governance essential in domains impacting physical security and privacy.",
+  "quotes": [
+    {
+      "text": "Working again with our partners at Andon Labs , we developed a new series of demonstrations and evaluations that assess AI models’ ability to use a flying drone to autonomously perform a simple locate-and-follow task of the kind used in aerial surveillance, culminating in a new benchmark: Drone-Bench.",
+      "supports": "summary"
+    },
+    {
+      "text": "Once models pass capability and reliability thresholds (such as the human-AI team baseline we used in this experiment), there will be real pressure to treat human oversight as a cost rather than a safeguard.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides concrete empirical evaluation data from a frontier lab on dual-use AI capabilities in physical robotics, highlighting impending oversight pressures.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "4.3",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "379a80c983cc789d678cfa1f2d5617d8f2f29675ef6dce64f5e762392fb6f44f",
+    "textChars": 11823,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:48:29.820Z",
+    "attempts": 1
+  }
+}

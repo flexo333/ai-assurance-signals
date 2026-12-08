@@ -1,0 +1,55 @@
+{
+  "id": "d2f17c8623b90525",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-industry-news/development/accessibility-goes-mainstream-and-ai-agents-are-next",
+  "title": "Accessibility goes mainstream - and AI agents are next",
+  "publishedAt": "2026-10-28T06:58:34.942Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "Accessibility design as a practical enabler for AI agents and code",
+  "summary": "A conversation with GitHub head of accessibility Ed Summers highlights how web accessibility practices like semantic HTML and alt text improve usability for both humans and AI agents. The discussion notes that tools such as GitHub Copilot can incorporate accessibility requirements directly into development workflows via prompting and repository instructions, though human verification remains essential.",
+  "why_it_matters": "Organisations building or deploying software interfaces should integrate accessibility into their AI development workflows, as structured interfaces not only assist users with disabilities but also enable AI agents to navigate applications reliably.",
+  "quotes": [
+    {
+      "text": "The work that makes an interface understandable to a screen reader can also make it easier for an AI agent to use, Ed explained.",
+      "supports": "summary"
+    },
+    {
+      "text": "While the human reason for accessibility is sufficient justification in its own right, there's another return on your investment in doing so - an interface that communicates its meaning clearly has the practical benefit of making it easier for automated assistants to navigate reliably.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses operational practices for building accessible interfaces that support AI agents, but offers commentary rather than new regulation or standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "79c39838ebe1dd885bafe4c3c5e1820d9a2dcb366625feff5aa5d6b9b9a514a6",
+    "textChars": 10729,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:41:30.709Z",
+    "attempts": 2
+  }
+}

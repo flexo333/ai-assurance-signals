@@ -1,0 +1,58 @@
+{
+  "id": "ebfec635e6eb6345",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/intelligence-targeting-conventional-weapons-capabilities",
+  "title": "Measuring AI capabilities in intelligence targeting and conventional weapons",
+  "publishedAt": "2026-09-10T00:00:00.000Z",
+  "fetchedAt": "2026-12-08T06:36:05.097Z",
+  "status": "summarised",
+  "headline": "Anthropic evaluates AI capabilities in targeting and conventional weapons",
+  "summary": "Anthropic's Frontier Red Team and Threat Intelligence Team developed evaluations to measure advanced model capabilities in tactical intelligence targeting and conventional weapons software engineering. The findings demonstrate that frontier models can perform tasks previously restricted to scarce human experts, such as identity correlation, photo and text geolocation, and drone guidance code iteration. Anthropic highlights these evaluations to show the changing risk landscape and the necessity of on-platform safety measures like misuse classifiers.",
+  "why_it_matters": "These capability evaluations highlight the urgent need for robust model safeguards and deployment controls to prevent adversarial misuse in national security domains.",
+  "quotes": [
+    {
+      "text": "Anthropic’s Frontier Red Team developed new evaluations to measure AI capabilities in tactical intelligence targeting (like finding where people are based on fragmentary information) and conventional weapons development (like engineering drones to strike a moving target).",
+      "supports": "summary"
+    },
+    {
+      "text": "These evaluations show how models have become useful to actors seeking to misuse our platform for surveillance and conventional weapons development. They also show why on-platform safety measures are necessary, like the new classifiers we have implemented to block such misuse.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Provides empirical capability evaluations and red-teaming data regarding national security risks from frontier models, informing lab safety frameworks and governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "06a9163cdf2f2340054f50615228ff3228fcc47c4b936767226d012ee0144ff8",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:48:26.045Z",
+    "attempts": 1
+  }
+}

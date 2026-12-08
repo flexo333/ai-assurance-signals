@@ -1,0 +1,57 @@
+{
+  "id": "9fc879d5982ed808",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/why-ai-insights-dont-always-lead-to-business-action",
+  "title": "Why AI insights don't always lead to business action",
+  "publishedAt": "2026-12-08T04:42:14.124Z",
+  "fetchedAt": "2026-12-08T06:35:55.743Z",
+  "status": "summarised",
+  "headline": "Bridging the gap between AI insights and enterprise execution",
+  "summary": "An opinion piece argues that while generative AI can rapidly generate business insights, many organisations fail to act on them due to disconnected systems, manual verification steps, and a lack of integrated workflows. To achieve reliable AI adoption, businesses must establish dependable data foundations, clear authority boundaries, reviewable evidence, and structured approvals. The author highlights research showing that many organisations continue to use AI at a surface level without changing underlying business processes.",
+  "why_it_matters": "Organisations deploying AI must engineer robust workflow governance, connected data context, and explicit authority boundaries rather than relying on faster models alone to drive business value.",
+  "quotes": [
+    {
+      "text": "The result is a growing gap between how quickly businesses can generate insights and how effectively they can act on them.",
+      "supports": "summary"
+    },
+    {
+      "text": "This is the engineering work behind useful governance. It gives people a basis for trusting the workflow, intervening when necessary and recovering when something goes wrong.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides practical practitioner and governance commentary on operationalising enterprise AI workflows and aligning data infrastructure with AI outputs.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0e965f1cca62b95107d26a173c7898fb2f678228e2fe3676f021981fdea16e61",
+    "textChars": 9617,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:37:08.417Z",
+    "attempts": 1
+  }
+}

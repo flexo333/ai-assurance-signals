@@ -1,0 +1,58 @@
+{
+  "id": "24657512f62f4b81",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/doordash-said-hackers-used-ai-tools-to-grab-customers-details-as-australias-week-of-breaches-kept-growing",
+  "title": "DoorDash said hackers used AI tools to grab customers' details, as Australia's week of breaches kept growing",
+  "publishedAt": "2026-12-07T10:31:47.942Z",
+  "fetchedAt": "2026-12-08T06:35:58.019Z",
+  "status": "summarised",
+  "headline": "DoorDash confirms attackers used AI tools in customer data breach",
+  "summary": "Delivery giant DoorDash disclosed that unauthorised actors used AI tools to access user information, including names, email addresses, phone numbers, and delivery addresses in Australia, the US, Canada, and New Zealand. The company stated it discovered the breach in November, shut down the access, and patched affected systems. DoorDash reported that no full bank account details, payment card information, or passwords were compromised.",
+  "why_it_matters": "Organisations must recognise that the rise of AI-assisted cyber attacks changes the economics of threat execution, requiring defenders to adopt continuous exposure management and automated vulnerability patching before threat actors exploit gaps at machine speed.",
+  "quotes": [
+    {
+      "text": "In November, we discovered that unauthorised actors used AI tools to gain access to information about our users. We shut down the unauthorised access, launched an investigation, and quickly patched the affected systems",
+      "supports": "summary"
+    },
+    {
+      "text": "DoorDash's line that AI is changing how attacks happen is right. I'd just like the companies holding our data to show us how they're changing too, with more detail and fewer statements that end with \"stay vigilant\".",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights an operational cyber security incident where threat actors explicitly used AI tools to breach customer data across multiple jurisdictions including Australia, illustrating evolving AI-driven threat vectors.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "78a4af17271e145505c10e2e51eaf56a0fecb5d8475c3a0408ca6fe2f57e95cc",
+    "textChars": 14250,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:40:03.941Z",
+    "attempts": 1
+  }
+}

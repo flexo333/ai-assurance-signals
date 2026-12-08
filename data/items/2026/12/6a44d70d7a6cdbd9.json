@@ -1,0 +1,57 @@
+{
+  "id": "6a44d70d7a6cdbd9",
+  "sourceId": "adms",
+  "sourceName": "ARC Centre of Excellence for Automated Decision-Making and Society",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://admscentre.org.au/data-centre-boom",
+  "title": "You’re right to question if Australia’s laws are keeping up with the AI data centre boom",
+  "publishedAt": "2026-12-08T03:11:00.000Z",
+  "fetchedAt": "2026-12-08T06:36:02.177Z",
+  "status": "summarised",
+  "headline": "Research highlights regulatory gaps in Australia's AI data centre boom",
+  "summary": "Recent research from the ARC Centre of Excellence for Automated Decision-Making and Society examines the regulatory and environmental challenges posed by the data centre boom in Australia. The report finds that existing federal, state, and territory laws inadequately address environmental risks such as water allocation, emissions, and waste, while corporate voluntary commitments remain difficult to enforce. To bridge these gaps, the authors recommend implementing nationally consistent minimum standards, independent monitoring, and mandatory community consultations.",
+  "why_it_matters": "As Australia develops national standards for data centres, organisations relying on AI infrastructure face potential shifts toward mandatory reporting, stricter environmental performance requirements, and independent compliance oversight.",
+  "quotes": [
+    {
+      "text": "Many corporate commitments are voluntary and difficult to enforce.",
+      "supports": "summary"
+    },
+    {
+      "text": "An independent monitoring and compliance system should oversee data centre operators.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights critical regulatory and governance gaps regarding AI infrastructure and data centres in Australia, providing specific policy recommendations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1ca3d4ea024c5eceea3d19da4dbd7731c196a3305db721a5940058058b233182",
+    "textChars": 2815,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:37:17.183Z",
+    "attempts": 2
+  }
+}

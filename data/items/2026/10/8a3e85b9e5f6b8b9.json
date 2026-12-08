@@ -1,0 +1,63 @@
+{
+  "id": "8a3e85b9e5f6b8b9",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-privacy-in-the-age-of-robotics",
+  "title": "Privacy in the age of robotics: A discussion with Erin Relford",
+  "publishedAt": "2026-10-05T16:13:49.450Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "Privacy risks and design frameworks in embodied AI and robotics",
+  "summary": "An IAPP Privacy Advisor Podcast episode features Google privacy engineer Erin Relford discussing privacy risks in robotics and embodied AI. The discussion highlights how autonomous robots with embedded AI collect vast amounts of data via sensors, creating new challenges for data ethics and personal privacy that existing mitigations may fail to address.",
+  "why_it_matters": "Organisations deploying embodied AI and autonomous robotics must adopt specialized privacy frameworks because traditional privacy mitigations are often insufficient for human-robot interactions.",
+  "quotes": [
+    {
+      "text": "Erin Relford examines privacy risks in robotics and a framework for privacy-preserving design.",
+      "supports": "summary"
+    },
+    {
+      "text": "That's why she helped create a robotics privacy framework to \"promote privacy-preserving design\" in the \"responsible deployment of robotics with embedded AI.\"",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-04-25",
+      "what": "Publication date of the podcast article",
+      "quote": "Published 25 April 2025"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses emerging privacy risks and frameworks for embodied AI and robotics, serving as general professional commentary rather than binding regulation or a concrete deployment case study.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "69cb496336559f08570a9885b5df6a835752591a8a1f506950c75d52c2ef492b",
+    "textChars": 1350,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:43:17.813Z",
+    "attempts": 2
+  }
+}

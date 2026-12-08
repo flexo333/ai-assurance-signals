@@ -1,0 +1,55 @@
+{
+  "id": "2feb6d86a0473b78",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-privacy-and-machine-unlearning",
+  "title": "On privacy and machine unlearning: A discussion with Jevan Hutson",
+  "publishedAt": "2026-10-05T16:01:25.197Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "Privacy and machine unlearning techniques for AI data deletion",
+  "summary": "Machine unlearning is emerging as a suite of technical approaches to address the tension between AI training data requirements and privacy mandates like the right to be forgotten. These techniques aim to help organisations comply with data deletion requests for information already incorporated into trained AI models. The concept is increasingly relevant for practitioners and regulators navigating the intersection of AI development and data protection laws.",
+  "why_it_matters": "Machine unlearning provides a potential technical pathway for organisations to reconcile AI model training with mandatory privacy obligations such as data subject deletion requests.",
+  "quotes": [
+    {
+      "text": "One of those methods is \"machine unlearning,\" a suite of approaches to help remedy deletion requests of information that has already been used to train an AI model.",
+      "supports": "summary"
+    },
+    {
+      "text": "how its suite of techniques can add to the tool belts of practitioners and regulators alike.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights an emerging technical control for managing privacy risks in AI, relevant to compliance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "eae21b80006d45eba342d5f82cf8bdcbadf35e2e0a0860dcceb4d70165233fbf",
+    "textChars": 1111,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:44:09.367Z",
+    "attempts": 1
+  }
+}

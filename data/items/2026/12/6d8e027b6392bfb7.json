@@ -1,0 +1,55 @@
+{
+  "id": "6d8e027b6392bfb7",
+  "sourceId": "afr-financial-services",
+  "sourceName": "Australian Financial Review (Banking & Finance)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": true,
+  "url": "https://afr.com/companies/financial-services/banks-prepare-for-a-tokenised-future-20261207-p61jau",
+  "title": "Banks prepare for a tokenised future",
+  "publishedAt": "2026-12-07T03:49:38.000Z",
+  "fetchedAt": "2026-12-08T06:35:58.020Z",
+  "status": "summarised",
+  "headline": "Banks prepare for AI-driven tokenisation technology",
+  "summary": "Australian banks are updating their underlying technology infrastructure to incorporate advancements in AI-driven tokenisation. This development highlights ongoing technological modernization within the financial services sector.",
+  "why_it_matters": "Financial institutions adopting AI-driven tokenisation must ensure their underlying technology updates adhere to robust AI risk management and model validation standards.",
+  "quotes": [
+    {
+      "text": "Banks are updating their underlying technology to take advantage of developments in AI-driven tokenisation.",
+      "supports": "summary"
+    },
+    {
+      "text": "Banks are updating their underlying technology to take advantage of developments in AI-driven tokenisation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Signals a general industry shift toward AI integration in core banking technology, though operational details are limited.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "397d77f376fc6b70a05d4b37a1b32c74c242ba3694ae775badcfb41cf1dbd0ac",
+    "textChars": 107,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-08T06:40:17.511Z",
+    "attempts": 1
+  }
+}

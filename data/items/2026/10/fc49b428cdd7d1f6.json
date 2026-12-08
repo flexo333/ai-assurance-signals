@@ -1,0 +1,57 @@
+{
+  "id": "fc49b428cdd7d1f6",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-eu-enforcement-and-guidance-edpb-chair-anu-talus",
+  "title": "EU enforcement and guidance: A discussion with EDPB Chair Anu Talus",
+  "publishedAt": "2026-10-05T16:11:35.609Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "EDPB priorities in the AI era discussed with Chair Anu Talus",
+  "summary": "IAPP Editorial Director Jedidiah Bracy interviewed European Data Protection Board Chair Anu Talus about the board's priorities amid the dawn of the AI era. The discussion coincided with the eve of the release of the EU's Digital Omnibus Package, which proposes amendments to the GDPR and other digital regulations.",
+  "why_it_matters": "Organisations navigating EU digital regulations must monitor how data protection authorities coordinate enforcement and guidance across complex intersections of GDPR and AI rules.",
+  "quotes": [
+    {
+      "text": "In other words, leading the EDPB is no small task, especially in an increasingly complex digital marketplace during the dawn of the AI Era.",
+      "supports": "summary"
+    },
+    {
+      "text": "In this wide-ranging conversation, Bracy and Talus discuss the EDPB's priorities and work in these transformative times.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A podcast and interview discussing overarching regulatory priorities and upcoming legislative proposals without new binding mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f8bac7852f7d45dbff5f5c2d4ff65a710e64a67b07a6a31f52096f6e193c885d",
+    "textChars": 1029,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:43:36.051Z",
+    "attempts": 1
+  }
+}

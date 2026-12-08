@@ -1,0 +1,55 @@
+{
+  "id": "710f6d0858eb7439",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+  "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+  "publishedAt": "2026-12-07T11:21:08.000Z",
+  "fetchedAt": "2026-12-08T06:35:58.981Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights coordination efforts and technical metric proposals among leading frontier labs to slow and govern runaway model scaling.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.1"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "8dc73d9b4ade1e096ce80eee63933daa0e112146839f19fc392ca2c72ed67294",
+    "textChars": 14135,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:39:51.555Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "605195889bc98011",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/from-madrid-to-canberra-building-an-ai-ready-public-sector-20261208-p6151c",
+  "title": "From Madrid to Canberra: building an AI-ready public sector",
+  "publishedAt": "2026-12-08T01:28:29.000Z",
+  "fetchedAt": "2026-12-08T06:35:55.416Z",
+  "status": "summarised",
+  "headline": "Building an AI-ready public sector: lessons from Madrid to Canberra",
+  "summary": "The City of Madrid faced operational constraints from legacy systems and ambitions around artificial intelligence similar to the current challenges experienced by Australian agencies. These public sector organizations share common hurdles when attempting to adopt and integrate artificial intelligence technologies while bound by legacy infrastructure.",
+  "why_it_matters": "Australian public sector agencies must navigate legacy system constraints when attempting to scale and govern artificial intelligence deployments effectively.",
+  "quotes": [
+    {
+      "text": "The City of Madrid began where many Australian agencies now find themselves: operationally constrained by legacy systems, ambitious about AI, but held back.",
+      "supports": "summary"
+    },
+    {
+      "text": "The City of Madrid began where many Australian agencies now find themselves: operationally constrained by legacy systems, ambitious about AI, but held back.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "Brief standfirst commentary on public sector AI adoption challenges with no specific policy or regulatory mechanism announced.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e677cbc0c568a4c046db20c0cb8ad9074c9a151561056a5c5c99d0bdaea13825",
+    "textChars": 156,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-08T06:38:10.010Z",
+    "attempts": 1
+  }
+}

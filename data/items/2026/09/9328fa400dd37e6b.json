@@ -1,0 +1,55 @@
+{
+  "id": "9328fa400dd37e6b",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/openai-extends-cyber-access-to-ukraine-for-civilian-defense",
+  "title": "OpenAI extends cyber access to Ukraine for civilian defense",
+  "publishedAt": "2026-09-23T13:00:00.000Z",
+  "fetchedAt": "2026-12-08T06:36:04.335Z",
+  "status": "summarised",
+  "headline": "OpenAI grants Ukraine access to Daybreak program for cyber defense",
+  "summary": "OpenAI has announced it will provide the Government of Ukraine access to its Daybreak program, partnering with the Ministry of Digital Transformation to support civilian infrastructure cyber defense. The program supplies cyber defenders with advanced AI tools to identify software vulnerabilities, review code, and test fixes. OpenAI noted that European bodies such as ENISA and Poland's CERT Polska have previously used these cyber models to locate and patch vulnerabilities.",
+  "why_it_matters": "The deployment demonstrates how frontier labs are providing specialized AI capabilities for defensive cybersecurity and vulnerability management in critical infrastructure settings.",
+  "quotes": [
+    {
+      "text": "OpenAI today announced it will offer the Government of Ukraine access to its Daybreak program to support the cyber defense of civilian infrastructure.",
+      "supports": "summary"
+    },
+    {
+      "text": "Through Daybreak, public and private entities have an opportunity to strengthen their cyber defenses before emerging threats take hold.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Announcement of tool access for government cyber defense demonstrates lab policy and security tooling, but has minimal direct impact on Australian compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 4,
+    "sourceSha256": "62e26e0880ef8a98ce9f17d03c2d982ab7e2fa2d671e309dcf6cc2b695b2e707",
+    "textChars": 2671,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:46:20.713Z",
+    "attempts": 1
+  }
+}

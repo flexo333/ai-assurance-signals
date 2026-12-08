@@ -1,0 +1,63 @@
+{
+  "id": "13000720deb4eab5",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-regulating-online-safety-australia-esafety-commissioner-julie-inman-grant",
+  "title": "Regulating online safety: A chat with Australia eSafety Commissioner Julie Inman-Grant",
+  "publishedAt": "2026-10-05T16:14:03.349Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "Podcast discusses Australian online safety regulation and AI safety risks",
+  "summary": "The Privacy Advisor Podcast features Australia eSafety Commissioner Julie Inman-Grant discussing social media age gates and how artificial intelligence shapes online safety risks. The interview follows Australia's 2024 amendment to the Online Safety Act of 2021, establishing a minimum age of 16 for social media accounts. The eSafety Commissioner's agency administers these requirements alongside broader online safety mandates.",
+  "why_it_matters": "Organisations navigating Australian online safety regulations must account for how regulatory bodies like the eSafety Commissioner view the intersection of artificial intelligence and digital harms.",
+  "quotes": [
+    {
+      "text": "In this Privacy Advisor Podcast episode, Julie Inman-Grant discusses social media age gates and how AI may shape online safety risks.",
+      "supports": "summary"
+    },
+    {
+      "text": "As Australia's first eSafety Commissioner, Julie Inman-Grant, whose agency administers the Online Safety Act and the Social Media Minimum Age amendment, has been at the forefront of regulating online safety since her appointment in 2017.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-02-20",
+      "what": "Podcast publication date",
+      "quote": "Published 20 Feb. 2025"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "A podcast discussion offering high-level commentary on Australian online safety regulations and AI risks, rather than establishing new binding rules or operational controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 4,
+    "sourceSha256": "c768cfd93eb51aefebe2a4cc723d6fbc4eb1bdfe031dbbecafe414c0f5077bd3",
+    "textChars": 1455,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:43:06.382Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "4e56c7312349a760",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/ringg",
+  "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
+  "publishedAt": "2026-09-23T12:00:00.000Z",
+  "fetchedAt": "2026-12-08T06:36:05.416Z",
+  "status": "summarised",
+  "headline": "Ringg AI customer service agents deployment and evaluation case study",
+  "summary": "Voice and chat agent platform Ringg deployed OpenAI models to handle enterprise customer service interactions across voice, chat, WhatsApp, and the web. The platform utilises offline evaluations, simulated customer flows, and phased traffic rollouts to manage quality, latency, and costs. Ringg's agents now resolve up to 65% of routine customer inquiries without human intervention across various industry clients.",
+  "why_it_matters": "Organisations deploying customer-facing AI agents can utilise offline evaluations, canary deployments, and automated monitoring to ensure reliable tool use and performance in production workloads.",
+  "quotes": [
+    {
+      "text": "Ringg’s agents now handle more than 7 million connected calls each month, and its customers have an average customer satisfaction (CSAT) score of 4.8.",
+      "supports": "summary"
+    },
+    {
+      "text": "Models that pass offline testing are introduced to a small share of production traffic before rollout expands. In production, Ringg’s router monitors latency and endpoint health across regions and shifts traffic when an endpoint becomes unavailable or crosses a latency threshold.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Vendor customer deployment case study detailing operational scaling, evaluation methods, and performance metrics for AI customer service agents.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "7fb30bd2dfda330c4e3c45c2bb6640a1a60213146778d26bdca889496ca2e697",
+    "textChars": 7878,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:46:32.855Z",
+    "attempts": 2
+  }
+}

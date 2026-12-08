@@ -10,21 +10,23 @@
   "publishedAt": "2026-11-24T19:10:04.000Z",
   "fetchedAt": "2026-11-25T03:10:55.918Z",
   "status": "summarised",
-  "headline": "US school districts weigh moving from Google searches over forced AI integration",
-  "summary": "Major school districts in the United States are considering moving away from Google search engines because Google integrated AI tools that cannot be switched off without banning the search engine entirely. Google announced that search and standalone AI tools like Gemini will be automatically switched off for students from next year unless enabled by administrators. In Australia, state and federal education ministers recently agreed to restrict generative AI use in assessments, but current guidance leaves a gap regarding AI encountered through everyday search engines and applications.",
-  "why_it_matters": "Australian educational authorities face a governance gap because current ministerial restrictions do not address how embedded AI overviews in everyday search engines affect students' digital literacy and assessment integrity.",
+  "headline": "US school pushback against Google search AI raises questions for Australia",
+  "summary": "Major US school districts are considering moving away from Google search engines because Google integrated AI tools that cannot be disabled without blocking search entirely. In Australia, state and federal education ministers recently agreed to restrict generative AI in school assessments, but current guidance does not address students encountering AI through embedded search engines. Experts argue that educational software and search tools need clearer standards to ensure technology supports rather than bypasses student critical thinking.",
+  "why_it_matters": "Australian educational authorities and policymakers must address gaps in AI guidance regarding embedded search tools to ensure tech company design choices do not undermine classroom learning and critical thinking standards.",
   "quotes": [
     {
       "text": "Three major school districts in the United States are contemplating moving away from Google search engines , so students are not forced to use artificial intelligence (AI) in their daily school work.",
       "supports": "summary"
     },
     {
-      "text": "However, the digital detox doesn’t outline any specific standards about students encountering AI through search engines, social media or other applications – leaving a gap in guidance.",
+      "text": "Australia’s recommendations for companies that develop educational software do not go into specifics about how they should protect student learning, which they should.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
     "theme": "public-sector",
     "audiences": [
       "boards",
@@ -32,20 +34,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Highlights a critical policy and governance gap in Australian schools regarding unavoidable AI integration via standard search engines and educational tools.",
+    "significance": 2,
+    "significance_reason": "Highlights a governance gap in educational AI policy and digital literacy standards across Australian school systems.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
     "sourceSha256": "58091a3d27f09abc0135e43bbbb094a8ac65ae8189910a8e8c11976fb70b5108",
     "textChars": 5230,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T03:13:26.108Z",
-    "attempts": 1
+    "analysedAt": "2026-12-08T06:36:12.559Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

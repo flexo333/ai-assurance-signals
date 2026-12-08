@@ -1,0 +1,58 @@
+{
+  "id": "2a679cdd63111385",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/zurich-financial-services-australia-cuts-call-handling-time-with-ai-copilot-630542",
+  "title": "Zurich Financial Services Australia cuts call handling time with AI 'copilot'",
+  "publishedAt": "2026-12-07T20:47:00.000Z",
+  "fetchedAt": "2026-12-08T06:35:56.877Z",
+  "status": "summarised",
+  "headline": "Zurich Australia deploys contact centre AI copilot with human-in-the-loop controls",
+  "summary": "Zurich Financial Services Australia has deployed an AI copilot in its Genesys contact centre environment for an initial team, reducing average handling time by up to 19 percent and improving post-call summary quality. The firm enforces a human-in-the-loop policy requiring agents to review and check generated summaries, while also utilizing cloud monitoring tools for operational observability and troubleshooting.",
+  "why_it_matters": "Financial services firms deploying customer-facing AI agents must implement operational oversight and human-in-the-loop verification policies to ensure accuracy and manage cognitive load.",
+  "quotes": [
+    {
+      "text": "Zurich Financial Services Australia has deployed an AI copilot in its Genesys contact centre environment, cutting average handling time by up to 19 percent in its first team.",
+      "supports": "summary"
+    },
+    {
+      "text": "Rather than relying on agents writing it down whilst they're on the phone, it's going to give a nice summary at the end, and it's consistent, [but] with the Zurich human-in-the–loop policy, we also advise agents that you have to check it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Demonstrates a concrete production deployment of generative AI in a regulated Australian financial institution, highlighting specific operational metrics and human-in-the-loop governance controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a3ef6a2da63f8096dd38896cfa3def5df299f16d62e36116b2078dad078579f1",
+    "textChars": 2653,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:39:08.661Z",
+    "attempts": 1
+  }
+}

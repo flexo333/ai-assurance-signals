@@ -1,0 +1,60 @@
+{
+  "id": "d07c82707f341a11",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/enterprise-solutions/former-github-chief-launches-entire-forge-to-rethink-ai-code-review",
+  "title": "Former GitHub chief launches Entire forge to rethink AI code review",
+  "publishedAt": "2026-10-28T19:27:33.371Z",
+  "fetchedAt": "2026-12-08T06:35:59.255Z",
+  "status": "summarised",
+  "headline": "Entire platform launches with AI-focused code review and automated evaluation system",
+  "summary": "The new developer platform Entire introduces 'Trails', a system designed to replace traditional pull requests with automated evaluations for AI-generated code. It allows coding agents to score changes on every push, enabling developers to review agent traces and outcomes alongside code. The platform also includes configurable merge gates to maintain human oversight and continuous memory to store agent session history.",
+  "why_it_matters": "Organisations adopting AI coding agents must implement robust review workflows and human-in-the-loop controls to manage the risks of automated code generation, as automated evaluations alone cannot guarantee security or business compliance.",
+  "quotes": [
+    {
+      "text": "Entire is challenging GitHub with a developer platform built around coding agents, replacing conventional pull requests with automated evaluations and offering Australian repository hosting.",
+      "supports": "summary"
+    },
+    {
+      "text": "Automated evaluations can help reviewers prioritise problems, but passing an evaluation does not establish that software meets every business requirement, or is free of security flaws.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Entire’s product documentation describes configurable merge gates that can require human approval and passing continuous integration checks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "The platform introduces new tooling for governing AI-generated code, though it is a commercial product launch rather than a regulatory or industry-wide standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2f9b97f8f31a017cbb1ffc5229bd60f913318962957022f5381174ccb964f025",
+    "textChars": 5248,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:41:26.002Z",
+    "attempts": 1
+  }
+}

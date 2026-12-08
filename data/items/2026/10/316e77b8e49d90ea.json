@@ -1,0 +1,55 @@
+{
+  "id": "316e77b8e49d90ea",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-all-things-canadian-digital-policy-a-conversation-with-kris-klein",
+  "title": "All things Canadian digital policy: A conversation with Kris Klein",
+  "publishedAt": "2026-10-05T15:56:48.616Z",
+  "fetchedAt": "2026-12-08T06:35:59.358Z",
+  "status": "summarised",
+  "headline": "Canada introduces AI for All strategy and proposed privacy reforms",
+  "summary": "The Canadian government has launched its AI for All strategy, which focuses on economic growth, digital sovereignty, and trust and safety. Additionally, the government introduced Bill C-36 to reform national privacy laws and restructure the existing enforcement framework.",
+  "why_it_matters": "The introduction of a national AI strategy alongside significant privacy law reform highlights the global trend of integrating AI governance with broader digital and data protection frameworks.",
+  "quotes": [
+    {
+      "text": "In early June, the Canadian government introduced its AI for All strategy, aimed at driving economic growth, bolstering digital sovereignty and increasing trust and safety.",
+      "supports": "summary"
+    },
+    {
+      "text": "Bill C-36, which would reform the nation's privacy laws, including a restructure of its enforcement framework.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Represents a major national policy development in AI governance and privacy reform that may influence international standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e0f957757eedfe352e752d5856e2bae33b5b3f8333de0bab8a6f87e965f65cb5",
+    "textChars": 1296,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:44:22.468Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "db76c7dd82d22a7f",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/create-ai-regulatory-sandboxes-aiia-tells-sa-royal-commission",
+  "title": "Create AI regulatory sandboxes, AIIA tells SA royal commission",
+  "publishedAt": "2026-12-07T08:24:41.000Z",
+  "fetchedAt": "2026-12-08T06:36:00.543Z",
+  "status": "summarised",
+  "headline": "AIIA calls for AI regulatory sandboxes in South Australian Royal Commission submission",
+  "summary": "The Australian Information Industry Association has recommended that South Australia establish secure AI testbeds and regulatory sandboxes to let researchers and industry test AI products on government data. In its submission to the state's Royal Commission into Artificial Intelligence, the industry body suggested enabling these testbeds in locations such as Lot Fourteen and the Tonsley Innovation Precinct.",
+  "why_it_matters": "Proposals for regulatory sandboxes signal a push towards controlled environments for testing high-risk or public-sector AI deployments, which could shape future compliance and assurance frameworks for Australian organizations.",
+  "quotes": [
+    {
+      "text": "South Australia should allow researchers and industry test AI products on government data by suspending regulation and providing secure testbeds and regulatory sandboxes, the AIIA has told the state’s Royal Commission into Artificial Intelligence.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Australian Information Industry Association (AIIA) said in a submission to the royal commission that AI testbeds should be enabled in precincts such as Lot Fourteen and the Tonsley Innovation Precinct to support the state’s priority …",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "It highlights industry advocacy for regulatory sandboxes within a state royal commission inquiry, influencing potential future AI governance frameworks in Australia.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ed416d51bb85d64b461ed0fc0d4171bf4e5ade0c65faebe6d115e9ded1b66bcf",
+    "textChars": 698,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-08T06:40:15.713Z",
+    "attempts": 1
+  }
+}
