@@ -82,7 +82,7 @@ jobs:
         env:
           SINCE: ${{ github.event_name == 'pull_request' && '30' || github.event.inputs.since_days }}
           MAX_ITEMS: ${{ github.event_name == 'pull_request' && '6' || github.event.inputs.max_calls || '120' }}
-          ONLY: ${{ github.event_name == 'pull_request' && 'rba,rba-speeches,nsw-ombudsman,ovic,gradient,tpdc,law-council,meta-ai,eu-ai-office,nz-dia,ca-ised,information-age' || github.event.inputs.only }}
+          ONLY: ${{ github.event_name == 'pull_request' && 'conversation-au,mit-tr,uk-dsit,innovationaus' || github.event.inputs.only }}
           # Paced re-check of items stored under an older prompt (#31, #55): published first, a few a day.
           RECHECK: ${{ github.event_name == 'pull_request' && '0' || github.event.inputs.recheck || '5' }}
         run: node build-collect-event.mjs ${SINCE:+--since-days "$SINCE"} --max-items "$MAX_ITEMS" ${ONLY:+--only "$ONLY"} --recheck "$RECHECK" > event.json
