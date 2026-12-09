@@ -797,6 +797,8 @@ sources:
     authority: official
     jurisdiction: NZ
     homepage: https://www.digital.govt.nz/news
+    # Works from GitHub's runners, but the Sydney Lambda gets
+    # listing-unavailable (2026-12-09 dry run): see the PR #68 follow-up.
     method: listing
     listing: [https://www.digital.govt.nz/news]
     include: "^https://www\\.digital\\.govt\\.nz/news/[^/?#]+/?$"
