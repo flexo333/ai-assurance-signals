@@ -1,0 +1,65 @@
+{
+  "id": "5bde23d45e158248",
+  "sourceId": "aba",
+  "sourceName": "Australian Banking Association",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://ausbanking.org.au/aba-ceo-simon-birmingham-interview-with-2gb-the-summarys-josh-bryant-on-hardship-support-from-banks",
+  "title": "ABA CEO Simon Birmingham interview with 2GB The Summary’s Josh Bryant on hardship support from banks",
+  "publishedAt": "2026-12-09T01:24:25.000Z",
+  "fetchedAt": "2026-12-09T04:20:49.584Z",
+  "status": "summarised",
+  "headline": "ABA CEO discusses AI in banking, fraud prevention and disinformation protocols",
+  "summary": "Australian Banking Association CEO Simon Birmingham discussed how banks are adopting artificial intelligence to improve customer service, speed up loan assessments, and identify customers heading into financial difficulty. He also highlighted the dual challenge of using AI to combat scams while defending against malicious AI-generated disinformation and impersonation tactics used by criminal groups.",
+  "why_it_matters": "Banks are actively deploying AI for fraud prevention and customer identification while collaborating with regulators on disinformation protocols to protect the stability of the Australian financial system against maliciously generated online content.",
+  "quotes": [
+    {
+      "text": "Artificial intelligence is looming as one of those big technological changes where you can either sit back and have it done to you, or you can try to be in charge of how you shape and frame it for yourself.",
+      "supports": "summary"
+    },
+    {
+      "text": "what’s disinformation and why does it matter? Well, it is malicious, dangerous content falsely spread online, and in the case of banks, you can imagine a circumstance where a Russian crime gang or a state actor from another country starts to spread rumours, produce what they claim is evidence, but is actually fake evidence online, that a bank has liquidity problems",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-09",
+      "what": "Publication date of the podcast transcript",
+      "quote": "9 December 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides industry leadership commentary on AI adoption, scam mitigation, and regulatory coordination in Australian banking, but represents an interview rather than new binding rules.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "479d922480add66250b2ccb63e3b53692ebb5ec5cf4760e659adc44d5b75555a",
+    "textChars": 12254,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:22:07.664Z",
+    "attempts": 1
+  }
+}

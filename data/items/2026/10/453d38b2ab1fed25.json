@@ -1,0 +1,57 @@
+{
+  "id": "453d38b2ab1fed25",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/new-oecd-report-examines-neural-data-governance-issues",
+  "title": "New OECD report examines neural data governance issues",
+  "publishedAt": "2026-10-08T20:26:05.752Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "OECD report examines neural data governance and AI intersection",
+  "summary": "A new OECD paper explores governance strategies for neurodata as advanced artificial intelligence supercharges neurotechnology applications. The report highlights that neurodata classification varies across companies, creating distinct privacy risks and mismatched regulatory engagement, particularly between medical device regulators and data protection authorities. It outlines five overarching policy recommendations for countries to implement safeguards, emphasizing context-specific and risk-based frameworks.",
+  "why_it_matters": "Organisations and practitioners working at the intersection of AI and neurotechnology must navigate regulatory uncertainty between medical device, AI and data privacy frameworks, as a one-size-fits-all approach to neurodata governance is ineffective.",
+  "quotes": [
+    {
+      "text": "The paper features a study that engaged 16 firms that develop neurotechnologies for various applications located across six OECD countries.",
+      "supports": "summary"
+    },
+    {
+      "text": "Most companies did identify ongoing uncertainty around neurodata classification and interaction between medical device, AI and privacy frameworks as areas where greater clarity is needed.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides international research and policy recommendations on emerging neurodata and AI governance issues, but lacks direct binding legal effect for Australian entities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "40b47afd24f4b9a538741e25de1a96904372359dc3dee2b4c9b575fbe578c17b",
+    "textChars": 6351,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:25:19.860Z",
+    "attempts": 1
+  }
+}

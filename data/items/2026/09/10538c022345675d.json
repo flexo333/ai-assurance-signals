@@ -1,0 +1,58 @@
+{
+  "id": "10538c022345675d",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/building-standards-next-phase-ai",
+  "title": "Building standards for the next phase of AI",
+  "publishedAt": "2026-09-21T10:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:58.329Z",
+  "status": "summarised",
+  "headline": "OpenAI calls for global technical standards for frontier AI and recursive self-improvement",
+  "summary": "OpenAI has published a policy framework advocating for international technical standards to govern frontier AI development and recursive self-improvement. The proposal emphasizes common measurement, incident reporting protocols, and human oversight mechanisms to manage rising autonomy in AI research. It also suggests leveraging global AI safety institutes to facilitate standard-setting without replacing national legal authority.",
+  "why_it_matters": "Organisations and compliance professionals must monitor emerging international standards and safety institute networks, which aim to establish common baselines for capability measurement, risk assessment, and safeguard sufficiency across jurisdictions.",
+  "quotes": [
+    {
+      "text": "Making continued AI progress safe and beneficial will require both advances in alignment research and shared standards to guide development across labs and countries.",
+      "supports": "summary"
+    },
+    {
+      "text": "Standards provide a way for more stakeholders outside of the labs to have a say in how this technology should unfold, and a visible set of principles that can be relied on irrespective of the specific practices of any particular lab.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Outlines a major frontier AI lab's proposals for international governance standards and safety institute networks, affecting global compliance expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a22e5c5e1bc04eb99eb35450e2dac07b903088cb5ce0a1a6daf7e3bb30c94ce2",
+    "textChars": 10936,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:27:12.466Z",
+    "attempts": 2
+  }
+}

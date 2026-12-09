@@ -1,0 +1,56 @@
+{
+  "id": "f69945118e699f4c",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework",
+  "title": "AI Governance Skills Framework: Who is an AI governance professional?",
+  "publishedAt": "2026-09-30T13:33:52.827Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "IAPP Releases AI Governance Skills Framework for Workforce Definition",
+  "summary": "The IAPP has published its new AI Governance Skills Framework (AIGSF) to define and classify the AI governance workforce, drawing on survey data, job profiles, and expert input. The framework categorises AI governance work into eight types across executive functions and professional profiles. It aims to provide a common language and classification system to support education, training, and best practice exchange across organisations.",
+  "why_it_matters": "Having a common framework to describe AI governance roles can help organisations structure their teams, avoid siloed efforts, and adapt current roles to better support AI adoption.",
+  "quotes": [
+    {
+      "text": "The outcome is our new AI Governance Skills Framework. The AIGSF is our way to define and document the AI governance workforce.",
+      "supports": "summary"
+    },
+    {
+      "text": "having a common framework to describe AI governance roles can help organizations build an AI governance team or adapt current roles to better support AI adoption.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a useful professional classification and skills framework for AI governance practitioners and organisations, though it does not set binding legal or regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "5b1f2596c465ae3904ee99eda2a5370d657a36aa5daef674ef378df85b575f96",
+    "textChars": 9525,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:25:56.449Z",
+    "attempts": 2
+  }
+}

@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-24T08:00:54.000Z",
   "fetchedAt": "2026-11-25T03:11:00.105Z",
   "status": "summarised",
-  "headline": "Digital Duty of Care set to pass with AI obligations",
-  "summary": "The federal government has agreed to crossbench demands to toughen the Digital Duty of Care legislation. The upcoming laws will require AI and social media giants to prevent users from experiencing specific harms. Additionally, the legislation provides Australians with the right to sue if they believe the obligation has been breached.",
-  "why_it_matters": "Organisations operating AI and social media platforms in Australia face potential multibillion-dollar fines and direct civil liability under new online safety laws.",
+  "headline": "Digital Duty of Care legislation set to pass federal parliament",
+  "summary": "The federal government has agreed to crossbench demands to toughen the Digital Duty of Care legislation, which is expected to pass on Wednesday. The laws will require social media and AI giants to prevent users from experiencing specific harms and introduce a right for Australians to sue for breaches. Tech companies also face multibillion-dollar fines for serious breaches.",
+  "why_it_matters": "Organisations deploying AI and social media platforms must prepare for direct civil liability and massive financial penalties under new federal duties of care.",
   "quotes": [
     {
       "text": "The legislation, which is expected to pass on Wednesday, will require social media and AI giants to prevent users from experiencing specific harms, and will give Australians the right to sue if they believe the obligation has been breached.",
@@ -25,27 +25,32 @@
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
     "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
-    "significance": 4,
-    "significance_reason": "Introduces major federal legislation imposing direct liability and multibillion-dollar fines on AI and tech companies operating in Australia.",
+    "significance": 5,
+    "significance_reason": "Introduction of direct statutory duties of care and private rights of action for AI and tech platforms represents a major shift in Australian legal risk.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
     "sourceSha256": "54d2a90a143de70c08bf182158da49433d72bf69a299c9489ebbfc3054350422",
     "textChars": 655,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T03:14:53.628Z",
-    "attempts": 1
+    "analysedAt": "2026-12-09T04:21:11.851Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

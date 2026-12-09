@@ -1,0 +1,57 @@
+{
+  "id": "890ff7c3285c0ff0",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork",
+  "title": "Clinical trials, CROs and the end of 'privacy as paperwork'",
+  "publishedAt": "2026-11-18T15:18:46.755Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "GDPR operational accountability in clinical trials and automated decisions",
+  "summary": "The clinical trial industry has moved from treating the GDPR as a paperwork compliance exercise to an operational requirement that embeds accountability into trial design, data handling and automated decision-making. Regulators, patients and commercial partners now demand that data handling and automated systems be explainable, defensible and demonstrable across global networks. This shift challenges sponsors and contract research organizations to genuinely evidence compliance principles rather than rely solely on documentation.",
+  "why_it_matters": "Organisations deploying automated decision systems and handling sensitive data in regulated sectors must ensure compliance is operationalised and demonstrable in practice rather than treated as a mere paperwork exercise.",
+  "quotes": [
+    {
+      "text": "The GDPR was initially viewed as a compliance exercise — creating privacy notices, consent forms and data processing agreements. It has since become something much more operational, embedding accountability throughout trial design, site management, data handling and automated decision-making.",
+      "supports": "summary"
+    },
+    {
+      "text": "Patients, regulators and commercial partners now expect data to be explainable, defensible and demonstratable, not just a lawful paper exercise.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides commentary on the operationalisation of data accountability and automated decision-making frameworks, relevant broadly to privacy and AI risk practitioners.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "63516355cd8ec0295b5a9e6fbc5a5736fba75c7344cb8dfe347c58c20c7e1b35",
+    "textChars": 1652,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:24:38.469Z",
+    "attempts": 1
+  }
+}

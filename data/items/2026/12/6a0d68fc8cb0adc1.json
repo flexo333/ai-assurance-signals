@@ -1,0 +1,57 @@
+{
+  "id": "6a0d68fc8cb0adc1",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/canva-unveils-cora-the-single-ai-agent-it-built-after-pausing-its-biggest-launch-ever",
+  "title": "Canva unveils Cora, the single AI agent it built after pausing its biggest launch ever",
+  "publishedAt": "2026-12-08T22:13:32.827Z",
+  "fetchedAt": "2026-12-09T04:20:51.065Z",
+  "status": "summarised",
+  "headline": "Canva unveils Cora AI agent after pausing rollout over cost and quality",
+  "summary": "Canva has unveiled Cora, a new single AI agent designed to work across multiple design formats after pausing its Canva AI 2.0 rollout due to soaring compute costs and quality issues. The new architecture combines in-house models, a single-agent platform, and full API exposure of the product. The rollout has begun globally in stages.",
+  "why_it_matters": "Canva's experience highlights the operational cost pressures and unit economics challenges faced by software providers scaling agentic AI systems in production.",
+  "quotes": [
+    {
+      "text": "Eight months after slowing the Canva AI 2.0 rollout because it cost too much to run, Canva says it has rebuilt its AI stack, and Cora is the result: one agent that works across every Canva design type, at what the company claims is a fraction of the old cost.",
+      "supports": "summary"
+    },
+    {
+      "text": "PitchBook Analyst, Derek Hernandez, summed up the underlying issue for Fortune: AI ends the near-zero marginal cost per user that made software-as-a-service such a lovely business. Every prompt costs money, and the more people love your AI, the more it costs you.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Major platform re-architecture and deployment addressing AI unit economics and agentic capability by a leading Australian tech company.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "224ea044e937922bd3c9fd2578dfda385beaaf92c7aaf1834c3f0a0665ad000c",
+    "textChars": 19953,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:22:35.714Z",
+    "attempts": 2
+  }
+}

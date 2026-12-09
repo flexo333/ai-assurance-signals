@@ -1,0 +1,53 @@
+{
+  "id": "c0508502a608855f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-software/with-dext-s-ai-your-accounting-software-can-tell-a-credit-card-purchase-is-a-flat-white-not-fuel",
+  "title": "With Dext’s AI your accounting software can tell a credit card purchase is a flat white, not fuel",
+  "publishedAt": "2026-12-08T08:12:24.940Z",
+  "fetchedAt": "2026-12-09T04:20:52.844Z",
+  "status": "summarised",
+  "headline": "Dext updates AI bookkeeping features with audit trails and read-only AI connector",
+  "summary": "Accounting automation provider Dext uses small language models and human correction data to automate ledger coding while maintaining audit trails. Its recent AI Connector gives read-only access to financial data via external AI assistants like Claude, ChatGPT, and Microsoft Copilot. The company is also expanding its AI capabilities and bill payment offerings into the Australian market.",
+  "why_it_matters": "Organisations adopting accounting automation must ensure that AI-driven data categorization maintains full audit trails and read-only boundaries to protect the integrity of financial records.",
+  "quotes": [
+    {
+      "text": "The bookkeeper can review each suggestion, or let Dext apply the instruction automatically. Whatever is chosen, there’s a full audit trail.",
+      "supports": "summary"
+    },
+    {
+      "text": "It can’t approve a bill or change an entry. You can be assured of the integrity of your financial data.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "Product updates for financial accounting automation software with built-in audit trails and read-only controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "41fded5cc7157e5c32b6ba30ea4d84e0f6df25f14dcaf5f1d1e1a4a435b23c28",
+    "textChars": 7203,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:23:57.939Z",
+    "attempts": 1
+  }
+}

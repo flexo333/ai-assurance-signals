@@ -1,0 +1,58 @@
+{
+  "id": "63bd80bcba2d8f59",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-profiles-assurance",
+  "title": "AI Governance Professional Profiles: Assurance",
+  "publishedAt": "2026-09-30T18:19:05.789Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "IAPP Outlines AI Governance Assurance Profiles and Skills",
+  "summary": "The IAPP has published professional profile guidance for AI assurance roles, highlighting the need to distinguish between technical evaluators and management system auditors. Technical roles require knowledge of AI architecture and model training, whereas management assessors focus on internal and external policy requirements. These assurance functions deliver objective evaluation across the AI life cycle to ensure compliance and regulatory alignment.",
+  "why_it_matters": "Organisations must clearly define distinct skill sets for technical AI auditors versus management system reviewers when structuring their second and third lines of defence for AI governance.",
+  "quotes": [
+    {
+      "text": "Assurance is an increasingly important function that foundational model developers and policy experts alike are identifying as a need.",
+      "supports": "summary"
+    },
+    {
+      "text": "These assurance functions require different degrees of knowledge. Those working on technical assessments and audits need to understand AI architecture, model training and data processing, whereas management systems assessors and auditors need greater familiarity with internal and external policy requirements and appropriate process and decision-making structures.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides useful professional practice guidance for structuring AI assurance and audit functions, but does not introduce new legal or regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "456a91d950105096d12f9163891997e3b4b16c4432624c5ff159a960b9d58d41",
+    "textChars": 2095,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:25:47.783Z",
+    "attempts": 1
+  }
+}

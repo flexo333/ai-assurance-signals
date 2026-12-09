@@ -1,0 +1,64 @@
+{
+  "id": "73461b3e97af0d93",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+  "title": "Introducing GPT-6 Sol and Luna",
+  "publishedAt": "2026-09-22T18:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:56.590Z",
+  "status": "summarised",
+  "headline": "OpenAI releases GPT-6 Sol and Luna with lower API pricing and alignment updates",
+  "summary": "OpenAI has expanded its GPT-6 model family by introducing GPT-6 Sol and GPT-6 Luna, offering improved cost efficiency, professional work capabilities, coding performance, and factuality compared to prior versions. The models feature a 50 percent price reduction for API users alongside enhanced prompt caching and updated alignment evaluations. They are available immediately across multiple user tiers and via the API.",
+  "why_it_matters": "Organisations building and scaling AI agents can leverage lower API pricing and improved prompt caching to reduce operational costs for complex workflows.",
+  "quotes": [
+    {
+      "text": "That’s why we’re expanding the GPT‑6 universe with GPT‑6 Sol and GPT‑6 Luna. GPT‑6 Astra introduced a new generation of intelligence—these models help distribute the benefits of that intelligence by advancing the frontier on cost efficiency.",
+      "supports": "summary"
+    },
+    {
+      "text": "Alongside lower token prices, we’re helping developers building on GPT‑6 save more on the context their applications reuse. We’ve improved prompt caching for GPT‑6 to deliver higher cache hit rates by default, helping agents reuse more context, respond faster, and benefit from discounts of 90% on cached input-token reads.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-17",
+      "what": "Update on OpenAI's newest models for professional work",
+      "quote": "Update on November 17, 2026 : Learn about OpenAI's newest models for professional work: GPT‑6.2 Astra and Sol"
+    },
+    {
+      "date": "2026-09-29",
+      "what": "Update on OpenAI's latest model: GPT-6.1 Sol",
+      "quote": "Update on September 29, 2026: Learn about OpenAI's latest model: GPT‑6 .1 Sol"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Release of new AI models with cost reductions and performance updates, but no direct change to legal or regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "f2f10e4ed341d2dc7a43a2d428314f6283aca9ea4f252254ca58e9e2412ae20c",
+    "textChars": 9977,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:26:40.697Z",
+    "attempts": 1
+  }
+}

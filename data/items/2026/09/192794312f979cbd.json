@@ -1,0 +1,58 @@
+{
+  "id": "192794312f979cbd",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/astra-for-law",
+  "title": "Introducing Astra for Law",
+  "publishedAt": "2026-09-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:59.224Z",
+  "status": "summarised",
+  "headline": "OpenAI introduces Astra for Law with legal-specific controls and tools",
+  "summary": "OpenAI has announced Astra for Law, combining its GPT-6 Astra model with a legal search index, custom instructions, and integrations designed for professional legal work. The offering includes a Trusted Access Program featuring Zero Data Retention on the API and exclusion from human review for ChatGPT Enterprise usage. OpenAI is collaborating with law firms on governance features such as information permissions, ethical walls, and client instructions.",
+  "why_it_matters": "Law firms adopting frontier legal AI tools must implement specialized governance controls, including zero data retention and ethical walls, to protect confidential client information.",
+  "quotes": [
+    {
+      "text": "We are also expanding our work on privacy and governance to give law firms specific controls for confidential client work.",
+      "supports": "summary"
+    },
+    {
+      "text": "Law firms need to protect client confidences and control how AI is used in their practice.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a major product and partner ecosystem launch for legal workflows with specific privacy and governance controls, but it does not alter regulatory or legal obligations directly.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "3.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6dc1d1e14675f55ffde2382e636e762d318407be7eabd6330bf5d7cb990f981a",
+    "textChars": 9575,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:27:47.867Z",
+    "attempts": 1
+  }
+}

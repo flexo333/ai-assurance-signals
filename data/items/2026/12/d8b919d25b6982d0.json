@@ -1,0 +1,61 @@
+{
+  "id": "d8b919d25b6982d0",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "publishedAt": "2026-12-08T14:20:38.000Z",
+  "fetchedAt": "2026-12-09T04:20:55.466Z",
+  "status": "summarised",
+  "headline": "Google DeepMind launches Nano Banana 3 with SynthID and C2PA credentials",
+  "summary": "Google DeepMind has introduced Nano Banana 3, an image generation and editing model featuring precise spatial understanding, object isolation, native layering, and multi-turn consistency. The release incorporates built-in provenance controls, applying both an imperceptible SynthID watermark and C2PA Content Credentials to every generated or edited image to verify origin and edit history.",
+  "why_it_matters": "Organisations adopting advanced image generation models must implement technical verification mechanisms like watermarking and provenance standards to track content origins and maintain transparency.",
+  "quotes": [
+    {
+      "text": "Every image generated or edited with Nano Banana 3 carries our imperceptible SynthID watermark and C2PA Content Credentials , making it possible to see a visual’s origin and edit history.",
+      "supports": "summary"
+    },
+    {
+      "text": "As image models become more capable, we believe it’s critical to give people the tools they need to verify whether an image was created or edited with AI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-08",
+      "what": "Nano Banana 3 release announcement",
+      "quote": "Dec 08, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduction of a frontier image model with built-in SynthID watermarking and C2PA credentials, representing good practice in provenance tooling but primarily a commercial product release.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e945f4bc9afb25a0ad98b96a451f643b15c95b139f7dd6fc14d27adc5907bfaa",
+    "textChars": 6842,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:23:21.087Z",
+    "attempts": 2
+  }
+}

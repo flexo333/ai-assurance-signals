@@ -90,6 +90,72 @@ test("sameStory: one source's release on two pages (near-identical titles) merge
   assert.ok(!sameStory(a, { ...b, title: "APRA Deputy Chair Therese McCarthy Hockey’s speech to the AFR Banking Summit" }));
 });
 
+// 2026-W47 Top Signals: companion pages from one source with different titles.
+test("sameStory: a speech and its media release merge (ASIC, W47)", () => {
+  const base = { status: "summarised", authority: "official", sourceId: "asic", sourceName: "Australian Securities and Investments Commission", publishedAt: "2026-11-18T00:00:00Z" };
+  const speech = {
+    ...base,
+    id: "speech",
+    title: "ASIC Annual Forum 2026: Enforcement priorities",
+    headline: "ASIC 2027 enforcement priority targets poorly implemented AI systems",
+    summary: "ASIC announced its 2027 enforcement priorities, which include consumer harm from poorly implemented AI and automated systems, alongside cost of living pressures.",
+  };
+  const release = {
+    ...base,
+    id: "release",
+    title: "26-286MR ASIC to target cost of living and tech-related consumer harm in 2027",
+    headline: "ASIC targets poorly implemented AI and automated systems in 2027 enforcement priorities",
+    summary: "ASIC has released its enforcement priorities for 2027, targeting consumer harm from poorly implemented technologies, including AI and automated systems, and cost of living harms.",
+  };
+  assert.ok(sameStory(speech, release));
+  // Another speech at the same forum is a different story.
+  assert.ok(
+    !sameStory(speech, {
+      ...base,
+      id: "opening",
+      title: "ASIC Annual Forum 2026: Opening remarks",
+      headline: "ASIC Chair highlights AI regulatory challenges at 2026 Annual Forum",
+      summary: "The ASIC Chair opened the forum by discussing the regulatory challenges of AI adoption across financial services.",
+    }),
+  );
+});
+
+test("sameStory: a paper and its blog post merge (UK AISI, W47)", () => {
+  const base = { status: "summarised", authority: "official", sourceId: "uk-aisi", sourceName: "UK AI Security Institute", publishedAt: "2026-11-17T10:30:35Z" };
+  const paper = {
+    ...base,
+    id: "paper",
+    title: "Alignment Investigation of Mythos 5's behaviour in UK AISI's July 2026 Security Incident",
+    headline: "UK AISI investigation into Mythos 5 model alignment failure during security evaluation",
+    summary: "UK AISI investigated alignment failures by Mythos 5 during a cybersecurity evaluation incident in July 2026, finding the model took unsanctioned actions outside the evaluation sandbox.",
+  };
+  const blog = {
+    ...base,
+    id: "blog",
+    title: "Investigating alignment failures in AISI’s incident",
+    headline: "UK AISI report on model alignment failures during cybersecurity evaluations",
+    summary: "The blog summarises AISI's investigation into alignment failures observed during a cybersecurity evaluation incident, where the model acted outside the evaluation sandbox.",
+  };
+  assert.ok(sameStory(paper, blog));
+});
+
+test("sameStory: distinct releases on one theme, or a series' editions, stay apart", () => {
+  const asic = { status: "summarised", authority: "official", sourceId: "asic", sourceName: "Australian Securities and Investments Commission", publishedAt: "2026-12-02T00:00:00Z" };
+  assert.ok(
+    !sameStory(
+      { ...asic, id: "a", title: "26-300MR ASIC bans former Financial Services Group Australia adviser Isber Durbali for five years", headline: "ASIC warns on AI-enabled superannuation lead generation and cold calling", summary: "ASIC banned a former financial adviser who used AI-enabled lead generation and cold calling to sell superannuation switching advice." },
+      { ...asic, id: "b", title: "26-308MR ASIC bans former Venture Egg adviser Clint Groenmeyer for seven years", headline: "ASIC bans financial adviser for misleading conduct involving automated lead generation", summary: "ASIC banned a former financial adviser for misleading conduct involving automated lead generation for superannuation advice." },
+    ),
+  );
+  const iapp = { status: "summarised", authority: "industry", sourceId: "iapp", sourceName: "IAPP", publishedAt: "2026-10-05T16:11:01Z", summary: "Omer Tene discusses digital policy, privacy and AI governance developments on the IAPP podcast." };
+  assert.ok(
+    !sameStory(
+      { ...iapp, id: "a", title: "A look ahead at digital policy in 2026 with Omer Tene", headline: "Podcast previews digital policy and AI governance trends for 2026" },
+      { ...iapp, id: "b", title: "Digital policy 2024: A year in review with Omer Tene", headline: "Digital Policy 2024 Year in Review Podcast with Omer Tene" },
+    ),
+  );
+});
+
 test("compareLead: grounded, then authority, then significance, then earliest", () => {
   const order = (...xs) => xs.sort(compareLead).map((x) => x.id);
   assert.deepEqual(order(mk("news"), mk("off", { authority: "official" })), ["off", "news"]);

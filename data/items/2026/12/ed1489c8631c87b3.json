@@ -1,0 +1,58 @@
+{
+  "id": "ed1489c8631c87b3",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/vulnerability-response-with-ai",
+  "title": "Scaling a coordinated response to critical vulnerabilities",
+  "publishedAt": "2026-12-08T18:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:52.571Z",
+  "status": "summarised",
+  "headline": "OpenAI details AI use in coordinating responses to critical software vulnerabilities",
+  "summary": "OpenAI describes using its Codex and Daybreak models to trace vulnerabilities across products, assess exposure, and test temporary protections prior to public patching. The initiative involves coordinating security researchers, software vendors, and agencies such as CISA to manage complex software flaws like NemesIIS. OpenAI has expanded model access for trusted researchers and security organizations to accelerate defensive patching.",
+  "why_it_matters": "Organisations must account for the accelerating discovery of legacy software vulnerabilities driven by AI tools, which compresses the window for defenders to assess exposure and apply patches.",
+  "quotes": [
+    {
+      "text": "Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready.",
+      "supports": "summary"
+    },
+    {
+      "text": "Attackers will increasingly have access to these capabilities, too. That gives defenders a narrowing window to get ahead.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Illustrates frontier lab practices and collaborative security tooling for vulnerability response, but establishes no direct legal or regulatory requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b8f901177205df6ac1b86e4c4aed21dc6c452f61fb55ed5e2b99dab00a9a2354",
+    "textChars": 5283,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:22:58.342Z",
+    "attempts": 1
+  }
+}

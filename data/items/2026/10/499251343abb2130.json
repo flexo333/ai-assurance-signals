@@ -1,0 +1,53 @@
+{
+  "id": "499251343abb2130",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/podcast-social-media-and-ais-impact-on-childrens-neurological-development",
+  "title": "Social media and AI's impact on children's neurological development: A conversation with Alyson Stoner",
+  "publishedAt": "2026-10-05T15:58:53.231Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "IAPP Podcast discusses social media and AI impact on children",
+  "summary": "An IAPP podcast interview with mental health advocate Alyson Stoner explores the effects of social media and emerging AI systems on children's neurological development and online safety. The discussion highlights growing international legislative actions, such as Australia's age-based restrictions on social media platforms, alongside legal shifts in platform accountability.",
+  "why_it_matters": "Organisations deploying consumer-facing AI and social media platforms must monitor tightening global legislative restrictions and rising legal liabilities regarding children's online safety and wellbeing.",
+  "quotes": [
+    {
+      "text": "As artificial intelligence marches its steady pace into our day-to-day lives, the safety and privacy of children online continues to be a major concern for several governments and legislatures around the world.",
+      "supports": "summary"
+    },
+    {
+      "text": "In the U.S., a landmark jury verdict found Meta and YouTube liable for negligently designing systems that were addictive and caused mental health distress to a minor.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "General discussion and commentary on child safety trends rather than a new regulatory binding instrument or technical assurance standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "87781f9b4cbbe3de1989ef872ae30c29e6fcfef7b6086009a689d7ef4b1167e2",
+    "textChars": 1619,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:25:28.731Z",
+    "attempts": 1
+  }
+}

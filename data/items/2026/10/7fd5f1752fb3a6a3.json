@@ -1,0 +1,56 @@
+{
+  "id": "7fd5f1752fb3a6a3",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/applying-the-minimization-principle-to-ai-governance",
+  "title": "Applying the minimization principle to AI governance",
+  "publishedAt": "2026-10-01T14:39:02.568Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "Applying data minimization principles to operational AI governance",
+  "summary": "Organizations often apply one-size-fits-all blueprints and uncoordinated oversight to AI initiatives, creating friction and slowing delivery. To address this, leadership must recognize that AI governance cannot be static and should adapt to the specific risk and role of each use case. Borrowing from privacy engineering, organisations can adopt a principle of governance minimization to align oversight directly with operational needs.",
+  "why_it_matters": "Risk and compliance professionals can streamline oversight by tailoring AI governance frameworks to specific use cases and roles rather than imposing heavy, uncoordinated blueprints.",
+  "quotes": [
+    {
+      "text": "When a new AI initiative arises, the immediate response is to introduce overlapping steps and processes of uncoordinated oversight with \"too many cooks in the kitchen,\" where multiple departments add excessive, protective parameters out of caution rather than strategic alignment.",
+      "supports": "summary"
+    },
+    {
+      "text": "Just as privacy engineering dictates to process only the data that is necessary for a specific purpose, organizations might benefit from a model of \"governance minimization.\"",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a strategic commentary on streamlining AI governance models, but introduces no new binding legal, regulatory, or technical standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "acd24ce229c7f297521f3e9688aeb3c425436be47823e75c2ac5a654dfc89354",
+    "textChars": 1868,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:25:42.880Z",
+    "attempts": 1
+  }
+}

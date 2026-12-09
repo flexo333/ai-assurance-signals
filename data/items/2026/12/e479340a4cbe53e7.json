@@ -1,0 +1,62 @@
+{
+  "id": "e479340a4cbe53e7",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/banks-open-the-door-to-12-homegrown-ai-startups",
+  "title": "Banks open the door to 12 homegrown AI startups",
+  "publishedAt": "2026-12-08T09:57:15.000Z",
+  "fetchedAt": "2026-12-09T04:20:53.365Z",
+  "status": "summarised",
+  "headline": "Banks and startups join federal AI accelerator program",
+  "summary": "Twelve Australian artificial intelligence startups have been selected for a federally funded accelerator program intended to encourage major Australian banks to adopt homegrown technology. The initial cohort features ASX-listed SCX.ai and the AI governance startup Aigentsphere, co-founded by former Optus executive Kelly Bayer Rosmarin.",
+  "why_it_matters": "Australian financial institutions and risk professionals should monitor how federally backed accelerator programs drive the adoption of local AI governance and technology startups in highly regulated sectors.",
+  "quotes": [
+    {
+      "text": "Twelve Australian AI startups will take part in a federally funded accelerator program designed to get some of Australia’s biggest banks to dip their toes into homegrown technology.",
+      "supports": "summary"
+    },
+    {
+      "text": "The first intake of companies in the Buy Australian AI Partnership accelerator, announced on Tuesday, includes ASX-listed SCX.ai and Aigentsphere, the AI governance startup co-founded by former Optus boss Kelly Bayer Rosmarin.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-08",
+      "what": "Announcement of the accelerator program intake",
+      "quote": "8 December 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights a federal accelerator connecting Australian banks with local AI and governance startups, though operational deployment details remain limited.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "d0c2be66ae4871c8cec2a39032a08d8283cb8ed3e0d0fe5e80eb2b91f251432a",
+    "textChars": 678,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:23:53.269Z",
+    "attempts": 1
+  }
+}

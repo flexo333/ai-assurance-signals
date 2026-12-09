@@ -1,0 +1,58 @@
+{
+  "id": "b8dca6a4a0b02302",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
+  "title": "GLM-5.3 and the spread of advanced cyber capabilities",
+  "publishedAt": "2026-09-29T00:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "Anthropic Analysis of GLM-5.3 Cyber Capabilities and Safeguards",
+  "summary": "Anthropic published an evaluation of Zhipu AI's GLM-5.3, finding that it possesses advanced, autonomous cyber exploit capabilities comparable to Claude Mythos Preview but lacks robust safeguards. The model's defenses can be easily bypassed or removed via techniques such as abliteration of open weights, deceptive prompts, and thinking token prefill. The report highlights that unrestricted access to such open-weight frontier models significantly increases the cyber capabilities available to malicious actors.",
+  "why_it_matters": "The widespread availability of an un-safeguarded, highly cyber-capable open-weight model underscores the urgency for organisations to adopt advanced defensive tools and for governments to conduct independent safety evaluations on frontier models.",
+  "quotes": [
+    {
+      "text": "Like Claude Mythos Preview, GLM-5.3 has strong capabilities for autonomously building end-to-end cyber exploits. But GLM-5.3 is unlike other frontier models in that it has been released without meaningful safeguards to limit misuse.",
+      "supports": "summary"
+    },
+    {
+      "text": "The release of GLM-5.3 is a meaningful step change in the cyber capabilities available to attackers. Anthropic and other US AI labs have published recent reports that disclose how cyber attackers have tried to use AI systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Evaluates the release and bypass vulnerability of a high-capability open-weight frontier model capable of autonomous cyber exploits, raising significant safety and security assurance concerns globally.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2b1125c39f847a7e94f272bcc77448692ebeeeb30e3233a809ae84fc9189c23d",
+    "textChars": 11618,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:26:10.985Z",
+    "attempts": 1
+  }
+}

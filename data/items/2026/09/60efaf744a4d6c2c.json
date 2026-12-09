@@ -1,0 +1,58 @@
+{
+  "id": "60efaf744a4d6c2c",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/priorities-principles-third-party-assessments",
+  "title": "Priorities and principles for effective third party assessments",
+  "publishedAt": "2026-09-22T00:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:57.462Z",
+  "status": "summarised",
+  "headline": "OpenAI Publishes Priorities and Principles for Third-Party AI Assessments",
+  "summary": "OpenAI has published its framework of priorities and principles for conducting independent third-party technical safety assessments of frontier AI models. The document outlines four core priority areas: independent assessment of safety cases, evaluation of critical safeguards, assessment of capability evaluations, and independent investigation of critical misalignment incidents. It also establishes seven governing principles covering scoped claims, proportionate access, transparent methodology, expertise, security, actionable findings, and responsible publication.",
+  "why_it_matters": "Organisations governing frontier AI development must establish rigorous, independent third-party assessment mechanisms with shared international standards to validate safety claims and test safeguards under realistic conditions.",
+  "quotes": [
+    {
+      "text": "Frontier AI labs carry an immense responsibility in training, evaluating, and deploying models safely. Third party assessments are a critical part of balancing that responsibility, expanding opportunities for input on AI safety, keeping the world informed, and keeping labs accountable to clear and independently supported safety claims.",
+      "supports": "summary"
+    },
+    {
+      "text": "Making these assessments effective requires strong independence mechanisms, scientific rigor, robust security practices, and clear responsibilities. Labs have a responsibility to enable meaningful scrutiny while protecting sensitive information.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Sets out a structured governance approach for independent third-party safety assessments of frontier AI models, influencing emerging international standards for AI accountability.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6974cf07ab5774a0e95a9340dcfe68bc4aee303585926f83fb7fe4a3879c1714",
+    "textChars": 13697,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:26:49.602Z",
+    "attempts": 1
+  }
+}
