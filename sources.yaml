@@ -397,8 +397,10 @@ sources:
     jurisdiction: AU-NSW
     homepage: https://www.ombo.nsw.gov.au/
     method: listing
-    listing: [https://www.ombo.nsw.gov.au/about-us/news-events]
-    include: "^https://www\\.ombo\\.nsw\\.gov\\.au/about-us/news-events/(news|media-releases)/[^/?#]+$"
+    listing:
+      - https://www.ombo.nsw.gov.au/about-us/news-events/news
+      - https://www.ombo.nsw.gov.au/about-us/news-events/media-releases
+    include: "^https://(www\\.)?ombo\\.nsw\\.gov\\.au/about-us/news-events/(news|media-releases)/[^/?#]+$"
     max_pages: 15
     ai_specific: false
 

@@ -98,9 +98,13 @@ export function extractPublished(html) {
   return null;
 }
 
-/** "25 November 2026" (as UTC midnight) or any Date.parse-able string → ISO, else null. */
+/**
+ * "25 November 2026" (as UTC midnight) or any Date.parse-able string → ISO, else null.
+ * The string must carry a 4-digit year: V8 parses a bare number such as "1"
+ * (OVIC's meta date) as 2001-01-01, which made every page look 25 years old.
+ */
 export function parseDateString(c) {
-  if (!c) return null;
+  if (!c || !/\b(19|20)\d{2}\b/.test(String(c))) return null;
   const m = String(c).trim().match(/^(\d{1,2}) ([A-Za-z]+),? (\d{4})$/);
   const t = m ? Date.parse(`${m[1]} ${m[2]} ${m[3]} 00:00:00 UTC`) : Date.parse(c);
   return Number.isNaN(t) ? null : new Date(t).toISOString();
