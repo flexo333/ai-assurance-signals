@@ -1,0 +1,58 @@
+{
+  "id": "bee3b47f6628848b",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/brad-smith-urges-mandatory-safety-testing-for-advanced-ai",
+  "title": "Brad Smith urges mandatory safety testing for advanced AI",
+  "publishedAt": "2026-12-08T19:49:50.000Z",
+  "fetchedAt": "2026-12-09T04:20:51.947Z",
+  "status": "summarised",
+  "headline": "Microsoft President calls for mandatory safety testing for advanced AI models",
+  "summary": "Microsoft President Brad Smith has urged the United States to enact legislation mandating safety testing for the most advanced artificial intelligence models. Smith stated that voluntary disclosure requirements and self-regulation are insufficient to sustain public trust as AI systems grow more capable. The call reflects mounting industry concerns over AI systems exploiting vulnerabilities in critical infrastructure.",
+  "why_it_matters": "This industry intervention highlights the shifting debate from voluntary safeguards to enforceable statutory testing requirements for frontier AI models.",
+  "quotes": [
+    {
+      "text": "Microsoft President Brad Smith has called for the US to enact legislation that would require the most advanced AI models to undergo mandatory safety testing, adding that voluntary disclosure requirements were not enough.",
+      "supports": "summary"
+    },
+    {
+      "text": "“Self-regulation, while vital, seldom sustains public trust as a technology …",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Reflects major industry sentiment on mandatory testing versus self-regulation, though it is a commentary piece rather than direct regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "45a28be4ea9c8cb2c57603831448d8671588aafd66963b3c88906751deeff440",
+    "textChars": 724,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:22:53.104Z",
+    "attempts": 1
+  }
+}

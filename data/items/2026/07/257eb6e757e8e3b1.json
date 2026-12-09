@@ -1,0 +1,57 @@
+{
+  "id": "257eb6e757e8e3b1",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-iapp-europe-dsa-and-dma-enforcement-return-of-csam-detection",
+  "title": "Notes from the IAPP Europe: DSA and DMA enforcement, return of CSAM detection",
+  "publishedAt": "2026-07-30T16:09:58.299Z",
+  "fetchedAt": "2026-12-09T04:20:58.066Z",
+  "status": "summarised",
+  "headline": "EU AI Omnibus bans generative CSAM and nonconsensual sexualized imagery",
+  "summary": "The AI Omnibus entered into force on 27 July and introduced a ban on AI systems designed to generate nonconsensual sexualized imagery and child sexual abuse material. This prohibition is scheduled to take effect on 2 December. In addition to this AI-specific development, European regulatory updates included ongoing enforcement actions under the Digital Services Act and Digital Markets Act.",
+  "why_it_matters": "Organisations developing or deploying AI systems must prepare for strict new prohibitions on generative capabilities related to nonconsensual sexualized content and child sexual abuse material taking effect in December.",
+  "quotes": [
+    {
+      "text": "the AI Omnibus , which entered into force 27 July, introduced a ban on AI systems designed to generate nonconsensual sexualized imagery and CSAM. This prohibition takes effect 2 Dec.",
+      "supports": "summary"
+    },
+    {
+      "text": "the AI Omnibus , which entered into force 27 July, introduced a ban on AI systems designed to generate nonconsensual sexualized imagery and CSAM. This prohibition takes effect 2 Dec.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Introduces specific statutory prohibitions on harmful AI generation capabilities with defined enforcement timelines.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "b22ce23a563867f1a4e2d09dba0c85e1e9778c07ab6ce13ac4371e6a8cf04591",
+    "textChars": 4624,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:28:04.781Z",
+    "attempts": 2
+  }
+}

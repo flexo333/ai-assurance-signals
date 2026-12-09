@@ -1,0 +1,55 @@
+{
+  "id": "25c700d019db88de",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/yes-claude-can-do-nine-loops",
+  "title": "Claude computes a nine-loop amplitude in N=4 super-Yang-Mills",
+  "publishedAt": "2026-09-25T00:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "Claude completes nine-loop theoretical physics calculation autonomously",
+  "summary": "Researchers at Anthropic used a structured Claude Science harness to compute a nine-loop scattering amplitude in planar N=4 super Yang-Mills physics. The system executed the complex computational recipe autonomously over a week using standard cloud CPU resources. The result was subsequently validated by independent domain experts.",
+  "why_it_matters": "Organisations should note that frontier AI models can now execute complex, multi-step scientific and technical workflows autonomously and reliably without external intervention.",
+  "quotes": [
+    {
+      "text": "True to the spirit of the challenge, they didn’t use millions of dollars in computer power. They used Fable 5.1, working within Claude Science , a platform scientists can pay to use.",
+      "supports": "summary"
+    },
+    {
+      "text": "I’m not sure that surprises me, at this point. But if you didn’t know it could do that because you’re still thinking of AI as so error-prone that it’s unusable, then this should be your takeaway: It can do this kind of thing reliably now.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates autonomous execution of complex, error-sensitive technical workflows by frontier models, raising questions about verification and reliability.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "87c3a706250997e302aa5fa0c08460553b5f6d6448f77ddc518ccfab357eda6a",
+    "textChars": 19493,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:26:15.145Z",
+    "attempts": 1
+  }
+}

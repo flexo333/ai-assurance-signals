@@ -1,0 +1,57 @@
+{
+  "id": "444c04e6e5532dd3",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/five-predictions-for-2027-the-questions-your-plan-has-to-answer",
+  "title": "Five Predictions for 2027: The Questions Your Plan Has to Answer",
+  "publishedAt": "2026-12-09T01:39:58.545Z",
+  "fetchedAt": "2026-12-09T04:20:50.367Z",
+  "status": "summarised",
+  "headline": "Five cyber risk and AI predictions for 2027",
+  "summary": "An opinion piece outlines five shifts for boards and security leaders in 2027, focusing on AI-speed attacks, automated and offensive defensive security, board-level exposure metrics, hybrid economic warfare, and verification over closed tickets. It highlights that frontier AI reduces vulnerability discovery and exploitation timelines. It also notes that Australian regulators expect boards to actively manage cyber risk.",
+  "why_it_matters": "Australian boards and risk leaders must ensure their organisations can measure exposure and remediate weaknesses faster, as regulators and cyber insurers tighten expectations around AI-speed vulnerabilities.",
+  "quotes": [
+    {
+      "text": "The Australian Signals Directorate and the Australian Institute of Company Directors have recently indicated that frontier AI \"has the potential to significantly reduce vulnerability discovery and exploitation timelines from days to hours while significantly lowering the skill and knowledge barrier for malicious actors.\"",
+      "supports": "summary"
+    },
+    {
+      "text": "Regulatory penalties: Australian regulators are asking boards whether cyber risk is actively managed over time. How long a known weakness stayed open is the question a regulator is likely to ask first.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides forward-looking predictions and governance questions for 2027 regarding AI-speed cyber attacks and regulatory expectations in Australia, but constitutes an opinion/commentary piece rather than binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ed9bdb5632525aa51a3edba857e87f8cb8cd8c16dd0f3f6e5fd9acb04670ff20",
+    "textChars": 5273,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:21:49.151Z",
+    "attempts": 2
+  }
+}

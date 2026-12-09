@@ -1,0 +1,57 @@
+{
+  "id": "91f1614a5f095146",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/attack-surface-reduction",
+  "title": "Using Claude to reduce the attack surface of code",
+  "publishedAt": "2026-10-20T00:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "Using Claude to reduce the attack surface of code",
+  "summary": "Anthropic researchers used Claude to conduct automated attack surface analysis and reduction across 25 open-source projects totaling over five million lines of code. The AI model discovered 493 issues, including unintended pre-authentication reachability, configuration interactions that silently disabled security controls, and vulnerabilities in heavily audited software like OpenSSH. Anthropic has combined these techniques into a reusable Claude skill to integrate into OSS-Scanner.",
+  "why_it_matters": "Demonstrating that frontier AI models can systematically discover deep structural security issues and unnecessary code reachability in heavily audited software provides engineering and risk teams with a concrete methodology for hardening deployed systems against unknown vulnerabilities.",
+  "quotes": [
+    {
+      "text": "Specifically, we ran Claude over 25 projects (in a variety of languages), and it discovered 493 issues.",
+      "supports": "summary"
+    },
+    {
+      "text": "We encourage organizations to explore using Claude to analyze and reduce the attack surface of the software they depend on.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a reproducible methodology and open-source tooling for using frontier AI to discover architectural security flaws and reduce attack surfaces in complex codebases.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2c1341150996351d4bcd3ddfb867c902263a163b25471504858c6708123ad808",
+    "textChars": 15920,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:24:47.563Z",
+    "attempts": 1
+  }
+}

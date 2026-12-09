@@ -1,0 +1,57 @@
+{
+  "id": "0b43a77d03c5d2d9",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/a-decision-rights-register-for-ai-agents-in-private-capital-firms",
+  "title": "A decision-rights register for AI agents in private capital firms",
+  "publishedAt": "2026-09-30T15:41:50.541Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "A decision-rights register for AI agents in private capital firms",
+  "summary": "Private capital firms face a governance gap between high-level AI policies and operational accountability when deploying autonomous agentic AI tools. Policies demanding human oversight often fail to specify who owns a decision, where they sit in the workflow, or what they must check. Agentic tools widen this gap because they choose actions within a defined scope rather than simply following rigid instructions.",
+  "why_it_matters": "Organisations deploying agentic AI must operationalise high-level governance policies by defining clear human decision-rights and audit records to answer partner, investor, and regulator scrutiny.",
+  "quotes": [
+    {
+      "text": "The policy on the shelf does not settle that.",
+      "supports": "summary"
+    },
+    {
+      "text": "Did a named person own the decision and is there a record of it?",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights a practical operational governance challenge for private capital and financial institutions deploying agentic AI, bridging high-level policy and workflow accountability.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "4aac1f5095209c9fb612ce7c54152d8f80421686d1cadabf201390e1b06b353e",
+    "textChars": 1589,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:25:51.956Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "f9a9e399ecd4c4fa",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+  "title": "Donating Agent Skills to the Agentic AI Foundation",
+  "publishedAt": "2026-10-22T00:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "Anthropic donates Agent Skills standard to the Agentic AI Foundation",
+  "summary": "Anthropic is donating the open standard Agent Skills to the Agentic AI Foundation under the Linux Foundation. The standard provides AI agents with specialized procedural knowledge and workflows using folders containing a SKILL.md file. Engineers from multiple companies will maintain the standard, with a proposed roadmap including security guidance.",
+  "why_it_matters": "Organisations adopting agentic AI workflows should monitor the transition of Agent Skills to a vendor-neutral foundation for future interoperability and security guidance standards.",
+  "quotes": [
+    {
+      "text": "Today, we’re donating Agent Skills , the open standard that gives AI agents specialized knowledge and workflows, to the Agentic AI Foundation (AAIF).",
+      "supports": "summary"
+    },
+    {
+      "text": "We’ve proposed starting with a roadmap covering versioned releases, a formal proposal process, and security guidance for people who write and install skills.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The donation of an open standard to a foundation affects developer ecosystems and future interoperability frameworks, but has indirect regulatory or compliance impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "55b2b18e5680fa0b7d071471c45d610fcf64bb2cf140c180ab1943c6d784d4e0",
+    "textChars": 2396,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:24:42.968Z",
+    "attempts": 1
+  }
+}

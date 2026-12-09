@@ -1,0 +1,57 @@
+{
+  "id": "01c95ead7c598360",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notas-de-la-iapp-am-rica-latina-de-seattle-a-bruselas-agentes-de-ia-una-anpd-en-transici-n-y-el-aplazamiento-de-la-ley-chilena",
+  "title": "Notas de la IAPP América Latina: De Seattle a Bruselas: agentes de IA, una ANPD en transición y el aplazamiento de la ley chilena",
+  "publishedAt": "2026-12-08T02:06:50.368Z",
+  "fetchedAt": "2026-12-09T04:20:53.365Z",
+  "status": "summarised",
+  "headline": "IAPP Latin America Notes: Agentic AI governance, regulatory shifts and updates",
+  "summary": "Recent IAPP conferences in Seattle and Brussels focused heavily on the technical implementation of agentic AI governance, runtime controls, and auditable evidence for regulators. The 48th Global Privacy Assembly approved a specific resolution on agentic AI, noting a significant surge in AI-generated consumer complaints received by data protection authorities. Meanwhile, regional developments include Brazil's ANPD regulatory sandbox winning an award, new standards from the Ibero-American Data Protection Network, and legislative adjustments in Chile, Peru, and Mexico.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must move beyond high-level principles to implement robust runtime controls and maintain auditable evidence as regulators increasingly demand technical enforceability.",
+  "quotes": [
+    {
+      "text": "las políticas corporativas son meras sugerencias si no son técnicamente implementables, especialmente en el universo de los agentes, en el que la tecnología decide por sí sola qué hacer.",
+      "supports": "summary"
+    },
+    {
+      "text": "Quedaron atrás las discusiones de principios y cobraron protagonismo los controles en tiempo de ejecución para agentes de IA, el riesgo que migra hacia la cadena de proveedores y los reguladores que piden evidencia auditable, no solo documentos.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Provides a useful regional summary of international regulatory and governance trends regarding agentic AI, though it is primarily commentary.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ecdbeb3c05fc8707f5262c66ab898139276093b2c6a26ac578a4f08232ac2e95",
+    "textChars": 3911,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:24:29.280Z",
+    "attempts": 1
+  }
+}

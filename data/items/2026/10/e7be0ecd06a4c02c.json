@@ -1,0 +1,53 @@
+{
+  "id": "e7be0ecd06a4c02c",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/designing-efficient-quantum-circuits",
+  "title": "Designing more efficient quantum circuits with Claude",
+  "publishedAt": "2026-10-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "Claude designs more efficient quantum circuits",
+  "summary": "Anthropic tested whether the Claude AI model could optimize quantum algorithms by using plain-language descriptions of required computations. Working in a closed loop with an external evaluator program, Claude Mythos 5 discovered novel designs using fewer qubits and gates across eight computational primitives. The improvements resulted from uncovering new structural and mathematical insights rather than fine-tuning existing designs.",
+  "why_it_matters": "These results demonstrate that frontier AI models can accelerate scientific circuit design by automating complex algorithmic optimizations, potentially bringing practical quantum computing capabilities closer to reality.",
+  "quotes": [
+    {
+      "text": "We found that Claude Mythos 5 could successfully work in a closed loop, proposing a circuit design, receiving feedback and a score from the evaluator program, and using that feedback to improve its next attempt, with no human input between rounds",
+      "supports": "summary"
+    },
+    {
+      "text": "Our results suggest that AI can support the work of circuit design, producing implementations that bring useful quantum computations closer to the capabilities of real hardware.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Shows advanced frontier model capabilities in automated scientific discovery and algorithmic optimization, though primarily an R&D demonstration.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "2c4d995b2baca257e831b189fb813b3cb7e62694c58ea5b5487bf907f3bbc11f",
+    "textChars": 20001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:24:52.237Z",
+    "attempts": 2
+  }
+}

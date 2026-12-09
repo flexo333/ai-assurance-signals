@@ -1,0 +1,57 @@
+{
+  "id": "840e19d67fd7ad97",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/don-t-expect-canberra-to-save-you-from-ai-hackers-20261209-p61l0n",
+  "title": "Don’t expect Canberra to save you from AI hackers",
+  "publishedAt": "2026-12-09T01:58:21.000Z",
+  "fetchedAt": "2026-12-09T04:20:49.343Z",
+  "status": "summarised",
+  "headline": "Government cannot protect company networks from AI cyber attacks",
+  "summary": "An Australian Financial Review commentary highlights that government intervention will not protect corporate networks from cyber attacks. It notes that authorities lack internal network access and are fully occupied safeguarding government systems.",
+  "why_it_matters": "Organisations must assume direct responsibility for defending their systems against AI-enabled cyber threats rather than relying on federal intervention.",
+  "quotes": [
+    {
+      "text": "Government won’t save us from a cyber attack.",
+      "supports": "summary"
+    },
+    {
+      "text": "They don’t sit inside company networks, and they have their hands full protecting their own.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "General media commentary without concrete regulatory, policy, or operational developments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1e516635356eb5532fbd6dbe569a0001a90781ed7fa539043d458c2d8617bbea",
+    "textChars": 138,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-09T04:21:34.880Z",
+    "attempts": 1
+  }
+}

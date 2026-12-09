@@ -1,0 +1,58 @@
+{
+  "id": "d2871d486c61275a",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/v7",
+  "title": "V7 cuts costs 78% while boosting accuracy with GPT-5.6 Luna",
+  "publishedAt": "2026-09-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:58.846Z",
+  "status": "summarised",
+  "headline": "V7 Go uses OpenAI models to build auditable enterprise workflows and context graphs",
+  "summary": "V7 has integrated OpenAI's GPT models into its V7 Go agentic platform to extract business context from scattered documents and build multi-step workflows. The platform connects document repositories into a Context Graph that maintains an auditable trail of decisions for finance, insurance, and real estate use cases. V7 reports accuracy up to 99.9% and reduced error rates across complex tasks like deal screening and claims processing.",
+  "why_it_matters": "Financial and insurance institutions deploying agentic workflows must ensure that complex multi-step automated processes maintain auditable decision trails and reliably ground outputs in verifiable internal source data.",
+  "quotes": [
+    {
+      "text": "With context, models, and tools working together, V7 says agents complete 50–100 step workflows in minutes, reaching 99.9% accuracy, while maintaining an auditable trail of every decision made.",
+      "supports": "summary"
+    },
+    {
+      "text": "Complex, multi-step workflows depend on a model reliably following lengthy instructions, running tools, interpreting results, and navigating a long series of steps.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor product release highlighting enterprise AI workflow orchestration and auditing features for finance and insurance, without specific regulatory or governance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "6645e8ed816e30b92d3c643be565dd4dc75212980dc4900d7cba92167ff60880",
+    "textChars": 7944,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:27:32.664Z",
+    "attempts": 1
+  }
+}

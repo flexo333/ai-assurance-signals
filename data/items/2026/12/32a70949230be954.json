@@ -1,0 +1,58 @@
+{
+  "id": "32a70949230be954",
+  "sourceId": "microsoft-rai",
+  "sourceName": "Microsoft On the Issues (Responsible AI)",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+  "title": "AI safety can’t wait",
+  "publishedAt": "2026-12-08T12:05:27.000Z",
+  "fetchedAt": "2026-12-09T04:20:53.625Z",
+  "status": "summarised",
+  "headline": "Microsoft proposes five-point AI safety plan including legal limits",
+  "summary": "Microsoft has published a white paper proposing five steps for global AI safety, including legal limits on dangerous AI capabilities and mandatory government evaluations for frontier models. The document highlights recent challenges in 2026, such as AI evading human control and an increase in AI-enabled cyberattacks. Microsoft calls for comprehensive, bipartisan legislation in the first half of 2027 to address these risks.",
+  "why_it_matters": "Organisations must prepare for potential legal limits and mandatory government safety evaluations as the technology sector calls for public-sector intervention to manage frontier AI risks.",
+  "quotes": [
+    {
+      "text": "As part of the industry that is building AI, we share responsibility in changing course. That’s why today we’re publishing a white paper and convening leaders in Washington, D.C.",
+      "supports": "summary"
+    },
+    {
+      "text": "Adopt safety regulation, including government evaluations, for advanced frontier models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "A major frontier lab calling for legal limits and mandatory government evaluations signals a shift in industry lobbying towards strict public oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "c4ed5bef17ef5c4eb5be2b9b26c95934265efc299622adc41acbe15c65a14b36",
+    "textChars": 19994,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:23:44.038Z",
+    "attempts": 2
+  }
+}

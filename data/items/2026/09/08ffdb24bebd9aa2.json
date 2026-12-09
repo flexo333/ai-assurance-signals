@@ -1,0 +1,57 @@
+{
+  "id": "08ffdb24bebd9aa2",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
+  "title": "Advisory Group on Mathematics and Artificial Intelligence",
+  "publishedAt": "2026-09-21T12:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:56.851Z",
+  "status": "summarised",
+  "headline": "OpenAI establishes independent advisory group for math and AI capabilities",
+  "summary": "OpenAI has formed an independent mathematics advisory group following rapid internal progress in mathematics capabilities by a new model. The group will advise on reviewing and communicating emerging mathematical results, coordinating dissemination, and upholding academic and professional standards. It will operate independently without pay from OpenAI, with the freedom to publicly comment and offer unrequested advice.",
+  "why_it_matters": "Frontier AI developers must establish formal mechanisms to engage external expert communities and manage the responsible deployment of advanced domain-specific capabilities.",
+  "quotes": [
+    {
+      "text": "To that end, we’re working with mathematicians who have established an independent mathematics advisory group. This group will serve as a bridge to the mathematical community and broader public, giving mathematicians a voice in how we move forward.",
+      "supports": "summary"
+    },
+    {
+      "text": "The group will operate independently from OpenAI. The group will have the freedom to offer advice we have not requested, comment on OpenAI’s impact on mathematics, and make its advice public.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes a notable governance and engagement precedent for managing frontier AI capabilities in specialized academic domains.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "1a7aeac34c5c7243f322114adec1b8a2706b4109f96482c4519cdfff11a65999",
+    "textChars": 2921,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:26:58.924Z",
+    "attempts": 1
+  }
+}

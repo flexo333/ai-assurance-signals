@@ -1,0 +1,58 @@
+{
+  "id": "b6e99bb037b7c55d",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/thought-for-the-week-ai-agents-raise-new-cybersecurity-and-liability-questions",
+  "title": "Thought for the week: AI agents raise new cybersecurity and liability questions",
+  "publishedAt": "2026-10-05T14:43:49.548Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "Agentic AI raises new cybersecurity, monitoring and liability risks",
+  "summary": "Agentic AI systems with access to corporate databases and systems function as privileged users and require robust governance, including inventory, access control, and automated monitoring. The speed of AI-driven cyber exploits means manual human oversight is insufficient, necessitating automated containment and revocation capabilities. Security failures involving agentic AI can trigger severe legal, regulatory, and contractual consequences, while compliance with emerging AI regulations may offer a potential defense shield.",
+  "why_it_matters": "Organisations deploying agentic AI must treat them as privileged identities and implement automated security controls and containment measures to manage rapid cyber risks and potential liability.",
+  "quotes": [
+    {
+      "text": "An agent that can access Microsoft 365, GitHub, a financial system or an internal database effectively has an identity. If it can call an API, execute code or modify a configuration, it has privileges and authority that need to be managed just like any other privileged identity.",
+      "supports": "summary"
+    },
+    {
+      "text": "Companies should be thinking about automated monitoring as well as automated containment, revocation, upon triggering applicable conditions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights critical operational security, liability and governance challenges for agentic AI deployments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "87b4143d8153bf190b57617600fd0912c4b96dbed8819cd3e2ce59f64d13efef",
+    "textChars": 5501,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:25:33.675Z",
+    "attempts": 1
+  }
+}

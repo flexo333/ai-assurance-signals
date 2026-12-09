@@ -1,0 +1,58 @@
+{
+  "id": "a00923bf4ddda715",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/australian-youth-safety-blueprint",
+  "title": "Introducing the Australian Youth Safety Blueprint",
+  "publishedAt": "2026-09-18T12:00:00.000Z",
+  "fetchedAt": "2026-12-09T04:20:59.351Z",
+  "status": "summarised",
+  "headline": "OpenAI Introduces Australian Youth Safety Blueprint and ChatGPT for Teens",
+  "summary": "OpenAI has published the Australian Youth Safety Blueprint, setting out six pillars covering AI literacy, safeguards, age assurance, crisis support, and parental controls. Alongside this roadmap, the company rolled out ChatGPT for Teens in Australia as a default experience for users aged 13 to 17 with tailored protections. The initiative aims to embed safety into products from the outset rather than shifting responsibility to families.",
+  "why_it_matters": "Organisations deploying consumer-facing AI must design age-appropriate safeguards, privacy-protective age assurance, and parental controls into their products to meet emerging expectations for youth safety in Australia.",
+  "quotes": [
+    {
+      "text": "The Blueprint sets out six pillars, from AI literacy and age-appropriate safeguards to privacy-protective age assurance, connections to real-world crisis support, and accessible parental controls.",
+      "supports": "summary"
+    },
+    {
+      "text": "Companies must continue to build protections into their products from the outset.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Sets out a concrete industry safety framework and product deployment targeting Australian youth, contributing directly to domestic policy and assurance discussions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "2.1",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "3ebeee4429d6f3e955aea101581d3d91935031f243f4e2cdaab1e9e8e2e2433a",
+    "textChars": 1666,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:27:37.404Z",
+    "attempts": 1
+  }
+}

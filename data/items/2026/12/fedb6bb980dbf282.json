@@ -1,0 +1,57 @@
+{
+  "id": "fedb6bb980dbf282",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/anthropic-to-ban-users-from-new-code-breaking-methods",
+  "title": "Anthropic to ban users from new code-breaking methods",
+  "publishedAt": "2026-12-08T20:02:07.000Z",
+  "fetchedAt": "2026-12-09T04:20:51.427Z",
+  "status": "summarised",
+  "headline": "Anthropic to ban users from generating code-breaking methods using AI models",
+  "summary": "AI company Anthropic announced it will ban customers from using its models to develop new or improved code-breaking techniques. The restrictions aim to prevent the spread of technology that threatens digital cryptographic protocols and target both standard and advanced algorithms.",
+  "why_it_matters": "Frontier AI labs are implementing proactive usage restrictions to mitigate the risk of models being applied to cyber-offence and the compromise of core cryptographic security.",
+  "quotes": [
+    {
+      "text": "Anthropic says it will begin banning customers from using its AI models to create new or improved code-breaking techniques, part of a growing effort to clamp down on the spread of technology that threatens the cryptographic protocols that underpin the digital world.",
+      "supports": "summary"
+    },
+    {
+      "text": "The US artificial intelligence company said the restrictions would cover code-breaking research aimed at standard algorithms in use today and more advanced algorithms intended to target more powerful …",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Reflects voluntary safety policy updates by frontier labs regarding cybersecurity risks, relevant to Australian organisations relying on third-party model guardrails.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "e73764995c1963de1a1389535c5aa3338231268227b7cdea2c51f8e39c44edee",
+    "textChars": 680,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:22:48.993Z",
+    "attempts": 1
+  }
+}

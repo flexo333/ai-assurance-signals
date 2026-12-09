@@ -1,0 +1,64 @@
+{
+  "id": "893d6ddafadc608e",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/california-state-lawmakers-introduce-2027-ai-safety-bills",
+  "title": "California state lawmakers introduce 2027 AI safety bills",
+  "publishedAt": "2026-12-08T15:13:00.233Z",
+  "fetchedAt": "2026-12-09T04:20:51.427Z",
+  "status": "summarised",
+  "headline": "California lawmakers introduce 2027 AI safety and transparency bills",
+  "summary": "California lawmakers and the state attorney general have unveiled a new wave of proposed AI legislation for the 2027 session, including the Keeping Human Control of AI Act. The proposed laws would require frontier AI developers to publish monthly resource-allocation reports verified by independent evaluators, empower emergency services to limit frontier model deployment, and ban the sale of sensitive personal data for AI training. These state-level proposals aim to address safety gaps amid ongoing federal inaction and heightened industry competition.",
+  "why_it_matters": "Organisations developing or deploying frontier AI systems must prepare for rigorous state-level transparency mandates, independent evaluation requirements, and potential restrictions on computing resources and data usage.",
+  "quotes": [
+    {
+      "text": "They touted the proposed Keeping Human Control of AI Act , which aims to establish transparency requirements for frontier AI developers and limit the computing resources organizations can use to develop systems' recursive self-improvement abilities.",
+      "supports": "summary"
+    },
+    {
+      "text": "Frontier AI developers would be required to publish monthly reports on their models and how computing resources are allocated between AI safety research and advancing innovation. Those reports would be subject to independent evaluators verification.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-04",
+      "what": "Legislative session kicks off",
+      "quote": "legislative session, which kicks off in earnest 4 Jan. 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Introduces significant sub-national statutory proposals for frontier AI developer transparency, independent verification, and computing resource limitations that could influence broader regulatory norms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "189a5f9258aecb794f5b1d40ae10b7e69f35f96896aeed25a40bd8c9305c718a",
+    "textChars": 4412,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:23:16.847Z",
+    "attempts": 1
+  }
+}

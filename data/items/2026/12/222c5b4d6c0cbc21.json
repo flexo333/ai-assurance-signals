@@ -1,0 +1,58 @@
+{
+  "id": "222c5b4d6c0cbc21",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/ai-ambition-is-common-secure-scale-is-rare",
+  "title": "AI Ambition Is Common, Secure Scale Is Rare",
+  "publishedAt": "2026-12-09T02:23:27.881Z",
+  "fetchedAt": "2026-12-09T04:20:49.584Z",
+  "status": "summarised",
+  "headline": "Australian Study Highlights Infrastructure and Compliance Barriers to AI Scale",
+  "summary": "According to the Modern Enterprise Readiness Study, 70% of Australian business and IT decision makers report that their infrastructure is not fully ready for production-scale AI workloads. Additionally, 69% cite security and compliance concerns as the primary reason for slowing or pausing AI adoption, while 71% worry about regulatory compliance when using data for AI. Organisations are increasingly demanding that data protection, energy efficiency, and security be embedded directly into their infrastructure platforms rather than treated as add-ons.",
+  "why_it_matters": "Risk and compliance professionals must address foundational infrastructure gaps, data control requirements, and embedded security before scaling AI workloads in production.",
+  "quotes": [
+    {
+      "text": "70% of Australian business and IT decision makers say their data centre and infrastructure aren’t fully ready to support their most demanding workloads at production scale, including AI and analytics.",
+      "supports": "summary"
+    },
+    {
+      "text": "The enterprises that will come out ahead aren’t necessarily the ones moving the quickest. They’re the ones building a foundation secure enough to actually support what comes next.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides empirical survey data on Australian enterprise readiness, security roadblocks, and infrastructure challenges for AI adoption.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "a8701b415e907e43aebfbb5baa238389a48335621d36ca9aa0da6dc90e3bf0d8",
+    "textChars": 6188,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:21:30.466Z",
+    "attempts": 1
+  }
+}

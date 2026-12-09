@@ -1,0 +1,58 @@
+{
+  "id": "b822b1f73319d452",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-iapp-canada-opc-draft-guidance-moves-vendor-privacy-due-diligence-upstream",
+  "title": "Notes from the IAPP Canada: OPC draft guidance moves vendor privacy due diligence upstream",
+  "publishedAt": "2026-10-09T12:49:26.513Z",
+  "fetchedAt": "2026-12-09T04:20:53.366Z",
+  "status": "summarised",
+  "headline": "OPC Canada draft guidance moves AI vendor privacy due diligence upstream",
+  "summary": "The Office of the Privacy Commissioner of Canada has issued draft guidance on assessing third-party service providers that encourages organizations to conduct privacy due diligence earlier in the procurement process. For AI technologies involving personal information, the draft recommends questioning vendors about training data provenance, how data was collected, and whether the provider intends to use personal data for its own purposes such as algorithmic training. It also advises scrutinizing anonymisation claims, security controls, and vendor lock-in risks.",
+  "why_it_matters": "Organizations procuring AI systems that handle personal information must embed privacy evaluations upstream into vendor selection and procurement decisions rather than treating due diligence as a late-stage contractual tick-box exercise.",
+  "quotes": [
+    {
+      "text": "For AI procurement involving personal information, \"Where did you get your training data?\" increasingly belongs on the RFP.",
+      "supports": "summary"
+    },
+    {
+      "text": "Sending a contract to privacy when the vendor has been selected, the implementation team assembled and everyone wants a signature by Friday is not really what the guidance contemplates.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Establishes formal regulatory expectations for vendor and AI training data due diligence during procurement, directly impacting AI governance practices globally and for international supply chains.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "ea6fc9bcfea5ebe569e308471d0c4ef0f1216e76d27a4e296992f9d1d797cfac",
+    "textChars": 12407,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:25:10.730Z",
+    "attempts": 1
+  }
+}

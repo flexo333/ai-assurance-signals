@@ -1,0 +1,64 @@
+{
+  "id": "756e8244f8a648ca",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-might-be-skewing-intelligence-analysts-thinking-295942",
+  "title": "AI might be skewing intelligence analysts’ thinking",
+  "publishedAt": "2026-12-08T13:14:03.000Z",
+  "fetchedAt": "2026-12-09T04:20:52.287Z",
+  "status": "summarised",
+  "headline": "AI influence on intelligence analysis and reasoning risks",
+  "summary": "An incident involving an AI-generated intelligence report that nearly triggered a military conflict highlights how artificial intelligence can distort analysts' reasoning and confidence. Intelligence analysts increasingly rely on AI to process large volumes of data, but these tools can narrow hypotheses and spread incorrect information. Educational methods like reflective practice can help professionals critically evaluate how AI shapes their analytical assumptions and judgments.",
+  "why_it_matters": "Organisations deploying AI in high-stakes decision-making environments must implement reflective practices and training to prevent analysts from blindly trusting or over-relying on automated outputs.",
+  "quotes": [
+    {
+      "text": "Fortunately, officials realized that an artificial intelligence chatbot had helped generate the report and that it inaccurately identified the material. At the last minute, officials called off the operation.",
+      "supports": "summary"
+    },
+    {
+      "text": "However, the rise of AI requires that people not only reflect on their own thinking but also on how AI shapes their reasoning.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-02-28",
+      "what": "Start of the U.S. war with Iran",
+      "quote": "Several months after the U.S. war with Iran began on Feb. 28, 2026, an American special operations command analyst circulated a report"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses high-stakes national security risks from AI hallucination and cognitive overreliance, though it is an analysis piece rather than a binding policy or standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 4,
+    "sourceSha256": "0a8003661120f5a1bdfe3148329da64cdfb7ffd59403a22b5e79d2c1896480fc",
+    "textChars": 6949,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-09T04:23:30.356Z",
+    "attempts": 2
+  }
+}
