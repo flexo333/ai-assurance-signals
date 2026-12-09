@@ -61,3 +61,12 @@ seeds:
     source: westpac
     published: 2026-04-01
     note: Westpac Wire, Apr 2026 — 35,000 employees given Microsoft Copilot access (verified 2026-11-25)
+
+  # HKMA circular "Responsible Adoption of Artificial Intelligence" (15 Oct 2026),
+  # older than the feed window (#64). Rejected (and logged) while the hkma
+  # source is pending; it is collected on the first run after promotion. The
+  # page holds only the title and date (text is in a PDF), so it shows headline-only.
+  - url: https://brdr.hkma.gov.hk/eng/doc-ldg/current/20261015-4-EN
+    source: hkma
+    published: 2026-10-15
+    note: HKMA circular, 15 Oct 2026 — Responsible Adoption of AI (verified 2026-12-09 via the HKMA circulars RSS feed)

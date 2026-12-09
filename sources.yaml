@@ -830,13 +830,19 @@ sources:
     authority: official
     jurisdiction: HK
     homepage: https://www.hkma.gov.hk/eng/other-information/rss/
-    # Press releases and speeches. Circulars, guidelines and consultations
-    # (e.g. the Oct 2026 "Responsible Adoption of AI" circular) link to
-    # brdr.hkma.gov.hk, a host not yet verified; add those feeds with
-    # `hosts: [brdr.hkma.gov.hk]` once it is.
+    # Press releases and speeches, plus circulars, guidelines and consultations
+    # (#64). The last three feeds sit on www.hkma.gov.hk but their items link
+    # to brdr.hkma.gov.hk (e.g. the Oct 2026 "Responsible Adoption of AI"
+    # circular). Those pages carry only the title and date, with the text in
+    # a PDF the extractor can't read yet, so they come in headline-only. The
+    # feeds have no descriptions, so the AI keyword check runs on titles.
+    hosts: [brdr.hkma.gov.hk]
     feeds:
       - https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml
       - https://www.hkma.gov.hk/eng/other-information/rss/rss_speeches.xml
+      - https://www.hkma.gov.hk/eng/other-information/rss/rss_circulars.xml
+      - https://www.hkma.gov.hk/eng/other-information/rss/rss_guidelines.xml
+      - https://www.hkma.gov.hk/eng/other-information/rss/rss_consultations.xml
     discover: false
     ai_specific: false
     sector: financial-services
