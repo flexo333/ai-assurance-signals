@@ -2,10 +2,20 @@
 // edition shows one card per story. Cheap heuristics, no API calls.
 // Tested by cluster.test.mjs.
 //
-// Two items from one source are the same story when their original titles are
-// near-identical (title-word Jaccard >= SAME_SOURCE_TITLE_THRESHOLD, within
-// DATE_WINDOW_DAYS): a source that publishes one release on two pages, e.g.
-// APRA's "Deputy Chair's remarks" and "APRA publishes Deputy Chair's remarks".
+// Two items from one source, within DATE_WINDOW_DAYS, are the same story when
+// they are companion pages for one release:
+//   - their original titles are near-identical (title-word Jaccard >=
+//     SAME_SOURCE_TITLE_THRESHOLD), e.g. APRA's "Deputy Chair's remarks" and
+//     "APRA publishes Deputy Chair's remarks"; or
+//   - with the source's own name and release codes ("ASIC", "26-286MR")
+//     ignored, their distinctive title/headline words have Jaccard >=
+//     COMPANION_TITLE_THRESHOLD and their content words Jaccard >=
+//     COMPANION_SIMILARITY_THRESHOLD, and they don't name different years.
+//     This catches a speech and its media release (ASIC's enforcement
+//     priorities, 2026-W47) or a paper and its blog post (UK AISI), whose
+//     titles differ. Distinct releases on one theme stay apart (ASIC banning
+//     two different advisers scores 0.25 on titles), as do a series' editions
+//     ("digital policy in 2026" vs "Digital policy 2024").
 //
 // Otherwise two items are the same story when all of these hold:
 //   - different sources (one outlet's follow-ups stay separate)
@@ -30,6 +40,8 @@ export const AUTHORITY_RANK = { official: 0, standards: 1, lab: 2, research: 3, 
 export const SIMILARITY_THRESHOLD = 0.09;
 export const DATE_WINDOW_DAYS = 3;
 export const SAME_SOURCE_TITLE_THRESHOLD = 0.8;
+export const COMPANION_TITLE_THRESHOLD = 0.3;
+export const COMPANION_SIMILARITY_THRESHOLD = 0.17;
 /** Ranking boost per extra independent source, capped. */
 export const SOURCE_BOOST = 0.05;
 export const SOURCE_BOOST_MAX = 0.15;
@@ -112,15 +124,42 @@ export function jaccard(a, b) {
 
 const dateOf = (i) => Date.parse(i.publishedAt || i.fetchedAt);
 const shares = (a, b) => [...a].some((t) => b.has(t));
+const YEAR = /^(19|20)\d\d$/;
+
+/**
+ * Drop words every page from this source shares: its own name ("asic",
+ * "securities") and release numbering ("26", "286mr").
+ */
+function sourceNeutral(set, item) {
+  const own = tokenise(`${item.sourceId ?? ""} ${(item.sourceId ?? "").replace(/-/g, " ")} ${item.sourceName ?? ""}`);
+  return new Set([...set].filter((t) => !own.has(t) && !/^\d{1,2}$/.test(t) && !/^\d+[a-z]+$/.test(t)));
+}
 
 function features(item) {
-  return { item, toks: tokens(item), title: titleTokens(item), raw: tokenise(item.title || ""), date: dateOf(item) };
+  const toks = tokens(item);
+  const title = titleTokens(item);
+  return {
+    item,
+    toks,
+    title,
+    raw: tokenise(item.title || ""),
+    date: dateOf(item),
+    ownToks: sourceNeutral(toks, item),
+    ownTitle: sourceNeutral(title, item),
+    years: new Set([...title].filter((t) => YEAR.test(t))),
+  };
+}
+
+/** Same source: one release published as two pages? See the header. */
+function companions(a, b) {
+  if (jaccard(a.raw, b.raw) >= SAME_SOURCE_TITLE_THRESHOLD) return true;
+  if (a.years.size && b.years.size && !shares(a.years, b.years)) return false;
+  return jaccard(a.ownTitle, b.ownTitle) >= COMPANION_TITLE_THRESHOLD && jaccard(a.ownToks, b.ownToks) >= COMPANION_SIMILARITY_THRESHOLD;
 }
 
 function similar(a, b, { threshold = SIMILARITY_THRESHOLD, windowDays = DATE_WINDOW_DAYS } = {}) {
   if (Number.isFinite(a.date) && Number.isFinite(b.date) && Math.abs(a.date - b.date) > windowDays * 864e5) return false;
-  // One source, one release on two pages: near-identical original titles.
-  if (a.item.sourceId && a.item.sourceId === b.item.sourceId) return jaccard(a.raw, b.raw) >= SAME_SOURCE_TITLE_THRESHOLD;
+  if (a.item.sourceId && a.item.sourceId === b.item.sourceId) return companions(a, b);
   if (!shares(a.title, b.title)) return false;
   return jaccard(a.toks, b.toks) >= threshold;
 }
