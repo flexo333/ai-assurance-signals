@@ -1,15 +1,18 @@
 ---
-import { AUTHORITY_LABEL, fmtDate } from "../lib/data.js";
+import { AUTHORITY_LABEL, fmtDate, JURISDICTION_LABEL, jurisdictionSlug } from "../lib/data.js";
 interface Props { item: any; rank?: number; permalink?: boolean; also?: any[] }
 const { item, rank, permalink = true, also = [] } = Astro.props;
 const summarised = item.status === "summarised";
 const date = fmtDate(item.publishedAt || item.fetchedAt);
+// Subject jurisdictions (prompt v5); untagged items show none.
+const jurisdictions: string[] = item.classification?.jurisdictions || [];
 ---
 <article class={`card ${summarised ? "" : "card--headline"}`}>
   <div class="card__meta" data-pagefind-ignore>
     <span class={`badge badge--${item.authority}`}>{AUTHORITY_LABEL[item.authority] ?? item.authority}</span>
     <span class="card__source">{item.sourceName}</span>
     {date && <time datetime={item.publishedAt}>{date}</time>}
+    {jurisdictions.map((j) => <a class="tag" href={`/jurisdictions/${jurisdictionSlug(j)}/`} title={`About: ${JURISDICTION_LABEL[j] ?? j}`}>{j}</a>)}
     {item.paywalled && <span class="tag" title="Paywalled source: summary based on the freely available standfirst only">Paywalled</span>}
     {item.classification?.is_consultation && <span class="tag tag--accent">Consultation{item.classification?.closing_date ? ` · closes ${item.classification.closing_date}` : ""}</span>}
     {permalink && <a class="card__permalink" href={`/items/${item.id}/`} aria-label="Item page">#</a>}

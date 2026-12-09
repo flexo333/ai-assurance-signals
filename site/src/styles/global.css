@@ -232,3 +232,11 @@ ul.dated li { padding: 0.75rem 0; border-bottom: 1px solid var(--rule); }
 .card__permalink:hover { color: var(--accent); }
 .card__also { margin: 0.25rem 0 0.5rem; }
 .card__also a.muted { text-decoration: none; }
+
+/* Progress-by-jurisdiction table (/jurisdictions/). */
+.table-wrap { overflow-x: auto; margin: 1.25rem 0; }
+.progress { border-collapse: collapse; font-family: var(--sans); font-size: 0.875rem; width: 100%; }
+.progress th, .progress td { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.progress thead th { font-weight: 600; font-size: 0.75rem; color: var(--muted); }
+.progress .num { text-align: right; font-variant-numeric: tabular-nums; }
+.progress tbody th, .progress td:last-child { white-space: nowrap; }

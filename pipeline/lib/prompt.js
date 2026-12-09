@@ -9,7 +9,17 @@
 // v3: financial-services scope — substantive FS AI signals pass the gate,
 //     "deployment" kind, "financial-services" theme, is_financial_services flag (#31)
 // v4: risks tags from data/risk-register.yaml (#55)
-export const PROMPT_VERSION = 4;
+// v5: jurisdictions — the jurisdictions an item is about, separate from the
+//     outlet's jurisdiction (an Australian outlet reporting the EU AI Act is EU)
+export const PROMPT_VERSION = 5;
+
+/**
+ * Subject jurisdictions (v5): whose law, regulators, governments,
+ * organisations or market an item is about. Country or bloc level; INTL is
+ * global or multilateral work (OECD, ISO, a lab's model card) not tied to one
+ * jurisdiction; OTHER is a jurisdiction not listed here.
+ */
+export const JURISDICTIONS = ["AU", "NZ", "US", "CA", "UK", "EU", "SG", "HK", "JP", "KR", "CN", "IN", "INTL", "OTHER"];
 
 export const THEMES = [
   "policy-legislation",
@@ -64,6 +74,7 @@ You will receive ONE item (metadata + source text). Work ONLY from that source t
 - quotes: 2–3 short passages copied EXACTLY, character for character, from the source text (each 6–40 words). At least one must support the summary (supports: "summary") and at least one must support why_it_matters (supports: "why_it_matters"). Do not paraphrase, merge, trim mid-sentence with ellipses, or fix typos inside quotes.
 - item_kind: what kind of development this is: legislation, regulation, regulator-guidance, enforcement, government-policy, consultation, standard, safety-framework (e.g. a lab's scaling/preparedness policy), evaluation-research (evals, system cards, assurance research), incident, deployment (a concrete production AI deployment or an AI-assisted engineering/code/data-migration case study, with operational detail), commentary (opinion/analysis), product (a launch or feature, including security/assurance tooling), business (funding, IPO, deals, hiring, earnings), prediction (forecasts, "trends for next year"), or other.
 - is_financial_services: true if the item concerns banking, insurance, superannuation, payments or a financial regulator/peak body (e.g. APRA, ASIC, RBA, AUSTRAC, AFCA, a bank or insurer), whatever its item_kind. A financial regulator's guidance keeps item_kind regulator-guidance but sets is_financial_services true.
+- jurisdictions: 1–3 jurisdictions the item is ABOUT (whose law, regulator, government, organisations or market), from: AU, NZ, US, CA, UK, EU, SG, HK, JP, KR, CN, IN, INTL (global or multilateral, e.g. OECD, ISO, a lab's model card or research not tied to one jurisdiction), OTHER (a jurisdiction not listed). This is NOT the source's jurisdiction: an Australian outlet reporting on the EU AI Act is ["EU"]; an Australian regulator's guidance is ["AU"]; a US lab's global safety framework is ["INTL"]. List AU only if the text concerns Australia itself.
 - theme, audiences, au_relevance (0 = no Australian connection, 1 = indirect, 2 = relevant to Australian practice, 3 = Australian government/regulator/organisation directly), significance (1 = minor, 3 = notable, 5 = major development) with a short significance_reason.
 - Significance calibration: rate by impact on how organisations must govern or assure AI. Product launches, vendor announcements, business news and prediction/trend pieces are at most 2, unless they directly change legal, regulatory or assurance obligations. A deployment is rated 1–5 on its operational-risk and assurance significance for a regulated institution: a bank-scale AI code or data migration, or AI in a critical operation, can be 4–5; a narrow internal tool is 1–2. A vendor's customer story without the customer's concrete operational detail is product (at most 2), not deployment.
 - is_consultation: true if it invites public submissions/feedback; closing_date (YYYY-MM-DD) ONLY if the text states it, with closing_date_quote = the exact source passage stating that date.
@@ -106,6 +117,7 @@ export const ANALYSIS_SCHEMA = {
     },
     item_kind: { type: "STRING", enum: ITEM_KINDS },
     is_financial_services: { type: "BOOLEAN" },
+    jurisdictions: { type: "ARRAY", items: { type: "STRING", enum: JURISDICTIONS }, description: "1–3 jurisdictions the item is about" },
     theme: { type: "STRING", enum: THEMES },
     audiences: { type: "ARRAY", items: { type: "STRING", enum: AUDIENCES } },
     au_relevance: { type: "INTEGER", description: "0–3" },
@@ -127,9 +139,9 @@ export const ANALYSIS_SCHEMA = {
       },
     },
   },
-  required: ["is_ai_governance", "headline", "summary", "why_it_matters", "quotes", "item_kind", "is_financial_services", "theme", "audiences", "au_relevance", "significance", "is_consultation"],
+  required: ["is_ai_governance", "headline", "summary", "why_it_matters", "quotes", "item_kind", "is_financial_services", "jurisdictions", "theme", "audiences", "au_relevance", "significance", "is_consultation"],
   propertyOrdering: [
-    "is_ai_governance", "headline", "summary", "why_it_matters", "quotes", "item_kind", "is_financial_services", "theme", "audiences",
+    "is_ai_governance", "headline", "summary", "why_it_matters", "quotes", "item_kind", "is_financial_services", "jurisdictions", "theme", "audiences",
     "au_relevance", "significance", "significance_reason", "is_consultation", "closing_date", "closing_date_quote", "dates_mentioned",
   ],
 };
@@ -153,6 +165,7 @@ const clampInt = (v, lo, hi, dflt) => {
 /**
  * Model JSON → normalised analysis, or null if malformed (treated as retryable).
  * risks keeps known `riskIds` only, deduped, at most 3; missing → [].
+ * jurisdictions keeps known JURISDICTIONS only, deduped, at most 3; missing → [].
  */
 export function parseAnalysis(text, riskIds = []) {
   let o;
@@ -173,6 +186,7 @@ export function parseAnalysis(text, riskIds = []) {
     item_kind: ITEM_KINDS.includes(o.item_kind) ? o.item_kind : "other",
     // A "financial-services" theme implies the flag, so the two can't disagree.
     is_financial_services: o.is_financial_services === true || o.theme === "financial-services",
+    jurisdictions: [...new Set((Array.isArray(o.jurisdictions) ? o.jurisdictions : []).map((j) => str(j).toUpperCase()).filter((j) => JURISDICTIONS.includes(j)))].slice(0, 3),
     theme: THEMES.includes(o.theme) ? o.theme : "news-commentary",
     audiences: (Array.isArray(o.audiences) ? o.audiences : []).filter((a) => AUDIENCES.includes(a)),
     au_relevance: clampInt(o.au_relevance, 0, 3, 0),

@@ -1,0 +1,36 @@
+---
+import Base from "../../layouts/Base.astro";
+import { loadAll, jurisdictionOverview, PROGRESS_GROUPS, fmtDate } from "../../lib/data.js";
+const overview = jurisdictionOverview(loadAll());
+const untagged = overview.reduce((n, j) => n + j.untagged, 0);
+---
+<Base title="By jurisdiction" description="AI assurance and governance progress by country and bloc: law, regulator guidance, policy and standards, across all editions.">
+  <h1>By jurisdiction</h1>
+  <p class="lede">AI assurance and governance progress by country and bloc, across all editions.</p>
+  <p class="muted">Stories are placed by the jurisdictions they are <em>about</em>, not where the outlet is based: an Australian outlet's report on the EU AI Act counts for the European Union. A story about more than one jurisdiction counts for each. Each story is grouped by the kind of development its lead item is.</p>
+  {untagged > 0 && <p class="muted small">{untagged} {untagged === 1 ? "story was" : "stories were"} analysed before jurisdictions were tagged and {untagged === 1 ? "is" : "are"} placed by {untagged === 1 ? "its" : "their"} source's jurisdiction until re-analysed.</p>}
+  {overview.length === 0 ? <p class="muted">No stories yet.</p> : (
+    <div class="table-wrap">
+      <table class="progress">
+        <thead>
+          <tr>
+            <th scope="col">Jurisdiction</th>
+            {PROGRESS_GROUPS.map((g) => <th scope="col" class="num">{g.title}</th>)}
+            <th scope="col" class="num">Total</th>
+            <th scope="col">Latest</th>
+          </tr>
+        </thead>
+        <tbody>
+          {overview.map((j: any) => (
+            <tr>
+              <th scope="row"><a href={`/jurisdictions/${j.slug}/`}>{j.name}</a></th>
+              {PROGRESS_GROUPS.map((g) => <td class="num">{j.counts[g.id] || <span class="muted">·</span>}</td>)}
+              <td class="num"><strong>{j.total}</strong></td>
+              <td class="small">{fmtDate(j.latest)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+</Base>

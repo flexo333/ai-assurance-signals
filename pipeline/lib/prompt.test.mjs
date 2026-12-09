@@ -250,7 +250,7 @@ test("#21: ModelHealth backs off exponentially on consecutive 503s and resets on
 
 test("#55: risks parse keeps known register ids, deduped, at most 3; default []", async () => {
   const { PROMPT_VERSION } = await import("./prompt.js");
-  assert.equal(PROMPT_VERSION, 4);
+  assert.ok(PROMPT_VERSION >= 4);
   const ids = ["1.1", "2.2", "4.3", "7.3"];
   const p = (risks) => parseAnalysis(JSON.stringify({ is_ai_governance: true, risks }), ids).risks;
   assert.deepEqual(p(["2.2", "9.9", "2.2", "7.3"]), ["2.2", "7.3"]);
@@ -275,4 +275,18 @@ test("#55: prompt and schema carry the register's ids", async () => {
   assert.ok(schema.required.includes("risks") && schema.propertyOrdering.includes("risks"));
   assert.equal(buildAnalysisSchema([]), ANALYSIS_SCHEMA); // an empty enum is invalid for Gemini
   assert.equal(ANALYSIS_SCHEMA.properties.risks, undefined);
+});
+
+test("v5: jurisdictions in the schema; parse keeps known codes, deduped, at most 3; default []", async () => {
+  const { JURISDICTIONS, PROMPT_VERSION, SYSTEM_PROMPT } = await import("./prompt.js");
+  assert.ok(PROMPT_VERSION >= 5);
+  assert.deepEqual(ANALYSIS_SCHEMA.properties.jurisdictions.items.enum, JURISDICTIONS);
+  assert.ok(ANALYSIS_SCHEMA.required.includes("jurisdictions"));
+  assert.ok(ANALYSIS_SCHEMA.propertyOrdering.includes("jurisdictions"));
+  assert.match(SYSTEM_PROMPT, /NOT the source's jurisdiction/);
+  const p = (jurisdictions) => parseAnalysis(JSON.stringify({ is_ai_governance: true, jurisdictions })).jurisdictions;
+  assert.deepEqual(p(["EU"]), ["EU"]);
+  assert.deepEqual(p(["au", "AU", "Mars", "UK", "US", "SG"]), ["AU", "UK", "US"]);
+  assert.deepEqual(p("AU"), []);
+  assert.deepEqual(p(undefined), []);
 });

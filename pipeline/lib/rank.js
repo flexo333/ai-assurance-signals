@@ -30,12 +30,41 @@ export const TOP_MIN = 3;
 export const TOP_MAX = 5;
 export const TOP_MAX_NEWS = 2;
 
+/** An outlet jurisdiction from sources.yaml as a country code: "AU-federal" → "AU". */
+export const countryOf = (jurisdiction) => String(jurisdiction || "").split("-")[0] || "INTL";
+
+/**
+ * The jurisdictions an item is about (prompt v5 `classification.jurisdictions`),
+ * falling back to its source's jurisdiction for items analysed earlier. The
+ * subject, not the outlet: iTWire (AU) reporting the EU AI Act is ["EU"].
+ */
+export function subjectJurisdictions(item) {
+  const j = item.classification?.jurisdictions;
+  return Array.isArray(j) && j.length ? j : [countryOf(item.jurisdiction)];
+}
+
+/** True if the item is about Australia (by subject, or by source until tagged). */
+export const concernsAustralia = (item) => subjectJurisdictions(item).includes("AU");
+
+/**
+ * The au_relevance that drives the AU boost. When the model has tagged the
+ * item's subject jurisdictions and Australia is not among them, it counts as
+ * at most 1 (indirect), so an Australian outlet's report on a foreign or
+ * global development isn't boosted as if it were Australian news.
+ */
+export function auRelevanceFor(item) {
+  const c = item.classification || {};
+  const r = c.au_relevance ?? 0;
+  const tagged = Array.isArray(c.jurisdictions) && c.jurisdictions.length > 0;
+  return tagged && !c.jurisdictions.includes("AU") ? Math.min(r, 1) : r;
+}
+
 /** significance × authority × AU boost × recency × grounding × kind weight. */
 export function score(item, now = Date.now()) {
   const c = item.classification || {};
   const sig = c.significance ?? 2;
   const auth = AUTHORITY_WEIGHT[item.authority] ?? 0.6;
-  const au = 1 + (0.5 * (c.au_relevance ?? 0)) / 3;
+  const au = 1 + (0.5 * auRelevanceFor(item)) / 3;
   const t = Date.parse(item.publishedAt || item.fetchedAt);
   const ageDays = Number.isFinite(t) ? Math.max(0, (now - t) / 864e5) : 7;
   const recency = 0.5 ** (ageDays / 14);
@@ -62,13 +91,13 @@ const REGULATOR_KIND_SECTION = { "regulator-guidance": "regulator-guidance", enf
 
 /**
  * The regulatory section of an official regulatory item (by item_kind), or
- * null. Australian items: the model's theme if it is regulatory, else by kind
+ * null. Items about Australia (concernsAustralia): the model's theme if it is regulatory, else by kind
  * (guidance, enforcement and regulation → Regulator Guidance; legislation,
  * policy and consultations → Policy & Legislation). Others: International.
  */
 export function regulatorySectionFor(item) {
   if (item.authority !== "official" || !REGULATORY_KINDS.has(item.classification?.item_kind)) return null;
-  if (!String(item.jurisdiction || "").startsWith("AU")) return "international";
+  if (!concernsAustralia(item)) return "international";
   const theme = item.classification.theme;
   if (REGULATORY_THEMES.includes(theme)) return theme;
   return REGULATOR_KIND_SECTION[item.classification.item_kind] || "policy-legislation";
@@ -90,7 +119,7 @@ export function sectionFor(item) {
   if (item.authority === "news" || item.authority === "vendor") return "news-commentary";
   if (item.authority === "lab") return "frontier-labs";
   const theme = item.classification?.theme;
-  const isAU = String(item.jurisdiction || "").startsWith("AU");
+  const isAU = concernsAustralia(item);
   if (!isAU && REGULATORY_THEMES.includes(theme)) return "international";
   if (theme === "news-commentary" || theme === "financial-services" || !SECTIONS.some((s) => s.id === theme)) return isAU ? "policy-legislation" : "international";
   return theme;
