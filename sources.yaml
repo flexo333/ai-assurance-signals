@@ -14,7 +14,7 @@
 #                 title + feed summary (sitemap: title + body) before the item is
 #                 fetched or sent to Gemini. Protects quota on global feeds (#21, #31)
 #   jurisdiction  AU-federal | AU-NSW | AU-VIC | AU-QLD | AU-WA | AU-SA | AU-TAS | AU-ACT | AU-NT
-#                 | INTL | EU | UK | US | SG | HK | CA | NZ
+#                 | INTL | EU | UK | US | SG | HK | CA | NZ | JP | KR | IN | CN
 #   homepage      the page the checker fetches for feed autodiscovery
 #   feeds         candidate RSS/Atom URLs (unverified guesses are fine; the
 #                 checker also autodiscovers <link rel=alternate> and sitemaps)
@@ -812,6 +812,153 @@ sources:
     discover: false
     hosts: [www.canada.ca]
     ai_specific: false
+
+  # ── National governments outside AU: US, Japan, Korea, India, China ───────
+  # Proposed 2026-12-09, all `pending` until source-check verifies them from
+  # both vantage points. Feeds were checked by hand; listings and homepages
+  # still need source-check's recommendation. Most output is non-AI, so the
+  # keyword pre-filter applies (ai_specific: false).
+  - id: us-whitehouse
+    name: The White House (presidential actions)
+    authority: official
+    jurisdiction: US
+    homepage: https://www.whitehouse.gov/presidential-actions/
+    feed: https://www.whitehouse.gov/presidential-actions/feed/
+    discover: false
+    ai_specific: false
+    status: pending
+
+  - id: us-federal-register
+    name: US Federal Register (AI rules, proposed rules and presidential documents)
+    authority: official
+    jurisdiction: US
+    homepage: https://www.federalregister.gov/
+    # Full-text term search is loose (any notice that mentions AI), so limit
+    # it to rules, proposed rules and presidential documents.
+    feed: "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest"
+    discover: false
+    ai_specific: false
+    status: pending
+
+  - id: us-fed
+    name: US Federal Reserve Board
+    authority: official
+    jurisdiction: US
+    homepage: https://www.federalreserve.gov/newsevents.htm
+    feeds:
+      - https://www.federalreserve.gov/feeds/press_bcreg.xml
+      - https://www.federalreserve.gov/feeds/speeches_and_testimony.xml
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: us-sec
+    name: US Securities and Exchange Commission
+    authority: official
+    jurisdiction: US
+    homepage: https://www.sec.gov/newsroom
+    feeds:
+      - https://www.sec.gov/news/pressreleases.rss
+      - https://www.sec.gov/news/speeches-statements.rss
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: us-ftc
+    name: US Federal Trade Commission
+    authority: official
+    jurisdiction: US
+    homepage: https://www.ftc.gov/news-events/news/press-releases
+    feed: https://www.ftc.gov/feeds/press-release.xml
+    discover: false
+    ai_specific: false
+    status: pending
+
+  - id: jp-aisi
+    name: Japan AI Safety Institute (J-AISI)
+    authority: official
+    jurisdiction: JP
+    # Mostly Japanese pages with English PDFs; needs a listing config once
+    # source-check has looked at it.
+    homepage: https://aisi.go.jp/
+    ai_specific: true
+    status: pending
+
+  - id: jp-fsa
+    name: Japan Financial Services Agency
+    authority: official
+    jurisdiction: JP
+    # English "What's New" is https://www.fsa.go.jp/en/recent.html; the RSS
+    # feed is linked from https://www.fsa.go.jp/en/rss.html.
+    homepage: https://www.fsa.go.jp/en/
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: kr-msit
+    name: Korea Ministry of Science and ICT (English press releases)
+    authority: official
+    jurisdiction: KR
+    homepage: https://www.msit.go.kr/eng/index.do
+    method: listing
+    listing: ["https://www.msit.go.kr/eng/bbs/list.do?sCode=eng&mPid=2&mId=4"]
+    include: "^https://www\\.msit\\.go\\.kr/eng/bbs/view\\.do\\?.*\\bmId=4\\b.*\\bnttSeqNo=[0-9]+"
+    ai_specific: false
+    status: pending
+
+  - id: kr-fsc
+    name: Korea Financial Services Commission (English press releases)
+    authority: official
+    jurisdiction: KR
+    homepage: https://www.fsc.go.kr/eng/
+    method: listing
+    listing: [https://www.fsc.go.kr/eng/pr010101]
+    include: "^https://(www\\.)?fsc\\.go\\.kr/eng/pr010101/[0-9]+$"
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: in-rbi
+    name: Reserve Bank of India
+    authority: official
+    jurisdiction: IN
+    homepage: https://www.rbi.org.in/
+    feeds:
+      - https://rbi.org.in/pressreleases_rss.xml
+      - https://rbi.org.in/speeches_rss.xml
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: in-meity
+    name: India Ministry of Electronics and IT / IndiaAI
+    authority: official
+    jurisdiction: IN
+    homepage: https://indiaai.gov.in/
+    hosts: [www.meity.gov.in]
+    ai_specific: true
+    status: pending
+
+  - id: cn-cac
+    name: Cyberspace Administration of China
+    authority: official
+    jurisdiction: CN
+    # Chinese only. Grounding works on any language, but quotes would show in
+    # Chinese; see digichina for English translations.
+    homepage: https://www.cac.gov.cn/
+    ai_specific: false
+    status: pending
+
+  - id: digichina
+    name: DigiChina (Stanford) — translations of Chinese AI policy
+    authority: research
+    jurisdiction: CN
+    homepage: https://digichina.stanford.edu/
+    ai_specific: false
+    status: pending
 
   # ── International financial regulators & standard setters (official, #57) ──
   # Mostly non-AI output (G-SIB lists, monetary policy, bond tenders): the
