@@ -65,7 +65,8 @@ test("pickRechecks: old-prompt irrelevant news/industry/FS items, newest first, 
 test("#55: pickRechecks backfills published items from any source, before irrelevant ones", () => {
   const mk = (id, sourceId, status, o = {}) => ({ id, sourceId, url: `https://x/${id}`, title: id, status, publishedAt: `2026-11-${id.slice(-2)}T00:00:00Z`, provenance: { promptVersion: 3 }, ...o });
   const items = [
-    mk("b10", "itnews", "irrelevant"),
+    mk("b10", "itnews", "irrelevant", { provenance: { promptVersion: 2 } }),
+    mk("b17", "itnews", "irrelevant"), // v3: scope unchanged since, so not re-checked (#61)
     mk("b11", "nist", "summarised"), // standards source: picked because it is published
     mk("b12", "itnews", "headline-only"),
     mk("b13", "nist", "irrelevant"), // standards, irrelevant: not re-checked
@@ -75,6 +76,18 @@ test("#55: pickRechecks backfills published items from any source, before irrele
   ];
   assert.deepEqual(pickRechecks(items, sources, { limit: 10, promptVersion: 4 }).map((x) => x.id), ["b12", "b11", "b10"]);
   assert.deepEqual(pickRechecks(items, sources, { limit: 1, promptVersion: 4 }).map((x) => x.id), ["b12"]);
+});
+
+test("#61: pickRechecks puts published items with no risk tags first", () => {
+  const mk = (id, promptVersion, risks, status = "summarised") => ({ id, sourceId: "itnews", url: `https://x/${id}`, title: id, status, publishedAt: `2026-11-${id.slice(-2)}T00:00:00Z`, provenance: { promptVersion }, classification: risks ? { risks } : {} });
+  const items = [
+    mk("c10", 3, null), // older, no risks: first
+    mk("c11", 1, null, "headline-only"),
+    mk("c20", 4, ["2.2"]), // newer, has risks: needs only v5 fields
+    mk("c21", 4, []), // tagged with no risks
+    mk("c22", 2, null, "irrelevant"),
+  ];
+  assert.deepEqual(pickRechecks(items, sources, { limit: 10, promptVersion: 5 }).map((x) => x.id), ["c11", "c10", "c21", "c20", "c22"]);
 });
 
 test("#55: mergeRecheck never downgrades a published item, but adds its risks", () => {

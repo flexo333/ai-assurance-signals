@@ -67,26 +67,32 @@ export function planSeeds(entries, sources, knownIds = new Set()) {
 }
 
 const PUBLISHED = new Set(["summarised", "headline-only"]);
+// The last prompt version that changed what counts as relevant (v3, FS scope, #31).
+export const SCOPE_VERSION = 3;
+// Re-check order: published without risk tags, other published, irrelevant.
+const group = (i) => (PUBLISHED.has(i.status) ? (Array.isArray(i.classification?.risks) ? 1 : 0) : 2);
 
 /**
  * Stored items to re-analyse under a newer `promptVersion`, at most `limit`:
  * published items (summarised, headline-only) from any unblocked source, so a
  * new prompt field such as risks (#55) is backfilled; then "irrelevant" items
- * from news, industry or vendor sources or a financial-services source (#31).
- * Published first, newest first within each group. Each keeps its id, title
- * and dates so the record is replaced in place.
+ * from news, industry or vendor sources or a financial-services source (#31),
+ * but only those analysed before SCOPE_VERSION, since later prompts didn't
+ * change what counts as relevant (#61). Published items with no risk tags come
+ * first, then other published items, then irrelevant ones; newest first within
+ * each group. Each keeps its id, title and dates so the record is replaced in place.
  */
 export function pickRechecks(items, sources, { limit = 0, promptVersion }) {
   if (!limit) return [];
   const byId = new Map(sources.map((s) => [s.id, s]));
   return items
-    .filter((i) => (PUBLISHED.has(i.status) || i.status === "irrelevant") && (i.provenance?.promptVersion ?? 0) < promptVersion)
+    .filter((i) => (i.provenance?.promptVersion ?? 0) < (PUBLISHED.has(i.status) ? promptVersion : i.status === "irrelevant" ? Math.min(promptVersion, SCOPE_VERSION) : 0))
     .filter((i) => !((i.recheck?.promptVersion ?? 0) >= promptVersion)) // already tried (page unavailable, or kept on re-check)
     .filter((i) => {
       const s = byId.get(i.sourceId);
       return s && s.status !== "blocked" && (PUBLISHED.has(i.status) || ["news", "industry", "vendor"].includes(s.authority) || s.sector === "financial-services");
     })
-    .sort((a, b) => PUBLISHED.has(b.status) - PUBLISHED.has(a.status) || String(b.publishedAt || b.fetchedAt).localeCompare(String(a.publishedAt || a.fetchedAt)))
+    .sort((a, b) => group(a) - group(b) || String(b.publishedAt || b.fetchedAt).localeCompare(String(a.publishedAt || a.fetchedAt)))
     .slice(0, limit)
     .map((i) => ({ id: i.id, url: i.url, sourceId: i.sourceId, title: i.title, publishedAt: i.publishedAt ?? null, fetchedAt: i.fetchedAt, recheck: true }));
 }
