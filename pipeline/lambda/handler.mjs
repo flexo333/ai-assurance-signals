@@ -1,4 +1,4 @@
-// AWS Lambda entry (nodejs22.x, ap-southeast-2). All outbound fetching runs
+// AWS Lambda entry (nodejs24.x, ap-southeast-2). All outbound fetching runs
 // here, from an Australian AWS IP (reaches more AU sources than GitHub's US
 // runners). Invoked only by the CI infra role — no Function URL, so it can't
 // be used as an open fetch proxy.
