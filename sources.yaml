@@ -14,7 +14,7 @@
 #                 title + feed summary (sitemap: title + body) before the item is
 #                 fetched or sent to Gemini. Protects quota on global feeds (#21, #31)
 #   jurisdiction  AU-federal | AU-NSW | AU-VIC | AU-QLD | AU-WA | AU-SA | AU-TAS | AU-ACT | AU-NT
-#                 | INTL | EU | UK | US | SG | HK | CA | NZ
+#                 | INTL | EU | UK | US | SG | HK | CA | NZ | JP | KR | IN | CN
 #   homepage      the page the checker fetches for feed autodiscovery
 #   feeds         candidate RSS/Atom URLs (unverified guesses are fine; the
 #                 checker also autodiscovers <link rel=alternate> and sitemaps)
@@ -175,8 +175,9 @@ sources:
     authority: official
     jurisdiction: AU-federal
     homepage: https://consult.industry.gov.au/
-    feeds: [https://consult.industry.gov.au/consultation_finder.rss]
     ai_specific: false
+    status: pending
+    blocked_reason: "moved from Citizen Space to Converlens (2026); the old consultation_finder.rss is gone and the new hub renders its list with JavaScript"
 
   - id: oia
     name: Office of Impact Analysis (PM&C)
@@ -257,8 +258,12 @@ sources:
     authority: official
     jurisdiction: AU-federal
     homepage: https://www.rba.gov.au/media-releases/
-    feed: https://www.rba.gov.au/rss/rss-cb-media-releases.xml
-    discover: false
+    # The RSS 1.0 feed carries only the single latest release, so a day with
+    # two releases loses one; the static listing has the whole year.
+    method: listing
+    listing: [https://www.rba.gov.au/media-releases/]
+    include: "^https://www\\.rba\\.gov\\.au/media-releases/202[6-9]/mr-[0-9]+-[0-9]+\\.html$"
+    max_pages: 20
     ai_specific: false
     sector: financial-services
 
@@ -267,8 +272,13 @@ sources:
     authority: official
     jurisdiction: AU-federal
     homepage: https://www.rba.gov.au/speeches/
-    feed: https://www.rba.gov.au/rss/rss-cb-speeches.xml
-    discover: false
+    # The RSS feed carries only the latest speech: "What Happens to the Economy
+    # as 'Intelligence' Gets Cheaper?" (2026-11-09) was never seen. The static
+    # listing has the whole year.
+    method: listing
+    listing: [https://www.rba.gov.au/speeches/]
+    include: "^https://www\\.rba\\.gov\\.au/speeches/202[6-9]/sp-[a-z]+-[0-9-]+\\.html$"
+    max_pages: 20
     ai_specific: false
     sector: financial-services
 
@@ -386,6 +396,12 @@ sources:
     authority: official
     jurisdiction: AU-NSW
     homepage: https://www.ombo.nsw.gov.au/
+    method: listing
+    listing:
+      - https://www.ombo.nsw.gov.au/about-us/news-events/news
+      - https://www.ombo.nsw.gov.au/about-us/news-events/media-releases
+    include: "^https://(www\\.)?ombo\\.nsw\\.gov\\.au/about-us/news-events/(news|media-releases)/[^/?#]+$"
+    max_pages: 15
     ai_specific: false
 
   - id: vic-dgs
@@ -394,12 +410,18 @@ sources:
     jurisdiction: AU-VIC
     homepage: https://www.vic.gov.au/
     ai_specific: false
+    status: pending
+    blocked_reason: "no news feed or news listing on vic.gov.au; needs a narrower official source (e.g. DGS or engage.vic.gov.au)"
 
   - id: ovic
     name: Office of the Victorian Information Commissioner
     authority: official
     jurisdiction: AU-VIC
     homepage: https://ovic.vic.gov.au/
+    method: listing
+    listing: [https://ovic.vic.gov.au/about-us/news-and-media/news/]
+    include: "^https://ovic\\.vic\\.gov\\.au/newsitem/[^/?#]+/?$"
+    max_pages: 15
     ai_specific: false
 
   - id: qld-cgcio
@@ -408,6 +430,8 @@ sources:
     jurisdiction: AU-QLD
     homepage: https://www.forgov.qld.gov.au/information-technology/queensland-government-enterprise-architecture-qgea/qgea-directions-and-guidance/qgea-policies-standards-and-guidelines/use-of-generative-ai-in-queensland-government
     ai_specific: true
+    status: pending
+    blocked_reason: "a single guidance page with no feed or listing; changes reach the digest through news coverage"
 
   - id: wa-digital
     name: WA Office of Digital Government
@@ -415,6 +439,8 @@ sources:
     jurisdiction: AU-WA
     homepage: https://www.wa.gov.au/organisation/department-of-the-premier-and-cabinet/office-of-digital-government
     ai_specific: false
+    status: pending
+    blocked_reason: "no feed; the office has no news listing and wa.gov.au announcements render with JavaScript"
 
   # ── Standards & research (standards / research) ────────────────────────────
   - id: standards-au
@@ -455,6 +481,10 @@ sources:
     authority: research
     jurisdiction: AU-federal
     homepage: https://www.gradientinstitute.org/
+    method: listing
+    listing: [https://www.gradientinstitute.org/research-publications]
+    include: "^https://www\\.gradientinstitute\\.org/research-publications/[^/?#]+$"
+    max_pages: 15
     ai_specific: true
 
   - id: hti
@@ -463,6 +493,8 @@ sources:
     jurisdiction: AU-federal
     homepage: https://www.uts.edu.au/human-technology-institute/news
     ai_specific: true
+    status: pending
+    blocked_reason: "no feed; the UTS news listing renders with JavaScript (no article links in the HTML)"
 
   - id: adms
     name: ARC Centre of Excellence for Automated Decision-Making and Society
@@ -476,6 +508,10 @@ sources:
     authority: research
     jurisdiction: AU-federal
     homepage: https://techpolicy.au/
+    method: listing
+    listing: [https://techpolicy.au/news-and-events]
+    include: "^https://techpolicy\\.au/news/[^/?#]+/?$"
+    max_pages: 15
     ai_specific: false
 
   - id: law-council
@@ -483,6 +519,10 @@ sources:
     authority: research
     jurisdiction: AU-federal
     homepage: https://lawcouncil.au/media/media-releases
+    method: listing
+    listing: [https://lawcouncil.au/media/media-releases]
+    include: "^https://lawcouncil\\.au/media/media-releases/[^/?#]+$"
+    max_pages: 15
     ai_specific: false
 
   # ── AI controls & threat catalogues, assurance profession (standards, #57) ──
@@ -621,6 +661,10 @@ sources:
     authority: lab
     jurisdiction: INTL
     homepage: https://ai.meta.com/blog/
+    method: listing
+    listing: [https://ai.meta.com/blog/]
+    include: "^https://ai\\.meta\\.com/blog/[^/?#]+/$"
+    max_pages: 15
     ai_specific: true
 
   - id: microsoft-rai
@@ -660,7 +704,17 @@ sources:
     authority: official
     jurisdiction: EU
     homepage: https://digital-strategy.ec.europa.eu/en/policies/ai-office
-    ai_specific: true
+    # No feed. The AI policy pages list their latest news, consultations and
+    # library items; the listings also carry non-AI Commission items, so the
+    # keyword check runs on each page body.
+    method: listing
+    listing:
+      - https://digital-strategy.ec.europa.eu/en/policies/ai-office
+      - https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+      - https://digital-strategy.ec.europa.eu/en/policies/european-approach-artificial-intelligence
+    include: "^https://digital-strategy\\.ec\\.europa\\.eu/en/(news|consultations|library)/[^/?#]+$"
+    max_pages: 20
+    ai_specific: false
 
   - id: uk-aisi
     name: UK AI Security Institute
@@ -743,14 +797,172 @@ sources:
     authority: official
     jurisdiction: NZ
     homepage: https://www.digital.govt.nz/news
+    # Works from GitHub's runners, but the Sydney Lambda gets
+    # listing-unavailable (2026-12-09 dry run): see the PR #68 follow-up.
+    method: listing
+    listing: [https://www.digital.govt.nz/news]
+    include: "^https://www\\.digital\\.govt\\.nz/news/[^/?#]+/?$"
+    max_pages: 15
     ai_specific: false
 
   - id: ca-ised
-    name: Canada (AI and Data)
+    name: Innovation, Science and Economic Development Canada
     authority: official
     jurisdiction: CA
-    homepage: https://ised-isde.canada.ca/site/innovation-better-canada/en/artificial-intelligence-and-data-act
+    # The old homepage was the archived AIDA page (no feed). The Government of
+    # Canada news API's ISED Atom feed covers the AI minister's releases too.
+    homepage: https://ised-isde.canada.ca/site/ised/en/media-room
+    feed: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofindustry&sort=publishedDate&orderBy=desc&publishedDate%3E=2021-07-23&pick=50&format=atom"
+    discover: false
+    hosts: [www.canada.ca]
+    ai_specific: false
+
+  # ── National governments outside AU: US, Japan, Korea, India, China ───────
+  # Proposed 2026-12-09, all `pending` until source-check verifies them from
+  # both vantage points. Feeds were checked by hand; listings and homepages
+  # still need source-check's recommendation. Most output is non-AI, so the
+  # keyword pre-filter applies (ai_specific: false).
+  - id: us-whitehouse
+    name: The White House (presidential actions)
+    authority: official
+    jurisdiction: US
+    homepage: https://www.whitehouse.gov/presidential-actions/
+    feed: https://www.whitehouse.gov/presidential-actions/feed/
+    discover: false
+    ai_specific: false
+    status: pending
+
+  - id: us-federal-register
+    name: US Federal Register (AI rules, proposed rules and presidential documents)
+    authority: official
+    jurisdiction: US
+    homepage: https://www.federalregister.gov/
+    # Full-text term search is loose (any notice that mentions AI), so limit
+    # it to rules, proposed rules and presidential documents.
+    feed: "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=%22artificial+intelligence%22&conditions%5Btype%5D%5B%5D=RULE&conditions%5Btype%5D%5B%5D=PRORULE&conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest"
+    discover: false
+    ai_specific: false
+    status: pending
+
+  - id: us-fed
+    name: US Federal Reserve Board
+    authority: official
+    jurisdiction: US
+    homepage: https://www.federalreserve.gov/newsevents.htm
+    feeds:
+      - https://www.federalreserve.gov/feeds/press_bcreg.xml
+      - https://www.federalreserve.gov/feeds/speeches_and_testimony.xml
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: us-sec
+    name: US Securities and Exchange Commission
+    authority: official
+    jurisdiction: US
+    homepage: https://www.sec.gov/newsroom
+    feeds:
+      - https://www.sec.gov/news/pressreleases.rss
+      - https://www.sec.gov/news/speeches-statements.rss
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: us-ftc
+    name: US Federal Trade Commission
+    authority: official
+    jurisdiction: US
+    homepage: https://www.ftc.gov/news-events/news/press-releases
+    feed: https://www.ftc.gov/feeds/press-release.xml
+    discover: false
+    ai_specific: false
+    status: pending
+
+  - id: jp-aisi
+    name: Japan AI Safety Institute (J-AISI)
+    authority: official
+    jurisdiction: JP
+    # Mostly Japanese pages with English PDFs; needs a listing config once
+    # source-check has looked at it.
+    homepage: https://aisi.go.jp/
     ai_specific: true
+    status: pending
+
+  - id: jp-fsa
+    name: Japan Financial Services Agency
+    authority: official
+    jurisdiction: JP
+    # English "What's New" is https://www.fsa.go.jp/en/recent.html; the RSS
+    # feed is linked from https://www.fsa.go.jp/en/rss.html.
+    homepage: https://www.fsa.go.jp/en/
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: kr-msit
+    name: Korea Ministry of Science and ICT (English press releases)
+    authority: official
+    jurisdiction: KR
+    homepage: https://www.msit.go.kr/eng/index.do
+    method: listing
+    listing: ["https://www.msit.go.kr/eng/bbs/list.do?sCode=eng&mPid=2&mId=4"]
+    include: "^https://www\\.msit\\.go\\.kr/eng/bbs/view\\.do\\?.*\\bmId=4\\b.*\\bnttSeqNo=[0-9]+"
+    ai_specific: false
+    status: pending
+
+  - id: kr-fsc
+    name: Korea Financial Services Commission (English press releases)
+    authority: official
+    jurisdiction: KR
+    homepage: https://www.fsc.go.kr/eng/
+    method: listing
+    listing: [https://www.fsc.go.kr/eng/pr010101]
+    include: "^https://(www\\.)?fsc\\.go\\.kr/eng/pr010101/[0-9]+$"
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: in-rbi
+    name: Reserve Bank of India
+    authority: official
+    jurisdiction: IN
+    homepage: https://www.rbi.org.in/
+    feeds:
+      - https://rbi.org.in/pressreleases_rss.xml
+      - https://rbi.org.in/speeches_rss.xml
+    discover: false
+    ai_specific: false
+    sector: financial-services
+    status: pending
+
+  - id: in-meity
+    name: India Ministry of Electronics and IT / IndiaAI
+    authority: official
+    jurisdiction: IN
+    homepage: https://indiaai.gov.in/
+    hosts: [www.meity.gov.in]
+    ai_specific: true
+    status: pending
+
+  - id: cn-cac
+    name: Cyberspace Administration of China
+    authority: official
+    jurisdiction: CN
+    # Chinese only. Grounding works on any language, but quotes would show in
+    # Chinese; see digichina for English translations.
+    homepage: https://www.cac.gov.cn/
+    ai_specific: false
+    status: pending
+
+  - id: digichina
+    name: DigiChina (Stanford) — translations of Chinese AI policy
+    authority: research
+    jurisdiction: CN
+    homepage: https://digichina.stanford.edu/
+    ai_specific: false
+    status: pending
 
   # ── International financial regulators & standard setters (official, #57) ──
   # Mostly non-AI output (G-SIB lists, monetary policy, bond tenders): the
@@ -1041,7 +1253,7 @@ sources:
     authority: news
     jurisdiction: AU-federal
     homepage: https://ia.acs.org.au/
-    feeds: [https://ia.acs.org.au/rss]
+    feeds: [https://ia.acs.org.au/articles.rss]
     ai_specific: false
 
   - id: abc-tech
