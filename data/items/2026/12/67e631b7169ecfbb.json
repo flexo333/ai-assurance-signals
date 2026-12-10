@@ -1,0 +1,66 @@
+{
+  "id": "67e631b7169ecfbb",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/logicmonitor-acquires-openlayer-to-put-trusted-ai-to-work",
+  "title": "LogicMonitor acquires Openlayer to put trusted AI to work",
+  "publishedAt": "2026-12-09T22:53:53.714Z",
+  "fetchedAt": "2026-12-10T08:37:36.956Z",
+  "status": "summarised",
+  "headline": "LogicMonitor acquires Openlayer for AI observability and governance",
+  "summary": "LogicMonitor has completed its acquisition of AI observability and governance platform Openlayer to integrate AI evaluations, guardrails, and gateway controls into its autonomous IT operations platform. The integration aims to help enterprises monitor production AI behaviour, enforce policies, and generate compliance evidence. The transaction officially closed on December 4, 2026.",
+  "why_it_matters": "Acquisitions of specialized AI governance and observability tooling by major IT platforms signal that operational risk management and continuous evaluation are becoming core components of enterprise AI deployment.",
+  "quotes": [
+    {
+      "text": "LogicMonitor®, the AI-first platform for Autonomous IT, has announced it has completed its acquisition of Openlayer, an AI observability and governance platform. The transaction closed on December 4, 2026.",
+      "supports": "summary"
+    },
+    {
+      "text": "“AI is moving from generating insights to taking action in business systems. AI observability and governance are now essential to resilience, operational risk management, and business continuity,”",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-04",
+      "what": "The transaction closed",
+      "quote": "The transaction closed on December 4, 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A corporate acquisition of a governance vendor by an IT platform vendor, impacting enterprise tooling availability but not altering regulation or direct legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "7e5ba0214337bfa9d5b95bee3f52efb855f5d138f428837054868f443cbb5b6e",
+    "textChars": 4723,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:42:07.231Z",
+    "attempts": 1
+  }
+}

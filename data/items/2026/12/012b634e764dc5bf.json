@@ -1,0 +1,59 @@
+{
+  "id": "012b634e764dc5bf",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/the-role-of-engineers-in-place-based-innovation-success",
+  "title": "The role of engineers in place-based innovation success",
+  "publishedAt": "2026-12-09T07:15:16.000Z",
+  "fetchedAt": "2026-12-10T08:37:42.358Z",
+  "status": "summarised",
+  "headline": "Commentary urges engineering focus and human oversight for industrial AI",
+  "summary": "A commentary by Prof. Chris Kellett highlights the role of engineering capability and university-industry collaboration in successfully adopting industrial AI. Drawing on European research, the article notes how commercial industrial tools restrict AI from modifying safety-critical code without human verification. Kellett recommends fast-tracking engineering Master's degrees, funding systems control research, and carefully designing the division of work between humans and AI.",
+  "why_it_matters": "For Australian firms deploying industrial AI, maintaining operational safety depends on qualified engineers verifying model outputs and managing human-machine task allocation.",
+  "quotes": [
+    {
+      "text": "Rockwell Automation’s FactoryTalk Design Studio has a “copilot” that writes and explains controller code from plain-language prompts, but is designed not to modify safety-related code.",
+      "supports": "summary"
+    },
+    {
+      "text": "Fourth, treat the division of work between people and machines as a design question, and fund research on it that spans engineering, the humanities and the social sciences.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides expert analysis on industrial AI adoption, safety controls for controller code, and recommendations for Australian engineering capability and oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "a04f1025b6a9b99a871b5570cbd1fdd9ac66d6306cf506aa5805dcf5959a90f8",
+    "textChars": 9237,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:46:26.975Z",
+    "attempts": 1
+  }
+}

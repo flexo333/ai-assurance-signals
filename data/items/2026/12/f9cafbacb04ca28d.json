@@ -1,0 +1,62 @@
+{
+  "id": "f9cafbacb04ca28d",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/aws-executives-say-cost-security-and-data-access-top-priorities-as-agentic-ai-takes-hold",
+  "title": "AWS executives say cost, security and data access top priorities as agentic AI takes hold",
+  "publishedAt": "2026-12-10T05:52:51.036Z",
+  "fetchedAt": "2026-12-10T08:37:34.962Z",
+  "status": "summarised",
+  "headline": "AWS executives highlight security, cost and data access for agentic AI",
+  "summary": "AWS executives Chris Casey and Manuel Bohnet report that customer discussions highlight three priorities for agentic AI: cost control, security policy adherence, and secure data access. Research cited from New Zealand and Australia reveals a confidence and strategy gap, where many organisations use AI but lack formal strategies or confidence. AWS highlights enterprise deployments across Reece Group, ANZ, and Rio Tinto to demonstrate how AI and cloud migration solve complex operational challenges.",
+  "why_it_matters": "Organisations adopting agentic AI must ensure robust security policies and cost controls are enforced so boards and C-suites have confidence in autonomous agent operations.",
+  "quotes": [
+    {
+      "text": "Three priorities have consistently emerged from those discussions - controlling costs, ensuring agents follow security policies, and giving agents access to organisational data.",
+      "supports": "summary"
+    },
+    {
+      "text": "making sure that any AI agent that's built within their organisation is actually going to follow the rules and the policies of that organisation. This is to ensure the C-suite or the board have comfort that that statement can be true and will always be true as to how those agents are running and what they're doing.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides executive commentary and deployment examples from major institutions like ANZ and Rio Tinto, highlighting governance and security priorities in agentic AI.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "97dfbfed7b5617abf609a098d988743ee8174b913573da5ff2bc67461ff42028",
+    "textChars": 6669,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:40:47.233Z",
+    "attempts": 1
+  }
+}

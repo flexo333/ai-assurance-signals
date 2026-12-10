@@ -1,0 +1,62 @@
+{
+  "id": "02721611bbc83e91",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/zscaler-unveils-new-innovations-to-secure-the-agentic-enterprise",
+  "title": "Zscaler Unveils New Innovations to Secure the Agentic Enterprise",
+  "publishedAt": "2026-12-10T03:25:57.437Z",
+  "fetchedAt": "2026-12-10T08:37:35.654Z",
+  "status": "summarised",
+  "headline": "Zscaler launches AI security platform innovations for enterprise agents",
+  "summary": "Cybersecurity provider Zscaler has launched a set of security innovations designed to help organisations discover AI agents, monitor their activity, enforce policies, and protect sensitive data across enterprise environments. The new tools include capabilities for agent playback, endpoint detection and response, unified data protection, and frontier AI cyber model integrations. These features aim to address the risks posed by autonomous AI agents moving laterally or exfiltrating data at machine speed.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must implement robust visibility, threat detection, and data loss prevention controls to mitigate the expanded attack surface created by machine-speed operations.",
+  "quotes": [
+    {
+      "text": "Zscaler, Inc. , the cybersecurity platform for the AI era, today launched new AI security innovations designed for organisations to securely adopt AI agents more broadly than ever before.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations need a modern security approach that provides visibility into where AI agents are operating, what they can access, and what actions they are taking.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor product launch introducing new technical security and visibility controls for AI agents, relevant to enterprise AI risk management without altering direct regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f273b5fc0163fdc2a516bdb67eba50582a9b4bc9103389eab285ca2aaac9bf37",
+    "textChars": 3627,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:41:05.308Z",
+    "attempts": 1
+  }
+}

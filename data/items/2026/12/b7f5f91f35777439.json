@@ -1,0 +1,61 @@
+{
+  "id": "b7f5f91f35777439",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-helped-find-a-weakness-in-internet-security-what-it-means-for-your-digital-privacy-298656",
+  "title": "AI helped find a weakness in internet security – what it means for your digital privacy",
+  "publishedAt": "2026-12-09T23:16:13.000Z",
+  "fetchedAt": "2026-12-10T08:37:36.059Z",
+  "status": "summarised",
+  "headline": "AI researchers find internet cryptography vulnerabilities",
+  "summary": "Researchers at Anthropic and OpenAI used unreleased artificial intelligence models to discover weaknesses in elliptic curve cryptography and RSA encryption systems. The companies briefed American officials including the National Security Agency but did not publish specific details or methods, citing a lack of immediate threat to the public. Meanwhile, organizations are urged to accelerate post-quantum cryptography upgrades to defend against future AI-enabled decryption and harvest-now-decrypt-later attacks.",
+  "why_it_matters": "Organisations must act now to audit and upgrade their encryption systems because encrypted traffic recorded today could be decrypted by future AI models or quantum computers.",
+  "quotes": [
+    {
+      "text": "Anthropic researchers using artificial intelligence found a weakness in the math that underlies widely used cryptography in October 2026, according to a report in The New York Times.",
+      "supports": "summary"
+    },
+    {
+      "text": "A hospital can upgrade its portal next year. It cannot take back a copy someone recorded this year.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights frontier AI models demonstrating capabilities to discover foundational cryptographic vulnerabilities, impacting global digital security standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "6eabb256825c5c7878bc70428dacf0c59b6c31aea9de351857d3d64c918f0b10",
+    "textChars": 6436,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:41:48.730Z",
+    "attempts": 1
+  }
+}

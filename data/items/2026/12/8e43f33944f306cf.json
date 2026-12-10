@@ -1,0 +1,58 @@
+{
+  "id": "8e43f33944f306cf",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/policy/economy/richard-holden-has-the-economics-of-ai-and-copyright-backwards-20261209-p61l18",
+  "title": "Richard Holden has the economics of AI and copyright backwards",
+  "publishedAt": "2026-12-09T05:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "AFR commentary challenges AI business models using creative works without consent",
+  "summary": "The author criticises business models that utilise creative work without obtaining consent, providing credit, or offering financial compensation. The text argues against characterising such uncompensated use of creative material as innovation.",
+  "why_it_matters": "The commentary reflects ongoing scrutiny of AI training practices and business models that use copyrighted material without authorization or compensation.",
+  "quotes": [
+    {
+      "text": "My objection has always been to a business model that helps itself to creative work without consent, credit or compensation",
+      "supports": "summary"
+    },
+    {
+      "text": "helps itself to creative work without consent, credit or compensation, and calls it innovation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "Opinion commentary on AI business models and copyright consent without regulatory or enforcement action.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "f01d408d2b36bcf3d95ecc42e4336e647c91ab622112fe0998d7d82fc9fbfc0f",
+    "textChars": 149,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-10T08:47:07.521Z",
+    "attempts": 1
+  }
+}

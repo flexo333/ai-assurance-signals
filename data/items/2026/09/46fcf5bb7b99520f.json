@@ -1,0 +1,56 @@
+{
+  "id": "46fcf5bb7b99520f",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+  "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+  "publishedAt": "2026-09-11T10:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:45.760Z",
+  "status": "summarised",
+  "headline": "Scaling OpenAI's Habitat Storage Platform to One Billion Users",
+  "summary": "OpenAI detailed the evolution of Habitat, its online storage platform serving over 1 billion weekly users across 40 geographic regions and handling more than 70 million requests per second. The platform initially launched as a Python client library before being refactored into a standalone Python service to reduce deployment friction. OpenAI deliberately accepted Python's technical debt and performance trade-offs, anticipating that advances in its own coding models would eventually enable a complete rewrite in Rust. In Q2 2026, two engineers assisted by Codex and GPT-5.5 successfully rewrote the service in Rust, achieving significant efficiency and latency gains.",
+  "why_it_matters": "Frontier AI labs can leverage advanced coding models to accelerate the modernization and performance scaling of critical backend infrastructure.",
+  "quotes": [
+    {
+      "text": "Habitat now handles more than 70 million requests every second, supporting products used by over 1 billion people each week, across almost 40 geographic regions.",
+      "supports": "summary"
+    },
+    {
+      "text": "In Q2 2026, with just 2 engineers, Codex, and GPT‑5.5, we were able to rewrite the entire service in Rust.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides rare operational insight into frontier AI engineering and infrastructure scaling, though primarily technical rather than regulatory or governance-focused.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "f480b710a08d470414d510f3eb796f0c8d8181cce50040936c8574d702a54fba",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:54:21.637Z",
+    "attempts": 2
+  }
+}

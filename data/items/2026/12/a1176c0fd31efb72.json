@@ -1,0 +1,58 @@
+{
+  "id": "a1176c0fd31efb72",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/swarms-of-ai-bots-are-tearing-through-australia-s-ageing-tech-stacks-20261209-p61kz5",
+  "title": "Swarms of AI bots are tearing through Australia’s ageing tech stacks",
+  "publishedAt": "2026-12-09T21:28:37.000Z",
+  "fetchedAt": "2026-12-10T08:37:36.893Z",
+  "status": "summarised",
+  "headline": "AI enables cyber vulnerability exploitation in 31 minutes",
+  "summary": "Artificial intelligence can escalate a cyber vulnerability into a system breach in just 31 minutes. This rapid timeframe poses significant operational challenges for security teams trying to keep their systems safe.",
+  "why_it_matters": "Security and risk teams must adjust incident response and vulnerability patching workflows to counter AI-accelerated attack speeds.",
+  "quotes": [
+    {
+      "text": "Artificial intelligence can turn a cyber vulnerability into a breach in just 31 minutes",
+      "supports": "summary"
+    },
+    {
+      "text": "frighteningly quick for tech teams trying to keep their systems safe.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights the increased velocity of AI-driven cyber exploits, though based on a brief news standfirst.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "c502bba06b346952bb9b517e3c0755925c377d56dcc920cea50bc85df675b066",
+    "textChars": 159,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-10T08:43:13.332Z",
+    "attempts": 1
+  }
+}

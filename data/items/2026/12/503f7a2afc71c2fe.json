@@ -1,0 +1,80 @@
+{
+  "id": "503f7a2afc71c2fe",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not",
+  "title": "The EU AI Act deadline move, the record-keeping obligation did not",
+  "publishedAt": "2026-12-05T18:53:42.464Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "EU AI Act high-risk deadlines deferred, but Article 12 logging duties unchanged",
+  "summary": "The Digital Omnibus on AI has deferred compliance application dates for high-risk AI systems under the EU AI Act to 2 December 2027 for Annex III systems and 2 August 2028 for Annex I products. Despite the timeline shift, the core Article 12 requirement for high-risk systems to automatically log events over their lifetime remains unchanged. Article 50 transparency rules took effect on 2 August 2026, with a transitional period for machine-readable markings ending on 2 December 2026.",
+  "why_it_matters": "Australian organisations offering high-risk AI systems in the EU gain additional time to comply, but must ensure technical architectures support mandatory automated logging to avoid severe financial penalties.",
+  "quotes": [
+    {
+      "text": "The Digital Omnibus on AI changed the application dates for high-risk obligations.",
+      "supports": "summary"
+    },
+    {
+      "text": "Article 12 requires high-risk AI systems to technically allow for the automatic recording of events over a system's lifetime.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-12-02",
+      "what": "Application date for stand-alone high-risk AI systems under Annex III",
+      "quote": "Those for stand-alone high-risk systems listed in Annex III now apply beginning 2 Dec. 2027"
+    },
+    {
+      "date": "2028-08-02",
+      "what": "Application date for high-risk AI embedded in regulated products under Annex I",
+      "quote": "and obligations for high-risk AI embedded in regulated products under Annex I apply from 2 Aug. 2028."
+    },
+    {
+      "date": "2026-08-02",
+      "what": "Commencement of Article 50 transparency obligations",
+      "quote": "What did arrive 2 Aug. 2026 is a different set of rules: the Article 50 transparency obligations."
+    },
+    {
+      "date": "2026-12-02",
+      "what": "End of transitional period for machine-readable marking duty for existing systems",
+      "quote": "The machine-readable marking duty in Article 50(2) carries a transitional period to 2 Dec. 2026 for systems placed on the market before 2 Aug."
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Adjusts major regulatory compliance timelines for high-risk AI under the EU AI Act while maintaining strict technical logging requirements and substantial non-compliance penalties.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "3da0c8551b80f84af41092c73f57123ace1c5e01298fd337917d668b06c75a40",
+    "textChars": 1763,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:47:52.099Z",
+    "attempts": 1
+  }
+}

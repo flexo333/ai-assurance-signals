@@ -1,0 +1,57 @@
+{
+  "id": "fb65515c9d03c95f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/cloud/google-cloud-and-salesforce-launch-geminiforce-so-sellers-can-prep-pitch-and-follow-up-without-switching-apps",
+  "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
+  "publishedAt": "2026-12-10T03:30:19.637Z",
+  "fetchedAt": "2026-12-10T08:37:35.797Z",
+  "status": "summarised",
+  "headline": "Google Cloud and Salesforce launch Geminiforce enterprise AI integration",
+  "summary": "Google Cloud and Salesforce have announced Geminiforce, a strategic partnership integrating Salesforce, Slack, and Tableau with Google's Gemini agent. The platform provides unified enterprise workflows while maintaining the existing security, permissions, and governance settings of each constituent platform. KPMG is participating as a strategic design partner to test and deploy the technology internally across more than 20 use cases.",
+  "why_it_matters": "Organisations adopting multi-platform AI agents must ensure that integrated workflows preserve underlying platform permissions and enterprise governance settings across connected business applications.",
+  "quotes": [
+    {
+      "text": "Today, Google Cloud and Salesforce announced Geminiforce, an expanded strategic partnership that connects Salesforce, Slack , and Tableau with the Gemini agent, Google’s universal agent for work that includes frontier model choice and built-in enterprise governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "The integration connects Gemini to live Tableau data, applying Tableau’s governance, row-level security, and semantic layer to every query.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces a major commercial enterprise AI integration and product suite launch with built-in governance, but does not introduce new regulatory standards or legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8286b5c70fd80d138ee1a2b0b61dc22ff9120830828c6264c1148fbe975f7572",
+    "textChars": 8931,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:41:00.639Z",
+    "attempts": 1
+  }
+}

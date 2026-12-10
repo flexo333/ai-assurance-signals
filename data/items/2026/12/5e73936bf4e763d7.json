@@ -1,0 +1,61 @@
+{
+  "id": "5e73936bf4e763d7",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/86-of-apac-enterprises-surveyed-expect-ai-to-change-network-architectures-within-three-years",
+  "title": "86% of APAC Enterprises Surveyed Expect AI to Change Network Architectures Within Three Years",
+  "publishedAt": "2026-12-09T22:59:39.118Z",
+  "fetchedAt": "2026-12-10T08:37:36.893Z",
+  "status": "summarised",
+  "headline": "Equinix APAC Study Highlights AI Security, Control, and Infrastructure Hurdles",
+  "summary": "An Equinix survey of enterprise technology leaders across the Asia-Pacific region reveals that while AI deployments are scaling past pilot programs, 73% of organisations have paused, delayed, descoped or cancelled AI initiatives due to concerns over security, control or data sovereignty. Enterprises are increasingly turning to multicloud and hybrid infrastructure to manage these risks, despite widespread challenges regarding visibility into AI spending and integration complexity.",
+  "why_it_matters": "For Australian businesses scaling AI beyond pilots, infrastructure and data sovereignty decisions must be actively managed alongside security and cost controls to ensure safe and compliant operations.",
+  "quotes": [
+    {
+      "text": "73% of Asia-Pacific organizations report having paused, delayed, descoped or cancelled an AI initiative, most often due to security, control or sovereignty concerns (48%).",
+      "supports": "summary"
+    },
+    {
+      "text": "For Australian businesses, that means rethinking the underlying digital infrastructure to ensure AI can be deployed without compromising security, data sovereignty, performance or cost.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Survey findings provide useful regional insights into enterprise AI adoption barriers, infrastructure hurdles, and governance challenges, but do not establish new regulatory or legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "5ccaca941bb1747ea955222bd68bcebee94d925afecb1dd1663728094a8258c3",
+    "textChars": 5104,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:42:02.736Z",
+    "attempts": 1
+  }
+}

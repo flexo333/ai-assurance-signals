@@ -1,0 +1,58 @@
+{
+  "id": "f1c7a3bf8e271a75",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/us-senate-subcommittee-tackles-rogue-ai-risks-accountability",
+  "title": "US Senate subcommittee tackles rogue AI risks, accountability",
+  "publishedAt": "2026-10-01T18:57:43.545Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Congressional hearings and proposed legislation targeting AI developer liability and cyber agent accountability signal potential major shifts in legal frameworks for autonomous systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "06c72b308404ce9890f93496f81d52f5970660204fa65facc052fd283c37e318",
+    "textChars": 8958,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:06.140Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "725f8279d8f0d7c0",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/the-long-arm-of-eu-digital-law-nis2-the-cyber-resilience-act-and-the-ai-act-beyond-europe",
+  "title": "The long arm of EU digital law: NIS2, the Cyber Resilience Act and the AI Act beyond Europe",
+  "publishedAt": "2026-12-09T18:40:48.375Z",
+  "fetchedAt": "2026-12-10T08:37:37.196Z",
+  "status": "summarised",
+  "headline": "The Extraterritorial Reach of EU Digital and AI Laws",
+  "summary": "EU digital regulations such as the AI Act apply extraterritorially to providers placing AI systems or general-purpose AI models on the EU market, as well as non-EU entities whose AI outputs are used in the Union. These obligations flow down supply chains through contracts, requiring software vendors and suppliers to carry documentation and compliance measures on behalf of clients. Recent legislative updates have reset AI Act high-risk deadlines to 2027 and 2028 while keeping general-purpose AI and transparency duties active.",
+  "why_it_matters": "Organisations outside Europe processing data or supplying technology that touches the EU market must integrate AI Act governance alongside cybersecurity frameworks like NIS2 and the CRA rather than relying solely on existing GDPR programs.",
+  "quotes": [
+    {
+      "text": "The EU AI Act reaches providers placing AI systems or general-purpose AI models on the EU market, wherever they are established, and non-EU providers and deployers whose AI outputs are used in the EU, with importers, distributors and product manufacturers picking up their own duties along the way.",
+      "supports": "summary"
+    },
+    {
+      "text": "Many organizations built strong programs for the GDPR but have not yet scoped this next wave. This web conference offers a practical guide to the long arm of EU digital law, seen from both the regulated company and its suppliers, and to building one integrated cyber, product security and AI governance program.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ],
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a useful commentary and educational overview on the extraterritorial reach of EU regulations including the AI Act, though it is primarily a promotional webinar overview rather than a binding regulatory release.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "945c8176f82ffbf8a865e997a9012c4b47d97cbac331681dc46a8c6b30331083",
+    "textChars": 2671,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:43:44.731Z",
+    "attempts": 1
+  }
+}

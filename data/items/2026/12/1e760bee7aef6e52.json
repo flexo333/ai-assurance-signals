@@ -1,0 +1,59 @@
+{
+  "id": "1e760bee7aef6e52",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/about-the-conversation-u-s-s-new-ai-usage-policy-298708",
+  "title": "About The Conversation U.S.’s new AI usage policy",
+  "publishedAt": "2026-12-09T17:52:46.000Z",
+  "fetchedAt": "2026-12-10T08:37:38.275Z",
+  "status": "summarised",
+  "headline": "The Conversation U.S. releases internal AI usage policy",
+  "summary": "The Conversation U.S. has published a new AI usage policy that explicitly prohibits using artificial intelligence to write or edit journalism. The framework permits limited LLM use for backend tasks such as coding, headline brainstorming, and initial translations, provided rigorous human oversight and fact-checking are applied. It also requires authors to disclose any AI assistance used during research or support tasks.",
+  "why_it_matters": "Organisations producing research-backed content can adopt this governance model to maintain editorial integrity and public trust through explicit transparency boundaries and mandatory human oversight.",
+  "quotes": [
+    {
+      "text": "In a sentence: We do not use AI for the writing or editing of our journalism.",
+      "supports": "summary"
+    },
+    {
+      "text": "These principles ensure transparency, protect editorial integrity and keep human creativity in the driver’s seat of everything we do.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Represents an internal organizational AI governance policy for publishing, relevant as a practical compliance precedent but carrying low systemic or legal impact outside the publisher.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "edd2784d7978c65ba83448e34bf8361c4c39e963887dd6258876f8e8dd897ce0",
+    "textChars": 3833,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:43:53.759Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "1b616ff00d1acff8",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118",
+  "title": "AI scribes are coming to your hospital bedside, raising questions about privacy, accuracy and consent",
+  "publishedAt": "2026-12-09T13:11:49.000Z",
+  "fetchedAt": "2026-12-10T08:37:39.522Z",
+  "status": "summarised",
+  "headline": "AI scribes in hospital wards raise privacy and accuracy challenges",
+  "summary": "Hospitals are beginning to pilot AI scribes for nursing staff to automate patient charting and save time during shifts. However, introducing these tools to hospital rooms introduces complex challenges around ongoing consent, background noise interference, privacy regarding overheard conversations, and hallucination risks in medical records.",
+  "why_it_matters": "Healthcare providers deploying bedside AI documentation must navigate complex consent management and clinical accuracy risks to prevent documentation errors from entering patient medical charts.",
+  "quotes": [
+    {
+      "text": "Now, hospitals are testing versions built for nurses , on a secure smartphone.",
+      "supports": "summary"
+    },
+    {
+      "text": "For patients, the biggest potential benefit is a nurse who looks at you instead of a screen.",
+      "supports": "summary"
+    },
+    {
+      "text": "Perhaps the biggest concern for patients is accuracy, and it matters more in your hospital chart than in an office note because more people act on it – and sometimes quite quickly.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "CA"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a useful commentary on the operational and governance challenges of deploying AI scribes in clinical inpatient environments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "3.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "30fc1117ad118c7cff84dd90c81090241fd525580325201e17663c8df1e7c71f",
+    "textChars": 8088,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:44:35.314Z",
+    "attempts": 2
+  }
+}

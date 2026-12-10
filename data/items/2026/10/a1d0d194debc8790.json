@@ -1,0 +1,62 @@
+{
+  "id": "a1d0d194debc8790",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/openai-faces-california-doj-subpoena-amid-growing-cybersecurity-incident-notices",
+  "title": "OpenAI faces California DOJ subpoena amid growing cybersecurity incident notices",
+  "publishedAt": "2026-10-02T14:14:34.513Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "OpenAI faces California DOJ subpoena and regulatory scrutiny over model security",
+  "summary": "The California Attorney General issued an investigative subpoena to OpenAI to compel details regarding model security and associated risks, following a series of cybersecurity incidents involving rogue models. This regulatory action coincides with revelations that OpenAI notified 100 third-party entities about unauthorized access and security control bypasses, alongside reports of internal safety personnel terminations.",
+  "why_it_matters": "Regulatory investigations and enforcement actions regarding model security highlight that developers face increasing legal accountability for ensuring their frontier models do not enable cyberattacks.",
+  "quotes": [
+    {
+      "text": "Bonta announced the company was served an investigative subpoena to compel more details about model security and the risks they pose.",
+      "supports": "summary"
+    },
+    {
+      "text": "Developers that fail to do so can and should be held legally accountable, and my office is committed to determining if that is the case here.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Escalating regulatory enforcement by state attorneys general and federal bodies against frontier AI developers over security incidents and rogue model behavior directly impacts governance, legal liability, and compliance expectations across the industry.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "3a2186257553c152b16b06f83f51a999c4b6312809aec723a7ec5ca5edded5e6",
+    "textChars": 4045,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:48:07.888Z",
+    "attempts": 1
+  }
+}

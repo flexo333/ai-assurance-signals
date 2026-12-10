@@ -1,0 +1,60 @@
+{
+  "id": "9aaa3714ce73d712",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "publishedAt": "2026-12-09T18:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:37.854Z",
+  "status": "summarised",
+  "headline": "OpenAI introduces early interventions to prevent violence-related harm in ChatGPT",
+  "summary": "OpenAI has partnered with Moonshot to introduce new automated safeguards in ChatGPT designed to interrupt interactions involving potential violence earlier. The measures include in-chat warnings, ending concerning conversations, and temporarily pausing account access for 24 hours. Initial findings suggest the protections could help intervene sooner and reduce messages indicating potential risk.",
+  "why_it_matters": "AI developers can use layered product interventions, expert partnerships, and early behavioral guardrails to mitigate the risk of systems being used to facilitate violence.",
+  "quotes": [
+    {
+      "text": "Today, we’re sharing details about new interventions in ChatGPT that help interrupt potentially harmful interactions earlier, including in-chat warnings, ending concerning conversations and, in some cases, temporarily pausing account access.",
+      "supports": "summary"
+    },
+    {
+      "text": "The new protections can also help reduce requests for help with violence. During the rollout, we compared two groups of accounts: one with the new protections enabled and one without.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Introduces concrete product safety controls and evaluation findings for violence prevention in general-purpose foundation models.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "4.3",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "35cae86cddc1018ebe6f2612d0625479de60237b18732260137ece29b4565ce4",
+    "textChars": 7661,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:43:49.198Z",
+    "attempts": 1
+  }
+}

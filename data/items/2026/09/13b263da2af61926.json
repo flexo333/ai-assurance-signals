@@ -1,0 +1,59 @@
+{
+  "id": "13b263da2af61926",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-profiles-product",
+  "title": "AI Governance Professional Profiles: Product",
+  "publishedAt": "2026-09-30T18:39:00.295Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "IAPP defines product profile for AI governance professionals",
+  "summary": "The IAPP has outlined the responsibilities and core profile for AI governance product roles. These professionals own the strategy and roadmap for internal platforms managing AI risk, compliance, and life-cycle evaluation. Responsibilities include leading use-case intake, coordinating cross-functional reviews, and maintaining documentation for explainability and auditability.",
+  "why_it_matters": "Organisations must embed technical product management capabilities into their governance frameworks to translate regulatory requirements into shippable features.",
+  "quotes": [
+    {
+      "text": "Product profiles own the strategy and roadmap for internal platforms and product features that manage AI risk, compliance and life-cycle evaluation.",
+      "supports": "summary"
+    },
+    {
+      "text": "This role requires broad technical fluency for a product function, combined with classic product skills like build-vs.-buy decisions, portfolio prioritization and translating regulatory requirements into shippable product features.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a useful professional standards profile for structuring AI governance teams, though it is advisory rather than regulatory.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "d7d74a55a82e4603cd82bab145c710254a56af75e07805a5e48b075878a62ba6",
+    "textChars": 1283,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:28.754Z",
+    "attempts": 1
+  }
+}

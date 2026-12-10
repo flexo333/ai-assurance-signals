@@ -1,0 +1,59 @@
+{
+  "id": "486919870feac198",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-profiles-risk-management",
+  "title": "AI Governance Professional Profiles: Risk Management",
+  "publishedAt": "2026-09-30T18:39:12.283Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "AI Governance Professional Profiles: Risk Management Roles",
+  "summary": "The International Association of Privacy Professionals outlined profiles for AI risk management professionals focused on identifying and tracking AI risks. These roles provide independent oversight, build risk registers, lead mitigation and incident remediation, and represent AI risk during audits and regulatory examinations. The guidance details core competencies including implementing risk-assessment methodologies and conducting scenario planning.",
+  "why_it_matters": "Organisations defining new governance roles can use these competency profiles to structure independent AI risk oversight, audit preparation and regulatory engagement.",
+  "quotes": [
+    {
+      "text": "Risk profiles focus on identifying and tracking risks associated with the organization’s increased use of AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "Provides independent oversight of AI-related risks, ensuring that AI systems are governed in accordance with organizational risk appetite, regulatory expectations and responsible AI principles.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides professional role definitions and competency benchmarks for AI risk management, though it is advisory rather than a binding regulatory standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "b89249d5862335464a5be59fde39390c24e4aa609bd445e99603cb8f542db506",
+    "textChars": 1263,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:19.375Z",
+    "attempts": 1
+  }
+}

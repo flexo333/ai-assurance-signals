@@ -1,0 +1,60 @@
+{
+  "id": "25d4699d1b4ce024",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/ping-identity-expands-identity-for-ai-to-detect-and-control-agents-acting-on-behalf-of-consumers",
+  "title": "Ping Identity Expands Identity for AI to Detect and Control Agents Acting on Behalf of Consumers",
+  "publishedAt": "2026-12-09T22:38:50.196Z",
+  "fetchedAt": "2026-12-10T08:37:37.196Z",
+  "status": "summarised",
+  "headline": "Ping Identity expands Identity for AI solution to govern consumer AI agents",
+  "summary": "Ping Identity has expanded its Identity for AI solution to help enterprises detect and govern AI agents acting on behalf of consumers. The updated capabilities allow businesses to evaluate agent requests against customer authorization, business rules, and risk contexts at the point of action. The system captures consent, preserves decision records, and permits enterprises to allow, deny, or step up verification for consumer agent requests.",
+  "why_it_matters": "As organisations begin accepting transactions from autonomous consumer AI agents, they must implement identity governance controls to verify delegated authority and prevent unauthorized actions.",
+  "quotes": [
+    {
+      "text": "By extending support to consumer agents, Identity for AI helps businesses make decisions at the point of action using customer identity, agent context, delegated authority, business policy and risk.",
+      "supports": "summary"
+    },
+    {
+      "text": "They need to know who the AI agent represents, what the customer authorized, and whether the request should proceed.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor product update introducing access controls for consumer AI agents, without direct regulatory or mandatory assurance impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "9bca04d56ed77088b974d846a6f7bb010123d015f2833c02979cbca5b7d11704",
+    "textChars": 2797,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:42:51.489Z",
+    "attempts": 1
+  }
+}

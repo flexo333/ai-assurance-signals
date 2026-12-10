@@ -1,0 +1,60 @@
+{
+  "id": "d07834eb3d561c92",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+  "title": "How much water and electricity does AI use?",
+  "publishedAt": "2026-12-09T09:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:40.996Z",
+  "status": "summarised",
+  "headline": "OpenAI publishes study on water, electricity and emissions footprint of ChatGPT queries",
+  "summary": "OpenAI has published an empirical study examining the water, electricity, and carbon emissions footprint of ChatGPT and Codex queries using data from July 2026. The findings indicate that a median query consumed 0.33 watt-hours of electricity, 0.002 millilitres of water at the data centre, and 0.91 millilitres of water for electricity generation. Resource consumption varied significantly depending on query complexity, cooling infrastructure, and local energy grid configurations.",
+  "why_it_matters": "As organisations track the environmental footprint of their technology supply chains, detailed query-level resource metrics assist risk and compliance teams in assessing AI sustainability and ESG disclosures.",
+  "quotes": [
+    {
+      "text": "We believe this is the first industry study to report both the water consumed at data centers and the water consumed to generate the electricity used to answer AI queries.",
+      "supports": "summary"
+    },
+    {
+      "text": "By measuring what we use and emit, we’ll be able to make better decisions and give users, communities, and policymakers the information they need to do the same.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "boards",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides empirical measurements of AI query energy, water, and carbon footprints, offering benchmark data for organizational ESG and sustainability disclosures without imposing formal compliance requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "6e38817b1a2d9cdfa6a3cc4e965e02b677fce9a2cad3132be1d5a893fb088d75",
+    "textChars": 8024,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:45:38.638Z",
+    "attempts": 1
+  }
+}

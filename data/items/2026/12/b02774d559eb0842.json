@@ -1,0 +1,61 @@
+{
+  "id": "b02774d559eb0842",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/bendigo-kangan-institute-trains-staff-to-reinvent-their-jobs-with-ai-630934",
+  "title": "Bendigo Kangan Institute trains staff to reinvent their jobs with AI",
+  "publishedAt": "2026-12-09T19:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:38.514Z",
+  "status": "summarised",
+  "headline": "Bendigo Kangan Institute trains staff to build AI agents",
+  "summary": "Victorian TAFE provider Bendigo Kangan Institute has trained approximately one-fifth of its staff to build AI agents, automate manual processes, and redesign workflows. The initiative is part of an integrated AI strategy launched in April 2025 that includes tailored learning pathways, governance, and supported safe experimentation. Employees create solutions within approved boundaries, while tools intended for wider deployment undergo ICT review for quality and data safety.",
+  "why_it_matters": "Organisations can drive grass-roots AI adoption and productivity by combining staff-led experimentation and agent-building training with structured ICT review and governance guardrails.",
+  "quotes": [
+    {
+      "text": "So far, approximately one-fifth of the Victorian TAFE provider's workforce has been trained to build AI agents, and they are using their newfound skills to automate manual processes, streamline reporting, and develop new ways of working.",
+      "supports": "summary"
+    },
+    {
+      "text": "Employees trained to develop agents can create solutions for their own use within approved technical boundaries, but tools intended for wider deployment must undergo ICT review for quality, assurance, and data safety.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides a detailed case study of internal AI enablement, employee training, and governance guardrails within an Australian public-sector educational institution.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d0258c0fde6991a36ea8427b6d7e2e28fd5c91f79eaa626856493bcea71f3a6c",
+    "textChars": 5789,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:43:40.024Z",
+    "attempts": 1
+  }
+}

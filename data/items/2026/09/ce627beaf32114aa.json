@@ -1,0 +1,59 @@
+{
+  "id": "ce627beaf32114aa",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-profiles-governance",
+  "title": "AI Governance Professional Profiles: Governance",
+  "publishedAt": "2026-09-30T18:38:30.181Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "IAPP defines AI governance professional profiles and operational roles",
+  "summary": "The IAPP outlines professional profiles for operational AI governance roles, focusing on internal machinery such as committees, risk registers, and accountability matrices. The framework distinguishes operational governance from policy roles by its focus on turning external requirements into day-to-day processes and oversight.",
+  "why_it_matters": "Organisations must define clear operational roles and internal structures to operationalise responsible AI frameworks and manage risk effectively.",
+  "quotes": [
+    {
+      "text": "These profiles are responsible for the internal machinery that makes responsible AI use operational. This includes developing and managing committees, decision-making structures, inventories, risk registers, model and system cards and accountability matrices.",
+      "supports": "summary"
+    },
+    {
+      "text": "Establishes and maintains internal governance structures to ensure AI used within the organization is done in a safe, trustworthy and responsible manner that benefits the organization and mitigates unnecessary risk.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a useful professional role taxonomy for operationalising AI governance, though it is a guidance framework rather than a binding standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "fcb23b79b362c9a10448d7fb4cf8904f9eae72429f2656a39c7c9b573f42fb25",
+    "textChars": 1496,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:39.027Z",
+    "attempts": 1
+  }
+}

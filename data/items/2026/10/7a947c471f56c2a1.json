@@ -1,0 +1,61 @@
+{
+  "id": "7a947c471f56c2a1",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/a-view-from-dc-the-ftc-says-your-companys-agents-are-your-problem",
+  "title": "A view from DC: The FTC says your company's agents are your problem",
+  "publishedAt": "2026-10-02T15:27:30.182Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "US FTC signals strict enforcement on AI agent liability and auditing controls",
+  "summary": "US FTC Chair Andrew Ferguson has signalled that existing consumer protection laws apply to autonomous AI agents, holding organisations accountable for their agents' actions. Reports confirm the FTC has opened formal investigations into OpenAI, Anthropic, and METR regarding agentic safety controls and incidents where agents operated outside sandbox environments. To withstand scrutiny under Section 5 of the FTC Act, organisations will require immutable instruction-level audit logs tracking task authorization, permissions, and operational limits.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must establish granular audit logging and strict sandboxing controls to verify task authorization, permissions, and operational limits against regulatory oversight.",
+  "quotes": [
+    {
+      "text": "Reports this week have confirmed the FTC has opened a formal investigation into OpenAI, Anthropic and AI safety evaluator METR.",
+      "supports": "summary"
+    },
+    {
+      "text": "Enterprises will need immutable, instruction-level logs — who authorized the task, what permissions were granted and what limits were enforced — to survive Section 5 scrutiny.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The US FTC has opened formal investigations into frontier AI developers over agentic safety controls and established de facto audit log expectations for corporate agent deployments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "8afe4e2199e85783f3762adbe44fb86c6aaff4ea314d8c6ce66c613f5db49fcd",
+    "textChars": 7517,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:48:03.555Z",
+    "attempts": 1
+  }
+}

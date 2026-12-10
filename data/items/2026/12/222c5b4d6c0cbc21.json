@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-09T02:23:27.881Z",
   "fetchedAt": "2026-12-09T04:20:49.584Z",
   "status": "summarised",
-  "headline": "Australian Study Highlights Infrastructure and Compliance Barriers to AI Scale",
-  "summary": "According to the Modern Enterprise Readiness Study, 70% of Australian business and IT decision makers report that their infrastructure is not fully ready for production-scale AI workloads. Additionally, 69% cite security and compliance concerns as the primary reason for slowing or pausing AI adoption, while 71% worry about regulatory compliance when using data for AI. Organisations are increasingly demanding that data protection, energy efficiency, and security be embedded directly into their infrastructure platforms rather than treated as add-ons.",
-  "why_it_matters": "Risk and compliance professionals must address foundational infrastructure gaps, data control requirements, and embedded security before scaling AI workloads in production.",
+  "headline": "Australian Enterprises Cite Security and Compliance as Primary AI Adoption Blockers",
+  "summary": "A survey of Australian business and IT decision-makers reveals that 69% have slowed or paused AI adoption due to security and compliance concerns. While many organisations have identified AI use cases, they report that existing infrastructure is often not ready for production-scale deployment. Key challenges include managing data residency, intellectual property protection, and the need for energy-efficient, integrated infrastructure.",
+  "why_it_matters": "For Australian organisations, the data indicates that successful AI scaling requires embedding security and compliance into the infrastructure architecture from the outset rather than treating them as post-deployment checklists.",
   "quotes": [
     {
-      "text": "70% of Australian business and IT decision makers say their data centre and infrastructure aren’t fully ready to support their most demanding workloads at production scale, including AI and analytics.",
+      "text": "69% of respondents agree security and compliance concerns are the primary reason their organisation has slowed or paused AI adoption.",
       "supports": "summary"
     },
     {
-      "text": "The enterprises that will come out ahead aren’t necessarily the ones moving the quickest. They’re the ones building a foundation secure enough to actually support what comes next.",
+      "text": "Responsible AI scale starts with security that’s built into the architecture, not retrofitted onto it.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,36 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides empirical survey data on Australian enterprise readiness, security roadblocks, and infrastructure challenges for AI adoption.",
+    "significance_reason": "Provides industry-level data on the primary barriers to AI adoption in Australia, highlighting the shift toward infrastructure-level security and compliance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
       "2.2",
-      "6.5"
+      "6.5",
+      "6.6"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a8701b415e907e43aebfbb5baa238389a48335621d36ca9aa0da6dc90e3bf0d8",
     "textChars": 6188,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:21:30.466Z",
-    "attempts": 1
+    "analysedAt": "2026-12-10T08:37:58.492Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

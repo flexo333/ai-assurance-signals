@@ -1,0 +1,59 @@
+{
+  "id": "3001bf282a314af6",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-profiles-legal",
+  "title": "AI Governance Professional Profiles: Legal",
+  "publishedAt": "2026-09-30T18:39:18.076Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "AI Governance Professional Profiles: Legal Functions and Skills",
+  "summary": "The International Association of Privacy Professionals outlines the scope of legal practice within AI governance teams, covering policy drafting, compliance support, and the emerging function of legal engineering. Common knowledge requirements include understanding global AI regulatory frameworks and translating legal risk into practical controls.",
+  "why_it_matters": "Organisations must structure their internal legal and compliance teams to effectively translate complex AI regulations into actionable, engineering-level controls.",
+  "quotes": [
+    {
+      "text": "Legal work is one of the most common areas of practice within AI governance teams, but it is also one of the broadest in scope.",
+      "supports": "summary"
+    },
+    {
+      "text": "Common knowledge requirements across all legal roles include a strong understanding of global AI regulatory frameworks and the ability to translate legal risk into practical, engineering- or business-facing controls.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides professional role definitions and competency guidance for legal practitioners shaping internal AI governance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "56288b3547f32289ac7ed18dbfb81aae7978cbb1552415cda5d7e85579783401",
+    "textChars": 1598,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:14.689Z",
+    "attempts": 1
+  }
+}

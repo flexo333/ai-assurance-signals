@@ -1,0 +1,60 @@
+{
+  "id": "165ab91e303276cc",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/israels-ai-rulebook-is-filling-up-fast",
+  "title": "Israel's AI rulebook is filling up fast",
+  "publishedAt": "2026-12-08T22:03:51.939Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "Israel advances AI regulatory framework via sectoral guidance rather than AI statute",
+  "summary": "Israel has opted against enacting a overarching AI law, relying instead on sectoral regulators using existing powers. Government bodies have released 18 AI guidance documents since 2022 under policy principles endorsed in December 2023. The approach prioritises soft law, cybersecurity, privacy enforcement, and human accountability for deploying organisations.",
+  "why_it_matters": "For organisations operating across jurisdictions, Israel's approach demonstrates how multi-regulator soft-law frameworks can rapidly increase compliance expectations without formal AI legislation.",
+  "quotes": [
+    {
+      "text": "The AI Regulation and Ethics Policy Principles , endorsed in December 2023 by the Ministry of Innovation, Science and Technology and the Ministry of Justice, deliberately chose not to legislate.",
+      "supports": "summary"
+    },
+    {
+      "text": "AI compliance in Israel is a rapidly advancing multi-regulator landscape.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "OTHER"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides comparative commentary on Israel's decentralized regulatory strategy, which relies on sectoral guidance and existing oversight powers rather than central legislation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "d75acf835c2dbf9064711e90366addc676b056025046ad95cb91172ed920c50e",
+    "textChars": 2280,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:47:33.998Z",
+    "attempts": 1
+  }
+}

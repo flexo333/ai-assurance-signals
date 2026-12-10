@@ -1,0 +1,60 @@
+{
+  "id": "2038d6a5fd6ad89c",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/when-data-isn-t-an-asset-but-a-liability-the-costs-and-risks-of-poor-management",
+  "title": "When data isn’t an asset but a liability:The costs and risks of poor management",
+  "publishedAt": "2026-12-10T07:34:54.358Z",
+  "fetchedAt": "2026-12-10T08:37:35.115Z",
+  "status": "summarised",
+  "headline": "Managing data foundations and semantics for AI governance and cost control",
+  "summary": "Many organisations are deploying AI agents without a proper data foundation, leading to spiralling compute costs as agents repeatedly guess at inconsistent business definitions. Poor data quality and lack of semantic clarity contribute to widespread project abandonment, with companies failing to establish agreed meanings for enterprise data. Establishing governed data models allows AI tools and applications to inherit context rather than repeatedly learning it in chat.",
+  "why_it_matters": "Organisations assuring and governing AI must treat data semantics as a non-negotiable cost-control and trust strategy to prevent compounding compute bills and inaccurate AI outcomes.",
+  "quotes": [
+    {
+      "text": "Many organisations are rolling out AI before they've built a proper data foundation, and the bills are starting to arrive.",
+      "supports": "summary"
+    },
+    {
+      "text": "Context with semantic coherence will become a cost-control and trust strategy, not a nice-to-have. By reducing errors and increasing trust, semantics will push organisations to budget for semantic capabilities as a non-negotiable foundation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Offers practical insight on data governance and semantic controls for AI readiness, though presented as a guest opinion/vendor perspective.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "a0e4165461621322f3eaa2283a692aff7d22a2589a48b2ef2e7b856c543c629f",
+    "textChars": 10943,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:40:35.942Z",
+    "attempts": 1
+  }
+}

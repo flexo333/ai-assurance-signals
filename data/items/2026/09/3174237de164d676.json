@@ -1,0 +1,58 @@
+{
+  "id": "3174237de164d676",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-profiles-policy",
+  "title": "AI Governance Professional Profiles: Policy",
+  "publishedAt": "2026-09-30T18:29:10.734Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "IAPP publishes standardized job template for AI policy professionals",
+  "summary": "The IAPP has released a standardized job template and role profile for policy professionals working in AI governance. The framework focuses on aligning internal organizational practices with the external regulatory landscape, designing AI policies and standards, and conducting regulatory horizon-scanning. It outlines the core responsibilities for an AI policy lead charged with shaping internal policy based on external regulations.",
+  "why_it_matters": "Organisations can use this standardized competency profile to structure their internal AI governance teams and define clear roles for tracking evolving regulatory compliance.",
+  "quotes": [
+    {
+      "text": "This resource maps out a standardized job template for for policy professionals working in AI governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "Profiles within policy centers on ensuring an organization's AI governance effort remain aligned with the evolving external AI regulatory landscape.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a useful professional role template for AI governance capability building, though it is advisory guidance rather than a legal mandate.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "f24acb5f46e2bad4c17501ec9cb37773b9067337a233b631159608805e03fa91",
+    "textChars": 1943,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:42.494Z",
+    "attempts": 1
+  }
+}

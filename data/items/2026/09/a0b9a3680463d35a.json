@@ -1,0 +1,60 @@
+{
+  "id": "a0b9a3680463d35a",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-profiles-ethics",
+  "title": "AI Governance Professional Profiles: Ethics",
+  "publishedAt": "2026-09-30T18:39:06.276Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "AI Governance Professional Profiles: Ethics and Responsible AI Roles",
+  "summary": "The International Association of Privacy Professionals outlines professional profiles and competencies for AI governance roles focused on ethics. Concrete deliverables include ethics reviews, value-alignment reports, and pre-deployment evaluations of downstream risk to vulnerable groups. These professionals partner with technical, legal, and executive teams to embed fairness, transparency, and accountability across the AI life cycle.",
+  "why_it_matters": "Organisations establishing AI assurance functions can use these standardized competency profiles to define roles, responsibilities, and deliverables for responsible AI practitioners.",
+  "quotes": [
+    {
+      "text": "Concrete deliverables include ethics reviews, value-alignment reports, pre-deployment evaluations of downstream risk to vulnerable groups and stakeholder engagement plans.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organizations with a strong ethics team are able to determine useful trade-off throughout the governance process to better situate the organizations valuable use of AI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides professional role definitions and competency frameworks for AI governance and ethics practitioners, aiding organisational capability building.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "33a28e999a993e6c160aef1fcd66df86fec91d45314ef34117e3c4a23524dadf",
+    "textChars": 1617,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:24.179Z",
+    "attempts": 1
+  }
+}

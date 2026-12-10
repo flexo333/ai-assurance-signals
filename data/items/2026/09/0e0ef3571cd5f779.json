@@ -1,0 +1,59 @@
+{
+  "id": "0e0ef3571cd5f779",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-executive-functions",
+  "title": "AI Governance Skills Framework — Part I: Executive Functions",
+  "publishedAt": "2026-09-30T14:28:32.812Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "IAPP releases AI Governance Skills Framework Part I for executive functions",
+  "summary": "The IAPP published Part I of its AI Governance Skills Framework, detailing executive knowledge and accountability attributes for AI governance decision-making. The framework groups executive functions into strategic, domain, and horizontal leadership roles to support organizational AI oversight. It outlines how these leaders contribute to enterprise-wide AI adoption, risk appetite, and responsible scaling.",
+  "why_it_matters": "Organisations can use this framework to map governance accountability and knowledge requirements across strategic, domain, and horizontal executive roles.",
+  "quotes": [
+    {
+      "text": "For the executive functions in Part I of the AI Governance Skills Framework, our research identified the executive knowledge and accountability attributes that support AI governance decision-making within organizations.",
+      "supports": "summary"
+    },
+    {
+      "text": "Strategic leaders establish the organization's vision, priorities and risk appetite for AI and are the ultimate point of accountability.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a structured baseline for defining executive AI governance roles and accountability across enterprises, useful for compliance and risk professionals.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "1684fc21778be563438b08a83ce5fae8b7e6466fc75de1412b89b16f7f1b1dfb",
+    "textChars": 1684,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:51:47.808Z",
+    "attempts": 1
+  }
+}

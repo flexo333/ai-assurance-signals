@@ -1,0 +1,58 @@
+{
+  "id": "4aeb82da9975e2f5",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/cognition-devin-testing-with-astra",
+  "title": "Cognition helps Devin test its own work with GPT‑6 Astra",
+  "publishedAt": "2026-09-11T16:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:46.242Z",
+  "status": "summarised",
+  "headline": "Cognition uses GPT-6 Astra for autonomous software testing and verification",
+  "summary": "Cognition has integrated OpenAI's GPT-6 Astra across its Devin product lineup to test software outputs, generate execution recordings, and verify bug fixes. By providing automated test results and visual proof, the system aims to reduce the manual effort required for code reviews.",
+  "why_it_matters": "Autonomous verification tools that generate verifiable evidence of code execution can streamline engineering oversight, though organisations must still assure the reliability of the AI-generated tests themselves.",
+  "quotes": [
+    {
+      "text": "One of the big pieces that Astra improves on is its ability to test and prove that its work actually functions the way you expect.",
+      "supports": "summary"
+    },
+    {
+      "text": "We expect over time that we have to manually look at less code and end up shipping more at the end of the day.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Illustrates a practical industry application of advanced frontier models for autonomous software testing and verification, though primarily a vendor deployment case study.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "8d953b18a5297e8c0d811391771c42db6a1b2b82abfef34ef2321ba3710a6ba5",
+    "textChars": 1942,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:54:16.591Z",
+    "attempts": 1
+  }
+}

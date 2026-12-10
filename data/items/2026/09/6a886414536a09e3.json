@@ -1,0 +1,59 @@
+{
+  "id": "6a886414536a09e3",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/put-data-to-work",
+  "title": "Now everyone can put data to work",
+  "publishedAt": "2026-09-10T15:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:46.876Z",
+  "status": "summarised",
+  "headline": "OpenAI introduces Data agent for ChatGPT Work with enterprise controls",
+  "summary": "OpenAI has announced a new Data agent in ChatGPT Work that connects to approved corporate data sources and document repositories to investigate trends and build interactive dashboards. The tool incorporates administrative permission controls, semantic layers for business definitions, and role-based access management to govern how employees query sensitive organisational data. Selected alpha customers are currently using the agent to support business analysis and operational decision-making.",
+  "why_it_matters": "Organisations deploying workplace AI tools that connect to enterprise databases must ensure administrative controls and existing permission structures are enforced to protect sensitive corporate data.",
+  "quotes": [
+    {
+      "text": "Enterprise administrators choose which data connections are available and which roles can use them. Queries enforce the connected account’s existing permissions, including table, row, and column restrictions.",
+      "supports": "summary"
+    },
+    {
+      "text": "Enterprise administrators choose which data connections are available and which roles can use them. Queries enforce the connected account’s existing permissions, including table, row, and column restrictions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor product release introducing administrative controls and data connectors for enterprise AI usage, which is relevant to risk and compliance practitioners evaluating workplace AI tools.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "bfbf391d2d8ce9879542dcf3bd1208e76822a2ea0096d78a981d2f867831c545",
+    "textChars": 3690,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:54:35.183Z",
+    "attempts": 1
+  }
+}

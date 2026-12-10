@@ -1,0 +1,59 @@
+{
+  "id": "ec02f870aff50bd7",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-profiles-technical",
+  "title": "AI Governance Professional Profiles: Technical",
+  "publishedAt": "2026-09-30T18:38:52.532Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "AI Governance Skills Framework: Technical Profiles and Roles",
+  "summary": "The International Association of Privacy Professionals outlined technical profiles for AI governance focusing on internal controls, technical assessments, and evaluations for safety, fairness, and security. It details the responsibilities of roles such as the responsible AI engineering lead in embedding secure and trustworthy requirements into AI solutions.",
+  "why_it_matters": "Organisations can use these technical competency profiles to structure their internal AI assurance and risk management teams to translate regulatory requirements into measurable controls.",
+  "quotes": [
+    {
+      "text": "Collectively, they build governance into AI infrastructure through the development of model versioning, evaluation gates, monitoring and drift detection and compliance dashboards.",
+      "supports": "summary"
+    },
+    {
+      "text": "A recurring skill across all technical roles is policy-technical translation, which allows governance and regulatory requirements to become technically measurable and feasible.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a useful professional role taxonomy for structuring AI governance functions, but represents guidance rather than a binding legal standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "d60bd47776bce803a8e01277322a29231511f5fca3c5c4e3c445b8c1a83881b8",
+    "textChars": 1574,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:33.250Z",
+    "attempts": 1
+  }
+}

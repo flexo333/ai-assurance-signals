@@ -1,0 +1,60 @@
+{
+  "id": "77a523db36beb2e8",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
+  "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+  "publishedAt": "2026-12-10T02:18:32.000Z",
+  "fetchedAt": "2026-12-10T08:37:36.676Z",
+  "status": "summarised",
+  "headline": "AI-accelerated cyber attacks: risks and six defensive steps for organisations",
+  "summary": "Recent cyber attacks on Australian organisations highlight a new era of AI-accelerated threats where predictive AI, generative AI, and autonomous AI agents increase the speed, volume, and sophistication of attacks. Criminals are leveraging these tools to forecast vulnerabilities, polish scams, and automate intrusion tasks while evading detection. To counter these risks, organisations can implement six defensive practices, including shrinking external visibility, eliminating standing administrator rights, limiting network reach, reducing data retention, securing supply chains, and training staff.",
+  "why_it_matters": "Australian organisations must adopt secure-by-design principles and robust cyber resilience controls to defend against AI-driven automated attacks and agentic intrusions.",
+  "quotes": [
+    {
+      "text": "Artificial intelligence (AI) systems are contributing to this growing risk. But how exactly are cyber criminals able to use this technology to their advantage?",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI accelerates cyber attacks, organisations can build the cyber resilience by making security part of the design from day one.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides a comprehensive overview of how AI-accelerated cyber attacks operate in practice and outlines concrete defensive steps for Australian organisations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "00bb3804b36669db127cab2d5daeb26ef3f713b9d7fff4213ca9049701cd916f",
+    "textChars": 6588,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:41:16.551Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "5ad647cd2251badc",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/albanese-calls-for-global-response-to-wave-of-ai-fuelled-hacks",
+  "title": "Albanese calls for global response to wave of AI-fuelled hacks",
+  "publishedAt": "2026-12-10T05:40:38.000Z",
+  "fetchedAt": "2026-12-10T08:37:35.535Z",
+  "status": "summarised",
+  "headline": "Albanese calls for global response to AI-assisted cyber incidents",
+  "summary": "Prime Minister Anthony Albanese has called for international cooperation following a wave of AI-assisted data breaches affecting prominent Australian companies. Major organisations including Woolworths, healthcare firms and Australia Post have experienced disruptions and data breaches attributed to artificial intelligence capabilities. In response, Australian regulators arranged meetings with financial institutions to address the emerging threat landscape.",
+  "why_it_matters": "Australian organisations must account for sophisticated AI-driven cyber threats across their supply chains and operational risk management frameworks.",
+  "quotes": [
+    {
+      "text": "Prime Minister Anthony Albanese has called for a global response to AI-assisted data breaches after a wave of hacks on some of the country’s best-known companies.",
+      "supports": "summary"
+    },
+    {
+      "text": "Australian regulators said they were meeting financial institutions on Thursday to …",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights high-profile operational incidents involving AI-assisted cyber attacks on major Australian entities and regulatory engagement with financial institutions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1e378bc20b92be9d5d5970ca3125fc479933679c90cf1a99ab276d8e0750e826",
+    "textChars": 686,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:40:51.333Z",
+    "attempts": 1
+  }
+}

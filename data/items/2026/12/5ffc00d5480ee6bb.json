@@ -1,0 +1,60 @@
+{
+  "id": "5ffc00d5480ee6bb",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/326429-the-steward-why-great-public-servants-cant-afford-to-ignore-ai",
+  "title": "The steward: Why great public servants can’t afford to ignore AI",
+  "publishedAt": "2026-12-09T19:01:38.000Z",
+  "fetchedAt": "2026-12-10T08:37:40.342Z",
+  "status": "summarised",
+  "headline": "Why great public servants can’t afford to ignore AI stewardship",
+  "summary": "Public servants must actively engage with artificial intelligence while maintaining accountability, public trust, and human oversight. Technology shifts require building digital confidence, clear governance, secure infrastructure, and appropriate guardrails rather than merely chasing advanced tools. Good leadership in government AI adoption balances innovation with risk management, judgment, and ethics.",
+  "why_it_matters": "Australian public sector organisations must build workforce capability, digital confidence, and robust governance foundations to responsibly integrate AI while keeping humans accountable for decisions.",
+  "quotes": [
+    {
+      "text": "The organisations that realise the greatest benefit from AI won’t necessarily be those with the most advanced tools. They’ll be the organisations with capable people, trusted data, secure infrastructure, and clear governance.",
+      "supports": "summary"
+    },
+    {
+      "text": "That means supporting experimentation within appropriate guardrails, investing in training and helping people understand how a tool works and where it may be useful.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Offers strategic commentary and leadership perspectives on public sector AI adoption and governance in Australia, but does not introduce new binding rules or standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a8e0a64104e5f26c728b9bdfacea2b92ad45c49336636693f5fe7d4a573f7fe2",
+    "textChars": 5878,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:43:35.304Z",
+    "attempts": 1
+  }
+}

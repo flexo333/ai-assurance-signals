@@ -10,23 +10,26 @@
   "publishedAt": "2026-12-09T04:00:32.000Z",
   "fetchedAt": "2026-12-09T04:20:50.042Z",
   "status": "summarised",
-  "headline": "Australian researchers rush to use AI amid low governance confidence",
-  "summary": "A survey of more than 1,000 Australian researchers by Science and Technology Australia and the University of Melbourne reveals that 73 per cent are using artificial intelligence in their work. Despite this high adoption rate, researchers report having little confidence in the training and governance provided by their institutions.",
-  "why_it_matters": "The high uptake of AI coupled with low confidence in institutional governance highlights a critical risk management gap for research organisations needing robust internal controls and assurance.",
+  "headline": "Survey highlights AI adoption and governance gaps in Australian research",
+  "summary": "A survey of over 1,000 Australian researchers by Science and Technology Australia and the University of Melbourne reveals that 73 per cent are using artificial intelligence in their work. Despite this high adoption rate—well above the all-industry average of 59 per cent—researchers report low confidence in their institutions' training and governance.",
+  "why_it_matters": "The findings highlight a critical governance gap for Australian research institutions, where rapid AI adoption is outpacing formal institutional training and oversight.",
   "quotes": [
     {
       "text": "Almost three in four Australian researchers are using artificial intelligence in their work, despite having little confidence in their institution’s training and governance, a first-of-its-kind survey shows.",
       "supports": "summary"
     },
     {
-      "text": "The survey of more than 1,000 researchers by Science and Technology Australia and the University of Melbourne found 73 per cent are using AI in some way, a significantly higher rate than the all industry average of 59 per cent.",
+      "text": "Almost three in four Australian researchers are using artificial intelligence in their work, despite having little confidence in their institution’s training and governance, a first-of-its-kind survey shows.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,23 +38,23 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides empirical evidence of high AI adoption and governance deficits across Australian research institutions, but lacks specific regulatory or technical control details.",
+    "significance_reason": "Provides baseline empirical data on AI adoption and governance deficiencies across the Australian research sector, but lacks detailed regulatory or institutional policy text.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.5",
-      "3.1"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "3bc5150a778043c919777dfafc15b1382efe4d31de893e983129d3a1f00db581",
     "textChars": 672,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:21:25.808Z",
-    "attempts": 1
+    "analysedAt": "2026-12-10T08:37:50.304Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

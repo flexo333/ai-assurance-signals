@@ -1,0 +1,64 @@
+{
+  "id": "f6e01b2d27c56baf",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/attacks-dip-again-but-stay-16-above-2025-as-ai-driven-extortion-group-n0n-climbs-to-no-1",
+  "title": "Attacks Dip Again but Stay 16% Above 2025 as AI-Driven Extortion Group n0n Climbs to No. 1",
+  "publishedAt": "2026-12-09T09:19:05.499Z",
+  "fetchedAt": "2026-12-10T08:37:40.441Z",
+  "status": "summarised",
+  "headline": "Check Point Report Highlights Rising GenAI Data Risk and AI-Driven Cyber Threats",
+  "summary": "Check Point Research reported that 1 in 31 enterprise GenAI prompts carried a high risk of exposing sensitive data in November 2026, affecting 86% of regular GenAI users. Financial details and IT infrastructure data were among the most frequently exposed information types in prompts. Additionally, a new extortion group named n0n became the most active ransomware group by using an AI-assisted coding-agent framework configured across over 150 large language models.",
+  "why_it_matters": "With Australian organisations facing 1,801 cyber attacks per week and 86% of regular GenAI users exposing sensitive data, risk and governance teams must implement clear AI prompt oversight and sector-tailored safeguards.",
+  "quotes": [
+    {
+      "text": "In November, one in every 31 enterprise GenAI prompts carried a high risk of exposing sensitive data, affecting 86% of the organisations that use GenAI tools regularly, while a further 11% of prompts contained potentially sensitive information.",
+      "supports": "summary"
+    },
+    {
+      "text": "n0n is a data-theft and extortion operation whose operators rely heavily on AI-assisted tools, showing how GenAI can help threat actors speed up and amplify their activity and global reach.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations that handle client, financial, citizen or patient data clearly need AI governance tailored to their sector.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides concrete data on high-risk GenAI data leakage in enterprise prompts and highlights the emerging operational threat of AI-driven extortion groups.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "67c3d3dd378417fa3aed384d6614db74ffada600e0c22b0f35c40ee4611fb5d7",
+    "textChars": 9329,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:45:12.934Z",
+    "attempts": 1
+  }
+}

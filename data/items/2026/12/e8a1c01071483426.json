@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-09T01:39:03.041Z",
   "fetchedAt": "2026-12-09T04:20:50.192Z",
   "status": "summarised",
-  "headline": "Fujitsu survey: 83% of Australian executives increasing AI investment",
-  "summary": "New research from Fujitsu shows that 83 per cent of senior Australian executives are increasing AI investment despite growing uncertainty. The findings indicate Australian digital transformation programs are outperforming global peers on profit, revenue, and customer satisfaction. However, 61 per cent of executives note that wider adoption will increase data breaches, privacy violations, and cyberattacks.",
-  "why_it_matters": "Organisations must embed trusted data, strong governance, and cyber resilience to sustain early AI gains as the technology moves deeper into core business operations.",
+  "headline": "Fujitsu survey: 61% of Australian execs link AI adoption to higher privacy, security risks",
+  "summary": "A survey of senior Australian executives by Fujitsu found that 83% are increasing AI investment despite growing scepticism around market hype. While 54% reported transformation initiatives exceeding plans, 61% warned that wider AI adoption will increase data breaches, privacy violations, and cyberattacks. The research emphasizes that operationalising AI requires embedding governance, trusted data, cyber resilience, and risk management.",
+  "why_it_matters": "As Australian organisations transition AI from pilot projects to core business processes, risk and governance teams must establish cyber resilience and privacy controls to handle heightened security exposure.",
   "quotes": [
     {
-      "text": "Research from global digital experience leader, Fujitsu, shows almost 8 out of 10 senior Australian executives (83%) are increasing AI investment this year, even as nearly two-thirds (63%) believe uncertainty in the business environment will continue to increase.",
+      "text": "More than six in 10 Australian executives (61%) said wider AI adoption will increase data breaches, privacy violations and cyberattacks, making security and governance just as important as the technology itself.",
       "supports": "summary"
     },
     {
-      "text": "The next phase of AI won't be won by the organisations deploying the most tools. It will be won by those that can embed AI into the way they operate, with trusted data, strong governance, cyber resilience, and people who are ready to use it.",
+      "text": "The next test is whether leaders can move beyond pilots and build AI into the way their business actually runs, with the right data, governance, security and people behind it.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Survey findings highlight local AI investment and governance priorities but do not introduce new legal or regulatory obligations.",
+    "significance_reason": "Survey research on Australian executive sentiment and risk perceptions provides market context but creates no new regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +49,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
     "sourceSha256": "e83711be9c9bc7b7e95afd6591a0aa02c318b1485d60f7dba27c570d273a20a4",
     "textChars": 5189,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:21:58.154Z",
-    "attempts": 1
+    "analysedAt": "2026-12-10T08:39:01.030Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

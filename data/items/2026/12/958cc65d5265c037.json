@@ -1,0 +1,60 @@
+{
+  "id": "958cc65d5265c037",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/horror-cyber-week-continues-as-banks-buckle-under-ai-attack-267d248b-b6ba-43a6-9d3e-1868c112e4ca",
+  "title": "Horror cyber week continues as banks buckle under AI attack",
+  "publishedAt": "2026-12-10T05:54:32.000Z",
+  "fetchedAt": "2026-12-10T08:37:35.200Z",
+  "status": "summarised",
+  "headline": "Banks brace for AI-driven cyberattacks as government boosts resources",
+  "summary": "Australia’s banks are facing increased pressure from AI-driven cyberattacks during a volatile cyber week. In response, the prime minister is boosting the resources of the Australian Signals Directorate while experts urge companies to take immediate action.",
+  "why_it_matters": "Financial institutions must strengthen their AI security controls and risk management frameworks to defend against escalating automated threat vectors.",
+  "quotes": [
+    {
+      "text": "Australia’s banks are bracing for more AI-driven cyberattacks as the prime minister boosts the ASD’s resources and experts urge companies to act.",
+      "supports": "summary"
+    },
+    {
+      "text": "Australia’s banks are bracing for more AI-driven cyberattacks as the prime minister boosts the ASD’s resources and experts urge companies to act.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights active AI-driven cyberattacks targeting Australian banks, prompting federal resource boosts and urging defensive action.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5b2fd96eab0d3989714b26c5b7ebde9c744725d59081585079adc6345b9f2ef2",
+    "textChars": 145,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-10T08:40:42.306Z",
+    "attempts": 1
+  }
+}

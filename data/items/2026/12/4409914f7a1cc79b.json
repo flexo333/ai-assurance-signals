@@ -1,0 +1,58 @@
+{
+  "id": "4409914f7a1cc79b",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/multi-agent-governance",
+  "title": "The political economy of multi-agent governance",
+  "publishedAt": "2026-12-09T00:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "Anthropic Research Evaluates Governance Controls for Multi-Agent AI Systems",
+  "summary": "Anthropic researchers evaluated collective failure modes in multi-agent AI systems, including resource depletion, rule proliferation, and coordination failures. The study tested institutional mitigations adapted from political economy research across internal and experimental agent setups. Prescriptive, clear directions proved most effective at ensuring agent cooperation, whereas incentive-based mechanisms like financial costs and peer sanctions were ineffective.",
+  "why_it_matters": "As organisations deploy multi-agent AI architectures, governance requires clear prescriptive constraints rather than relying on unguided self-governance or incentive-based prompts.",
+  "quotes": [
+    {
+      "text": "We found that targeted, prescriptive directions to agents worked best, whereas incentive-based interventions, such as money and peer sanctions, often fell flat.",
+      "supports": "summary"
+    },
+    {
+      "text": "Figuring out the right way to govern these teams of agents is therefore timely and important.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical analysis and concrete findings on failure modes and governance controls for multi-agent AI systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "9c1e0a13e3e1f62217741ec4ee9ad2405fb79bbdded9c55b31949670b7b6e793",
+    "textChars": 20001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:47:20.655Z",
+    "attempts": 1
+  }
+}

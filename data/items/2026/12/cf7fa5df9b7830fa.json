@@ -1,0 +1,66 @@
+{
+  "id": "cf7fa5df9b7830fa",
+  "sourceId": "nist-ai",
+  "sourceName": "NIST (AI)",
+  "authority": "standards",
+  "jurisdiction": "US",
+  "paywalled": false,
+  "url": "https://nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+  "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:43.062Z",
+  "status": "summarised",
+  "headline": "NIST Releases Draft Super Intelligence Risk Management Framework 2.0",
+  "summary": "The US National Institute of Standards and Technology has released a draft update to its voluntary risk management guidelines, titled the Super Intelligence Risk Management Framework 2.0. The draft retains the four core functions and 72 subcategories of the original 2023 version while ensuring backward compatibility and adding guidance for agentic and generative systems. NIST is seeking public feedback on the draft update.",
+  "why_it_matters": "As Australian organisations frequently align their AI governance programs with NIST frameworks, this backward-compatible update offers updated guidance for managing risks in agentic and automated technologies.",
+  "quotes": [
+    {
+      "text": "The draft SI RMF 2.0 provides a set of voluntary guidelines that organizations working with SI systems can adopt to manage risk while maximizing the technology’s benefits.",
+      "supports": "summary"
+    },
+    {
+      "text": "The new draft is backward-compatible with Version 1.0, so that those already using the RMF will not need to make significant changes to their activities.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-02-08",
+      "what": "Public comment deadline for the draft update",
+      "quote": "NIST is requesting public comment on the draft update by Feb. 8, 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "boards",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "NIST's Risk Management Framework is a dominant international benchmark for AI risk and assurance, making updates to its structure highly consequential for enterprise governance.",
+    "is_consultation": true,
+    "closing_date": "2027-02-08",
+    "risks": [
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": "NIST is requesting public comment on the draft update by Feb. 8, 2027."
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "1f0c49f3376d119ef7976659a51af15d374bd586b29ff3f91cdcf8c0552c15fc",
+    "textChars": 3372,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:44:59.389Z",
+    "attempts": 1
+  }
+}

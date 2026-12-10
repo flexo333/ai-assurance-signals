@@ -1,0 +1,59 @@
+{
+  "id": "9c7c2346fa03b66f",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-iapp-canada-how-regulators-can-make-responsible-ai-visible",
+  "title": "Notes from the IAPP Canada: How regulators can make responsible AI visible",
+  "publishedAt": "2026-10-02T12:20:34.468Z",
+  "fetchedAt": "2026-12-10T08:37:40.595Z",
+  "status": "summarised",
+  "headline": "How Canadian regulators use transparency showcases to promote responsible AI",
+  "summary": "The Information and Privacy Commissioner of Ontario expanded its Transparency Showcase to highlight practical organizational implementations of AI governance, such as model cards, risk calculators, and public roadmaps. This regulatory tool moves beyond enforcement by making concrete examples of responsible AI visible to help other organizations translate high-level principles into practice. The initiative coincides with ongoing federal debates and consultations in Canada regarding AI transparency and the modernization of privacy legislation.",
+  "why_it_matters": "Showcasing operational examples helps organisations move from broad ethical promises to concrete governance choices, providing a practical benchmark when regulatory expectations are still evolving.",
+  "quotes": [
+    {
+      "text": "The third edition of the IPC's Transparency Showcase unveiled this week at the ROM adds 15 projects, bringing the full collection, curated over the last few years, to 46. The projects cover access to information, open data, misinformation and AI transparency.",
+      "supports": "summary"
+    },
+    {
+      "text": "If one organization's model card, public roadmap or disclosure policy helps others move from broad promises about responsible AI to concrete governance choices, the regulator has influenced behavior without issuing an order.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides valuable perspective on non-enforcement regulatory tools like transparency showcases for advancing AI governance, though it describes an advisory commentary rather than binding rules.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "128a2a00596e8ed170bf3b69fe167c7c2250467de820e7f735693f2103e7fe07",
+    "textChars": 10851,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:49:01.213Z",
+    "attempts": 1
+  }
+}

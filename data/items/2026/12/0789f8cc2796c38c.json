@@ -1,0 +1,68 @@
+{
+  "id": "0789f8cc2796c38c",
+  "sourceId": "auspaynet",
+  "sourceName": "Australian Payments Network",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://auspaynet.com.au/insights/blog/threat_landscape",
+  "title": "The Threat Landscape Facing Payments",
+  "publishedAt": "2026-12-10T00:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:35.717Z",
+  "status": "summarised",
+  "headline": "AusPayNet report highlights AI risks to Australian payment systems",
+  "summary": "The Australian Payments Network has published a report warning that artificial intelligence is accelerating the speed, reach and cost of cyberattacks against payment systems. The report identifies industrialised cybercrime via frontier AI models alongside nation-state threats and quantum risks. It recommends an ecosystem-wide defense framework, enhanced public-private partnerships, and modernised authentication and cryptography standards.",
+  "why_it_matters": "Australian financial institutions and boards must treat payments security and AI-driven cyber risks as a national resilience issue rather than a narrow cybersecurity problem.",
+  "quotes": [
+    {
+      "text": "artificial intelligence (AI) is reducing the cost and increasing the speed and reach of such attacks.",
+      "supports": "summary"
+    },
+    {
+      "text": "Boards should treat payments security as an integral part of business resilience, rather than solely a cybersecurity concern.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Publication date of The Threat Landscape Facing Payments report",
+      "quote": "10 December 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Outlines critical systemic payment security risks and strategic governance expectations for Australian financial institutions regarding AI-accelerated cyber threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "38ddafa990767f4ce22b4a869dc10c0a9fb4c788891041c0b5f25b9dd08c2dc7",
+    "textChars": 6255,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:41:35.066Z",
+    "attempts": 1
+  }
+}

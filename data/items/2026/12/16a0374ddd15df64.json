@@ -1,0 +1,61 @@
+{
+  "id": "16a0374ddd15df64",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/no-ai-no-search-googles-announcement-gives-school-districts-a-tough-choice-297990",
+  "title": "No AI, no search: Google’s announcement gives school districts a tough choice",
+  "publishedAt": "2026-12-09T13:12:40.000Z",
+  "fetchedAt": "2026-12-10T08:37:40.079Z",
+  "status": "summarised",
+  "headline": "Google forces school districts to choose between AI search and no search",
+  "summary": "Google has announced that starting in early 2027, tools including Search and Gemini will be disabled for K-12 student accounts unless administrators enable them. Because Google does not allow search without its integrated AI overviews, school districts seeking to restrict student AI use must block Google Search entirely. Several districts are deploying third-party filters or alternative search engines to retain search capabilities while blocking AI features.",
+  "why_it_matters": "Educational institutions relying on core technology ecosystems face difficult compliance and governance choices when platform updates couple search functionality with uninhibited generative AI tools.",
+  "quotes": [
+    {
+      "text": "Starting in early 2027 , Google will turn off four tools – Search, as well as the Gemini AI chatbot, Gemini Notebook and Gemini in Classroom – for all school-managed, K-12 student accounts, unless school administrators enable them.",
+      "supports": "summary"
+    },
+    {
+      "text": "Google’s AI announcement is pushing school districts to reconsider how they rely on the company’s apps and learning support tools.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights structural vendor control issues and procurement dilemmas for educational governance regarding forced AI integration.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3eb6d0cbbfe58dd28482f64b02800f8dd29931d6b31ccc3783455e984db0288d",
+    "textChars": 6628,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:44:30.782Z",
+    "attempts": 1
+  }
+}

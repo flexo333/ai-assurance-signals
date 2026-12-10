@@ -1,0 +1,58 @@
+{
+  "id": "6974affc4274128d",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/what-does-it-mean-for-ai-to-be-conscious-a-philosopher-who-studies-ai-ethics-explains-294642",
+  "title": "What does it mean for AI to be conscious? A philosopher who studies AI ethics explains",
+  "publishedAt": "2026-12-09T13:16:11.000Z",
+  "fetchedAt": "2026-12-10T08:37:38.694Z",
+  "status": "summarised",
+  "headline": "Philosophical and religious perspectives on AI consciousness and ethics",
+  "summary": "Anthropic consulted with global religion scholars in 2026 to discuss instilling morality into AI models and examining whether models like Claude could be conscious. Philosopher Meghan Sullivan notes that tech companies define consciousness around responsive behavior to stimuli, contrasting with philosophical views emphasising interiority. Different ethical traditions, from utilitarianism to Confucianism and Christianity, rely on varying foundations to determine moral significance and standing for entities.",
+  "why_it_matters": "Organisations navigating AI ethics and safety frameworks must recognise that debates over AI consciousness and moral standing depend heavily on underlying philosophical and religious assumptions rather than a single consensus definition.",
+  "quotes": [
+    {
+      "text": "In a series of private meetings in 2026, Anthropic, best known as the maker of the popular AI large language model Claude, consulted with religion scholars from across the world, according to The New York Times, to “help instill morality into its A.I. models – and make the case that Claude could be conscious.”",
+      "supports": "summary"
+    },
+    {
+      "text": "These debates about consciousness are interesting in their own right, but they are also critically important for the ethical frameworks we adopt to make decisions about AI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses frontier lab engagement on AI consciousness and moral frameworks, offering helpful conceptual background for AI governance without introducing direct regulatory or operational mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a51d4707a019cffc686508026d3ab3d5c292074044d446fc8ecb0e70d8cc593e",
+    "textChars": 9859,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:44:21.555Z",
+    "attempts": 1
+  }
+}

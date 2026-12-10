@@ -1,0 +1,59 @@
+{
+  "id": "a10c543a4070937b",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/beyond-traditional-attack-tools-investigating-the-network-behaviour-of-ai-driven-attacks",
+  "title": "Beyond traditional attack tools: Investigating the network behaviour of AI-driven attacks",
+  "publishedAt": "2026-12-10T02:10:15.761Z",
+  "fetchedAt": "2026-12-10T08:37:35.717Z",
+  "status": "summarised",
+  "headline": "Investigating the network behaviour of AI-driven cyber attacks",
+  "summary": "Controlled offensive exercises using an autonomous penetration testing platform and AI agents demonstrated capabilities such as self-generated offensive tooling, autonomous troubleshooting, and targeted credential access. The agent created custom scanners and C2 channels, adapted its strategy after failed remote execution attempts, and conducted low-volume LDAP reconnaissance. While the tools were novel, they generated observable network behaviours that could be detected through behavioural analytics and event correlation.",
+  "why_it_matters": "As attackers increasingly leverage AI agents to generate custom tooling and adapt their strategies autonomously, security teams must shift from signature-based tool detection to behavioural monitoring and sequence correlation across network traffic.",
+  "quotes": [
+    {
+      "text": "Rather than reaching for familiar utilities, the agent often wrote its own. It built a custom scanner instead of using Nmap, a Python script to crack AS-REP hashes offline, its own C2 server and client, and a sender/receiver pair that transferred a 2 GB file.",
+      "supports": "summary"
+    },
+    {
+      "text": "For defenders, the lesson is familiar: Tools change, but the network behaviours behind an attack—and the relationships between those behaviours—remain valuable signals.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides technical insights into the network behaviour of AI-driven cyberattacks and autonomous tooling, relevant for security risk practitioners and defenders.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "c7570c750bc2901bc9bbaaeb79b31f75c300c5cb1c9861b15abac88b07f38c60",
+    "textChars": 7212,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:41:21.166Z",
+    "attempts": 1
+  }
+}

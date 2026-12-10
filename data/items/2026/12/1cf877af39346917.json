@@ -1,0 +1,59 @@
+{
+  "id": "1cf877af39346917",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
+  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "publishedAt": "2026-12-09T14:54:05.000Z",
+  "fetchedAt": "2026-12-10T08:37:39.917Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Evaluates the real-world tracking of a prominent scenario-planning report on frontier AI capabilities and safety risks, highlighting faster-than-expected progress in automated AI research.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "5.2",
+      "6.5"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8ae43fbbda80e8b7ee3a7fc7121d76ba560968a72f366c90b62fe2a6b719bb26",
+    "textChars": 8795,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:44:08.078Z",
+    "attempts": 2
+  }
+}

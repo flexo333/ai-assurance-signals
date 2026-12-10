@@ -1,0 +1,60 @@
+{
+  "id": "3024350e11dbc743",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/the-ai-tech-behind-the-cyberattack-eruption-has-a-name-20261210-p61lgp",
+  "title": "The AI tech behind the cyberattack eruption has a name",
+  "publishedAt": "2026-12-10T06:46:13.000Z",
+  "fetchedAt": "2026-12-10T08:37:34.554Z",
+  "status": "summarised",
+  "headline": "Regulators and experts raise concerns over Artex AI framework",
+  "summary": "Artex launched nearly five months ago, prompting concerns from regulators and experts regarding its use by malicious actors. The framework has been linked to an eruption of cyberattacks.",
+  "why_it_matters": "The emergence of frameworks like Artex highlights growing regulatory and security challenges regarding the misuse of AI tooling by bad actors in cyber operations.",
+  "quotes": [
+    {
+      "text": "Artex launched almost five months ago, but regulators and experts are already concerned about the use of the framework by bad actors.",
+      "supports": "summary"
+    },
+    {
+      "text": "Artex launched almost five months ago, but regulators and experts are already concerned about the use of the framework by bad actors.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights emerging expert and regulatory concerns regarding a specific offensive AI framework, though details are limited by the source text.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d7da50d40d5614e408a1d5d94c2ae24c310a399b22e6a5c59a87ebd94534bbc4",
+    "textChars": 133,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-10T08:40:37.625Z",
+    "attempts": 1
+  }
+}

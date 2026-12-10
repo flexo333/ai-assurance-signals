@@ -1,0 +1,59 @@
+{
+  "id": "5805dc30842b7a59",
+  "sourceId": "afr-financial-services",
+  "sourceName": "Australian Financial Review (Banking & Finance)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": true,
+  "url": "https://afr.com/companies/financial-services/rba-calls-on-banks-to-bolster-cyber-defences-amid-growing-ai-threat-20261209-p61l5r",
+  "title": "RBA calls on banks to bolster cyber-defences amid growing AI threat",
+  "publishedAt": "2026-12-09T09:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:40.441Z",
+  "status": "summarised",
+  "headline": "RBA directs lenders to upgrade systems following government guidance",
+  "summary": "The central bank has ordered lenders to urgently upgrade their systems following recent government guidance. The directive comes amid a wave of digital attacks targeting financial institutions.",
+  "why_it_matters": "Australian financial institutions face heightened regulatory expectations from the central bank to swiftly align their system security with government guidance.",
+  "quotes": [
+    {
+      "text": "Amid a wave of digital attacks, the central bank has ordered lenders to follow recent government guidance and urgently upgrade their systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "the central bank has ordered lenders to follow recent government guidance and urgently upgrade their systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Direct regulatory orders from the central bank requiring Australian lenders to upgrade system security represent notable compliance and operational expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "c743db4b0a68f3bb93396f8af3866555f9b396e2ef4210ace49c18d78be3f117",
+    "textChars": 141,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-10T08:45:49.875Z",
+    "attempts": 2
+  }
+}

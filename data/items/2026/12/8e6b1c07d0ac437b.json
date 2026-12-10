@@ -1,0 +1,58 @@
+{
+  "id": "8e6b1c07d0ac437b",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "publishedAt": "2026-12-09T16:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:39.099Z",
+  "status": "summarised",
+  "headline": "Mazda and OpenAI collaborate on AI-driven physical engineering",
+  "summary": "OpenAI partnered with Mazda to explore how AI agents could assist with automotive design tasks, including crash safety components and vehicle aerodynamics. Using engineering software and physics simulations, the Astra AI system autonomously iterated on designs to optimize energy absorption and reduce drag. The collaboration highlighted both the potential to accelerate engineering workflows and the challenge of managing surrogate model approximations.",
+  "why_it_matters": "Understanding how AI agents autonomously execute physical engineering tasks helps risk professionals evaluate the operational benefits and validation challenges of deploying generative systems in complex industrial environments.",
+  "quotes": [
+    {
+      "text": "Our Forward Deployed Engineers worked alongside Mazda’s aerodynamics and crash safety teams to understand their engineering challenges and explore how AI could work within their existing tools, workflows, and design constraints.",
+      "supports": "summary"
+    },
+    {
+      "text": "Faster predictive models allow agents to explore thousands of designs, but optimizing against an approximation introduces a new challenge: agents may find designs that exploit the surrogate’s errors rather than improve real aerodynamic performance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates advanced physical engineering use cases for multi-agent AI systems, highlighting technical validation and proxy-optimization risks without altering regulatory compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6d69ba646909cbce2352367a4d62bdbf51f260d6ac9f129678af68e1b00b5364",
+    "textChars": 9843,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:43:58.563Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ca45dfc41d7e33df",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/new-survey-uncovers-an-aloneware-crisis-isolated-ai-development-threatens-enterprise-stability-and-adds-maintenance-costs",
+  "title": "New Survey Uncovers an \"Aloneware\" Crisis: Isolated AI Development Threatens Enterprise Stability and Adds Maintenance Costs",
+  "publishedAt": "2026-12-09T23:05:27.646Z",
+  "fetchedAt": "2026-12-10T08:37:36.781Z",
+  "status": "summarised",
+  "headline": "Survey highlights ANZ enterprise compliance and maintenance burden from standalone AI coding",
+  "summary": "A survey of Australian and New Zealand AI decision-makers and IT leaders by Appian found that 81 percent faced extra costs or resource needs for security, governance, or compliance issues after launching AI-built software outside an enterprise platform. Additionally, 84 percent reported that standalone AI coding tools accelerate initial development but increase downstream work in testing, integration, and deployment.",
+  "why_it_matters": "Uncontrolled AI-assisted development outside approved platforms creates technical debt and diverts significant innovation budgets towards post-launch security, maintenance, and compliance remediation.",
+  "quotes": [
+    {
+      "text": "Eighty-four percent of Australian and New Zealand AI decision-makers and IT leaders surveyed say standalone coding tools speed up development but create more work downstream",
+      "supports": "summary"
+    },
+    {
+      "text": "Almost eight in 10 (79%) of Australian and New Zealand enterprise leaders surveyed report allocating at least 10% of their current technology innovation budgets to testing, deploying, maintaining, updating, integrating and/or repairing software built outside a platform environment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Survey findings highlight operational and compliance risks in enterprise AI adoption for Australia and New Zealand, but constitute vendor-released research commentary rather than binding regulation or a direct governance standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "2952af561097275e5a45efa57a6af91b312e636da5fc26d25f84f595dd2e92f9",
+    "textChars": 3712,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-10T08:41:53.178Z",
+    "attempts": 2
+  }
+}

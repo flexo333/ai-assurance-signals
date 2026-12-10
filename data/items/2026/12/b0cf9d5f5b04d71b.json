@@ -1,0 +1,59 @@
+{
+  "id": "b0cf9d5f5b04d71b",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/atlassian-says-ai-is-increasing-emissions-despite-bullish-targets-20261210-p61klm",
+  "title": "AI pivot putting ‘new pressures’ on Atlassian’s climate goals",
+  "publishedAt": "2026-12-09T20:00:00.000Z",
+  "fetchedAt": "2026-12-10T08:37:37.415Z",
+  "status": "summarised",
+  "headline": "Atlassian reports AI pivot is increasing emissions and challenging climate goals",
+  "summary": "Australian tech giant Atlassian has stated that its pivot towards artificial intelligence is placing new pressures on its climate goals. Despite bullish targets, increased AI usage has made reaching net zero by 2040 significantly more challenging for the company.",
+  "why_it_matters": "Organisations scaling enterprise AI adoption must factor growing data centre energy consumption and carbon footprints into their governance and sustainability frameworks.",
+  "quotes": [
+    {
+      "text": "AI usage has made that a lot more challenging.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Mike Cannon-Brookes-led tech giant wants to reach net zero by 2040.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights the operational and environmental externalities of enterprise AI adoption for a major Australian technology firm.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b261ae24b74cefe2b175a8af073e476cd935a52780bc05e796628461fb92cfc6",
+    "textChars": 118,
+    "textSource": "feed",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-10T08:43:26.043Z",
+    "attempts": 2
+  }
+}
