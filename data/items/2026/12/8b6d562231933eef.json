@@ -1,0 +1,60 @@
+{
+  "id": "8b6d562231933eef",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-european-citizens-panel-recommendations-democratic-resilience",
+  "title": "Commission welcomes European Citizens' Panel recommendations on Democratic Resilience",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "European Citizens' Panel delivers recommendations including AI on democratic resilience",
+  "summary": "The European Citizens' Panel on Democratic Resilience concluded its final session after three months of deliberation by around 150 randomly selected EU citizens. The participants formulated 23 concrete recommendations covering topics such as technological sovereignty, Artificial Intelligence, safe social media platforms, and information integrity. These recommendations were officially handed over to Executive Vice-President Virkkunen.",
+  "why_it_matters": "Citizen-led panels shape the political and regulatory mandate for emerging technologies in the EU, signalling areas where future public scrutiny and policy interventions on artificial intelligence will focus.",
+  "quotes": [
+    {
+      "text": "The participants formulated 23 concrete recommendations on how to strengthen democratic life and foster citizen participation .",
+      "supports": "summary"
+    },
+    {
+      "text": "The main topics of discussion included political transparency and accountability, technological sovereignty, Artificial Intelligence, safe social media platforms and information integrity.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "General public consultation recommendations without direct regulatory or compliance binding force for AI assurance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "873e7b11c9b7fe2c823aee7f66ace01ed215c13216968a793831abdc9f2ff4e5",
+    "textChars": 949,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:08:15.018Z",
+    "attempts": 1
+  }
+}

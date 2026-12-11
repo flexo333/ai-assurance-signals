@@ -1,0 +1,58 @@
+{
+  "id": "d2ad2e50084b3fea",
+  "sourceId": "meta-ai",
+  "sourceName": "Meta AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-laboratory-segment-anything-dino",
+  "title": "How Meta’s AI Models Are Powering the First Wave of Genesis Mission Projects",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.879Z",
+  "status": "summarised",
+  "headline": "US National Labs Deploy Meta Foundation Models for Real-Time Scientific AI",
+  "summary": "The Lawrence Berkeley National Laboratory and partner national labs have launched SYNAPS-I under the US Genesis Mission, deploying fine-tuned versions of Meta's SAM 3 and DINOv3 open-source models to process scientific imaging data in real time. Operating across 300 A100 GPUs at national supercomputing facilities, the pipeline reduces data segmentation tasks from months to approximately fifteen minutes. The deployment allows researchers to run analyses while experiments are actively occurring, supporting agricultural research into drought-resilient crops.",
+  "why_it_matters": "Using open-source foundation models on secure government infrastructure enables research institutions to adapt general-purpose vision models for specialized scientific domains without relying on external cloud services.",
+  "quotes": [
+    {
+      "text": "At the heart of SYNAPS-I's segmentation pipeline are two open-source foundation models released by Meta: Segment Anything Model 3 (SAM 3) and DINOv3 .",
+      "supports": "summary"
+    },
+    {
+      "text": "National laboratories keep prepublication research data and AI models on government infrastructure, not external cloud services. This work must be managed on secure platforms while in progress. Meta's open source approach makes this possible.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Demonstrates practical fine-tuning and secure local deployment of open-source vision foundation models in high-performance computing environments for real-time scientific data analysis.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "b168dab3d6a3b4fc36f61e52f2fca7457c2561bc2856de7c5066de012ce662d8",
+    "textChars": 6964,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:01:17.634Z",
+    "attempts": 1
+  }
+}

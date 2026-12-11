@@ -1,0 +1,58 @@
+{
+  "id": "11de542b7b2f3884",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models",
+  "title": "Explanatory Notice and Template for the Public Summary of Training Content for general-purpose AI models",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "EU AI Office publishes template for general-purpose AI training content summaries",
+  "summary": "The European Commission's AI Office has released an explanatory notice and template for the public summary of training content for general-purpose AI models. The template establishes a common minimal baseline for the information that providers must make publicly available regarding their training datasets. The document is available for download in multiple official EU languages.",
+  "why_it_matters": "Providers of general-purpose AI models deploying into the EU market must comply with transparency requirements regarding training data content by adopting this standardized reporting baseline.",
+  "quotes": [
+    {
+      "text": "The Template annexed to this Explanatory Notice aims to provide a common minimal baseline for the information to be made publicly available in the Summary of Training Content for general-purpose AI models.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Template annexed to this Explanatory Notice aims to provide a common minimal baseline for the information to be made publicly available in the Summary of Training Content for general-purpose AI models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Sets official compliance documentation standards for general-purpose AI model transparency under the EU AI Act.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "61bf1a19bcc4426dea1b0d41e161394045f8a2bfa5211289e9b33aeea33237ad",
+    "textChars": 3450,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:08:42.859Z",
+    "attempts": 1
+  }
+}

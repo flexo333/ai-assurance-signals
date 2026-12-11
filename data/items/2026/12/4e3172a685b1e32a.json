@@ -1,0 +1,59 @@
+{
+  "id": "4e3172a685b1e32a",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application",
+  "title": "The Commission publishes guidelines on AI system definition to facilitate the first AI Act’s rules application",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "European Commission publishes guidelines on AI system definition for AI Act",
+  "summary": "The European Commission has published non-binding guidelines to help providers and relevant persons determine whether software constitutes an AI system under the EU AI Act. These guidelines coincide with the commencement of the first rules under the AI Act, which cover the AI system definition, AI literacy, and prohibited practices. The Commission notes that the guidance will evolve over time based on practical experiences and new use cases.",
+  "why_it_matters": "Organisations operating in or serving the EU market must examine these non-binding guidelines to correctly classify their software and comply with newly applicable AI Act requirements.",
+  "quotes": [
+    {
+      "text": "By issuing guidelines on the AI system definition, the Commission aims to assist providers and other relevant persons in determining whether a software system constitutes an AI system to facilitate the effective application of the rules.",
+      "supports": "summary"
+    },
+    {
+      "text": "The guidelines on the AI system definition are not binding. They are designed to evolve over time and will be updated as necessary, in particular in light of practical experiences, new questions and use cases that arise.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Establishes foundational official guidance on defining an AI system as the EU AI Act's initial rules take effect, directly impacting regulatory compliance scope.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "90b7f6cc12345d3d4904d702dd83f8c580473b89debc074198e56583dfa1faa6",
+    "textChars": 4676,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:08:29.310Z",
+    "attempts": 1
+  }
+}

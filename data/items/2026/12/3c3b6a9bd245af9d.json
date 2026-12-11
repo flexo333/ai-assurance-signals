@@ -1,0 +1,60 @@
+{
+  "id": "3c3b6a9bd245af9d",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/eu-action-plan-cybersecurity-and-artificial-intelligence",
+  "title": "EU Action Plan on Cybersecurity and Artificial Intelligence",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "European Commission presents Action Plan on Cybersecurity and Artificial Intelligence",
+  "summary": "The European Commission has introduced an Action Plan on Cybersecurity and Artificial Intelligence aimed at fostering safe AI deployment while strengthening cyber resilience. The plan focuses on evaluating advanced AI models prior to market placement, creating secure testing platforms for critical sectors, and supporting AI adoption in cybersecurity defence. It complements existing EU frameworks including the AI Act, NIS2 Directive, Cyber Resilience Act, and DORA.",
+  "why_it_matters": "The plan establishes operational mechanisms linking pre-market AI model evaluation with cybersecurity resilience across critical sectors, offering a benchmark for organisations aligning with international assurance expectations.",
+  "quotes": [
+    {
+      "text": "the Commission will strengthen Europe's capacity to evaluate AI models before they are placed on the EU market, in line with the AI Act .",
+      "supports": "summary"
+    },
+    {
+      "text": "establish a secure testing platform to help organisations in critical sectors, such as energy, transport, health, finance and public administration, safely test and deploy AI solutions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The Commission's Action Plan links pre-market AI evaluation under the AI Act with sector-specific cybersecurity operational testing platforms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "62ff0ea769e97097a18998fea5b08938395444d9dfc0ffe457e075c8ba8a4102",
+    "textChars": 2952,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:10:32.452Z",
+    "attempts": 1
+  }
+}

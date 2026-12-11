@@ -1,0 +1,56 @@
+{
+  "id": "0c448b599ad606b0",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/cloud/smartsheet-launches-plugin-for-google-cloud-s-gemini-agent",
+  "title": "Smartsheet Launches Plugin for Google Cloud’s Gemini Agent",
+  "publishedAt": "2026-12-11T03:36:45.669Z",
+  "fetchedAt": "2026-12-11T09:55:09.379Z",
+  "status": "summarised",
+  "headline": "Smartsheet launches plugin for Google Cloud's Gemini agent",
+  "summary": "Smartsheet has announced a new plugin for Google Cloud's Gemini agent that allows users to manage enterprise work and query live data through conversational prompts. The integration builds on the Smartsheet Model Context Protocol server, utilizing the Execution Graph to maintain role-based permissions and IT audit logging. It enables tasks such as flagging at-risk projects, updating live sheets, and drafting leadership reports directly within Gemini.",
+  "why_it_matters": "Enterprise deployment of conversational AI agents requires tight integration with existing role-based access controls and governed data structures to maintain oversight during automated workflows.",
+  "quotes": [
+    {
+      "text": "Smartsheet, the AI-powered enterprise work management platform, today announced a plugin for Google Cloud's Gemini agent that lets people manage their work in Smartsheet by asking Gemini simple questions.",
+      "supports": "summary"
+    },
+    {
+      "text": "Because people and AI agents work from the same governed graph, Gemini respects every role-based permission and logs every action for IT oversight.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A vendor product launch and integration announcement that relies on existing access controls and MCP infrastructure, rather than introducing new governance standards or regulatory frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "23edc167f4a72f4716625d1422e920ddd84065c0443372d1ad806c4ca41f0111",
+    "textChars": 4678,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:12:43.954Z",
+    "attempts": 1
+  }
+}

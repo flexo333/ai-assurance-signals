@@ -1,0 +1,61 @@
+{
+  "id": "1a5d2424f8face3a",
+  "sourceId": "afr-financial-services",
+  "sourceName": "Australian Financial Review (Banking & Finance)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": true,
+  "url": "https://afr.com/companies/financial-services/cyberattack-surge-puts-super-industry-s-weakest-links-under-scrutiny-20261211-p61lms",
+  "title": "Cyberattack surge puts super industry’s weakest links under scrutiny",
+  "publishedAt": "2026-12-11T05:43:32.000Z",
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "Superannuation funds face three-week deadline amid AI cyberattack surge",
+  "summary": "Australian superannuation funds have been given a three-week deadline to demonstrate their defences against a new wave of AI-powered cyberattacks. This follows longstanding warnings from regulators regarding delayed cybersecurity upgrades across the superannuation sector.",
+  "why_it_matters": "Australian superannuation trustees and risk professionals must urgently verify their fund's technical readiness to withstand AI-driven threats before regulatory scrutiny intensifies.",
+  "quotes": [
+    {
+      "text": "superannuation funds now have three weeks to prove they can fend off a new wave of AI-powered attacks.",
+      "supports": "summary"
+    },
+    {
+      "text": "Following years of warnings about slow cyber upgrades, superannuation funds now have three weeks to prove they can fend off a new wave of AI-powered attacks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Imposes an immediate three-week compliance and readiness pressure on the Australian superannuation sector regarding AI-enabled cyber threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "82dec0283e72215b40cbd4d85b679b14d976d845a228d568aeb9f9a60a6ad1e3",
+    "textChars": 157,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-11T10:12:39.346Z",
+    "attempts": 1
+  }
+}

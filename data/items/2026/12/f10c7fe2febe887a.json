@@ -1,0 +1,59 @@
+{
+  "id": "f10c7fe2febe887a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/riverbed-makes-cybersecurity-more-effective-with-intelligent-observability",
+  "title": "Riverbed Makes Cybersecurity More Effective With Intelligent Observability",
+  "publishedAt": "2026-12-11T01:02:35.875Z",
+  "fetchedAt": "2026-12-11T09:55:09.797Z",
+  "status": "summarised",
+  "headline": "Riverbed introduces AI agent observability and assurance capabilities",
+  "summary": "Riverbed has announced expanded observability and intelligence features designed to monitor enterprise deployments of autonomous AI agents. The capabilities provide IT and security teams with visibility into how AI agents operate, perform, incur costs, and impact business-critical services. The release aims to help organisations manage operational risks and scale AI adoption with greater confidence.",
+  "why_it_matters": "Extending operational visibility to autonomous AI agents helps organisations monitor performance and mitigate unexpected operational risks as AI deployments scale.",
+  "quotes": [
+    {
+      "text": "Extend observability to AI agents operating across the enterprise and their interactions with applications, networks and devices, providing complementary intelligence to existing cybersecurity solutions.",
+      "supports": "summary"
+    },
+    {
+      "text": "As enterprises deploy autonomous AI agents, Riverbed helps IT teams understand which agents are operating, how they perform, what they cost and whether their activity is affecting business-critical services.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "Vendor product launch providing observability tooling for enterprise AI agents, representing a standard commercial offering without regulatory or compliance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "85cceeec7c301e996eea7e2ebb002d8a2b6769d576db79ede0ea8003a1c2071a",
+    "textChars": 9780,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:16:02.003Z",
+    "attempts": 1
+  }
+}

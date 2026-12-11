@@ -1,0 +1,58 @@
+{
+  "id": "4b13ec4509918a24",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/commission-decision-establishing-european-ai-office",
+  "title": "Commission Decision Establishing the European AI Office",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "European Commission establishes European Artificial Intelligence Office",
+  "summary": "The European Commission has established the European Artificial Intelligence Office within the Directorate-General for Communication Networks, Content and Technology. The Office will function within internal Commission processes without affecting the powers of national authorities or sectoral Union bodies. Its responsibilities include issuing guidance on AI systems without duplicating existing sectoral regulatory activities.",
+  "why_it_matters": "The establishment creates the key central European administrative body responsible for issuing guidance and facilitating oversight under the EU AI Act framework.",
+  "quotes": [
+    {
+      "text": "A European Artificial Intelligence Office will be established within the Commission as part of the administrative structure of the Directorate-General for Communication Networks, Content and Technology and subject to its annual management plan.",
+      "supports": "summary"
+    },
+    {
+      "text": "The European Artificial Intelligence Office should exercise its tasks, in particular to issue guidance, in a way that does not duplicate activities of relevant bodies, offices and agencies of the Union under sector specific legislation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Formally establishes the central administrative body responsible for EU AI Act implementation and guidance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "ba6adabf47e66aa75c8a7444f3ec2a00105e35c4aed52fd5f6dbe79d6bd21d7c",
+    "textChars": 1246,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:07:06.909Z",
+    "attempts": 1
+  }
+}

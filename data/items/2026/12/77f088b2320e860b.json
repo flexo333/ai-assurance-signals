@@ -1,0 +1,66 @@
+{
+  "id": "77f088b2320e860b",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/328430-asd-chief-welcome-to-new-era-of-accelerated-cybersecurity-threats",
+  "title": "ASD chief: Welcome to new era of accelerated cybersecurity threats",
+  "publishedAt": "2026-12-11T03:30:14.000Z",
+  "fetchedAt": "2026-12-11T09:55:11.719Z",
+  "status": "summarised",
+  "headline": "ASD urges Australian organisations to prioritise cybersecurity amid AI threats",
+  "summary": "Australian Signals Directorate director-general Abigail Bradshaw has highlighted the increasing cybersecurity threats driven by criminals accessing advanced AI models. She recommends that public and private sector entities reduce their attack surfaces by removing unnecessary internet-connected ICT assets, mitigating legacy ICT, and prioritising security over system availability.",
+  "why_it_matters": "Australian organisations must actively manage their ICT attack surfaces and weigh system availability against security controls to defend against AI-accelerated cyber threats.",
+  "quotes": [
+    {
+      "text": "Abigail Bradshaw has spoken about the increasing capabilities of AI models and criminals’ access to them, amid the latest surge of cyberattacks in Australia.",
+      "supports": "summary"
+    },
+    {
+      "text": "“Most of all [you can do this by] prioritising security over system availability… prior to incidents and also in the case of responding to a disruption.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-11",
+      "what": "Publication date of the report on ASD chief's statements",
+      "quote": "Dec 11, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Direct guidance from the head of the Australian Signals Directorate on managing AI-accelerated cyber threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "22c60c5e2252eb949a58bb4e6d6a399975fbe35b6c54818f213cbeb8fb644d56",
+    "textChars": 949,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:12:48.308Z",
+    "attempts": 1
+  }
+}

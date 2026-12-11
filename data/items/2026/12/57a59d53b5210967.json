@@ -1,0 +1,64 @@
+{
+  "id": "57a59d53b5210967",
+  "sourceId": "meta-ai",
+  "sourceName": "Meta AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://ai.meta.com/blog/introducing-muse-image-muse-video-msl",
+  "title": "Introducing Muse Image and Muse Video",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.879Z",
+  "status": "summarised",
+  "headline": "Meta announces Muse Image and Muse Video with Content Seal watermarking",
+  "summary": "Meta Superintelligence Labs has launched Muse Image and previewed Muse Video, introducing agentic image generation capabilities that use coding and search tools. The release includes Content Seal, an invisible watermarking system designed to help users verify whether an image is AI-generated even after cropping or compression. The models are rolling out across Meta consumer apps and creator platforms.",
+  "why_it_matters": "Organisations deploying generative media models must implement robust provenance tooling and invisible watermarking, such as Meta's Content Seal, to maintain authenticity and traceability across digital content ecosystems.",
+  "quotes": [
+    {
+      "text": "To help people verify whether an image is AI-generated, Muse Image includes Content Seal, our invisible watermarking system.",
+      "supports": "summary"
+    },
+    {
+      "text": "Images created by Muse Image in the Meta AI app and on meta.ai carry a hidden provenance signal that stays intact — even when cropped, compressed, resized, or screenshotted.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-07-05",
+      "what": "Arena Elo rankings snapshot date",
+      "quote": "Arena Elo rankings as of July 5, 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces frontier media generation models with provenance features, relevant to AI safety and governance practitioners but constituting a standard product release.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "f18cbfcd2baecafe33e325bfd83393ea4d6f3c5b3aeca66bc72e5255aef84038",
+    "textChars": 7146,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:01:35.275Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "591d1fec32b8852a",
+  "sourceId": "tpdc",
+  "sourceName": "Tech Policy Design Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://techpolicy.au/news/newscountering-ai-enabled-scams",
+  "title": "Launch: TPDi launches international report on countering AI-enabled scams",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.879Z",
+  "status": "summarised",
+  "headline": "TPDi launches international report on countering AI-enabled scams",
+  "summary": "The Tech Policy Design Institute has released an international report examining how governments in Australia, Canada, Singapore and the UK approach responsibility across the scams ecosystem. The report compares regulatory strategies involving banks, telecommunications providers and digital platforms. It highlights emerging areas of focus including multi-sector approaches, public-private cooperation and victim support.",
+  "why_it_matters": "Organisations operating across financial services and digital platforms must navigate differing cross-border regulatory obligations, such as Australia's cross-sector requirements and the UK's reimbursement rules, when managing AI-enabled scam risks.",
+  "quotes": [
+    {
+      "text": "The report highlights how governments are taking different approaches to where responsibility sits across the scams ecosystem, including the roles of banks, telecommunications providers and digital platforms in preventing and responding to scams.",
+      "supports": "summary"
+    },
+    {
+      "text": "Australia is introducing cross-sector obligations for banks, telecommunications providers and digital platforms.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "CA",
+      "SG"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides valuable comparative international context on cross-sector scam obligations directly relevant to Australian banks and digital platforms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0b6d14d594e4a69dbc815a51b671d8d9b6c24e0663a2cefd846b1784802d2caf",
+    "textChars": 1723,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T09:59:45.258Z",
+    "attempts": 1
+  }
+}

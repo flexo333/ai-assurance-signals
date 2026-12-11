@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-24T01:40:20.771Z",
   "fetchedAt": "2026-11-25T03:10:59.842Z",
   "status": "summarised",
-  "headline": "SAS positioned as a leader in IDC MarketScape for Asia/Pacific Sovereign AI Platform",
-  "summary": "SAS has been identified as a leader in the IDC MarketScape for Asia/Pacific Sovereign AI Platforms, reflecting a shift in market focus from policy to procurement. The SAS Viya platform provides governance features including model cards, lineage tracking, and explainability to assist organisations in maintaining control over data and models within regional boundaries. The platform supports various deployment architectures and extends governance to external foundation models used in AI agents.",
-  "why_it_matters": "For Australian organisations in regulated sectors, this highlights the increasing importance of selecting AI platforms that embed audit-ready governance and lineage tracking to meet emerging sovereign and regulatory requirements.",
+  "headline": "SAS positioned as Leader in IDC MarketScape Asia/Pacific Sovereign AI Platform report",
+  "summary": "SAS has been named a Leader in the IDC MarketScape Asia/Pacific Sovereign AI Platform 2026 Vendor Assessment. The report highlights the company's platform capabilities, which provide regional organisations with explicit control over data, models, and AI artifacts. It notes that governance features such as model cards, lineage tracking, and explainability are embedded directly into the platform lifecycle.",
+  "why_it_matters": "As sovereign AI shifts toward procurement, regulated industries facing emerging regional regulations must ensure their platforms feature built-in auditability, lineage tracking, and explainability.",
   "quotes": [
     {
-      "text": "Governance is designed into the platform rather than added on. It includes unified policy management, automated data discovery and classification, granular access controls, and end-to-end lineage tracking, which, together, give customers audit-ready control over sovereign AI data and models.",
+      "text": "SAS, a global leader in data and AI, has been positioned in the Leaders Category in the IDC MarketScape: Asia/Pacific Sovereign AI Platform 2026 Vendor Assessment (doc # AP54132226, September 2026).",
       "supports": "summary"
     },
     {
@@ -25,8 +25,12 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "other",
+    "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "AU"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -34,21 +38,24 @@
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "This is a vendor assessment report that highlights industry trends towards sovereign AI procurement and the integration of governance features in AI platforms.",
+    "significance": 1,
+    "significance_reason": "Vendor analyst placement highlighting product features rather than a direct regulatory shift or operational compliance mandate.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "369eb5a004c387c954f96d296c56d3938454e956355af1f1983909fafe98a916",
     "textChars": 5499,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:27:30.879Z",
-    "attempts": 1,
+    "analysedAt": "2026-12-11T09:55:36.290Z",
+    "attempts": 2,
     "via": "recheck"
   }
 }

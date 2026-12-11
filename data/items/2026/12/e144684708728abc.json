@@ -1,0 +1,59 @@
+{
+  "id": "e144684708728abc",
+  "sourceId": "tpdc",
+  "sourceName": "Tech Policy Design Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://techpolicy.au/news/earning-trust-news",
+  "title": "Event: Earning Trust",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.879Z",
+  "status": "summarised",
+  "headline": "TPDi Report Finds 85% of Australians Support Government AI Regulation",
+  "summary": "The Tech Policy Design Institute launched its research report, Earning Trust: Unlocking AI Adoption for Australians, featuring keynote remarks by Assistant Minister Dr Andrew Charlton MP. The survey revealed that 85% of Australians support government AI regulation, and 70% would increase their AI usage if strong safeguards were in place. However, only 1% of respondents currently fully trust that AI will be used responsibly.",
+  "why_it_matters": "The research provides strong empirical evidence that Australian organisations must implement transparent safeguards and clear accountability mechanisms to build public confidence and drive successful AI adoption.",
+  "quotes": [
+    {
+      "text": "The report found Australians are not rejecting AI outright, but are looking for stronger safeguards, clearer accountability and greater confidence before embracing broader adoption.",
+      "supports": "summary"
+    },
+    {
+      "text": "the report says very clearly that by making AI safe, by providing trust, we will enhance adoption — enhanced acceptance — and drive those benefits further.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Presents major Australian research on public attitudes to AI regulation, backed by ministerial keynote comments linking adoption directly to regulatory trust.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "e6141430e1d01590c021c18df149eb2d8534905e22e74c0b4956122df3e0b0af",
+    "textChars": 4789,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:00:37.820Z",
+    "attempts": 1
+  }
+}

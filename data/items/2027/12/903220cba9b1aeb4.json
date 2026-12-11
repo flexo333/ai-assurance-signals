@@ -1,0 +1,70 @@
+{
+  "id": "903220cba9b1aeb4",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens",
+  "title": "EU agrees to simplify AI rules to boost innovation and ban ‘nudification' apps to protect citizens",
+  "publishedAt": "2027-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "EU agrees to simplify AI rules and sets high-risk AI implementation timeline",
+  "summary": "The European Parliament and the Council of the EU have reached a political agreement on simpler, innovation-friendly rules for artificial intelligence under the proposed Digital Omnibus on AI. The agreement establishes distinct implementation timelines for high-risk AI systems, with rules for areas such as biometrics, critical infrastructure, and employment applying from 2 December 2027, and rules for systems integrated into products like lifts or toys applying from 2 August 2028.",
+  "why_it_matters": "The sequencing of these implementation timelines provides organisations operating in or with the EU additional time to ensure technical standards and support tools are established before high-risk AI obligations take legal effect.",
+  "quotes": [
+    {
+      "text": "The European Commission welcomes the political agreement reached between the European Parliament and the Council of the EU on simpler, innovation-friendly rules for artificial intelligence (AI).",
+      "supports": "summary"
+    },
+    {
+      "text": "This sequencing will help ensure that technical standards and other support tools are in place before the rules start to apply.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-12-02",
+      "what": "Rules for high-risk AI systems in areas including biometrics, critical infrastructure, education, employment, migration, asylum and border control apply.",
+      "quote": "Rules for systems used in certain high-risk areas — including biometrics, critical infrastructure, education, employment, migration, asylum and border control — will apply from 2 December 2027."
+    },
+    {
+      "date": "2028-08-02",
+      "what": "Rules for high-risk AI systems integrated into products such as lifts or toys apply.",
+      "quote": "For systems integrated into products such as lifts or toys, the rules will apply from 2 August 2028."
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Major legislative agreement finalising implementation timelines for high-risk AI obligations under the EU AI framework.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "765a136535390667b20d3d496a040eabee19623452721ac7666b7a54bb6ac360",
+    "textChars": 1109,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:11:26.625Z",
+    "attempts": 1
+  }
+}

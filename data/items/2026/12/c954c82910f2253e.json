@@ -1,0 +1,59 @@
+{
+  "id": "c954c82910f2253e",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/impact-assessment-regulation-artificial-intelligence",
+  "title": "Impact Assessment of the Regulation on Artificial intelligence",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "European Commission Impact Assessment for the Regulation on AI",
+  "summary": "This impact assessment evaluates the case for action, objectives, and policy options for establishing a European legal framework for artificial intelligence. It supports the initiatives envisaged in the 2020 Commission work programme.",
+  "why_it_matters": "Understanding the foundational impact assessments behind major regulatory frameworks helps compliance and risk professionals anticipate the underlying policy drivers of European AI legislation.",
+  "quotes": [
+    {
+      "text": "The purpose of this document is to assess the case for action, the objectives, and the impact of different policy options for a European framework for AI",
+      "supports": "summary"
+    },
+    {
+      "text": "This impact assessment focuses on the first AI initiative, the European legal framework for AI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides the foundational policy rationale and impact analysis for the EU regulatory framework, relevant for global compliance benchmarking.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "a61e0e1238c19a9ecc55c6ee514c46310ef7274c428cd5af1f0f22e92608492b",
+    "textChars": 424,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:10:58.511Z",
+    "attempts": 1
+  }
+}

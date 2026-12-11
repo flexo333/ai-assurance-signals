@@ -1,0 +1,60 @@
+{
+  "id": "818a4726b2e9b249",
+  "sourceId": "afr-financial-services",
+  "sourceName": "Australian Financial Review (Banking & Finance)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": true,
+  "url": "https://afr.com/companies/financial-services/corporate-australia-scrambles-to-defend-itself-amid-cyberattacks-20261211-p61lnp",
+  "title": "Corporate Australia scrambles to defend itself amid cyberattacks",
+  "publishedAt": "2026-12-11T06:47:22.000Z",
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "Corporate Australia scrambles to defend against cyberattacks",
+  "summary": "Australian businesses including major banks, supermarkets, and Virgin Australia are rushing to patch vulnerabilities. Leaders are urging major technology companies to rein in their artificial intelligence models.",
+  "why_it_matters": "The increasing use of AI models by malicious actors places pressure on Australian corporate boards and risk professionals to strengthen cyber defences and advocate for safer model deployment.",
+  "quotes": [
+    {
+      "text": "From Virgin Australia to major banks and supermarkets, businesses are racing to patch vulnerabilities as leaders urge tech giants to rein in their AI models.",
+      "supports": "summary"
+    },
+    {
+      "text": "From Virgin Australia to major banks and supermarkets, businesses are racing to patch vulnerabilities as leaders urge tech giants to rein in their AI models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights corporate and banking sector responses to AI-driven cyber threats in Australia, though lacks deep operational detail.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "5bef364d5378331991097301a02498a685bc6ef6275e12a4142f9039fd23871c",
+    "textChars": 157,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-11T10:12:34.471Z",
+    "attempts": 1
+  }
+}

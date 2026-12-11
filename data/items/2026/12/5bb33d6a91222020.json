@@ -1,0 +1,60 @@
+{
+  "id": "5bb33d6a91222020",
+  "sourceId": "tpdc",
+  "sourceName": "Tech Policy Design Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://techpolicy.au/news/launch-ai-agency-toolkit",
+  "title": "Launch: TPDi’s AI Agency Toolkit",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.879Z",
+  "status": "summarised",
+  "headline": "TPDi launches digital AI Agency Toolkit for Australia",
+  "summary": "The Tech Policy Design Institute has launched an interactive digital AI Agency Tool allowing users to simulate Australia's AI capabilities, competitive advantages, and dependencies. It builds on TPDi's AI sovereignty spectrum to help leaders test strategic prioritisation for strengthening national AI agency.",
+  "why_it_matters": "Provides Australian policy and risk professionals with a practical simulation tool to evaluate sovereign AI dependencies and strategic capabilities.",
+  "quotes": [
+    {
+      "text": "TPDi’s new digital AI Agency Tool allows users to move beyond reading Australia’s assessment, to actively explore and simulate the capabilities, competitive advantages and dependencies that sit behind it.",
+      "supports": "summary"
+    },
+    {
+      "text": "The digital Tool opens up a new practical way for leaders to test where strategic prioritisation could strengthen Australia’s agency.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Offers a practical assessment and simulation tool for Australian AI sovereignty and policy, though it is an independent research product rather than binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.1",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "78ee575f7cad9acbd92ae5ffa28fb4694f6c90a791f6d9931c8000dff8a391dd",
+    "textChars": 734,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T09:59:49.567Z",
+    "attempts": 1
+  }
+}

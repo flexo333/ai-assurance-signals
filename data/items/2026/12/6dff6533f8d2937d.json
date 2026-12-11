@@ -1,0 +1,63 @@
+{
+  "id": "6dff6533f8d2937d",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/supporting-implementation-ai-act-clear-guidelines",
+  "title": "Supporting the implementation of the AI Act with clear guidelines",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.880Z",
+  "status": "summarised",
+  "headline": "European Commission Outlines Guidelines to Support EU AI Act Implementation",
+  "summary": "The European Commission's AI Office has detailed published and upcoming guidance documents to assist with compliance under the EU AI Act. Published materials include guidance for high-risk AI system providers and deployers, transparency obligation rules, and a serious incident reporting template. Further guidelines under development cover fundamental rights impact assessments, value chain responsibilities, and interplay with EU data protection law.",
+  "why_it_matters": "Organisations operating in European markets or aligning with international compliance benchmarks gain detailed clarity on regulatory expectations across high-risk AI obligations, transparency, and incident reporting.",
+  "quotes": [
+    {
+      "text": "the AI Office has been preparing guidelines to ensure a smooth implementation of the AI Act.",
+      "supports": "summary"
+    },
+    {
+      "text": "Template for reporting of serious incidents by providers of high-risk AI systems",
+      "supports": "summary"
+    },
+    {
+      "text": "designed to support compliance with the rules and meet the needs expressed by stakeholders.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines key regulatory guidance, templates, and frameworks for compliance with the EU AI Act.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "d54786e6cfd0aff18cf05981a25bc866bfa46b1c0cb8ae3ab2e870156b9b1462",
+    "textChars": 2461,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T10:08:11.908Z",
+    "attempts": 1
+  }
+}

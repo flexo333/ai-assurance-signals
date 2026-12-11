@@ -1,0 +1,66 @@
+{
+  "id": "ed1946deca00476d",
+  "sourceId": "ovic",
+  "sourceName": "Office of the Victorian Information Commissioner",
+  "authority": "official",
+  "jurisdiction": "AU-VIC",
+  "paywalled": false,
+  "url": "https://ovic.vic.gov.au/newsitem/ovics-position-on-the-use-of-generative-ai-in-meetings-with-ovic",
+  "title": "OVIC’s position on the use of generative AI in meetings with OVIC",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-11T09:55:08.879Z",
+  "status": "summarised",
+  "headline": "OVIC publishes position on generative AI use in stakeholder meetings",
+  "summary": "The Office of the Victorian Information Commissioner has outlined its position on the use of generative AI tools and AI notetakers in meetings with stakeholders. OVIC prefers that stakeholders do not use generative AI tools in sensitive meetings involving information with a Business Impact Level of 2 or above and protective markings of OFFICIAL: Sensitive or above. For other meetings, OVIC staff decide on a case-by-case basis whether to consent to securely managed enterprise AI tools, while publicly available tools are prohibited.",
+  "why_it_matters": "Organisations engaging with Victorian public sector regulators must respect restrictions on generative AI notetaking tools during sensitive discussions and ensure transparency regarding tool usage.",
+  "quotes": [
+    {
+      "text": "OVIC’s preference is for stakeholders not to use generative AI tools in meetings with OVIC that involve public sector information with a Business Impact Level ( BIL ) rating of 2 or above and a protective marking of OFFICIAL: Sensitive or above ( sensitive meetings ).",
+      "supports": "summary"
+    },
+    {
+      "text": "In all circumstances, OVIC expects stakeholders to inform OVIC staff at the beginning of a meeting, of the stakeholder’s intention to use a generative AI tool, the type of generative AI tool, its purpose and how any generated content will be handled by the stakeholder.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-08-05",
+      "what": "Publication date of OVIC's position on the use of generative AI in meetings",
+      "quote": "August 05, 2025"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Sets clear compliance and operational expectations for external stakeholders interacting with a Victorian public sector regulator when using AI notetakers and meeting tools.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-2.5-flash",
+    "promptVersion": 5,
+    "sourceSha256": "1a369a02bb0ea06e242576cb34fe15d22a264683c5df1a4c98713afd144ff6a7",
+    "textChars": 4151,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-11T09:57:59.877Z",
+    "attempts": 2
+  }
+}

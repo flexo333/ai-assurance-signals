@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-24T03:38:00.000Z",
   "fetchedAt": "2026-11-25T08:18:08.062Z",
   "status": "summarised",
-  "headline": "Parliamentary committee proposes AI model access and content labelling",
-  "summary": "A parliamentary committee has suggested that AI companies should provide Australia's AI regulator and cyber spy agency with early access to all new models. The plan also proposes that AI-generated material could be required to be labelled.",
-  "why_it_matters": "Organisations operating AI in Australia may face new compliance mandates regarding mandatory content labelling and early regulatory access for models.",
+  "headline": "Parliamentary committee recommends tougher copyright and AI labelling",
+  "summary": "An Australian parliamentary committee has proposed a new governance plan requiring AI companies to provide early access to new models to Australia's AI regulator and cyber spy agency. The plan also suggests that AI-generated material may need to be mandatorily labelled.",
+  "why_it_matters": "If implemented, these recommendations will impose stringent pre-market access and transparency obligations on AI developers operating in Australia.",
   "quotes": [
     {
       "text": "AI companies would need to give Australia’s AI regulator and cyber spy agency early access to all new models and AI-generated material could have to be labelled, under a plan to govern the emerging technology.",
@@ -25,6 +25,11 @@
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -33,19 +38,24 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Outlines significant proposed parliamentary oversight and regulatory reporting measures for AI models in Australia.",
+    "significance_reason": "Proposes significant new regulatory access and labelling mandates for AI developers in Australia.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "7ae9ede47536b5fa890d3af22735fcd039364333eda575503975b624fb3f7d11",
     "textChars": 209,
     "textSource": "standfirst",
     "extractMethod": "standfirst",
-    "analysedAt": "2026-11-25T08:20:59.523Z",
-    "attempts": 1
+    "analysedAt": "2026-12-11T09:55:31.114Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }
