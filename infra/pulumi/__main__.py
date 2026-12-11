@@ -80,7 +80,7 @@ aws.iam.RolePolicyAttachment(
 fetch_fn = aws.lambda_.Function(
     "fetch",
     name=FETCH_NAME,
-    runtime="nodejs22.x",
+    runtime="nodejs24.x",
     handler="lambda/handler.handler",
     role=fetch_role.arn,
     code=pulumi.FileArchive(pipeline_dir),
