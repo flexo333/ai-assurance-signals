@@ -137,9 +137,13 @@
         {
           "id": "b9840fd67063a36a",
           "score": 0.822
+        },
+        {
+          "id": "ccd1af9e275b1850",
+          "score": 0.806
         }
       ],
-      "overflow": 3
+      "overflow": 4
     },
     {
       "id": "financial-services",
@@ -198,7 +202,10 @@
         },
         {
           "id": "b683f5a80f025ddb",
-          "score": 1.953
+          "score": 1.953,
+          "also": [
+            "1a94810c7d36654d"
+          ]
         },
         {
           "id": "2468a699668bbfe9",
@@ -229,10 +236,6 @@
         {
           "id": "cf6e2fcf7e37a44a",
           "score": 1.374
-        },
-        {
-          "id": "1a94810c7d36654d",
-          "score": 1.364
         },
         {
           "id": "07a15b7210355805",
@@ -319,14 +322,14 @@
           "score": 0.379
         }
       ],
-      "overflow": 27
+      "overflow": 26
     }
   ],
   "counts": {
-    "candidates": 70,
+    "candidates": 71,
     "stories": 62,
     "summarised": 65,
-    "headlineOnly": 5
+    "headlineOnly": 6
   },
   "publishedAt": "2026-11-13T04:17:00.000Z",
   "backfilled": true

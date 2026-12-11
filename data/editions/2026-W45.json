@@ -22,8 +22,8 @@
       "score": 3.482
     },
     {
-      "id": "9450d41a24dad971",
-      "score": 2.94
+      "id": "ce005cbdcb5f84ec",
+      "score": 3.4
     }
   ],
   "sections": [
@@ -36,13 +36,22 @@
           "score": 3.165,
           "also": [
             "fc87a45dcfbf03d4",
+            "66bd59db35103c78",
             "cc30ad117191f9c1",
             "2ed2b5aa38ea058f"
           ]
         },
         {
+          "id": "2afa2585d3d2d0aa",
+          "score": 2.949
+        },
+        {
           "id": "fa5d36e43b3e02ac",
           "score": 2.892
+        },
+        {
+          "id": "cfb39304f9e39009",
+          "score": 2.806
         },
         {
           "id": "5f721228af3682c2",
@@ -53,8 +62,22 @@
           "score": 2.491
         },
         {
+          "id": "500511a0d120569f",
+          "score": 2.419
+        },
+        {
           "id": "59623d61a7aaaf73",
           "score": 2.148
+        }
+      ],
+      "more": [
+        {
+          "id": "7e4582d64f85560e",
+          "score": 1.966
+        },
+        {
+          "id": "c0b8dcc9c27fe921",
+          "score": 1.781
         },
         {
           "id": "25493a43cba550c7",
@@ -67,9 +90,7 @@
         {
           "id": "0d297090385ad5a7",
           "score": 1.674
-        }
-      ],
-      "more": [
+        },
         {
           "id": "bca108e4c77bd86b",
           "score": 1.674
@@ -81,6 +102,10 @@
         {
           "id": "5a014341bc3fc0f1",
           "score": 1.643
+        },
+        {
+          "id": "9bd43ba4c2466855",
+          "score": 1.474
         },
         {
           "id": "14e90e72d3401ddf",
@@ -111,12 +136,16 @@
           "score": 0.709
         }
       ],
-      "overflow": 10
+      "overflow": 16
     },
     {
       "id": "financial-services",
       "title": "Financial Services",
       "items": [
+        {
+          "id": "9450d41a24dad971",
+          "score": 2.94
+        },
         {
           "id": "a8e215d1c3fca63a",
           "score": 2.806
@@ -144,13 +173,13 @@
         {
           "id": "678bd701145f2aae",
           "score": 1.887
-        },
-        {
-          "id": "ee4712d3784e235c",
-          "score": 1.859
         }
       ],
       "more": [
+        {
+          "id": "ee4712d3784e235c",
+          "score": 1.859
+        },
         {
           "id": "d1aad8494c71669d",
           "score": 1.775
@@ -176,7 +205,7 @@
           "score": 0.457
         }
       ],
-      "overflow": 6
+      "overflow": 7
     },
     {
       "id": "news-commentary",
@@ -195,6 +224,10 @@
           "score": 2.041
         },
         {
+          "id": "79bb2c0def7ef9f6",
+          "score": 1.915
+        },
+        {
           "id": "b8e73d0dbe174efe",
           "score": 1.817
         },
@@ -207,15 +240,19 @@
           "score": 1.286
         },
         {
+          "id": "9fa5791a8eed127a",
+          "score": 1.285
+        }
+      ],
+      "more": [
+        {
           "id": "ca970ef03f07c1c0",
           "score": 1.109
         },
         {
           "id": "8fc1479cdd50bcd6",
           "score": 1.106
-        }
-      ],
-      "more": [
+        },
         {
           "id": "0d722ca38b6f9e8e",
           "score": 1.071
@@ -223,6 +260,14 @@
         {
           "id": "1cfb796866d0488b",
           "score": 1.023
+        },
+        {
+          "id": "9f484b499296a3d6",
+          "score": 1.019
+        },
+        {
+          "id": "ae8f00032f3e8ff8",
+          "score": 0.965
         },
         {
           "id": "ed0fa9095d3d32e5",
@@ -241,6 +286,10 @@
           "score": 0.693
         },
         {
+          "id": "abcfd5d768092b4a",
+          "score": 0.63
+        },
+        {
           "id": "0b88a7b174144af8",
           "score": 0.563
         },
@@ -251,16 +300,20 @@
         {
           "id": "7105e652a18d9d11",
           "score": 0.496
+        },
+        {
+          "id": "e4e712c7696ad26f",
+          "score": 0.341
         }
       ],
-      "overflow": 9
+      "overflow": 15
     }
   ],
   "counts": {
-    "candidates": 57,
-    "stories": 54,
-    "summarised": 51,
-    "headlineOnly": 6
+    "candidates": 71,
+    "stories": 67,
+    "summarised": 64,
+    "headlineOnly": 7
   },
   "publishedAt": "2026-11-06T04:17:00.000Z",
   "backfilled": true

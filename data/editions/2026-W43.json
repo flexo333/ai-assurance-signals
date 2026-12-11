@@ -7,7 +7,10 @@
   "topSignals": [
     {
       "id": "0dba035a5e3bd267",
-      "score": 5.66
+      "score": 5.66,
+      "also": [
+        "10021f5c7f3c5a30"
+      ]
     },
     {
       "id": "a813ae8efe4c8bcc",
@@ -16,6 +19,14 @@
     {
       "id": "68266698ff1ee460",
       "score": 4.46
+    },
+    {
+      "id": "9732b2763df5a67a",
+      "score": 3.304
+    },
+    {
+      "id": "9d86e21523afed3f",
+      "score": 2.652
     }
   ],
   "sections": [
@@ -23,10 +34,6 @@
       "id": "regulator-guidance",
       "title": "Regulator Guidance & Enforcement",
       "items": [
-        {
-          "id": "10021f5c7f3c5a30",
-          "score": 4.245
-        },
         {
           "id": "78f181f8edee45ab",
           "score": 3.659
@@ -64,6 +71,10 @@
           "score": 2.542
         },
         {
+          "id": "91f1614a5f095146",
+          "score": 2.542
+        },
+        {
           "id": "6400feb681472530",
           "score": 1.894
         },
@@ -72,9 +83,15 @@
           "score": 1.871
         },
         {
+          "id": "f9a9e399ecd4c4fa",
+          "score": 1.871
+        },
+        {
           "id": "856c26ca4c2d04bc",
           "score": 1.825
-        },
+        }
+      ],
+      "more": [
         {
           "id": "1d7075b06143eaf3",
           "score": 1.781
@@ -82,9 +99,7 @@
         {
           "id": "e270f5ba4688033d",
           "score": 1.781
-        }
-      ],
-      "more": [
+        },
         {
           "id": "1dbe22633003a2af",
           "score": 1.653
@@ -130,7 +145,7 @@
           "score": 0.843
         }
       ],
-      "overflow": 11
+      "overflow": 13
     },
     {
       "id": "financial-services",
@@ -157,23 +172,60 @@
       "title": "News & Commentary",
       "items": [
         {
+          "id": "601f37905664bf86",
+          "score": 2.495
+        },
+        {
+          "id": "1ba10f977203a64f",
+          "score": 2.022
+        },
+        {
           "id": "8f01bc4877857a0d",
           "score": 1.945
+        },
+        {
+          "id": "3d46f173894cc309",
+          "score": 1.94
+        },
+        {
+          "id": "cb0f9819fc19f31e",
+          "score": 1.841
+        },
+        {
+          "id": "0903119fe435f0f6",
+          "score": 1.683
+        },
+        {
+          "id": "29f9592f4dd91864",
+          "score": 1.509
         },
         {
           "id": "5a83b000ae6c9a23",
           "score": 1.329
         }
       ],
-      "more": [],
-      "overflow": 0
+      "more": [
+        {
+          "id": "b5724974c67ad8a6",
+          "score": 0.868
+        },
+        {
+          "id": "58e10aefca394de1",
+          "score": 0.498
+        },
+        {
+          "id": "6479dceae20c23c3",
+          "score": 0.43
+        }
+      ],
+      "overflow": 3
     }
   ],
   "counts": {
-    "candidates": 30,
-    "stories": 30,
-    "summarised": 24,
-    "headlineOnly": 6
+    "candidates": 43,
+    "stories": 42,
+    "summarised": 36,
+    "headlineOnly": 7
   },
   "publishedAt": "2026-10-23T04:17:00.000Z",
   "backfilled": true

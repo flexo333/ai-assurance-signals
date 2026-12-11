@@ -10,15 +10,27 @@
       "score": 2.613
     },
     {
-      "id": "e5644266c123e0a1",
-      "score": 2.405
+      "id": "4843bcaedd469ff2",
+      "score": 2.542
     },
     {
-      "id": "eadad1f228a60fbb",
-      "score": 2.242
+      "id": "e5644266c123e0a1",
+      "score": 2.405
     }
   ],
   "sections": [
+    {
+      "id": "policy-legislation",
+      "title": "Australian Policy & Legislation",
+      "items": [
+        {
+          "id": "905427db5ebaff31",
+          "score": 1.831
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
     {
       "id": "frontier-labs",
       "title": "Frontier Labs",
@@ -36,6 +48,10 @@
       "title": "Financial Services",
       "items": [
         {
+          "id": "eadad1f228a60fbb",
+          "score": 2.242
+        },
+        {
           "id": "f782c9db5f65ea79",
           "score": 2.24
         },
@@ -46,12 +62,24 @@
       ],
       "more": [],
       "overflow": 0
+    },
+    {
+      "id": "news-commentary",
+      "title": "News & Commentary",
+      "items": [
+        {
+          "id": "257eb6e757e8e3b1",
+          "score": 2.048
+        }
+      ],
+      "more": [],
+      "overflow": 0
     }
   ],
   "counts": {
-    "candidates": 6,
-    "stories": 6,
-    "summarised": 6,
+    "candidates": 9,
+    "stories": 9,
+    "summarised": 9,
     "headlineOnly": 0
   },
   "publishedAt": "2026-07-31T04:17:00.000Z",
