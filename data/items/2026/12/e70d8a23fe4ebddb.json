@@ -1,0 +1,59 @@
+{
+  "id": "e70d8a23fe4ebddb",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/second-progress-report",
+  "title": "Second progress report",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AI Security Institute reports progress on research capacity and partnerships",
+  "summary": "The UK AI Security Institute has expanded its research team capacity threefold since September. The institute has also recruited new leadership, formed six research partnerships, and supported the establishment of the UK’s fastest supercomputer.",
+  "why_it_matters": "The expansion of the UK AI Security Institute's research capabilities and partnerships signals a growing international focus on technical AI safety evaluations that will likely inform global standards for AI assurance.",
+  "quotes": [
+    {
+      "text": "tripled the capacity of our research team, announced 6 new research partnerships, and helped establish the UK’s fastest supercomputer.",
+      "supports": "summary"
+    },
+    {
+      "text": "tripled the capacity of our research team, announced 6 new research partnerships, and helped establish the UK’s fastest supercomputer.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Reflects institutional growth of a key international AI safety body whose evaluation methodologies influence global best practice.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "96df374c995e9cdd1a894482f63640287e5448c7c9f4f3b9a85648294e312ec4",
+    "textChars": 214,
+    "textSource": "article",
+    "extractMethod": "meta-description",
+    "analysedAt": "2026-12-12T10:29:53.442Z",
+    "attempts": 1
+  }
+}

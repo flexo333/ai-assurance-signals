@@ -1,0 +1,71 @@
+{
+  "id": "c2c8fcae818d1394",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-prohibited-artificial-intelligence-ai-practices-defined-ai-act",
+  "title": "Commission publishes the Guidelines on prohibited artificial intelligence (AI) practices, as defined by the AI Act",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.189Z",
+  "status": "summarised",
+  "headline": "EU Commission publishes guidelines on prohibited AI practices under the AI Act",
+  "summary": "The European Commission has released guidelines detailing AI practices prohibited under the AI Act due to risks to fundamental rights and European values. The guidance covers areas such as harmful manipulation, social scoring, and real-time remote biometric identification. Additionally, the Commission has opened a public consultation on a draft addendum addressing new prohibitions related to non-consensual intimate material and child sexual abuse material.",
+  "why_it_matters": "These guidelines provide critical interpretive clarity for organisations operating in or with the EU, setting a global benchmark for identifying unacceptable AI risks that may influence future Australian regulatory approaches.",
+  "quotes": [
+    {
+      "text": "These guidelines provide an overview of AI practices that are deemed unacceptable due to their potential risks to European values and fundamental rights.",
+      "supports": "summary"
+    },
+    {
+      "text": "The guidelines provide legal explanations and practical examples to help stakeholders understand and comply with the AI Act's requirements.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-02",
+      "what": "Prohibitions related to non-consensual intimate material and CSAM apply.",
+      "quote": "These prohibitions apply from 2 December 2026."
+    },
+    {
+      "date": "2027-01-08",
+      "what": "Public consultation closing date for the draft addendum.",
+      "quote": "Download the draft addendum (PDF) and participate to the public consultation until 8 January 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Provides authoritative interpretation of prohibited AI practices under the EU AI Act, which is a foundational framework for international AI governance.",
+    "is_consultation": true,
+    "closing_date": "2027-01-08",
+    "risks": [
+      "1.1",
+      "4.3"
+    ],
+    "closing_date_quote": "Download the draft addendum (PDF) and participate to the public consultation until 8 January 2027."
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "92d306e06959a338b4e47880e11dfdc1e19339e7187daf7125e027f7a4fcb704",
+    "textChars": 4925,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:34:35.783Z",
+    "attempts": 1
+  }
+}

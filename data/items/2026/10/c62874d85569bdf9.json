@@ -1,0 +1,61 @@
+{
+  "id": "c62874d85569bdf9",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-ag-2026-10-26.html",
+  "title": "Panel Participation at the AFR Super and Wealth Summit",
+  "publishedAt": "2026-10-25T21:10:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.767Z",
+  "status": "summarised",
+  "headline": "RBA Assistant Governor discusses AI operational risks and market vulnerabilities",
+  "summary": "Reserve Bank of Australia Assistant Governor Brad Jones identified AI as a significant operational risk and a source of market exuberance. He noted that AI acts as an accelerant for operational risks, creating an 'arms race' between offensive and defensive capabilities. The RBA is monitoring how AI-related market valuations and debt structures could impact financial stability.",
+  "why_it_matters": "Financial regulators are increasingly focused on the intersection of AI-driven operational risks and market-wide financial stability, signalling that institutions should prepare for potential systemic shocks where operational and financial disruptions coincide.",
+  "quotes": [
+    {
+      "text": "It’s clearly an accelerant of the types of operational risks that regulators everywhere have become far more concerned about in the last three or five years.",
+      "supports": "summary"
+    },
+    {
+      "text": "the other issue that we’re very alert to, where the future could be different from the past, is where you have major financial market disruptions coalescing with a big operational event.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The RBA is explicitly identifying AI as a key operational and financial stability risk for the superannuation sector, which will influence future regulatory expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "de1daba806f30df3e946be200cf6d28b0db30ac99315cfbc9c9a9bfbd7d60481",
+    "textChars": 11093,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:36:48.800Z",
+    "attempts": 2
+  }
+}

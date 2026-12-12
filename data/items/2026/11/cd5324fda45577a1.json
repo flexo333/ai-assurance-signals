@@ -1,0 +1,59 @@
+{
+  "id": "cd5324fda45577a1",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-gov-2026-11-17.html",
+  "title": "Panel Participation at the ASIC Annual Forum",
+  "publishedAt": "2026-11-16T22:50:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.636Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The RBA Governor explicitly identifies AI-driven demand and infrastructure resilience as top-tier economic and financial stability risks for Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.2",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "too-long",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ddffcf3838514255c936933920bf35ebd799c18403cac36fb6c9f63fb5c4b9ab",
+    "textChars": 16599,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:36:07.199Z",
+    "attempts": 2
+  }
+}

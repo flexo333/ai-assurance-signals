@@ -1,0 +1,66 @@
+{
+  "id": "b4090178b592fd42",
+  "sourceId": "nsw-ombudsman",
+  "sourceName": "NSW Ombudsman",
+  "authority": "official",
+  "jurisdiction": "AU-NSW",
+  "paywalled": false,
+  "url": "https://ombo.nsw.gov.au/about-us/news-events/media-releases/generative-ai-new-challenges-and-opportunities-for-complaint-handling",
+  "title": "NSW Ombudsman | Generative AI",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.407Z",
+  "status": "summarised",
+  "headline": "NSW Ombudsman releases guidance on managing AI-generated complaints",
+  "summary": "The NSW Ombudsman has published a paper examining the impact of generative AI on complaint-handling processes. The report identifies that while AI tools can improve accessibility for complainants, they also create operational challenges, including the generation of inaccurate, fabricated, or overly legalistic content. The guidance encourages agencies to maintain fair, merit-based assessment processes while managing the risks associated with AI-assisted submissions.",
+  "why_it_matters": "Public sector and complaint-handling bodies must balance the accessibility benefits of AI with the need to verify the accuracy of AI-generated submissions to ensure fair and efficient resolution processes.",
+  "quotes": [
+    {
+      "text": "The In Focus paper examines the impact of generative AI on complaint-handling and outlines practical strategies for complaint-handling bodies to manage the challenges it presents while preserving accessibility.",
+      "supports": "summary"
+    },
+    {
+      "text": "The challenge is to preserve its accessibility benefits while responding proportionately to the risks and challenges it brings",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-28",
+      "what": "NSW Ombudsman Paul Miller presented the In Focus paper at the 2026 Commonwealth Complaint Handlers Forum.",
+      "quote": "On 28 October 2026, NSW Ombudsman Paul Miller presented the In Focus paper at the 2026 Commonwealth Complaint Handlers Forum."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides direct operational guidance for public sector bodies managing the rise of AI-generated complaints and associated risks like hallucinations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "eebed37f974349d61f9f4afc69e1f3957140b83dad168ff5649209c8edf7bef7",
+    "textChars": 4025,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:21:22.488Z",
+    "attempts": 1
+  }
+}

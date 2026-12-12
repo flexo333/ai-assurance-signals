@@ -10,41 +10,52 @@
   "publishedAt": "2026-11-23T21:20:00.000Z",
   "fetchedAt": "2026-11-25T03:11:02.501Z",
   "status": "summarised",
-  "headline": "OpenAI and Cisco launch Shirudo for runtime AI system protection",
-  "summary": "OpenAI and Cisco have introduced Shirudo, an open-source runtime that uses AI and eBPF technology to help teams protect Linux systems while patches are being developed. The tool allows security teams to test and deploy temporary shields that block vulnerabilities without requiring system restarts. Shirudo features live protection, machine-speed defense, trusted cryptographic deployment, and hardware-backed verification.",
-  "why_it_matters": "Organisations can use Shirudo to deploy hardware-backed verification and temporary AI-generated eBPF shields, providing continuous assurance for critical infrastructure while permanent patches are prepared.",
+  "headline": "OpenAI and Cisco release Shirudo for AI-assisted Linux system security",
+  "summary": "OpenAI and Cisco have launched Shirudo, an open-source runtime that uses AI to generate and deploy eBPF-based shields for Linux systems. The tool allows security teams to block specific exploit paths in running services without requiring system restarts while permanent patches are developed. It incorporates hardware-backed verification and cryptographic signing to ensure that security protections are validated and authorized by human operators.",
+  "why_it_matters": "This project demonstrates a practical application of AI in cybersecurity operations, providing a framework for organisations to automate the development and validation of temporary security controls for critical infrastructure.",
   "quotes": [
     {
       "text": "OpenAI and Cisco are launching Shirudo, an open-source runtime that helps teams protect Linux systems while they roll out patches.",
       "supports": "summary"
     },
     {
-      "text": "Shirudo uses a Trusted Platform Module (TPM) to support a verifiable record of protections being loaded or removed. Operators can use this evidence to check whether systems meet their security requirements.",
+      "text": "Our long-term goal is to enable defenders and AI agents to quickly identify affected systems, validate protections, and deploy eBPF shields that block exploits without disrupting workloads.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "frontier-labs",
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "It represents a notable technical collaboration between major tech firms combining frontier AI with operating system security controls.",
+    "significance": 2,
+    "significance_reason": "Provides a new open-source tool for AI-assisted vulnerability management, though it is a technical product rather than a regulatory or policy change.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 1,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "2a96a84bd5d11302901cd0593493346d39ecd25b3dc000c5cba87b6f868d1bcd",
     "textChars": 5564,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T03:16:25.888Z",
-    "attempts": 1
+    "analysedAt": "2026-12-12T10:21:04.832Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

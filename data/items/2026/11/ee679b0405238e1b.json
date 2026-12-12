@@ -10,21 +10,26 @@
   "publishedAt": "2026-11-23T22:09:20.447Z",
   "fetchedAt": "2026-11-25T03:11:00.146Z",
   "status": "summarised",
-  "headline": "ISACA launches COBIT 7 with new AI risk scenarios",
-  "summary": "ISACA has launched COBIT 7, an updated version of its governance framework that includes new AI risk scenarios, an enhanced assessment model, and streamlined guidance. The framework is designed to help organisations manage emerging risks, align technology decisions with business strategy, and meet regulatory obligations. It is available on an updated digital platform with various tools and resources.",
-  "why_it_matters": "Organisations can use COBIT 7 to establish structured approaches for assessing AI governance arrangements, identifying control gaps, and ensuring accountability as AI becomes embedded in business processes.",
+  "headline": "ISACA launches COBIT 7 framework with new AI risk scenarios and assessment tools",
+  "summary": "ISACA has released COBIT 7, an updated information and technology governance framework designed to help organisations manage emerging challenges. The framework includes new AI risk scenarios, risk profiles, and implementation guidance alongside an enhanced performance assessment model. It provides a structured approach for enterprises to align technology decisions with business strategy and meet regulatory obligations.",
+  "why_it_matters": "Organisations integrating artificial intelligence into business processes can use COBIT 7 to establish structured accountability, assess governance arrangements, and implement controls for emerging technology risks.",
   "quotes": [
     {
       "text": "In response to these challenges, ISACA has launched COBIT 7, an updated version of its globally recognised framework for information and technology (I&T) governance.",
       "supports": "summary"
     },
     {
-      "text": "It helps organisations align technology with business objectives, manage risks and better meet their regulatory obligations.",
+      "text": "COBIT 7 provides a structured approach to assessing governance arrangements, identifying gaps and making improvements. It helps organisations align technology with business objectives, manage risks and better meet their regulatory obligations.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -33,19 +38,23 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "The release of COBIT 7 introduces specific AI risk scenarios and governance design factors directly relevant to enterprise risk and compliance management.",
+    "significance_reason": "COBIT is a widely used global IT and digital governance framework; the addition of specific AI risk scenarios and assessment tools provides a structured baseline that Australian risk and compliance professionals will need to evaluate.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c0bf8c393d6ce8547f720875a79f686c6b6446f567f547da0c499cd3775be656",
     "textChars": 3848,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T03:16:09.574Z",
-    "attempts": 1
+    "analysedAt": "2026-12-12T10:20:51.232Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

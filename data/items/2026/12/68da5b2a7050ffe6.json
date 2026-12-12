@@ -1,0 +1,67 @@
+{
+  "id": "68da5b2a7050ffe6",
+  "sourceId": "legislation",
+  "sourceName": "Federal Register of Legislation",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://legislation.gov.au/F2026L01709",
+  "title": "Privacy (Children's Online Privacy) Code 2026",
+  "publishedAt": "2026-12-10T01:15:49.745Z",
+  "fetchedAt": "2026-12-12T10:20:41.976Z",
+  "status": "summarised",
+  "headline": "Australian Privacy (Children's Online Privacy) Code 2026 Released",
+  "summary": "The Australian Information Commissioner has issued the Privacy (Children’s Online Privacy) Code 2026, a legislative instrument mandating privacy protections for children using online services. The Code requires entities to implement privacy by default, conduct privacy impact assessments, and ensure the best interests of the child are a primary consideration when handling personal information. It applies to social media, electronic services, and internet services likely to be accessed by children.",
+  "why_it_matters": "Organisations providing online services to children must now integrate specific privacy-by-design and impact assessment requirements into their AI and data systems to ensure compliance with this enforceable code.",
+  "quotes": [
+    {
+      "text": "The Code requires applicable APP entities to adopt best practice approaches to the handling of children’s personal information.",
+      "supports": "summary"
+    },
+    {
+      "text": "Section 44 of the Code enhances consideration of these rights by requiring that APP entities assess whether the handling of children’s personal information is consistent with the best interests of the child as a primary consideration, and provide a record of the reasoning on which this assessment is based, when conducting a privacy impact assessment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Deadline for the Commissioner to develop the Code",
+      "quote": "Section 26GC of the Privacy Act establishes a legislative requirement for the Commissioner to develop by 10 December 2026 an APP Code"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 5,
+    "significance_reason": "This is a new, legally binding code that mandates specific privacy-by-design and impact assessment obligations for entities handling children's data, with significant regulatory enforcement powers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "74fd709dc732da0c30faf63f9596f13e7fd8506b2e450a5bb7e536b8999c8d10",
+    "textChars": 19996,
+    "textSource": "article",
+    "extractMethod": "legislation-epub",
+    "analysedAt": "2026-12-12T10:30:50.955Z",
+    "attempts": 1
+  }
+}

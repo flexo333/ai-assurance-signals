@@ -1,0 +1,62 @@
+{
+  "id": "041c334af2989036",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-ag-2026-11-09.html",
+  "title": "What Happens to the Economy as ‘Intelligence' Gets Cheaper?",
+  "publishedAt": "2026-11-08T22:30:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.636Z",
+  "status": "summarised",
+  "headline": "RBA Analysis of AI Economic Impacts and Financial Stability Risks",
+  "summary": "The Reserve Bank of Australia (RBA) is monitoring the economic and financial stability implications of AI adoption, noting its role as a general-purpose technology. While AI is currently driving investment in data centres and infrastructure, the RBA highlights that firms are simultaneously managing new operational and resilience risks. The bank is conducting a research program to understand how AI affects productivity, labour markets, and inflation to inform monetary policy.",
+  "why_it_matters": "The RBA's focus on AI-related operational and financial risks signals that Australian financial institutions should expect increased regulatory scrutiny regarding their AI resilience and risk management frameworks.",
+  "quotes": [
+    {
+      "text": "AI may also be increasing risks to financial stability via operational and financial risk channels, and these issues all fit squarely within the responsibilities of a central bank.",
+      "supports": "summary"
+    },
+    {
+      "text": "Rapid advancements in AI could, for example, worsen the cyber threat landscape before defensive capabilities are fully developed, increasing the likelihood that underlying operational vulnerabilities are exposed.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The RBA explicitly identifies AI as a source of financial stability and operational risk, indicating it is a priority area for central bank oversight and future policy development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5c15930eecb34f0edf6febec59b1c6762b866b9d2f44a955e73345caf4e9b10d",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:36:20.947Z",
+    "attempts": 1
+  }
+}

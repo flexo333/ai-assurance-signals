@@ -1,0 +1,59 @@
+{
+  "id": "21ce4b8a2dad3f94",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/briefing/rba-staff-warn-of-growing-risks-from-ai-investment-boom-347100d1-3618-45c4-92ec-88c530ab41ab",
+  "title": "RBA staff warn of growing risks from AI investment boom",
+  "publishedAt": "2026-12-11T00:30:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:38.613Z",
+  "status": "summarised",
+  "headline": "RBA staff warn of financial stability risks from AI investment boom",
+  "summary": "Reserve Bank of Australia staff have modelled that AI labs may require USD1.6 trillion in annual revenue by 2030 to break even on current investment plans. The analysis warns that a significant repricing of AI-related assets could tighten global financial conditions and negatively impact Australian markets.",
+  "why_it_matters": "This analysis highlights potential systemic financial stability risks associated with the current AI investment cycle, which may influence how Australian financial institutions assess their exposure to AI-related assets and sector volatility.",
+  "quotes": [
+    {
+      "text": "AI labs may need to generate annual revenue of USD1.6 trillion ($2.46 trillion) by 2030 to break even on planned investment, according to new modelling by RBA staff",
+      "supports": "summary"
+    },
+    {
+      "text": "a significant repricing of AI-related assets could tighten global financial conditions and spill over into Australian markets.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The RBA's assessment of systemic financial risk associated with AI investment provides a critical macro-prudential perspective for Australian financial institutions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5dc052daf4d048015c673ce9ad107b86ef53bfe6ad6caf7c23dee0145c5dc6b7",
+    "textChars": 301,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-12T10:28:03.461Z",
+    "attempts": 1
+  }
+}

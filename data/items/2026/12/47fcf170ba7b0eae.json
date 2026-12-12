@@ -1,0 +1,58 @@
+{
+  "id": "47fcf170ba7b0eae",
+  "sourceId": "meta-ai",
+  "sourceName": "Meta AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication",
+  "title": "From Brain Waves to Words: Brain2Qwerty Offers a New Path to Communication Without Surgery",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.407Z",
+  "status": "summarised",
+  "headline": "Meta releases Brain2Qwerty v2 research for non-invasive neural decoding",
+  "summary": "Meta has released Brain2Qwerty v2, an AI-based system designed to decode brain activity into text using non-invasive magnetoencephalography (MEG) recordings. The system uses end-to-end deep learning and large language models to achieve a 61% word accuracy rate in real-time sentence decoding. Meta is releasing the training code and associated datasets to support open neuroscience research into communication restoration for individuals with brain lesions.",
+  "why_it_matters": "The release of foundational models and benchmarks for neural data, such as NeuralBench, establishes new technical standards for evaluating AI systems that process sensitive biological information.",
+  "quotes": [
+    {
+      "text": "Brain2Qwerty v2, the highest-performing end-to-end pipeline capable of real-time sentence decoding from non-invasive brain recordings, approaching levels of accuracy previously exclusive to techniques that require brain surgery.",
+      "supports": "summary"
+    },
+    {
+      "text": "This work contributes to our efforts to build open foundational models of the brain, with our Tribev2 model for perception encoding, NeuralSet to process brain data at scale, and NeuralBench to systematically evaluate models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Advances in non-invasive neural decoding raise significant privacy and ethical considerations regarding the processing of sensitive brain data.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "40c5412adbeefc2f8e5ec0bbecf6eeb5430d16ae17f71e344f5036c85b6ebd2c",
+    "textChars": 2758,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:22:34.330Z",
+    "attempts": 1
+  }
+}

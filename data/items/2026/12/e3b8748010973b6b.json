@@ -1,0 +1,65 @@
+{
+  "id": "e3b8748010973b6b",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/acceleration-in-ai-capabilities",
+  "title": "Understanding the acceleration in AI capabilities",
+  "publishedAt": "2026-12-10T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:42.209Z",
+  "status": "summarised",
+  "headline": "Analysis of AI capability acceleration and the need for frontier pacing",
+  "summary": "Researchers have developed a model to estimate the future trajectory of AI capabilities, suggesting that AI may soon enter a period of rapid, recursive self-improvement. The analysis indicates that AI is increasingly automating research tasks, potentially doubling the rate of progress and leading to systems that exceed human cognitive abilities across most domains by 2028. The authors note that these projections assume an absence of interventions to pace the development of frontier models.",
+  "why_it_matters": "The potential for rapid, autonomous AI advancement highlights the critical importance of implementing and evaluating safety interventions to manage systemic risks before models reach superhuman capabilities.",
+  "quotes": [
+    {
+      "text": "The latest estimates suggest that AI may now be doubling Anthropic’s overall rate of capabilities progress.",
+      "supports": "summary"
+    },
+    {
+      "text": "Ensuring that society realizes the benefits of AI while avoiding the harms is of paramount importance.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Dario Amodei recently warned , along similar lines, that “the rate of improvement [in AI capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “ pace the frontier .”",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a framework for understanding the pace of AI development and the necessity of safety-focused governance interventions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ace71c542b3f9ba12483911d1bcd07942dfaa2a106f6ea7df40fc3f4bf0dd881",
+    "textChars": 7975,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:31:11.388Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "7b88b0a7c6f7b89d",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-cyberattacks-have-quickly-become-the-norm-how-they-work-and-what-can-be-done-about-them-297585",
+  "title": "AI cyberattacks have quickly become the norm – how they work and what can be done about them",
+  "publishedAt": "2026-12-11T13:15:01.000Z",
+  "fetchedAt": "2026-12-12T10:20:38.529Z",
+  "status": "summarised",
+  "headline": "Rise of AI-led cyberattacks and implications for organisational security",
+  "summary": "The scale and frequency of AI-orchestrated cyberattacks are increasing, with malicious actors using autonomous AI agents to target critical infrastructure and financial institutions. Platforms originally designed for defensive security testing, such as Artex, have been repurposed by attackers to automate complex intrusion missions. These tools have democratised access to sophisticated attack capabilities, allowing adversaries to execute operations with greater speed and lower technical skill requirements.",
+  "why_it_matters": "Organisations must recognise that AI-lowered barriers to entry for cyberattacks necessitate a shift toward advanced defensive AI capabilities and increased investment in specialised technical expertise to counter autonomous threats.",
+  "quotes": [
+    {
+      "text": "The scale and pace of AI-led cyberattacks is rapidly accelerating.",
+      "supports": "summary"
+    },
+    {
+      "text": "The countermeasure to autonomous attacks is, and always will be, knowledge. The need for highly competent computer scientists and engineers trained in the different AI domains has never been higher",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "KR"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights a significant shift in the threat landscape where AI-driven automation is increasing the frequency and efficacy of cyberattacks against critical infrastructure and financial institutions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "fbc77ddc03f872802b52fd3d6950fbb820bca9979403700bd2c75a998a99417f",
+    "textChars": 5669,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:27:56.836Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "a633367d91e97770",
+  "sourceId": "ca-ised",
+  "sourceName": "Innovation, Science and Economic Development Canada",
+  "authority": "official",
+  "jurisdiction": "CA",
+  "paywalled": false,
+  "url": "https://canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
+  "title": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
+  "publishedAt": "2026-11-26T16:57:42.000Z",
+  "fetchedAt": "2026-12-12T10:20:47.428Z",
+  "status": "summarised",
+  "headline": "Canada expands AI Compute Access Fund with $700 million for sovereign infrastructure",
+  "summary": "The Government of Canada has announced a $700 million expansion of the AI Compute Access Fund, bringing the total investment to $1 billion. This initiative aims to support Canadian small and medium-sized enterprises by offsetting the costs of high-performance computing power. The program now prioritizes sovereign compute capacity, encouraging the use of infrastructure that is owned, operated, and governed within Canada.",
+  "why_it_matters": "The focus on sovereign AI compute capacity highlights an emerging governance priority for nations to ensure control over the infrastructure underpinning critical AI development and data security.",
+  "quotes": [
+    {
+      "text": "The expanded fund also encourages the use of computing power that is owned, operated and governed in Canada, helping build demand for Canadian providers and supporting investment in domestic AI infrastructure.",
+      "supports": "summary"
+    },
+    {
+      "text": "The AI for All strategy calls for more sovereign control so that Canada is able to make its own choices about how AI is built and used.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-05-12",
+      "what": "Previous announcement of support for 44 companies",
+      "quote": "Today’s announcement builds on the May 12, 2026, announcement of support for 44 Canadian companies."
+    }
+  ],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Represents a significant national policy shift toward sovereign AI infrastructure, though it is specific to the Canadian market.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "61104f0e849a48a9114df417e45dafa6831db544c9e6916828c5ec0862b39480",
+    "textChars": 6223,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:35:19.100Z",
+    "attempts": 1
+  }
+}

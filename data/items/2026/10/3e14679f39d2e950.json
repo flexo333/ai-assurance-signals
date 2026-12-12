@@ -1,0 +1,57 @@
+{
+  "id": "3e14679f39d2e950",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-gov-2026-10-28.html",
+  "title": "Opening Statement to the Senate Economics Legislation Committee (Supplementary Budget Estimates)",
+  "publishedAt": "2026-10-28T00:15:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.767Z",
+  "status": "summarised",
+  "headline": "RBA identifies AI boom as a driver of global cost pressures and inflation",
+  "summary": "The Reserve Bank of Australia (RBA) has identified the global AI boom as a factor contributing to upward pressure on technology-related prices. The RBA notes that this growth is driving higher global prices for supply-constrained AI technologies, which in turn impacts the Australian economy. This development is being monitored alongside other global cost pressures affecting domestic inflation.",
+  "why_it_matters": "The RBA's recognition of AI-driven supply chain constraints as a macroeconomic inflation risk highlights that organisations should account for AI-related technology costs and potential supply volatility in their long-term operational and financial planning.",
+  "quotes": [
+    {
+      "text": "In addition to the energy price shock, the AI boom and extreme weather events are contributing to upward pressure on a range of agricultural and technology-related prices.",
+      "supports": "summary"
+    },
+    {
+      "text": "The global AI boom is also driving stronger growth in economies that are key parts of the AI supply chain. In turn, that is driving higher global prices for some AI-related technologies that are supply constrained.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The RBA identifies AI as a macroeconomic factor influencing inflation, which is relevant for financial risk management and strategic planning.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9111ca439a06148f04000a437c1706c971c3fe5c6ab4579a0227bc2b2803a523",
+    "textChars": 12613,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:36:39.545Z",
+    "attempts": 1
+  }
+}

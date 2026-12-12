@@ -1,0 +1,62 @@
+{
+  "id": "60e635859c4d1bf7",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/-sovereign--australian-ai-uses-part-of-china-s-deepseek-model.html",
+  "title": "'Sovereign' Australian AI uses part of China's DeepSeek model",
+  "publishedAt": "2026-12-08T02:31:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.090Z",
+  "status": "summarised",
+  "headline": "Sovereign Australian AI model faces scrutiny over potential Chinese foundation",
+  "summary": "Canberra-based Trellis Data is facing scrutiny after testing by the Australian Strategic Policy Institute (ASPI) suggested its 'sovereign' Agentaus 1 AI model may be built on a foundation model from the Chinese company DeepSeek. While Trellis Data maintains the model is proprietary and not a fine-tune of a Chinese model, it acknowledged that one of its models reuses DeepSeek's open-source tokeniser. The controversy highlights concerns regarding the provenance of AI models used in sensitive Australian government and defence settings.",
+  "why_it_matters": "The incident underscores the critical importance of supply chain transparency and rigorous model provenance verification for organisations deploying AI in high-security or sovereign-sensitive environments.",
+  "quotes": [
+    {
+      "text": "If Agentaus 1 is Chinese-derived, its use in sensitive government systems, critical infrastructure or other strategically important settings presents risks.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "An Australian artificial intelligence model aimed at government and enterprise while being advertised as \"sovereign\" and \"defence grade\" was created using a key part of AI models released by Chinese company DeepSeek",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "CN"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The incident involves a supplier to the Australian Department of Defence and raises significant national security and AI assurance concerns regarding model provenance and supply chain integrity.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "925ec2e743983e31c5736c6545961448e9aa122b182cabc5ab01dddd45638305",
+    "textChars": 7306,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:34:01.058Z",
+    "attempts": 1
+  }
+}

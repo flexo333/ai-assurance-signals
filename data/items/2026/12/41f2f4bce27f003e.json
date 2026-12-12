@@ -1,0 +1,60 @@
+{
+  "id": "41f2f4bce27f003e",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/factsheet-action-plan-cybersecurity-and-artificial-intelligence",
+  "title": "Factsheet",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.408Z",
+  "status": "summarised",
+  "headline": "European Commission Action Plan on AI and Cybersecurity",
+  "summary": "The European Commission has launched an Action Plan to address the risks and opportunities of advanced AI models in the context of cybersecurity. The initiative aims to coordinate Member States, industry, and EU organisations to strengthen digital landscape security against AI-related vulnerabilities.",
+  "why_it_matters": "This initiative highlights the growing regulatory focus on the intersection of AI safety and cybersecurity, setting a precedent for how jurisdictions may integrate AI-specific risk management with broader cybersecurity obligations.",
+  "quotes": [
+    {
+      "text": "The European Commission has presented an Action Plan for a structured response to address the risks and harness the opportunities of advanced artificial intelligence (AI) models for cybersecurity.",
+      "supports": "summary"
+    },
+    {
+      "text": "the Action Plan will bring together Member States, industry and EU-level organisations to strengthen the cybersecurity of our digital landscape against the vulnerabilities posed by advanced AI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes a formalised, multi-stakeholder approach to managing the intersection of AI and cybersecurity risks within a major regulatory jurisdiction.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "41fb87a5e89f2845e8b566cf04c10d730a3b36e7f226afc7911b000ff85726e4",
+    "textChars": 640,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:23:20.382Z",
+    "attempts": 1
+  }
+}

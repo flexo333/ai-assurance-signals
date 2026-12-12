@@ -1,0 +1,61 @@
+{
+  "id": "2268d74b065e385c",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-dg-2026-11-05.html",
+  "title": "Trust, Expectations and Monetary Policy",
+  "publishedAt": "2026-11-05T06:45:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.636Z",
+  "status": "summarised",
+  "headline": "RBA Deputy Governor on the Role of Trust and Transparency in Public Institutions",
+  "summary": "The Reserve Bank of Australia (RBA) Deputy Governor Andrew Hauser discussed the critical role of public trust in the effectiveness of monetary policy. The speech highlights that trust is built through competence, transparency, and accountability, particularly in a volatile and complex global economic environment. The RBA is actively monitoring public trust through a new Community Research Survey to understand how institutional performance and communication influence public confidence.",
+  "why_it_matters": "For organisations governing AI, the RBA's framework—emphasising that transparency and accountability are essential to maintain public trust when technical outcomes are uncertain—provides a relevant model for managing the social contract between AI developers and the public.",
+  "quotes": [
+    {
+      "text": "To address this problem, we demand transparency: show us your credentials, your track record, your reasoning. But sometimes it takes an expert to understand an expert. So we also need accountability – independent expert scrutiny beforehand; assessment of outcomes afterwards.",
+      "supports": "summary"
+    },
+    {
+      "text": "These qualities reinforce one another. Competence without integrity or public purpose won’t sustain trust. But neither will good intentions without capability. We need confidence that an institution can explain its actions, and bear the consequences. Transparency and accountability help us judge that.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The speech outlines the RBA's approach to institutional trust and transparency, which is highly relevant for governance frameworks in the Australian financial sector, even though it does not focus exclusively on AI.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "00ac5aa7f09a8d8cc55ab6ee225a99b885780f405fa27006f4a28e8be537a0ef",
+    "textChars": 19997,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:36:26.245Z",
+    "attempts": 1
+  }
+}

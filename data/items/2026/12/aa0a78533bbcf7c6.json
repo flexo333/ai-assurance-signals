@@ -1,0 +1,72 @@
+{
+  "id": "aa0a78533bbcf7c6",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+  "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.189Z",
+  "status": "summarised",
+  "headline": "EU consultation on AI Act prohibitions for non-consensual intimate and child abuse material",
+  "summary": "The European Commission has released draft guidelines to clarify the interpretation and application of new AI Act prohibitions regarding AI systems that generate non-consensual intimate material or child sexual abuse material. The guidelines aim to define the responsibilities of AI providers and deployers, as well as the scope of these prohibitions. The Commission is currently seeking public feedback on these draft documents.",
+  "why_it_matters": "Organisations deploying or developing AI systems must understand these specific prohibitions and compliance expectations to mitigate severe legal and ethical risks associated with the generation of harmful content.",
+  "quotes": [
+    {
+      "text": "The Commission has prepared draft guidelines to facilitate a consistent interpretation and practical application of these prohibitions.",
+      "supports": "summary"
+    },
+    {
+      "text": "The prohibitions seek to address the serious risks to human dignity, privacy, sexual autonomy and the rights of children arising from the development and use of such AI systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-02",
+      "what": "Application of new prohibitions",
+      "quote": "These new prohibitions apply from 2 December 2026 ."
+    },
+    {
+      "date": "2027-01-08",
+      "what": "Consultation closing date",
+      "quote": "The consultation is open until 8 January 2027 22:00 (CET)."
+    }
+  ],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Provides critical regulatory interpretation of new, high-stakes prohibited AI practices under the EU AI Act, which often sets global benchmarks for AI governance.",
+    "is_consultation": true,
+    "closing_date": "2027-01-08",
+    "risks": [
+      "1.1",
+      "1.2",
+      "4.3"
+    ],
+    "closing_date_quote": "The consultation is open until 8 January 2027 22:00 (CET)."
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "6495db880225efc0334cafce0bd9b05997ff594d7a0c157e9ff2c972ce500bbc",
+    "textChars": 1598,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:34:33.700Z",
+    "attempts": 1
+  }
+}

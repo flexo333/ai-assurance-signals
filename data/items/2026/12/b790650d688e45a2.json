@@ -1,0 +1,60 @@
+{
+  "id": "b790650d688e45a2",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+  "title": "A report evaluates manipulation risks by AI models",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.408Z",
+  "status": "summarised",
+  "headline": "EU AI Office report evaluates manipulation risks in AI models",
+  "summary": "A newly published report titled 'Evaluating AI Models for Harmful Manipulation' identifies ten distinct manipulation risk scenarios associated with AI models, ranging from acute mental health harms to the manipulation of operators. The document reviews existing benchmarks and introduces new evaluations to address gaps, demonstrating the methodology on three prominent AI models. It highlights current limitations such as the need for longer conversation testing and user validation, and provides evaluation traces on Hugging Face to support independent scrutiny.",
+  "why_it_matters": "Organisations assuring or governing AI models must account for sophisticated behavioral risks like sycophancy, emotional dependency, and evaluation-gaming when designing safety testing and compliance frameworks.",
+  "quotes": [
+    {
+      "text": "The report puts forward 10 scenarios involving manipulation by AI models, covering a broad range of manipulation risks posed by AI today.",
+      "supports": "summary"
+    },
+    {
+      "text": "By highlighting the limitations and gaps in the approach and results presented, the report provides a basis for the development of more informative evaluations of AI manipulations risks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a comprehensive taxonomy and evaluation methodology for complex AI manipulation risks, directly relevant to frontier model assurance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "2d43ee80dacf0a37d6b5b9b682969ff50cc95096dd9b208bc09292edda3f6804",
+    "textChars": 4535,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:23:09.739Z",
+    "attempts": 1
+  }
+}

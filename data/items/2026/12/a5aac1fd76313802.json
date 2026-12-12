@@ -1,0 +1,60 @@
+{
+  "id": "a5aac1fd76313802",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/third-progress-report",
+  "title": "Third progress report",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AI Security Institute reports progress on pre-deployment testing and research",
+  "summary": "The UK AI Security Institute has expanded its team by recruiting 23 new researchers and leaders from DeepMind and Oxford. The organisation has also published the principles underpinning the International Scientific Report on Advanced AI Safety and commenced pre-deployment testing of advanced AI systems.",
+  "why_it_matters": "The commencement of pre-deployment testing by a national AI safety body signals an increasing focus on operationalising safety evaluations for frontier models, which will likely influence global standards for AI assurance.",
+  "quotes": [
+    {
+      "text": "began pre-deployment testing of advanced AI systems",
+      "supports": "summary"
+    },
+    {
+      "text": "began pre-deployment testing of advanced AI systems",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "The UK AISI's methodology for pre-deployment testing is a key reference point for international AI safety frameworks and assurance practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2b6bab0ba1d7184dff745a15f304cfee13701478e63ab4d33ed6ed63d1465e67",
+    "textChars": 244,
+    "textSource": "article",
+    "extractMethod": "meta-description",
+    "analysedAt": "2026-12-12T10:30:03.732Z",
+    "attempts": 1
+  }
+}

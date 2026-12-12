@@ -1,0 +1,61 @@
+{
+  "id": "4bde326a67a1c86d",
+  "sourceId": "ca-ised",
+  "sourceName": "Innovation, Science and Economic Development Canada",
+  "authority": "official",
+  "jurisdiction": "CA",
+  "paywalled": false,
+  "url": "https://canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-announces-support-for-45-canadian-companies-through-the-ai-compute-access-fund.html",
+  "title": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
+  "publishedAt": "2026-11-26T16:57:37.000Z",
+  "fetchedAt": "2026-12-12T10:20:46.514Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a government funding announcement for AI development; while it highlights industry trends, it does not directly change regulatory or assurance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    },
+    {
+      "found": true,
+      "supports": "summary"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2044d5d8f56ba84f46c2db22d28d192692aebbd376434af2b441ee5531e6f845",
+    "textChars": 11135,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:35:20.858Z",
+    "attempts": 2
+  }
+}

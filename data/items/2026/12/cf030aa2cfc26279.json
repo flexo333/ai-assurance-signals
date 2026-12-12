@@ -1,0 +1,60 @@
+{
+  "id": "cf030aa2cfc26279",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/honoring-human-rights-defenders",
+  "title": "Honoring human rights defenders",
+  "publishedAt": "2026-12-10T14:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:41.009Z",
+  "status": "summarised",
+  "headline": "OpenAI outlines AI safety and security resources for human rights defenders",
+  "summary": "OpenAI has published guidance and security resources for human rights defenders to assist them in using AI tools while managing risks to their safety and data. The company provides information on account security, data controls, and access to defensive cyber capabilities through its Daybreak program. OpenAI is also convening roundtables with defenders to better understand the risks they face and to inform future safety practices and product development.",
+  "why_it_matters": "Organisations must recognise that AI tools can be used to both support and target human rights defenders, necessitating robust data controls and security measures when deploying AI in sensitive or high-risk contexts.",
+  "quotes": [
+    {
+      "text": "We will continue working directly with human rights defenders to understand the threats they face, improve the safeguards available to them, and help ensure that advances in AI strengthen, rather than undermine, their ability to do this work.",
+      "supports": "summary"
+    },
+    {
+      "text": "Human rights defenders often need to protect the identities of sources, witnesses, colleagues, and themselves and their families. The safeguards below are relevant to that work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides insight into how frontier labs are formalising engagement with civil society and managing dual-use risks for high-risk users.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "fcce23b4237f718511f5e921f7636204a0a93ff19a4e7805bf8c603d59f5eb9c",
+    "textChars": 5354,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:29:26.001Z",
+    "attempts": 1
+  }
+}

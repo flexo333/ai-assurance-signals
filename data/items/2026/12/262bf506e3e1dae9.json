@@ -1,0 +1,58 @@
+{
+  "id": "262bf506e3e1dae9",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/policies/au-privacy-information",
+  "title": "Additional privacy information for Australian users",
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:41.976Z",
+  "status": "summarised",
+  "headline": "OpenAI updates privacy disclosures for Australian users",
+  "summary": "OpenAI has published specific privacy information for Australian users regarding the management of personal data. The company outlines how its computer programs use personal information to manage user relationships, enforce terms of use, and personalise services. The disclosure details the types of information collected, including account details, usage data, and user-provided content such as prompts and conversation history.",
+  "why_it_matters": "This disclosure clarifies the operational use of personal information in AI-driven decision-making, which is critical for Australian organisations assessing compliance with local privacy obligations when integrating or using such services.",
+  "quotes": [
+    {
+      "text": "We have provided the following information to give our Australian users transparency about our management of their personal information in accordance with Australian privacy law.",
+      "supports": "summary"
+    },
+    {
+      "text": "Your personal information may be used by our computer programs to support us in managing our relationship with you, including helping us determine: Whether to take an enforcement action on your account",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides transparency on data processing practices for Australian users, relevant for compliance and risk assessment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5b8435d7129f6b4294eedc42910ab87ee37cbaca71b2ff17982354b06ca213d7",
+    "textChars": 1364,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:36.920Z",
+    "attempts": 1
+  }
+}

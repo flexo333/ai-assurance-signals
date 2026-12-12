@@ -1,0 +1,60 @@
+{
+  "id": "cb574fb214373894",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/how-australian-security-leaders-can-prepare-for-the-long-summer-holiday-break",
+  "title": "How Australian Security Leaders Can Prepare for the Long Summer Holiday Break",
+  "publishedAt": "2026-12-11T00:10:57.826Z",
+  "fetchedAt": "2026-12-12T10:20:38.889Z",
+  "status": "summarised",
+  "headline": "Managing Autonomous AI Risks and Identity Security During Holiday Periods",
+  "summary": "Autonomous AI agents and human-operated AI threats continue to operate during holiday periods when human oversight is reduced. Research indicates that many organisations lack visibility into non-human identities and struggle to test identity recovery procedures effectively. Security leaders are advised to formalise delegation, inventory non-human identities, and ensure automated response capabilities are in place to maintain resilience.",
+  "why_it_matters": "Australian organisations must ensure their cyber resilience and identity security controls remain effective during holiday periods to meet regulatory expectations under frameworks like SOCI and APRA CPS 234.",
+  "quotes": [
+    {
+      "text": "As Australian technology and security leaders switch off for the summer break, autonomous AI continues to access systems, process data, and execute tasks using trusted credentials",
+      "supports": "summary"
+    },
+    {
+      "text": "Regulators won't accept the holidays as an excuse: in Australia, SOCI and APRA CPS 234 expect resilience whether or not the right people are in the office.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights critical operational risks for Australian regulated entities regarding non-human identity management and AI-driven cyber threats during periods of reduced human oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "15188ed890e8932f808fa84867289656fc690a3f6a7552815d0d63640768d6dd",
+    "textChars": 6992,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:28:12.757Z",
+    "attempts": 1
+  }
+}

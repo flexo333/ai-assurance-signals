@@ -1,0 +1,67 @@
+{
+  "id": "16973ce005a446cf",
+  "sourceId": "rba",
+  "sourceName": "Reserve Bank of Australia (media releases)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/media-releases/2026/mr-26-32.html",
+  "title": "Payments System Board Update: November 2026 Meeting",
+  "publishedAt": "2026-11-19T03:30:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.636Z",
+  "status": "summarised",
+  "headline": "RBA Payments System Board addresses agentic commerce and regulatory oversight",
+  "summary": "The Reserve Bank of Australia's Payments System Board has identified agentic commerce as a key area of focus due to its rapid evolution and potential impact on payment safety and competition. The Board is actively engaging with industry and other regulators to monitor these developments. Additionally, the RBA has mandated that dual-network debit functionality must be maintained across all form factors, including those utilised in agentic commerce transactions.",
+  "why_it_matters": "The RBA's explicit focus on agentic commerce signals that Australian financial institutions must ensure their AI-driven payment agents comply with existing regulatory standards, including merchant choice and dual-network debit requirements.",
+  "quotes": [
+    {
+      "text": "The Board discussed recent developments in agentic commerce, which is evolving rapidly and attracting significant investment. Members noted that these innovations could have important implications for competition, efficiency and safety in payments",
+      "supports": "summary"
+    },
+    {
+      "text": "The Board also reiterated its expectation that dual-network debit functionality should be available in all form factors, including those that may be used in agentic commerce transactions, to support merchant choice.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-01-27",
+      "what": "RITS incident",
+      "quote": "The update also covered progress in implementing the lessons learned from the RITS incident on 27 January 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The RBA is formally incorporating agentic commerce into its regulatory oversight of the Australian payments system, establishing clear expectations for compliance in AI-driven payment channels.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "78decf01e7253dace5911f4edf9057dd4adaaaf4f4bb7aa7c207838aff604093",
+    "textChars": 3483,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:35:58.091Z",
+    "attempts": 1
+  }
+}

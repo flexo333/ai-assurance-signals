@@ -1,0 +1,65 @@
+{
+  "id": "a425722356fa04da",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/ai-building-ai-what-would-it-take-to-trust-a-claim-of-safety-and-can-that-be-met",
+  "title": "AI building AI: what would it take to trust a claim of safety, and can that be met?",
+  "publishedAt": "2026-12-10T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:42.209Z",
+  "status": "summarised",
+  "headline": "Gradient Institute event on AI safety and recursive self-improvement",
+  "summary": "The Gradient Institute is hosting a discussion featuring Yoshua Bengio on the risks and safety implications of AI systems building and testing their successors. The event explores the requirements for establishing trust in AI safety claims and the role of safe-by-design research in current policy development.",
+  "why_it_matters": "The discussion addresses the foundational challenge of verifying safety in recursive AI development, which is critical for Australian policymakers and developers evaluating long-term AI risk management strategies.",
+  "quotes": [
+    {
+      "text": "AI systems are taking on more of the work of building and testing their successors, and recursive self-improvement has become one of the most contested issues in AI",
+      "supports": "summary"
+    },
+    {
+      "text": "A fireside chat with Tiberio follows, on what a claim of safety or of alignment rests on, whether it comes from people, from machines, or from both",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Event date",
+      "quote": "Thursday 10 December 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "This is an event announcement rather than a formal policy or regulatory development, though it features prominent figures in AI safety governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "15f43c85d0a047804c4b10e3ac2d0809721b949437fe80aee4f742a95b6615d9",
+    "textChars": 3208,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:59.895Z",
+    "attempts": 1
+  }
+}

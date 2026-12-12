@@ -1,0 +1,61 @@
+{
+  "id": "8b9213589a40c0fa",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/what-is-ai-asking-of-us",
+  "title": "What Is AI Asking of Us?",
+  "publishedAt": "2026-10-28T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.767Z",
+  "status": "summarised",
+  "headline": "Gradient Institute report on AI governance, ethics, and human agency",
+  "summary": "The Gradient Institute hosted a panel discussion exploring the ethical and governance challenges posed by artificial intelligence. The event addressed concerns regarding human agency, cognitive deskilling, accountability, and the concentration of power in the AI industry. Participants discussed practical governance tools, including licensing, the design of accountability structures, and the intentional use of friction in AI systems.",
+  "why_it_matters": "The report provides a framework for Australian organisations to shift from a focus on AI efficiency to purpose-driven governance, emphasising that accountability and ethical design are active choices rather than passive outcomes.",
+  "quotes": [
+    {
+      "text": "At Gradient Institute, we spend our days on the science and governance of safe, responsible AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "Accountability must be designed in. Affordances, necessary fictions and licensing are workable tools, not distant ideals.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The report synthesises expert perspectives on AI governance and accountability, offering practical conceptual tools for Australian organisations to manage AI risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "905cf41512dbda509ea998014972906d221369cf3ea91bfd469bc88bd1f42daa",
+    "textChars": 11340,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:36:46.307Z",
+    "attempts": 1
+  }
+}

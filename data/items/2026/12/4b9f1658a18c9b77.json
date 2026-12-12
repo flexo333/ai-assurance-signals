@@ -1,0 +1,65 @@
+{
+  "id": "4b9f1658a18c9b77",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AISI evaluates offensive cyber capabilities of open weight AI models",
+  "summary": "The UK AI Security Institute (AISI) assessed the offensive cyber capabilities of Moonshot AI’s Kimi K3.1 Pro, an open weight model, against Anthropic’s Claude Mythos 5. The evaluation used new cyber ranges simulating corporate networks with baseline security controls, finding that the open weight model performs comparably to the closed weight frontier model from June 2026. The results indicate that frontier-level offensive cyber capabilities are becoming increasingly accessible in open weight models.",
+  "why_it_matters": "The narrowing gap between open and closed weight models means that sophisticated offensive cyber capabilities are now available to a wider range of actors, reinforcing the necessity for organisations to maintain robust, baseline cybersecurity controls.",
+  "quotes": [
+    {
+      "text": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on every range we tested.",
+      "supports": "summary"
+    },
+    {
+      "text": "The National Cyber Security Centre has encouraged organisations to invest in baseline cybersecurity controls , and our findings underscore the importance of cybersecurity fundamentals.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Kimi K3.1 Pro did not refuse any of our cyber tasks, and we did not need to jailbreak or modify it.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The report provides empirical evidence of the rapid proliferation of offensive cyber capabilities in open-weight models, which directly impacts the threat landscape for all organisations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4c038a44c21da4ce786dfd64ba0bd6d3b2969dc60ec3fd20f8f8f1add928ead3",
+    "textChars": 8809,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:29:49.327Z",
+    "attempts": 1
+  }
+}

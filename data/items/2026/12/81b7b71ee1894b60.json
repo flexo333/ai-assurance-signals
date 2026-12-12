@@ -1,0 +1,61 @@
+{
+  "id": "81b7b71ee1894b60",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/britain-publishes-draft-ai-safety-standards-before-g20-talks",
+  "title": "Britain publishes draft AI safety standards before G20 talks",
+  "publishedAt": "2026-12-10T19:53:19.000Z",
+  "fetchedAt": "2026-12-12T10:20:40.350Z",
+  "status": "summarised",
+  "headline": "UK AI Safety Institute releases draft voluntary standards for advanced AI models",
+  "summary": "The UK’s AI Security Institute has released three draft voluntary standards for advanced AI systems. The initiative aims to provide transparency regarding the construction of these systems and initiate global discussions on maintaining human control over AI technology.",
+  "why_it_matters": "These standards represent an emerging international benchmark for AI safety testing that may influence future regulatory expectations and governance frameworks for organisations deploying advanced AI models.",
+  "quotes": [
+    {
+      "text": "Britain’s AI Security Institute , a government body that tests the safety of advanced AI models, unveiled the first drafts of voluntary standards for the most advanced AI systems",
+      "supports": "summary"
+    },
+    {
+      "text": "seeking to kick-start a global conversation on how to ensure the technology is kept under human control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The release of standards by a major AI safety body provides a reference point for global best practices in AI safety and governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "93fbfacd8589cc4676510c205e7c16264d05ddfcdf8d74af4fbfb196102807ae",
+    "textChars": 642,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:28:39.811Z",
+    "attempts": 1
+  }
+}

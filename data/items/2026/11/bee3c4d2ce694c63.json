@@ -1,0 +1,57 @@
+{
+  "id": "bee3c4d2ce694c63",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-so-2026-11-25.html",
+  "title": "Real Interest Rates – Restrictive Amid Cross-Currents",
+  "publishedAt": "2026-11-24T23:50:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.636Z",
+  "status": "summarised",
+  "headline": "RBA Highlights AI Investment as Driver of Rising Neutral Rates",
+  "summary": "The Reserve Bank of Australia delivered a speech examining the restrictiveness of financial conditions, noting that global and domestic technological investments, including cloud computing and artificial intelligence, are driving up neutral interest rates. The RBA observed that AI-driven data centre construction has expanded significantly, contributing to business credit demand and altering investment and savings balances. The speech evaluated how these structural shifts affect monetary policy transmission across the Australian economy.",
+  "why_it_matters": "The integration of AI infrastructure into the Australian economy is directly influencing macroeconomic conditions and interest rate frameworks that govern corporate and financial risk management.",
+  "quotes": [
+    {
+      "text": "The energy transition, cloud computing and now AI have stimulated investment. And that’s been against the backdrop of larger and sustained fiscal deficits, which have further increased public sector net borrowing.",
+      "supports": "summary"
+    },
+    {
+      "text": "The RBA’s forecasts are for data centre investment to reach 2 per cent of GDP by the end of 2028 – while uncertain, that would be comparable to the early stages of the mining boom but well below its peak.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides central bank commentary on AI capital expenditure and macroeconomic transmission in Australia without creating new compliance or regulatory mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ae4c45f15ae690292570f71341ed059bf99bf12779380058f1370032018e1d70",
+    "textChars": 19998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:35:42.890Z",
+    "attempts": 1
+  }
+}

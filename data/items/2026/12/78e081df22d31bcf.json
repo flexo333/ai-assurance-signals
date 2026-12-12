@@ -1,0 +1,72 @@
+{
+  "id": "78e081df22d31bcf",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+  "title": "EU ban on AI ‘nudification' apps starts to apply",
+  "publishedAt": "2026-12-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.189Z",
+  "status": "summarised",
+  "headline": "EU AI Act ban on non-consensual sexually explicit AI content takes effect",
+  "summary": "As of 2 December 2026, the EU AI Act prohibits the market placement, service entry, and use of AI systems that generate non-consensual sexually explicit content, including 'nudification' apps. The European Commission is concurrently using the Digital Services Act to demand information from major platforms regarding their mitigation measures against these applications. Violations of the AI Act can result in fines reaching €35 million or 7% of an undertaking's total worldwide annual turnover.",
+  "why_it_matters": "This enforcement action signals a strict regulatory approach to AI-enabled gender-based violence, establishing a high-stakes compliance environment for platforms and developers that may influence global standards for AI safety and liability.",
+  "quotes": [
+    {
+      "text": "From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material.",
+      "supports": "summary"
+    },
+    {
+      "text": "Violations can be sanctioned with fines of up to €35 million or, for an undertaking, up to 7% of its total worldwide annual turnover.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-02",
+      "what": "Commencement of AI Act application to non-consensual sexually explicit AI content.",
+      "quote": "From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content"
+    },
+    {
+      "date": "2027-01-08",
+      "what": "Deadline for stakeholder feedback on draft guidelines.",
+      "quote": "To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 5,
+    "significance_reason": "Represents the commencement of major EU AI Act prohibitions with significant financial penalties and extraterritorial implications for digital platforms.",
+    "is_consultation": true,
+    "closing_date": "2027-01-08",
+    "risks": [
+      "1.1",
+      "4.3",
+      "6.5"
+    ],
+    "closing_date_quote": "To support implementation, the Commission has also published draft guidelines for stakeholder feedback until 8 January 2027."
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "c5d9d3a98b3e12c1595bbcf7490605a7933eef1aa34228a770498f8fdc397270",
+    "textChars": 2255,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:34:26.369Z",
+    "attempts": 1
+  }
+}

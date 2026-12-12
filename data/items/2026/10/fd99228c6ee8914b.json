@@ -1,0 +1,62 @@
+{
+  "id": "fd99228c6ee8914b",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-so-2026-10-20.html",
+  "title": "Fireside Chat at the AFIA Conference",
+  "publishedAt": "2026-10-19T22:50:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.768Z",
+  "status": "summarised",
+  "headline": "RBA Perspectives on AI, Agentic Commerce, and Payment System Regulation",
+  "summary": "The Reserve Bank of Australia (RBA) is currently reviewing its payment system regulation, with a focus on operational resilience and the impact of emerging technologies like AI. The RBA emphasises that AI is evolving too rapidly for traditional 18-month to two-year regulatory processes, making industry-led frameworks and standards a preferred approach. The bank is also monitoring concerns regarding agentic commerce, specifically regarding trust, authorisation, and accountability for autonomous payments.",
+  "why_it_matters": "The RBA’s preference for industry-led AI frameworks over formal regulation suggests that Australian financial institutions should prioritise developing robust, collaborative standards for AI and agentic commerce to address emerging operational and trust risks.",
+  "quotes": [
+    {
+      "text": "And AI is right in front of us now. It’s a classic example of something that is moving so fast that it would be pretty hard to catch up with it through a regulatory process that takes 18 months to two years.",
+      "supports": "summary"
+    },
+    {
+      "text": "So it’s a classic space where industry can come together around sensible frameworks, protocols and standards to help address public interest issues, which is probably a preferable way forward.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The RBA explicitly outlines its regulatory philosophy regarding AI and agentic commerce in the Australian payments sector, signalling a preference for industry-led standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3",
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5257ae71f0cda8fc817aec7f7fa4dadd0845386aed1c84ed87fb4dc57c75355c",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:37:22.456Z",
+    "attempts": 2
+  }
+}

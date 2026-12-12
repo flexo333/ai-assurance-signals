@@ -1,0 +1,61 @@
+{
+  "id": "60aa3d268660ad23",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+  "title": "Towards safer frontier AI development: our first technical best practices",
+  "publishedAt": "2026-12-10T12:45:47.574Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AI Security Institute releases draft technical best practices for frontier AI",
+  "summary": "The UK AI Security Institute (AISI) has published three draft technical best practices for frontier AI development. These documents focus on monitoring high-risk internal deployments, transparency regarding AI R&D automation, and risk documentation for high-stakes activities. The guidance aims to ensure human control over AI systems by requiring developers to make testable safety claims, provide evidence, and allow independent verification.",
+  "why_it_matters": "These practices establish a framework for developers to demonstrate safety through evidence-based, independently verified claims, providing a model for how organisations can document and manage risks in high-stakes AI activities.",
+  "quotes": [
+    {
+      "text": "They set out best practice in three areas: monitoring of high-risk internal deployments, transparency on AI R&D automation and risk documentation for high-stakes activities.",
+      "supports": "summary"
+    },
+    {
+      "text": "Before an activity starts, they document its risks and safeguards, have that assessment independently reviewed, and make a named senior person accountable for accepting the risk.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Sets a new international benchmark for frontier AI safety, monitoring, and accountability that is likely to influence global standards and domestic AI governance frameworks.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8a6ff8adabf86e22f48adddcd4ac1602bd6ea46209037efd3810badd143ddc17",
+    "textChars": 7181,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:29:35.147Z",
+    "attempts": 1
+  }
+}

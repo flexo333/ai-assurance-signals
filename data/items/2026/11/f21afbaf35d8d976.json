@@ -48,7 +48,8 @@
     "significance_reason": "Provides academic commentary and governance perspectives on corporate board oversight and executive misconduct involving a major AI chip manufacturer, though not specific to AI technical governance.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -60,5 +61,10 @@
     "analysedAt": "2026-11-27T02:28:10.103Z",
     "attempts": 1,
     "via": "recheck"
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-12T10:21:15.150Z"
   }
 }

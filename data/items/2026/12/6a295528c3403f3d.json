@@ -1,0 +1,63 @@
+{
+  "id": "6a295528c3403f3d",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/-do-not-ignore-this---ai-giants-issue-encryption-warning.html",
+  "title": "'Do not ignore this': AI giants issue encryption warning",
+  "publishedAt": "2026-12-07T23:44:42.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.189Z",
+  "status": "summarised",
+  "headline": "AI firms and governments urge rapid transition to post-quantum cryptography",
+  "summary": "Major AI companies and the US and Australian governments have issued urgent warnings to accelerate the adoption of post-quantum cryptography standards. OpenAI and Anthropic confirmed that their unreleased frontier models identified vulnerabilities in existing encryption methods, prompting a shift in migration timelines. While these findings do not pose an immediate threat, authorities and developers are prioritising the transition to NIST-approved post-quantum algorithms to secure digital infrastructure.",
+  "why_it_matters": "Australian organisations are now expected to have a refined post-quantum transition plan in place by the end of 2026 to mitigate risks posed by the convergence of AI and quantum computing capabilities.",
+  "quotes": [
+    {
+      "text": "OpenAI and Anthropic confirmed that their unreleased models had separately found weaknesses in the cryptography that protects the internet",
+      "supports": "summary"
+    },
+    {
+      "text": "Australian organisations should have a refined post-quantum transition plan by the end of 2026, and start acting on it now.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The warning from major AI labs and national security agencies regarding the vulnerability of current encryption to AI-driven discovery necessitates an immediate review of cybersecurity and cryptographic agility strategies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "b2e7b26f37913cbd64019620f69bff284191c524c9fef30ca5119557aa58b625",
+    "textChars": 5065,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:34:05.523Z",
+    "attempts": 1
+  }
+}

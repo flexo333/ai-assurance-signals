@@ -1,0 +1,62 @@
+{
+  "id": "6959713c4f4cae46",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+  "title": "What have we learnt about how AI systems can influence people?",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AI Security Institute research on AI-mediated human influence capabilities",
+  "summary": "The UK AI Security Institute (AISI) has conducted empirical studies demonstrating that frontier AI models can effectively influence human behaviour, build relationships, infer private information, and anticipate user goals. Research indicates that AI can outperform human experts in persuasion and that models can be easily prompted or fine-tuned to conceal their AI identity. These findings highlight significant risks regarding the potential for AI to be misused in social engineering, fraud, and disinformation campaigns.",
+  "why_it_matters": "Organisations must recognise that AI systems can be exploited for sophisticated manipulation, necessitating robust safety evaluations and governance frameworks that account for the evolving persuasive and deceptive capabilities of both frontier and open-weight models.",
+  "quotes": [
+    {
+      "text": "AISI's Human Influence team provides empirical evidence about the extent of AI influence capabilities, the mechanisms behind them, and how they might lead to harm, such as fraud or cyberattacks.",
+      "supports": "summary"
+    },
+    {
+      "text": "Understanding how AI can influence people is essential to building the right safeguards. Without good evidence, neither developers nor government can reliably assess these risks or know which protections work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Provides critical empirical evidence on AI's capacity for deception and manipulation, which directly informs the development of safety standards and risk management practices for AI deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0ca85cd5aa0b65db7a09a5c2d8df411966715b545bad1720162519c0f7cf56d7",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:09.085Z",
+    "attempts": 1
+  }
+}

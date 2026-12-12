@@ -1,0 +1,60 @@
+{
+  "id": "b6193ed0b5278e82",
+  "sourceId": "cba",
+  "sourceName": "Commonwealth Bank (Newsroom, Technology & AI)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://commbank.com.au/articles/newsroom/2026/12/CommBank_overhauls_card_payment_technology.html",
+  "title": "CommBank overhauls technology behind 25 million daily card payments a day",
+  "publishedAt": "2026-12-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.189Z",
+  "status": "summarised",
+  "headline": "CommBank integrates generative AI into card platform engineering and software development",
+  "summary": "Commonwealth Bank is migrating its card-processing infrastructure to a cloud-based platform to improve operational resilience and development speed. As part of this transformation, the bank has integrated generative AI into its engineering workflows to assist with code generation, software testing, and issue investigation. The bank reports that these changes have already reduced the time required to move code changes into production.",
+  "why_it_matters": "The adoption of generative AI in critical financial infrastructure requires robust governance to manage risks associated with AI-assisted code generation and automated testing in high-stakes production environments.",
+  "quotes": [
+    {
+      "text": "Today, CommBank engineers are using it to help write and review code, test software and investigate issues faster.",
+      "supports": "summary"
+    },
+    {
+      "text": "Now it is changing what our engineers can do and how quickly they can do it",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Represents a major financial institution's integration of generative AI into core production engineering and software development lifecycles.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "faf5a91ecdae8df82fdbbfda0519abd591dd348d20d55725ff237be4e1429ec7",
+    "textChars": 4779,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:35:02.380Z",
+    "attempts": 1
+  }
+}

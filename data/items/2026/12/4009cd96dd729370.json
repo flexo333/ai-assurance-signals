@@ -1,0 +1,62 @@
+{
+  "id": "4009cd96dd729370",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+  "title": "Reconstructing molecular structures with AI",
+  "publishedAt": "2026-12-10T08:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:42.514Z",
+  "status": "summarised",
+  "headline": "OpenAI releases CryoAnalysisBench to evaluate AI agents in structural biology",
+  "summary": "OpenAI has introduced CryoAnalysisBench, a benchmark designed to evaluate the performance of its GPT-6.2 Astra model in autonomously performing cryo-electron microscopy (cryo-EM) analysis. The research demonstrates that AI agents can reconstruct molecular density maps and build atomic models by writing their own computational code, often matching expert-level performance. The benchmark consists of 100 tasks covering map reconstruction and model building to assess the reliability and utility of frontier AI models in scientific workflows.",
+  "why_it_matters": "The development of autonomous AI agents capable of writing their own specialized software for complex scientific analysis highlights the need for robust evaluation frameworks to ensure reliability and safety in high-stakes research applications.",
+  "quotes": [
+    {
+      "text": "We are introducing CryoAnalysisBench, focused on understanding how GPT‑6.2 Astra can contribute to the study of molecular structures, work that underpins drug discovery work across the industry.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI agents become more reliable, they could reduce the time and effort scientists spend analyzing cryo-EM data, making it practical to study a wider range of molecular complexes.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "In some less successful cases, Astra made early decisions that hurt its performance throughout the rest of the analysis. Improving how AI agents evaluate intermediate results and revisit those decisions will be important for making their performance more reliable.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The item introduces a new evaluation benchmark for scientific AI agents, which is relevant for practitioners assessing the reliability of autonomous systems in research, though it does not directly change Australian regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a860ded4c2059f3ad36fb3948e37395dbf61799dc7afb8b56d883dc7c1ad1db9",
+    "textChars": 10026,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:41.728Z",
+    "attempts": 1
+  }
+}

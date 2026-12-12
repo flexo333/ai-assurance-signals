@@ -1,0 +1,61 @@
+{
+  "id": "1f85c944026fa57d",
+  "sourceId": "meta-ai",
+  "sourceName": "Meta AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai",
+  "title": "Scaling How We Build and Test Our Most Advanced AI",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.407Z",
+  "status": "summarised",
+  "headline": "Meta Updates Advanced AI Scaling Framework and Safety Reporting",
+  "summary": "Meta has released an updated Advanced AI Scaling Framework to govern the development and deployment of its frontier models. The framework introduces rigorous risk assessment protocols, including evaluations for cybersecurity, biological threats, and loss of control. Meta also introduced Safety & Preparedness Reports to provide transparency regarding its evaluation results, risk assessments, and the rationale behind deployment decisions.",
+  "why_it_matters": "The framework provides a model for how large-scale AI developers are formalising internal governance and transparency reporting, which sets an industry benchmark for risk management practices that Australian organisations should monitor when evaluating third-party AI providers.",
+  "quotes": [
+    {
+      "text": "This update broadens the types of risks we evaluate, strengthens how we make deployment decisions, and introduces new Safety & Preparedness Reports.",
+      "supports": "summary"
+    },
+    {
+      "text": "This transparency means we will share what we found, how we tested our models, where our evaluations fell short, and how we closed those gaps.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes a comprehensive internal safety and governance framework for frontier AI models, including new transparency reporting mechanisms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "98c55dc6d0c94042a44722a24803e323d2b31d74ac291f2b3f5dc462bd925f4f",
+    "textChars": 5690,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:22:41.270Z",
+    "attempts": 1
+  }
+}

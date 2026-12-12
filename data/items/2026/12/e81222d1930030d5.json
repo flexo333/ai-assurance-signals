@@ -1,0 +1,64 @@
+{
+  "id": "e81222d1930030d5",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "publishedAt": "2026-12-11T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:39.467Z",
+  "status": "summarised",
+  "headline": "Mozilla deploys GPT-6 Cyber to automate vulnerability discovery in Firefox",
+  "summary": "Mozilla has integrated an agentic workflow using GPT-6 Cyber to identify and verify security vulnerabilities within the Firefox codebase. The system automates the testing of suspected bugs using existing fuzzing tools and generates reproducible test cases and suggested patches for human engineering review. This deployment has significantly increased the volume of bugs identified and remediated, including the pre-emptive patching of vulnerabilities ahead of the 2026 Pwn2Own competition.",
+  "why_it_matters": "This case study demonstrates how organisations can implement human-in-the-loop AI assurance workflows to scale software security testing while maintaining rigorous oversight through deterministic verification and engineering review.",
+  "quotes": [
+    {
+      "text": "The team built an agentic workflow around GPT‑6 Cyber to inspect Firefox code, test suspected vulnerabilities with Mozilla’s fuzzing tools, and produce reproducible test cases and suggested fixes.",
+      "supports": "summary"
+    },
+    {
+      "text": "Verified findings move into Mozilla’s engineering review process, where browser engineers assess the evidence, develop the final patches, and have another engineer review them before they are merged into Firefox’s codebase.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "“We’re finding roughly eight times as many bugs as in 2025. Just as importantly, we’re fixing roughly eight times as many, too.”",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Demonstrates a high-impact, production-scale application of AI for automated security assurance and vulnerability management in critical software infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f537fb3840d1eac2f5a6fd29491725edb31c29924d33e3d20ad8b659cee1cfc9",
+    "textChars": 5039,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:28:17.673Z",
+    "attempts": 1
+  }
+}

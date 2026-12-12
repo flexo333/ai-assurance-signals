@@ -1,0 +1,67 @@
+{
+  "id": "cdbd1656c8411722",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/three-ai-safety-programs-of-work-we-want-to-collaborate-with-you-on",
+  "title": "Three AI safety programs of work we want to collaborate with you on",
+  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.090Z",
+  "status": "summarised",
+  "headline": "Gradient Institute outlines research programs on AI safety and governance",
+  "summary": "The Gradient Institute has announced three research programs focused on AI safety, including evaluating recursive self-improvement, managing multi-agent risks, and developing safety conditions for frontier AI. The work aims to address how evaluation evidence supports safety claims as AI systems become more capable of building their own successors. The institute is seeking collaborators and funders to support these initiatives.",
+  "why_it_matters": "This research aims to provide a scientific basis for the technical standards and regulatory obligations currently being developed by the Australian Government and international bodies for frontier AI developers.",
+  "quotes": [
+    {
+      "text": "This program asks what such evidence can establish as AI takes on more of that work: which assumptions connect it to a claim that a system is safe enough or aligned enough, and how those assumptions could fail.",
+      "supports": "summary"
+    },
+    {
+      "text": "The account this program would produce could inform the standards now being drafted and help direct research to where the assumptions are weakest.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-12",
+      "what": "NeurIPS conference end date",
+      "quote": "Some of our team will be attending NeurIPS in Sydney from 6-12 December 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The research directly informs the development of Australian regulatory obligations and standards for frontier AI and agentic systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4",
+      "7.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "5386ea69fd83bc6805470d1b0073134e59a346d16a12b058d5f375ef7a3cce36",
+    "textChars": 8359,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:34:15.764Z",
+    "attempts": 1
+  }
+}

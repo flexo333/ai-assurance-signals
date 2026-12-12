@@ -1,0 +1,57 @@
+{
+  "id": "e71a600aa345bd14",
+  "sourceId": "ca-ised",
+  "sourceName": "Innovation, Science and Economic Development Canada",
+  "authority": "official",
+  "jurisdiction": "CA",
+  "paywalled": false,
+  "url": "https://canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-supports-44-canadian-companies-using-ai-to-transform-industries-and-create-jobs.html",
+  "title": "Backgrounder: Government of Canada supports 44 Canadian companies using AI to transform industries and create jobs",
+  "publishedAt": "2026-11-26T16:57:31.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.636Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "A government backgrounder detailing 44 corporate AI deployments across sectors, offering practical insight into domestic AI adoption without introducing new regulatory or legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6c5714a71d9efd1d87fdc47563eaa2ec1f26594d79130e0e78357e2b3aed8db9",
+    "textChars": 12090,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:35:28.977Z",
+    "attempts": 2
+  }
+}

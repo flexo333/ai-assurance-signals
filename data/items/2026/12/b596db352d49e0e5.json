@@ -1,0 +1,72 @@
+{
+  "id": "b596db352d49e0e5",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe",
+  "title": "A view from Brussels: A steadfast end of year for AI governance in Europe",
+  "publishedAt": "2026-12-10T15:38:56.390Z",
+  "fetchedAt": "2026-12-12T10:20:39.675Z",
+  "status": "summarised",
+  "headline": "EU implements new product liability and AI safety prohibitions",
+  "summary": "The EU has implemented the revised Product Liability Directive, which now covers software and AI, and introduced new prohibitions regarding non-consensual intimate material and child sexual abuse material. The European Commission has released draft guidelines for these new prohibitions, recommending safeguards such as consent verification, data cleaning, and safety-by-design measures. These requirements necessitate a case-by-case assessment of AI systems throughout their life cycle.",
+  "why_it_matters": "Organisations must now integrate product liability and specific safety-by-design requirements into their AI governance frameworks to manage the expanded legal risks associated with AI-driven digital products in the EU market.",
+  "quotes": [
+    {
+      "text": "the directive expanded the scope of products to cover digital products like software and AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "these provisions have to be addressed through the lens of product and system design.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-08",
+      "what": "Applicability date for the new Product Liability Directive",
+      "quote": "the new directive applies to products placed on the market after 8 Dec. 2026"
+    },
+    {
+      "date": "2027-01-08",
+      "what": "Closing date for feedback on the draft addendum",
+      "quote": "The draft addendum is open to feedback until 8 Jan. 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The expansion of strict liability regimes to AI and the introduction of specific safety-by-design requirements for prohibited practices represent a significant shift in AI compliance obligations.",
+    "is_consultation": true,
+    "closing_date": "2027-01-08",
+    "risks": [
+      "2.2",
+      "4.3",
+      "7.4"
+    ],
+    "closing_date_quote": "The draft addendum is open to feedback until 8 Jan. 2027."
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1751a138a76e5b58bd7175e52acb8bee97ff0c18b3dd12bd5179988b583683ee",
+    "textChars": 2669,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:29:03.244Z",
+    "attempts": 2
+  }
+}

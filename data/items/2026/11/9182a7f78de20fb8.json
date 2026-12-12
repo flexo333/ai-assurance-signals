@@ -1,0 +1,65 @@
+{
+  "id": "9182a7f78de20fb8",
+  "sourceId": "tpdc",
+  "sourceName": "Tech Policy Design Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://techpolicy.au/news/parliamentary-engagement-tpdi-appears-before-joint-select-committee-on-artificial-intelligence",
+  "title": "Parliamentary Engagement: TPDi appears before Joint Select Committee on Artificial Intelligence",
+  "publishedAt": "2026-11-30T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.190Z",
+  "status": "summarised",
+  "headline": "TPDi provides evidence to Joint Select Committee on Artificial Intelligence",
+  "summary": "The Tech Policy Design Institute (TPDi) appeared before the Australian Joint Select Committee on Artificial Intelligence to discuss national AI policy. The discussion focused on AI agency, sovereign control, and the development of effective regulatory frameworks including privacy reform and a Digital Duty of Care. The committee is currently reviewing strategic investment, public trust, and international cooperation in AI governance.",
+  "why_it_matters": "The inquiry signals the direction of future Australian AI regulation, particularly regarding the potential implementation of a Digital Duty of Care and new liability frameworks for AI agents.",
+  "quotes": [
+    {
+      "text": "Johanna and Zoe highlighted AI agency as a central objective for Australia’s AI policy: strengthening Australia’s ability to exert its sovereignty and to make informed choices about how AI is developed, adopted and governed in the national interest.",
+      "supports": "summary"
+    },
+    {
+      "text": "Johanna and Zoe noted the role of privacy reform and a Digital Duty of Care , alongside emerging questions around AI agent identity and liability, regulatory capability and effective enforcement.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-30",
+      "what": "Publication of the Committee's final report",
+      "quote": "The Committee is expected to publish its final report by 30 November 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The testimony directly informs the development of Australian national AI policy and potential future regulatory requirements for AI accountability.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5c70caa426e9f14dfeb91d278dbb075eee6d6386e1ca32c3f902c2f827b599a0",
+    "textChars": 2207,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:35:12.352Z",
+    "attempts": 1
+  }
+}

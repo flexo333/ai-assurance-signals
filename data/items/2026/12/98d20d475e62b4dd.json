@@ -1,0 +1,61 @@
+{
+  "id": "98d20d475e62b4dd",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems",
+  "title": "Technical primer: The monitorability of frontier AI systems",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AI Security Institute Technical Primer on Frontier AI System Monitorability",
+  "summary": "The UK AI Security Institute (AISI) has published a technical primer on the monitorability of frontier AI systems, defining it as the ability to observe and verify AI actions and intentions. The report outlines six monitoring approaches, including output-based, action-based, and chain-of-thought monitoring, while highlighting their limitations. It also identifies emerging challenges such as declining reasoning visibility and models becoming aware of evaluation processes.",
+  "why_it_matters": "Organisations deploying autonomous AI agents in high-stakes environments must implement layered monitoring and robust authorisation protocols to mitigate risks like deliberate monitor evasion and misalignment.",
+  "quotes": [
+    {
+      "text": "The monitorability of an AI system is the degree to which we can tell what an AI system is doing and whether it is functioning as intended, by examining its actions, outputs, and other available evidence.",
+      "supports": "summary"
+    },
+    {
+      "text": "The more access an AI agent has and the higher the stakes of the setting or task, the greater the potential harm if it acts incorrectly or exceeds its instructions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Provides critical technical guidance on monitoring autonomous AI agents, which is directly applicable to Australian organisations operating in high-stakes sectors like financial services.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7ba933edda2c4c696bb0faab32aa6469f6bf74667a1cab12f3cc797ada02a7bf",
+    "textChars": 10445,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:02.035Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "554863ac8fc62d03",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-dg-2026-10-21.html",
+  "title": "Fireside Chat by Andrew Hauser, Deputy Governor at Citi's Australia & New Zealand Investment Conference, Sydney",
+  "publishedAt": "2026-10-20T21:45:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.768Z",
+  "status": "summarised",
+  "headline": "RBA Deputy Governor discusses AI's impact on inflation and economic capacity",
+  "summary": "The Reserve Bank of Australia has identified the burgeoning AI and tech boom as a key upside inflation risk. Deputy Governor Andrew Hauser noted that AI and tech price increases are feeding through into the Consumer Price Index. The RBA is currently monitoring how these demand shocks and data centre construction booms influence domestic capacity pressures.",
+  "why_it_matters": "Organisations must recognise that the RBA is actively factoring AI-driven demand and tech-related cost pressures into its monetary policy decisions, which directly impacts the broader economic environment for AI deployment and investment in Australia.",
+  "quotes": [
+    {
+      "text": "The second was from the burgeoning AI and tech boom that I know you’ve been talking about a lot at this conference, and everyone is.",
+      "supports": "summary"
+    },
+    {
+      "text": "AI, well, we’re seeing higher AI prices, tech prices feeding through into CPI, not just here but elsewhere.",
+      "supports": "summary"
+    },
+    {
+      "text": "And we’re having a boom in data centre construction here in Australia as well. So that’s upside too.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The RBA has formally identified AI as a material factor in its inflation outlook and monetary policy deliberations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "482d4706b00a559e53b4f21be3ab1f1b31e0d45f1b364d8e9a860fb0168d02d1",
+    "textChars": 19993,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:37:15.239Z",
+    "attempts": 2
+  }
+}

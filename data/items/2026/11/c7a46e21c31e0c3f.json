@@ -1,0 +1,58 @@
+{
+  "id": "c7a46e21c31e0c3f",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-mpb-2026-11-20.html",
+  "title": "The Role of Research in Monetary Policymaking",
+  "publishedAt": "2026-11-20T00:15:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:45.636Z",
+  "status": "summarised",
+  "headline": "Reserve Bank of Australia outlines AI research and liaison tools",
+  "summary": "Reserve Bank of Australia Monetary Policy Board member Renée Fry-McKibbin discussed how artificial intelligence is being integrated into central bank research and operations. The RBA has established AI and machine learning as a core research theme, exploring its macroeconomic impacts and developing AI-powered tools to process 25 years of confidential business liaison data. Staff have also released analysis covering household wealth exposure, data centre investment, and early labour market effects of AI.",
+  "why_it_matters": "The RBA's public acknowledgment that it is deploying AI tools to analyse sensitive business liaison data and monitor macroeconomic impacts highlights how central banks are actively adopting AI for critical operational intelligence and policy formulation.",
+  "quotes": [
+    {
+      "text": "The second theme I want to highlight – and that the Board is particularly interested in – is artificial intelligence (AI).",
+      "supports": "summary"
+    },
+    {
+      "text": "The AI-powered tool can then be used to interrogate the data at a much faster rate than a human or team of humans at little cost.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides insight into the Reserve Bank of Australia's internal research agenda and operational adoption of AI tools, though it is a speech rather than binding regulatory guidance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2280e7df35dae8545f48086115764649165a5f7a586c281e74b68da4ec89c884",
+    "textChars": 15047,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:35:47.916Z",
+    "attempts": 2
+  }
+}

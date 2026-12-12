@@ -1,0 +1,66 @@
+{
+  "id": "28c7f485860d284f",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/safety-cases-a-scalable-approach-to-frontier-ai-safety",
+  "title": "Safety Cases: A scalable approach to Frontier AI safety",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AI Security Institute proposes safety cases for frontier AI development",
+  "summary": "The UK AI Security Institute has published research on the application of safety cases to frontier AI development. The paper argues that this methodology provides a structured approach to demonstrating AI safety to decision-makers and supports the Frontier AI Safety Commitments.",
+  "why_it_matters": "Safety cases offer a structured framework for organisations to demonstrate the safety of their AI systems, which is increasingly relevant for meeting emerging regulatory and voluntary safety commitments.",
+  "quotes": [
+    {
+      "text": "Discusses the use of safety cases in frontier AI development, arguing they can help demonstrate AI safety to decision-makers.",
+      "supports": "summary"
+    },
+    {
+      "text": "It also highlights how safety cases can support the Frontier AI Safety Commitments and outlines open research questions on their methodology and implementation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-02-10",
+      "what": "Publication date",
+      "quote": "Feb 10, 2025"
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a methodology for AI safety assurance that is likely to influence international standards and best practices for high-risk AI systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a0c0935f9c7d06ba5481130b3b8e724378bce5979e65f9eee50de1ed4e7a65b0",
+    "textChars": 474,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:35.403Z",
+    "attempts": 1
+  }
+}

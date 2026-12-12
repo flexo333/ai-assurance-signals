@@ -1,0 +1,58 @@
+{
+  "id": "ab3fa2a89886c71e",
+  "sourceId": "nsw-ombudsman",
+  "sourceName": "NSW Ombudsman",
+  "authority": "official",
+  "jurisdiction": "AU-NSW",
+  "paywalled": false,
+  "url": "https://ombo.nsw.gov.au/about-us/news-events/media-releases/nsw-ombudsman-remaining-focused-on-individual-outcomes-and-systemic-improvements",
+  "title": "NSW Ombudsman | NSW Ombudsman remaining focused on individual outcomes and systemic…",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.407Z",
+  "status": "summarised",
+  "headline": "NSW Ombudsman publishes guidance on AI-assisted complaints",
+  "summary": "The NSW Ombudsman has released an 'In Focus' paper addressing the rise of AI-assisted complaints within the public sector. This publication is part of the Ombudsman's broader efforts to provide guidance on complaint handling, administrative integrity, and the prevention of maladministration. The report was noted alongside the Ombudsman's 2025–26 Annual Report, which details systemic improvements and complaint resolution outcomes.",
+  "why_it_matters": "As public sector agencies increasingly adopt AI to manage high volumes of complaints, the Ombudsman's guidance signals a focus on maintaining administrative integrity and accountability in automated decision-making processes.",
+  "quotes": [
+    {
+      "text": "An area of increasing significance for the Ombudsman, an additional In Focus paper was published earlier this week on the rise of AI-assisted complaints.",
+      "supports": "summary"
+    },
+    {
+      "text": "Education, training and guidance also remained central to the Ombudsman’s work to strengthen complaint handling, promote integrity and help prevent maladministration.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The NSW Ombudsman is providing direct regulatory oversight and guidance on the use of AI in public sector complaint handling, which is a critical area for administrative law and accountability.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e982886dde1f4ef83a29d95ba8faebcec41938db01813cc6320c0ea9cbdabd7b",
+    "textChars": 3582,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:22:16.729Z",
+    "attempts": 1
+  }
+}

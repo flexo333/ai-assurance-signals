@@ -1,0 +1,66 @@
+{
+  "id": "06a10bc115b5d8c3",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/horizon3-puts-autonomous-pentesting-inside-claude-connecting-ai-security-agents-to-proven-attacks",
+  "title": "Horizon3 Puts Autonomous Pentesting Inside Claude, Connecting AI Security Agents to Proven Attacks",
+  "publishedAt": "2026-12-10T23:40:45.982Z",
+  "fetchedAt": "2026-12-12T10:20:39.097Z",
+  "status": "summarised",
+  "headline": "Horizon3 Integrates Autonomous Pentesting with Claude via Model Context Protocol",
+  "summary": "Horizon3 has launched a NodeZero MCP server in the Claude Marketplace, allowing AI agents to access verified autonomous pentesting data from a customer's specific environment. By connecting these agents to proven attack paths rather than generic severity scores, the system enables automated remediation workflows. The process includes re-testing to confirm that security controls have effectively mitigated the identified vulnerabilities.",
+  "why_it_matters": "This integration demonstrates a shift toward evidence-based AI security remediation, where autonomous agents are constrained by proven attack data and organizational playbooks to reduce the risk of AI-driven misconfiguration.",
+  "quotes": [
+    {
+      "text": "the connector enables those agents to start from attacks NodeZero has already executed in the customer's own environment instead of from a generic severity score.",
+      "supports": "summary"
+    },
+    {
+      "text": "Start with an attack NodeZero has proven. Let the organization’s controls govern the fix. Then run the attack again to see whether the defence held.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-11",
+      "what": "Publication date of the announcement",
+      "quote": "Published 11 December 2026, 10:40 am AEDT"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The integration of autonomous security agents with verified pentesting data represents a significant operational development in AI-assisted security remediation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9d1ed255e0b7439b0ab12fa4abb1e9b92ac2b0080056aca1eef650489493ec28",
+    "textChars": 3870,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:28:31.255Z",
+    "attempts": 1
+  }
+}

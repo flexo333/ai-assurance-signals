@@ -1,0 +1,60 @@
+{
+  "id": "3f976e67ed5ee15b",
+  "sourceId": "rba",
+  "sourceName": "Reserve Bank of Australia (media releases)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/media-releases/2026/mr-26-34.html",
+  "title": "Review of Payments System Regulation – Issues Prioritisation Paper",
+  "publishedAt": "2026-12-09T00:30:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:42.749Z",
+  "status": "summarised",
+  "headline": "RBA urges industry post-quantum upgrades amid AI and quantum cryptography risks",
+  "summary": "The Reserve Bank of Australia has published its priorities for the Review of Payments System Regulation following a public consultation. While focusing primarily on debit card competition and device access, the RBA has urged industry to upgrade systems to post-quantum cryptography to counter AI and quantum threats. The central bank warned it may revisit regulatory intervention if industry-led efforts fail to deliver sufficient resilience.",
+  "why_it_matters": "Australian financial institutions must heed regulatory signals regarding cryptographic resilience as AI-driven and quantum threats accelerate, with potential compliance obligations if voluntary efforts falter.",
+  "quotes": [
+    {
+      "text": "The RBA also urges industry to prioritise upgrading systems to post-quantum cryptography in line with Australian Signals Directorate guidance.",
+      "supports": "summary"
+    },
+    {
+      "text": "It may revisit the case for regulatory intervention if industry-led efforts to address threats to cryptography posed by artificial intelligence and quantum computing appear unlikely to deliver sufficient resilience.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The RBA has formally warned the financial sector that it may introduce regulatory interventions if industry fails to address AI and quantum-related cryptographic threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "6a9d25943e4d400f23eead6474f8a249e09c89b1624801b67b9a9c7e1b6466df",
+    "textChars": 1877,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:33:50.056Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "14c54884df8caf8a",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/safety-case-template-for-frontier-ai-a-cyber-inability-argument",
+  "title": "Safety case template for frontier AI: A cyber inability argument",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AI Security Institute releases safety case template for frontier AI cyber capabilities",
+  "summary": "The UK AI Security Institute has published a safety case template designed for AI models with offensive cyber capabilities. The framework provides a structured methodology for organisations to assess and argue acceptable risk levels through evidence-based claims. It aims to standardise safety assurance by integrating various technical safety techniques into a single coherent framework.",
+  "why_it_matters": "This template provides a critical, structured approach for organisations to demonstrate the safety of high-risk AI models, offering a benchmark for risk assessment that is increasingly relevant for Australian entities developing or deploying frontier AI systems.",
+  "quotes": [
+    {
+      "text": "Introduces a safety case template for AI with offensive cyber capabilities, providing a structured way to assess and argue acceptable risk through evidence and clear claims.",
+      "supports": "summary"
+    },
+    {
+      "text": "It aims to advance AI safety assurance by integrating key safety techniques into a coherent framework.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2024-11-12",
+      "what": "Publication date",
+      "quote": "Nov 12, 2024"
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Provides a foundational methodology for safety assurance of high-risk AI models, directly addressing the challenge of evaluating offensive cyber capabilities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1f20f4539dfc6ebac97a4d892c252806aa9c12d16f3a3e3f9a17769c4c208c4c",
+    "textChars": 478,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:27.180Z",
+    "attempts": 1
+  }
+}

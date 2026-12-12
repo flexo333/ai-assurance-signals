@@ -1,0 +1,71 @@
+{
+  "id": "3e9308feef1c9d4d",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/european-cities-set-out-ambitions-autonomous-mobility-under-adacities",
+  "title": "European cities set out ambitions for autonomous mobility under ADACities",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.408Z",
+  "status": "summarised",
+  "headline": "European cities report on challenges for autonomous mobility deployment",
+  "summary": "The European Commission's ADACities initiative has published findings from cities regarding the deployment of AI-enabled Level 4 autonomous driving. The report highlights that moving from pilot projects to regular passenger services requires addressing technical readiness, national approval procedures, and long-term financial sustainability. Cities are prioritising the integration of autonomous vehicles into existing public transport networks to meet local needs.",
+  "why_it_matters": "The findings highlight that regulatory fragmentation and operational safety requirements are significant barriers to scaling AI-enabled autonomous systems, necessitating robust governance frameworks for cross-border interoperability and data exchange.",
+  "quotes": [
+    {
+      "text": "Moving from a pilot to a regular passenger service requires vehicles that can operate safely in their intended conditions, appropriate authorisations and workable arrangements with transport operators.",
+      "supports": "summary"
+    },
+    {
+      "text": "Differences in national approval procedures can complicate deployment, particularly across borders.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Networking session",
+      "quote": "A networking session on 10 December 2026 will bring together interested cities and consortia"
+    },
+    {
+      "date": "2027-02-16",
+      "what": "Horizon Europe call closing date",
+      "quote": "The Horizon Europe call HORIZON-BRIDGING-2027-01-10 , open until 16 February 2027"
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides insights into the operational and regulatory hurdles of deploying high-risk AI in public infrastructure, relevant for Australian urban planning and AI safety policy.",
+    "is_consultation": false,
+    "closing_date": "2027-02-16",
+    "risks": [
+      "7.3",
+      "7.4",
+      "6.5"
+    ],
+    "closing_date_quote": "The Horizon Europe call HORIZON-BRIDGING-2027-01-10 , open until 16 February 2027 , will support further work towards the development of autonomous mobility services."
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "f3a9ed1447b4bdd00ca9a301bc2902e8470ce9b6ddfd50358cb2b6c25473e97d",
+    "textChars": 2808,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:23:18.675Z",
+    "attempts": 1
+  }
+}

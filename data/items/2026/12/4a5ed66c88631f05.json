@@ -1,0 +1,60 @@
+{
+  "id": "4a5ed66c88631f05",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+  "title": "First harmonised standard supporting the AI Act published in the Official Journal",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.408Z",
+  "status": "summarised",
+  "headline": "First harmonised standard for EU AI Act quality management systems published",
+  "summary": "The European Commission has published EN 18286:2026, the first harmonised standard supporting the AI Act. This standard provides a legal pathway for providers of high-risk AI systems to demonstrate compliance with Article 17 quality management system requirements. Providers adopting this standard benefit from a presumption of conformity with these specific regulatory obligations.",
+  "why_it_matters": "Organisations operating in the EU market can use this standard to integrate AI-specific quality management requirements into existing systems like ISO 9001 or ISO/IEC 42001, providing a clear compliance mechanism for high-risk AI deployments.",
+  "quotes": [
+    {
+      "text": "The standard, EN 18286:2026 - Artificial intelligence - Quality management system for EU AI Act regulatory purposes , developed by CEN and CENELEC, provides a clear legal pathway for providers of high-risk AI systems to comply with the quality management system requirements under article 17 of the AI Act .",
+      "supports": "summary"
+    },
+    {
+      "text": "EN 18286 explicitly allows providers in regulated sectors to integrate management systems, rather than run separate ones.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 5,
+    "significance_reason": "This is the first official harmonised standard for the EU AI Act, establishing the primary mechanism for demonstrating compliance with high-risk AI quality management requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "eec0fc048b6f3c1d8c37b5c80c8778aaef7c8c049449794526b38963f564f66e",
+    "textChars": 1776,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:22:55.687Z",
+    "attempts": 1
+  }
+}

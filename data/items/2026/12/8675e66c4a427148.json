@@ -1,0 +1,59 @@
+{
+  "id": "8675e66c4a427148",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/businesses-forced-to-reveal-when-ai-makes-decisions.html",
+  "title": "Businesses forced to reveal when AI makes decisions",
+  "publishedAt": "2026-12-10T00:02:20.000Z",
+  "fetchedAt": "2026-12-12T10:20:42.209Z",
+  "status": "summarised",
+  "headline": "New Australian privacy regulations mandate disclosure of automated decision-making systems",
+  "summary": "New Australian privacy regulations, effective 10 December 2026, require businesses to disclose the use of automated decision-making (ADM) systems that significantly affect individual rights. Under the updated Australian Privacy Principle (APP) 1, companies must detail the types of personal information used and the nature of decisions made by these systems. These requirements apply to both algorithmic tools and generative AI, even when human oversight is present.",
+  "why_it_matters": "Organisations must now update their privacy policies to explicitly disclose the use of AI in decision-making processes to ensure compliance with the Privacy and Other Legislation Amendment Act 2024 and avoid potential regulatory enforcement.",
+  "quotes": [
+    {
+      "text": "The new regulations, which are governed within Australian Privacy Principle (APP) 1 , were introduced by the Privacy and Other Legislation Amendment Act 2024 and mandate companies subject to Privacy Act provisions to share information about their use of ADM systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "As powerful AI agents run roughshod over personal privacy the new rules, she added, mandate the provision of “important information about when personal information is used in the context of AI or automated decision-making systems.”",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 5,
+    "significance_reason": "This represents a major legislative change mandating transparency for AI-driven decision-making across all sectors subject to the Privacy Act.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "84e59ef9abb942637fd015d9e5c175ff1286ce5707e8cde19fa47c0a8899104f",
+    "textChars": 5816,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:55.970Z",
+    "attempts": 1
+  }
+}

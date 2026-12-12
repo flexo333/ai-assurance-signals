@@ -1,0 +1,60 @@
+{
+  "id": "a2d0549a2adfea79",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/tip-of-the-iceberg-ai-hacks-a-wake-up-call-for-companies-20261212-p61kwy",
+  "title": "‘Tip of the iceberg’: AI hacks a wake-up call for companies",
+  "publishedAt": "2026-12-11T18:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:36.428Z",
+  "status": "summarised",
+  "headline": "AI-powered cyberattacks threaten corporate operational resilience",
+  "summary": "The rise of AI-powered cyberattacks is significantly reducing the time required for security breaches to occur. This trend is creating new operational risks for Australian organisations, including the potential for system outages and the need for emergency kill switches.",
+  "why_it_matters": "The acceleration of attack timelines necessitates that Australian boards and risk professionals prioritise AI-resilient incident response and automated defensive controls to prevent operational paralysis.",
+  "quotes": [
+    {
+      "text": "As AI-powered attacks compress breach times to seconds, corporate Australia faces a new era of operational paralysis, kill switches and rolling outages.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI-powered attacks compress breach times to seconds, corporate Australia faces a new era of operational paralysis, kill switches and rolling outages.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights a critical shift in the threat landscape for Australian organisations, necessitating a re-evaluation of operational resilience and cybersecurity governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3ee61b42a9a155d6bd2257f615e3b6274c4e9f90cbb416e335c29c6efee5aaf9",
+    "textChars": 152,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-12T10:27:34.620Z",
+    "attempts": 1
+  }
+}

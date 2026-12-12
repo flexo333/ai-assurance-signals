@@ -1,0 +1,58 @@
+{
+  "id": "316cdf84610126fa",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-education-and-skills-package-tackle-declining-basic-skills-rapid-digital-change",
+  "title": "Commission launches Education and Skills package to tackle declining basic skills, rapid digital change and teacher shortages",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.408Z",
+  "status": "summarised",
+  "headline": "European Commission launches Education and Skills package for AI in schools",
+  "summary": "The European Commission has introduced an Education and Skills Package aimed at integrating AI and digital technologies into learning environments. A key component is the establishment of the European Digital Infrastructure Consortium on Education (EDU-EDIC), which seeks to pool resources to deploy trusted AI services for schools. The initiative also focuses on equipping students with the skills to safely navigate AI technologies.",
+  "why_it_matters": "The focus on 'trusted AI' and secure data exchange in an educational context highlights the growing regulatory emphasis on ensuring AI tools deployed in public infrastructure meet safety and sovereignty standards.",
+  "quotes": [
+    {
+      "text": "The EDU-EDIC will enhance European tech sovereignty in education and pool resources and expertise to deploy trusted AI and digital services for schools",
+      "supports": "summary"
+    },
+    {
+      "text": "The EDU-EDIC will enhance European tech sovereignty in education and pool resources and expertise to deploy trusted AI and digital services for schools",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Establishes a regional model for deploying 'trusted AI' in public sector education, relevant for benchmarking AI safety and procurement standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "687c8c9412576ead7857b9c5f4bf6594f5f25cd54a5f497161150786a11fca98",
+    "textChars": 1713,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:22:51.341Z",
+    "attempts": 1
+  }
+}

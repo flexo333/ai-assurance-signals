@@ -1,0 +1,65 @@
+{
+  "id": "e80662dab06596a2",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work",
+  "title": "Beyond enforcement: What it will take to make India's data protection laws work",
+  "publishedAt": "2026-12-10T14:37:36.453Z",
+  "fetchedAt": "2026-12-12T10:20:40.350Z",
+  "status": "summarised",
+  "headline": "India's Data Protection Board needs broader mandate for effective AI governance",
+  "summary": "India's Digital Personal Data Protection Act (DPDPA) is set to come into force in mid-2027, with the Data Protection Board of India currently limited to an adjudicatory role. The article argues that for the framework to be effective, the Board must expand its functions to include providing interpretative guidance, public education, and international collaboration. This is particularly critical for addressing the complex intersection of data protection and emerging technologies like AI.",
+  "why_it_matters": "The article highlights that without proactive interpretative guidance from regulators, organisations face significant uncertainty when applying data protection laws to AI systems, which can lead to either under-compliance or overly cautious, innovation-stifling behaviour.",
+  "quotes": [
+    {
+      "text": "This interpretive role for DPAs is crucial vis-à-vis new challenges posed by emerging technologies, including AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "Such guidance is particularly crucial in the early days of a new law, when there is uncertainty over how to apply new legal obligations to specific facts on the ground, which could lead to under-compliance or over-cautious behavior.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-11-13",
+      "what": "Adoption of implementing regulations by India's Ministry of Electronics and Information Technology",
+      "quote": "A year ago, on 13 Nov. 2025, India's Ministry of Electronics and Information Technology adopted implementing regulations, a pivotal step toward operationalizing the national data protection framework."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "IN"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides insight into the challenges of operationalising data protection frameworks in the context of AI, relevant to global regulatory trends.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "56b8f9350ba5c9653c532d172033cebbab92d07c5192a93585f49cfe79e7c867",
+    "textChars": 7114,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:29:21.855Z",
+    "attempts": 1
+  }
+}

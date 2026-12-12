@@ -1,0 +1,60 @@
+{
+  "id": "650a3c7c03fd2ef4",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/commission-opinion-assessment-code-practice-transparency-ai-generated-content",
+  "title": "Commission opinion on the assessment of the Code of Practice on Transparency of AI-generated Content",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-12T10:20:36.408Z",
+  "status": "summarised",
+  "headline": "European Commission issues adequacy assessment on AI Act transparency code",
+  "summary": "The European Commission and the AI Board concluded that the voluntary Code of Practice on Transparency of AI-generated Content adequately covers AI Act transparency obligations. Providers and deployers of generative AI systems are invited to sign the code to demonstrate compliance. Adherence to the code does not constitute conclusive evidence of compliance.",
+  "why_it_matters": "Generative AI providers and deployers operating within the EU's scope can use this voluntary code to guide their compliance with AI Act transparency rules, though adherence is not legally conclusive proof of conformity.",
+  "quotes": [
+    {
+      "text": "On July 8, the Commission concluded that the Code of Practice on Transparency of AI-generated Content adequately covers the obligations provided for in Articles 50(2), (4) and (5) AI Act and facilitates their effective implementation.",
+      "supports": "summary"
+    },
+    {
+      "text": "Adherence to the code does not constitute conclusive evidence of compliance with these obligations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides official EU regulatory guidance and adequacy assessment for compliance with AI Act transparency obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "6b6afcd23687568629d2479795d19237263317a4770aa807e6117c43c13790e5",
+    "textChars": 1556,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:23:05.144Z",
+    "attempts": 1
+  }
+}

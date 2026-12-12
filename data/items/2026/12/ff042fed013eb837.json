@@ -1,0 +1,60 @@
+{
+  "id": "ff042fed013eb837",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/evidence-trends-in-ai-monitorability",
+  "title": "Evidence & Trends in AI Monitorability",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AISI Report on Declining AI Monitorability in Frontier Agentic Systems",
+  "summary": "The UK AI Security Institute reports that frontier AI systems are increasingly deployed as autonomous agents, creating significant oversight challenges. Research indicates that the properties required to monitor these systems effectively are weakening faster than anticipated. The report emphasises that robust monitoring is essential for safety as alignment remains an unsolved problem.",
+  "why_it_matters": "Organisations deploying agentic AI must recognise that traditional monitoring methods may be insufficient, necessitating new approaches to ensure they can detect and block undesirable actions before harm occurs.",
+  "quotes": [
+    {
+      "text": "Our results indicate many of these properties are weakening, some faster than we anticipated.",
+      "supports": "summary"
+    },
+    {
+      "text": "A core approach is to use monitors to block an AI agent’s actions before they cause harm.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Highlights a critical, systemic degradation in the ability to oversee autonomous AI agents, directly impacting risk management frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a2f4962897fd8bde251dc04e9687fead428355ba84fde796c85733a0d8949e42",
+    "textChars": 1399,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:13.185Z",
+    "attempts": 1
+  }
+}

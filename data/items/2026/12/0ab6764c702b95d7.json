@@ -1,0 +1,66 @@
+{
+  "id": "0ab6764c702b95d7",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/the-state-of-frontier-ai-evaluation-and-red-teaming",
+  "title": "The State of Frontier AI Evaluation and Red Teaming",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "fetchedAt": "2026-12-12T10:20:43.090Z",
+  "status": "summarised",
+  "headline": "Gradient Institute and FAR.AI host forum on frontier AI evaluation and red teaming",
+  "summary": "Gradient Institute and FAR.AI are hosting a public event in Sydney to discuss the current state of frontier AI evaluation and red teaming. The forum brings together researchers, policymakers, and industry experts to address challenges regarding evaluation independence, trust in testing results, and the translation of model behaviour into capability claims. The discussion aims to explore how frontier evaluations compare to safety-critical testing standards.",
+  "why_it_matters": "The event highlights critical questions for Australian organisations regarding the reliability of AI evaluation results and the independence required for effective AI safety assurance.",
+  "quotes": [
+    {
+      "text": "Frontier AI systems are being tested more than ever, but the field still has open questions about who should run evaluations, how independent they must be, what a result can honestly claim, and how much trust a passed test deserves.",
+      "supports": "summary"
+    },
+    {
+      "text": "What government needs evaluations to tell it, and what it must see before relying on a result.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-07",
+      "what": "Date of the Gradient Gathering event",
+      "quote": "Monday 7 December 2026 | 5:30pm to 8:00pm | Rydges World Square, 389 Pitt Street, Sydney NSW 2000"
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The event facilitates expert discussion on the methodology and governance of AI safety evaluations, which is highly relevant to Australian AI assurance practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "8edab2257195f8d448a3a764622ab0ae5ab0459f8e9273a04a0fa5f3dc60701e",
+    "textChars": 4135,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:34:12.994Z",
+    "attempts": 1
+  }
+}

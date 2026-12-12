@@ -1,0 +1,60 @@
+{
+  "id": "03567efb2bc21896",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-humans-at-the-helm-of-the-haka",
+  "title": "Notes from the Asia-Pacific region: Humans at the 'helm of the waka'",
+  "publishedAt": "2026-12-10T16:09:08.419Z",
+  "fetchedAt": "2026-12-12T10:20:39.675Z",
+  "status": "summarised",
+  "headline": "IAPP ANZ Summit 2026 highlights challenges in scaling digital and AI governance",
+  "summary": "The IAPP ANZ Summit 2026 addressed the increasing complexity of the Australian digital regulatory landscape, including proposed AI regulation and Privacy Act reforms. Speakers emphasized that traditional human-in-the-loop approaches are becoming insufficient and that organizations must integrate engineering and technical capabilities to scale governance effectively. The event underscored the necessity of moving beyond manual, compliance-centric processes to address growing governance debt.",
+  "why_it_matters": "Australian organisations must shift from manual, performative human oversight to embedding technical and engineering-led governance to manage the increasing complexity of AI and digital policy requirements.",
+  "quotes": [
+    {
+      "text": "Australia's Privacy Commissioner Carly Kind cautioned against relying on the phrase \"human in the loop,\" warning it can become perfunctory or performative rather than a meaningful safeguard",
+      "supports": "summary"
+    },
+    {
+      "text": "Digital governance programs fail to scale when policy intent does not translate into engineering execution. The resulting gap creates a form of governance debt",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides high-level strategic insight into the evolution of Australian digital and AI governance practices and the need for engineering-led compliance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3a5f9d043cf831a8fc38d3b75b0755ec70849507d843ad675c05639dc9f4afd0",
+    "textChars": 4808,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:28:58.470Z",
+    "attempts": 1
+  }
+}

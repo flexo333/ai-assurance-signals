@@ -1,0 +1,58 @@
+{
+  "id": "472a03dfa919952f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/your-it-news/home-it/google-pixel-11-pro-review-geminis-best-home-takes-on-the-iphone-18-pro-and-galaxy-s26",
+  "title": "Google Pixel 11 Pro review: Gemini's best home takes on the iPhone 18 Pro and Galaxy S26",
+  "publishedAt": "2026-12-12T09:29:34.034Z",
+  "fetchedAt": "2026-12-12T10:20:37.232Z",
+  "status": "summarised",
+  "headline": "Google Pixel 11 Pro review: Gemini AI integration and security features",
+  "summary": "The Google Pixel 11 Pro features deep integration of Gemini AI, including agentic capabilities for app-based tasks and voice-typing enhancements. The device includes a Titan M3 security chip with post-quantum cryptography, reflecting a focus on hardware-level security. Despite its AI capabilities, the device faces criticism for reduced RAM in the base model, which may impact long-term performance for on-device AI tasks.",
+  "why_it_matters": "The inclusion of post-quantum cryptography and agentic AI features in consumer hardware highlights the evolving security and governance requirements for organisations managing mobile device fleets.",
+  "quotes": [
+    {
+      "text": "Its Gemini AI features are the most complete on any phone.",
+      "supports": "summary"
+    },
+    {
+      "text": "For IT managers, the Pixel's Titan M3 chip with post-quantum cryptography is a nice forward-looking touch.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "The report provides an overview of consumer-grade AI deployment and security features relevant to enterprise mobile fleet management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "16787b5f3e94ffe454f4926a156ac77469284a8fc6de521d88c7ad7261017d40",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:23:27.991Z",
+    "attempts": 1
+  }
+}

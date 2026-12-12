@@ -1,0 +1,58 @@
+{
+  "id": "7ca95df875c0ffa1",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+  "title": "Easing power grid congestion",
+  "publishedAt": "2026-12-11T14:59:34.000Z",
+  "fetchedAt": "2026-12-12T10:20:39.675Z",
+  "status": "summarised",
+  "headline": "Google DeepMind introduces physics-constrained AI models for power grid congestion",
+  "summary": "Google DeepMind has developed two machine learning models, CANOS-PST and CANOS-Switch, designed to optimize power grid hardware settings in milliseconds. The models use graph neural networks and differentiable power flow solvers to identify routing options that relieve line overloads without requiring costly generation adjustments. The research demonstrates potential for these tools to improve grid efficiency and capacity, though the developers note that rigorous offline testing and expert evaluation are required before live deployment.",
+  "why_it_matters": "The requirement for rigorous offline testing and domain expert evaluation before deploying AI in critical infrastructure highlights the essential assurance processes needed for high-stakes operational AI systems.",
+  "quotes": [
+    {
+      "text": "Before either model can be deployed in control rooms, it must be evaluated by domain experts with rigorous offline testing and comparisons against live operations.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Today, we introduce two new machine learning models, CANOS-PST and CANOS-Switch , that could help grid operators relieve power congestion in a fraction of the time traditional tools take.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The research provides a technical framework for AI in critical infrastructure, emphasizing the necessity of safety-critical evaluation protocols.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "759c8d1e6216f3df6255925e1afc552a3408153a0cf5517ad09455e0b4b3c149",
+    "textChars": 5984,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:27:45.699Z",
+    "attempts": 1
+  }
+}

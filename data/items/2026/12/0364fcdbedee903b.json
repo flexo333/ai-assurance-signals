@@ -1,0 +1,67 @@
+{
+  "id": "0364fcdbedee903b",
+  "sourceId": "uk-aisi",
+  "sourceName": "UK AI Security Institute",
+  "authority": "official",
+  "jurisdiction": "UK",
+  "paywalled": false,
+  "url": "https://aisi.gov.uk/research/fundamental-limitations-in-defending-llm-finetuning-apis",
+  "title": "Fundamental limitations in defending LLM finetuning APIs",
+  "publishedAt": "2026-12-10T12:22:13.634Z",
+  "fetchedAt": "2026-12-12T10:20:41.196Z",
+  "status": "summarised",
+  "headline": "UK AISI research identifies vulnerabilities in LLM fine-tuning API safety filters",
+  "summary": "Researchers from the UK AI Security Institute demonstrated that current safety defenses for LLM fine-tuning APIs are ineffective against malicious actors. The study shows that attackers can use seemingly harmless data to inject harmful behaviors into models, successfully bypassing existing detection systems on OpenAI’s fine-tuning API. The authors call for the development of more robust safeguards to address these security gaps.",
+  "why_it_matters": "This research highlights a critical security vulnerability for organisations using fine-tuning APIs, suggesting that current automated safety filters may not be sufficient to prevent the injection of malicious capabilities into deployed models.",
+  "quotes": [
+    {
+      "text": "Shows that current defenses against misuse in AI fine-tuning are ineffective, as attackers can use harmless-looking data to secretly introduce harmful behavior.",
+      "supports": "summary"
+    },
+    {
+      "text": "The authors test their method on OpenAI’s fine-tuning API, demonstrating it can bypass detection systems. They urge the development of stronger safeguards.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-02-20",
+      "what": "Publication date of the research",
+      "quote": "Feb 20, 2025"
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Identifies a fundamental security flaw in widely used AI fine-tuning infrastructure that undermines current safety-by-design assumptions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "49b9af3b2faf7f78e36333579b8950b23009fddb9f05faf215063a05618e66f8",
+    "textChars": 527,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-12T10:30:20.512Z",
+    "attempts": 1
+  }
+}
