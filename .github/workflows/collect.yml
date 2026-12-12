@@ -51,7 +51,7 @@ env:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90  # 60 normally; raised while the #61 backfill runs ~250 calls a day
     outputs:
       sha: ${{ steps.commit.outputs.sha }}
     defaults:
@@ -81,10 +81,11 @@ jobs:
       - name: Build collect event
         env:
           SINCE: ${{ github.event_name == 'pull_request' && '30' || github.event.inputs.since_days }}
-          MAX_ITEMS: ${{ github.event_name == 'pull_request' && '6' || github.event.inputs.max_calls || '120' }}
+          MAX_ITEMS: ${{ github.event_name == 'pull_request' && '6' || github.event.inputs.max_calls || '250' }} # temporarily 120 → 250 for the #61 backfill
           ONLY: ${{ github.event_name == 'pull_request' && 'conversation-au,mit-tr,uk-dsit,innovationaus' || github.event.inputs.only }}
           # Paced re-check of items stored under an older prompt (#31, #55): published first, a few a day.
-          RECHECK: ${{ github.event_name == 'pull_request' && '0' || github.event.inputs.recheck || '5' }}
+          # Temporarily 100 a day (normally 5) to clear the #61 backlog; revert once build-collect-event logs 0 re-checks.
+          RECHECK: ${{ github.event_name == 'pull_request' && '0' || github.event.inputs.recheck || '100' }}
         run: node build-collect-event.mjs ${SINCE:+--since-days "$SINCE"} --max-items "$MAX_ITEMS" ${ONLY:+--only "$ONLY"} --recheck "$RECHECK" > event.json
 
       - name: Install Pulumi CLI
@@ -122,7 +123,7 @@ jobs:
       - name: Analyse + ground (Gemini)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MAX: ${{ github.event_name == 'pull_request' && '6' || github.event.inputs.max_calls || '120' }}
+          MAX: ${{ github.event_name == 'pull_request' && '6' || github.event.inputs.max_calls || '250' }} # temporarily 120 → 250 for the #61 backfill
           DRY: ${{ (github.event_name == 'pull_request' || github.event.inputs.dry_run == 'true') && '--dry-run' || '' }}
         run: node process.mjs collected.json --max "$MAX" $DRY
 
