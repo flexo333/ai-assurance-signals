@@ -1,0 +1,75 @@
+{
+  "id": "44f9e02fb56b5e1d",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/gradient-institute-publishes-the-everyday-guide-to-using-ai-safely",
+  "title": "Gradient Institute publishes the \"Everyday Guide to Using AI Safely\"",
+  "publishedAt": "2026-07-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.004Z",
+  "status": "summarised",
+  "headline": "Gradient Institute releases guide on safe AI usage for the public",
+  "summary": "The Gradient Institute has published a free, plain-English guide designed to assist individuals in using AI safely. The resource covers practical topics including identifying AI-driven scams and protecting personal privacy.",
+  "why_it_matters": "This resource provides a foundational framework for organisations to communicate AI safety and risk awareness to their staff and customers in an accessible manner.",
+  "quotes": [
+    {
+      "text": "We've developed a free, plain-English guide to help people use it well, covering everything from spotting AI scams to protecting your privacy, whatever your experience level.",
+      "supports": "summary"
+    },
+    {
+      "text": "Gradient Institute is an independent, not-for-profit research organisation advancing safe and responsible AI, based in Australia",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Gradient Gathering event with Yoshua Bengio",
+      "quote": "Event 10 December 2026"
+    },
+    {
+      "date": "2026-12-07",
+      "what": "Gradient Gathering event on AI Evaluation and Red Teaming",
+      "quote": "Event 07 December 2026"
+    },
+    {
+      "date": "2026-12-04",
+      "what": "Announcement of three AI safety programs of work",
+      "quote": "News 04 December 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides a practical, accessible resource for AI safety awareness, though it is aimed at the general public rather than being a formal regulatory or compliance instrument.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2d0963ccc7e3f519c4f4a19604a2af8cf7c857283d9b73224edd0f29b668c0c7",
+    "textChars": 973,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:28:31.065Z",
+    "attempts": 1
+  }
+}

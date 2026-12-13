@@ -11,27 +11,26 @@
   "publishedAt": "2026-11-20T00:00:00.000Z",
   "fetchedAt": "2026-11-25T23:34:01.592Z",
   "status": "summarised",
-  "headline": "APRA highlights AI operational risks and third-party dependencies",
-  "summary": "The Australian Prudential Regulation Authority highlighted AI and material service provider reliance as key operational risks changing the financial system. In remarks discussing its System Risk Outlook, APRA pointed to recent Microsoft and Copilot outages as near-miss test cases under prudential standard CPS 230. It also noted ongoing collaborative work with ASIC and the Australian Signals Directorate to address cyber risks accelerated by advancing AI capabilities.",
-  "why_it_matters": "Financial institutions must use CPS 230 to test resilience against third-party AI and technology dependencies, as regulators heighten scrutiny on operational risk concentration.",
+  "headline": "APRA highlights operational and cyber risks from AI and third-party dependencies",
+  "summary": "APRA Deputy Chair Therese McCarthy Hockey highlighted AI and material service provider dependencies as key operational risks in remarks on the System Risk Outlook. She noted that while a recent global Microsoft and CoPilot outage caused minor disruption, the financial system held up under CPS 230. APRA also pointed to joint work with ASIC and the Australian Signals Directorate to combat cyber risks accelerated by advancing AI capabilities.",
+  "why_it_matters": "Financial institutions must review their third-party dependencies and leverage AI for threat detection to meet APRA's operational risk and resilience expectations under CPS 230.",
   "quotes": [
     {
       "text": "The first is that AI and reliance on material service providers are changing the nature and scale of operational risk.",
       "supports": "summary"
     },
     {
-      "text": "The outage provided institutions with a valuable real-world test of the arrangements they have put in place under prudential standard CPS 230 Operational Risk Management .",
+      "text": "Well-prepared firms are reducing risk now. They are using AI to urgently detect and patch system vulnerabilities, mapping sanctions and geopolitical exposures, protecting staff and communications and rehearsing their preparedness to respond to “severe but plausible” scenarios.",
       "supports": "why_it_matters"
-    },
-    {
-      "text": "Another initiative has been the work we’ve been doing with ASIC and Australian Signals Directorate to combat the elevated cyber risks accelerated by rapidly advancing AI capabilities.",
-      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -39,20 +38,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 4,
-    "significance_reason": "APRA's explicit warnings linking AI dependency, third-party concentration and CPS 230 operational risk set direct compliance expectations for all regulated financial entities in Australia.",
+    "significance": 3,
+    "significance_reason": "APRA's senior leadership outlines supervisory expectations regarding operational risk, third-party AI dependencies, and CPS 230 compliance for Australian financial institutions.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "e5f335bd6699be6119cf5dda77c1aba7172b95df68fbe06e46c9264483c65788",
     "textChars": 7253,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:48:36.730Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:16:47.276Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

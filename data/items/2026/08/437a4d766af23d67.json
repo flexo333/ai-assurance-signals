@@ -1,0 +1,59 @@
+{
+  "id": "437a4d766af23d67",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/view-the-videos-of-the-2026-australian-ai-safety-forum",
+  "title": "View the videos of the 2026 Australian AI Safety Forum",
+  "publishedAt": "2026-08-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.003Z",
+  "status": "summarised",
+  "headline": "Gradient Institute publishes recordings from the 2026 Australian AI Safety Forum",
+  "summary": "The 2026 Australian AI Safety Forum (AISF) convened 329 participants and 79 speakers from research, government, and industry to discuss AI safety. The event aimed to foster collaboration and collective action by connecting dispersed expertise across various disciplines. Video recordings of the sessions are now available on the official AISF website.",
+  "why_it_matters": "The forum highlights the necessity of cross-disciplinary collaboration among Australian regulators, policymakers, and industry to address the risks identified in the International AI Safety Report.",
+  "quotes": [
+    {
+      "text": "The International AI Safety Report , a comprehensive review of the latest science on the capabilities and risks of general-purpose AI systems, makes clear that addressing AI risk effectively requires the joint effort of many disparate disciplines and expert communities.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "In essence, the forum exists to turn Australia's dispersed AI safety expertise into a connected community that can engage seriously with the urgent and formidable challenges that AI poses to us.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The forum serves as a key knowledge-sharing and networking event for the Australian AI safety ecosystem, though it does not introduce new regulatory requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d2df8f95acd72c7494d30821ff1b764312f98fd2448e89f3c1235e950a66c394",
+    "textChars": 3234,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:27:47.297Z",
+    "attempts": 1
+  }
+}

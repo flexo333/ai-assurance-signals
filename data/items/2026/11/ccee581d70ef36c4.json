@@ -37,7 +37,8 @@
     "significance_reason": "Highlights concrete operational outcomes and metrics from AI-powered IT observability in Australian enterprises and critical infrastructure.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -49,5 +50,10 @@
     "analysedAt": "2026-11-28T02:14:10.681Z",
     "attempts": 2,
     "via": "recheck"
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-13T08:15:18.562Z"
   }
 }

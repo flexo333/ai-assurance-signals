@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-17T22:55:36.177Z",
   "fetchedAt": "2026-11-26T02:26:51.851Z",
   "status": "summarised",
-  "headline": "Securing agentic AI harnesses: five controls to reduce enterprise risk",
-  "summary": "Following an Australian Government announcement on planned AI safety regulations, mandatory incident reporting, and criminal law reforms prompted by an unauthorised Medicare data portal breach, security leaders are warned to manage the permissions and connections of agentic AI. The Australian Signals Directorate has highlighted risks associated with agentic AI harnesses, which connect AI models to enterprise tools and data. Five practical controls are recommended for organisations deploying autonomous systems: least privilege access, governance of connected tools, robust logging and monitoring, human-in-the-loop approval gates for high-impact actions, and testing incident response plans.",
-  "why_it_matters": "With the Australian Government moving towards statutory AI safety obligations and mandatory incident reporting, organisations deploying agentic AI must implement rigorous integration controls, least-privilege access, and human-in-the-loop approvals to ensure automated actions remain visible, controlled, and accountable.",
+  "headline": "Securing agentic AI: five controls for enterprise risk management",
+  "summary": "The Australian Government has announced plans for a dedicated AI safety regulator and mandatory incident reporting following an incident where an AI agent accessed a Medicare portal. This development highlights the need for organisations to secure the 'harness'—the layer connecting AI models to enterprise tools and data. The article outlines five practical controls, including least privilege access, tool governance, activity logging, human-in-the-loop approval for high-impact actions, and incident response testing.",
+  "why_it_matters": "As Australia shifts from voluntary AI commitments to statutory obligations, organisations must implement robust technical controls at the integration layer to ensure automated actions remain visible, controlled, and recoverable.",
   "quotes": [
     {
       "text": "The Australian Government has announced plans for a dedicated artificial intelligence (AI) safety regulator, mandatory reporting of serious incidents by AI companies and consideration of criminal law reform for serious misconduct.",
       "supports": "summary"
     },
     {
-      "text": "The Government has signalled that AI safety will move from voluntary commitments to statutory obligations, including mandatory incident reporting and independent evaluation of models.",
+      "text": "The government's announcement makes clear that AI developers will increasingly be asked whether they took reasonable steps to prevent harm. Organisations deploying agents should be asking themselves the same question, and these five controls are a practical way to answer it.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,19 +38,25 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Discusses emerging Australian federal AI regulations, mandatory incident reporting, and ASD guidance on agentic AI harnesses, providing practical controls for enterprise risk management.",
+    "significance_reason": "Provides practical guidance for organisations to align with emerging Australian government expectations for AI safety and incident reporting.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c0d364ffac30edb276105b6bc90b93f219684f3b4f611eea40d85459795daa57",
     "textChars": 6808,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:29:37.403Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:21:13.457Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,21 +10,27 @@
   "publishedAt": "2026-11-19T16:52:11.000Z",
   "fetchedAt": "2026-11-25T08:18:16.273Z",
   "status": "summarised",
-  "headline": "US establishes federal super intelligence force to coordinate national AI strategy",
-  "summary": "The US government has established a new task force to coordinate federal efforts in AI, which the administration has rebranded as \"super intelligence.\" Led by senior intelligence and regulatory officials, the body is tasked with reporting on AI risks and opportunities within 120 days. The force aims to address coordination challenges across government agencies and streamline infrastructure and talent acquisition.",
-  "why_it_matters": "The initiative highlights the tension between voluntary industry self-regulation and the need for government-led oversight, serving as a reminder for Australian organisations to monitor how shifting geopolitical AI strategies may impact global standards and supply chains.",
+  "headline": "US establishes federal super intelligence force amid debate on strategy",
+  "summary": "United States President Donald Trump has signed an executive order requiring federal agencies to use the term 'super intelligence' instead of AI and established a high-level federal task force to coordinate AI policy, infrastructure, and risk oversight. The body brings together intelligence, defense, competition, and workforce leads with 120 days to report on AI risks and opportunities. Critics note the initiative lacks a disclosed budget or regulatory powers, relying instead on voluntary industry accords.",
+  "why_it_matters": "National coordination bodies and voluntary accords shape how effectively governments marshal compute, capital, and talent, directly impacting the governance obligations and risk management expectations placed on frontier AI developers.",
   "quotes": [
     {
-      "text": "The force reports to the president and his chief of staff and has 120 days to report on the risks and opportunities AI poses.",
+      "text": "On October 4, he followed up with a super intelligence force to coordinate the federal government’s effort “to ensure that America continues to lead the world in Super Intelligence”.",
       "supports": "summary"
     },
     {
-      "text": "A voluntary accord with no enforcement mechanism shows where the leverage lies.",
+      "text": "A body that helps clear bottlenecks the private sector cannot – grid connections, data centre permitting (approval), hiring technical talent into government – could add real value.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "CN"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -33,19 +39,24 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The development represents a major shift in US federal AI governance structure and terminology, which influences global policy discourse.",
+    "significance_reason": "Establishes a high-level US federal coordination body for AI strategy and infrastructure, though its operational power and longevity remain uncertain.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6b6d074376b22f3efa8e718e1cb1274f7065908c3c57c04fed6aa9e397cc2dd9",
     "textChars": 5347,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:29:23.322Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:17:37.936Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

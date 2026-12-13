@@ -37,7 +37,13 @@
     "significance_reason": "The announcement describes commercial product features and vendor infrastructure offerings rather than new regulatory or compliance mandates.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "7.4"
+    ],
+    "jurisdictions": [
+      "INTL"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -48,5 +54,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-25T23:51:37.841Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-13T08:18:51.183Z"
   }
 }

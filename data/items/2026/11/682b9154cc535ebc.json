@@ -9,41 +9,51 @@
   "title": "‘The sacred object in mathematics’: the Riemann hypothesis, AI and a proof no human can read",
   "publishedAt": "2026-11-23T04:32:09.000Z",
   "fetchedAt": "2026-11-25T08:18:10.556Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
-  "classification": {
-    "item_kind": "evaluation-research",
-    "is_financial_services": false,
-    "theme": "frontier-labs",
-    "audiences": [
-      "risk-compliance",
-      "practitioners"
-    ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "While a notable scientific development involving a frontier lab employee, it pertains to mathematical research rather than direct corporate AI governance or compliance obligations.",
-    "is_consultation": false,
-    "closing_date": null
-  },
-  "grounding": [
+  "status": "summarised",
+  "headline": "AI-assisted Riemann hypothesis proof released as 17 million lines of code",
+  "summary": "An Anthropic employee announced a claimed proof of the generalised Riemann hypothesis developed with an AI model. The proof was released as more than 17 million lines of code in Lean formalisation software rather than a human-readable text. Mathematical communities and organizations are still evaluating the correctness of the computer-checked proof.",
+  "why_it_matters": "The reliance on machine-verified code over human-readable manuscripts highlights emerging assurance challenges when AI generates complex proofs that no human yet understands.",
+  "quotes": [
     {
-      "found": true,
+      "text": "The proof itself was published as more than 17 million lines of code in the mathematical formalisation software Lean, rather than in a human-readable form.",
       "supports": "summary"
     },
     {
-      "found": false,
-      "reason": "not-in-source",
+      "text": "(1) The Lean-formalized proof of the Riemann hypothesis is exceedingly likely to be correct. (2) No human understands it yet.",
       "supports": "why_it_matters"
     }
   ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates the governance and verification challenges of unreadable AI-generated proofs in formal software systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "d5b43d290f4064aab679c747c7d1a48d86e25f2d117dce8fa8d320ef350358a6",
     "textChars": 5852,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:13:56.728Z",
+    "analysedAt": "2026-12-13T08:14:56.540Z",
     "attempts": 2,
     "via": "recheck"
   }

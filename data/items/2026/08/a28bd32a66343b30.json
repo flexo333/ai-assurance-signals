@@ -1,0 +1,62 @@
+{
+  "id": "a28bd32a66343b30",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-gov-2026-08-21.html",
+  "title": "Opening Remarks – 13th Irving Fisher Committee Conference",
+  "publishedAt": "2026-08-20T07:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.003Z",
+  "status": "summarised",
+  "headline": "RBA Governor outlines central bank focus on AI governance and data integrity",
+  "summary": "The Reserve Bank of Australia Governor addressed the Irving Fisher Committee, highlighting that central banks are increasingly prioritising the responsible use of AI. The committee has updated its mandate to include AI governance and is focusing on developing frameworks to ensure AI transparency and appropriate guardrails. Central banks are currently sharing practical experiences and use cases for generative AI in policy analysis and supervision.",
+  "why_it_matters": "Financial institutions must align their AI adoption with emerging international central bank standards for data governance, transparency, and the implementation of robust operational guardrails.",
+  "quotes": [
+    {
+      "text": "The revised mandate explicitly recognises that the interests of central banks extend beyond traditional statistics to encompass broader issues related to data, data governance, technology and the use of AI in central banks.",
+      "supports": "summary"
+    },
+    {
+      "text": "In practice, this means we need policies and frameworks that provide assurance that the data can be trusted, that we are applying consistent standards and that there appropriate guardrails and transparency around the use of AI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Reflects the formal integration of AI governance into the strategic mandate of international central banking bodies, influencing future regulatory expectations for financial institutions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b7bdf18cfc2deeebe14a00ffd5721454e17ea90d808b72441ff1a96070b7ea83",
+    "textChars": 11266,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:27:24.904Z",
+    "attempts": 1
+  }
+}

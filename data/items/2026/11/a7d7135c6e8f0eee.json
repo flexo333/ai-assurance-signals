@@ -10,52 +10,52 @@
   "publishedAt": "2026-11-19T13:28:33.000Z",
   "fetchedAt": "2026-11-25T23:34:02.392Z",
   "status": "summarised",
-  "headline": "Salesforce highlights HAIP Reporting Framework benefits for global AI governance",
-  "summary": "Salesforce contributed to the OECD's Hiroshima AI Process (HAIP) Reporting Framework, which aims to provide a common language and global interoperability for AI governance. The company argues that regulatory fragmentation is a significant hurdle to responsible AI adoption, especially with the rise of agentic AI. HAIP helps transform transparency from a compliance burden into a competitive advantage by offering a standardised baseline for comparing compliance processes and acting as a diplomatic bridge for safety commitments across jurisdictions.",
-  "why_it_matters": "The call for globally coherent and interoperable AI governance frameworks, like HAIP, suggests that Australian organisations operating internationally may benefit from aligning with such standards to navigate diverse regulatory landscapes and demonstrate responsible AI use.",
+  "headline": "Salesforce highlights OECD Hiroshima AI Process reporting framework benefits",
+  "summary": "Salesforce discusses its participation in the OECD Hiroshima AI Process (HAIP) Reporting Framework, emphasising the challenges of regulatory fragmentation in the era of agentic AI. The blog post argues that standardised global frameworks like HAIP provide a common language and interoperability, helping organisations navigate complex multi-jurisdictional compliance requirements. By centralising public transparency reports, the framework aims to help companies turn responsible AI practices into a competitive advantage.",
+  "why_it_matters": "For organisations operating across borders, harmonised frameworks like HAIP reduce the burden of navigating divergent national rules and regulatory fragmentation.",
   "quotes": [
     {
-      "text": "Salesforce was pleased to be one of the first companies to contribute to the reporting framework developed by the OECD under the Hiroshima AI Process (HAIP)",
+      "text": "Salesforce was pleased to be one of the first companies to contribute to the reporting framework developed by the OECD under the Hiroshima AI Process (HAIP), and we were pleased to have contributed to the second version of the reporting framework, which offers an expanded view of the AI value chain.",
       "supports": "summary"
     },
     {
-      "text": "The HAIP Reporting Framework provides a standardised baseline that allows regulators and companies to compare compliance processes across the industry",
-      "supports": "summary"
-    },
-    {
-      "text": "In a fragmented regulatory environment, demonstrating responsible AI use means navigating a different set of voluntary and mandatory rules in every market where it operates",
-      "supports": "why_it_matters"
-    },
-    {
-      "text": "A harmonised framework with clear, tiered requirements based on risk level rather than company size would change that calculus entirely",
+      "text": "In a fragmented regulatory environment, HAIP acts as a diplomatic bridge, ensuring that a company’s safety commitments in San Francisco carry weight in Tokyo and Brussels.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
-    "is_financial_services": true,
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "international",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "The article highlights the practical challenges of regulatory fragmentation for businesses, including financial services, and advocates for international harmonisation through the HAIP framework, which is relevant for organisations navigating global AI governance.",
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides industry commentary on the value of international AI governance frameworks and reporting mechanisms such as the Hiroshima AI Process.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c9131bdc52d71cabeaef01ef7a8a8220419f0c881e59d6f6b1b0cb911dd2a0df",
     "textChars": 8323,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:50:00.242Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:18:09.877Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

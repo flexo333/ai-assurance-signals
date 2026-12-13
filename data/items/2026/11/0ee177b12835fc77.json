@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-19T15:43:18.262Z",
   "fetchedAt": "2026-11-25T23:34:02.392Z",
   "status": "summarised",
-  "headline": "China and Hong Kong Issue New AI Compliance and Data Transfer Requirements",
-  "summary": "China's Ministry of Industry and Information Technology introduced risk assessment and expert review requirements for AI-agent terminal devices and over-the-air software updates. Meanwhile, Hong Kong's Office of the Privacy Commissioner for Personal Data issued a generative AI framework clarifying that uploading Hong Kong personal data to overseas-hosted models constitutes a cross-border transfer.",
-  "why_it_matters": "Multinational organisations operating in the region must map their generative AI tools by server location, account for strict cross-border transfer rules, and prepare for mandatory expert reviews on post-market software updates.",
+  "headline": "China and Hong Kong issue new compliance rules for AI agents and data privacy",
+  "summary": "China has introduced strict network access and expert review requirements for AI-agent terminal devices and over-the-air upgrades. Meanwhile, Hong Kong's Privacy Commissioner issued a guidance framework classifying the upload of personal data to external AI models as a cross-border transfer.",
+  "why_it_matters": "Organisations operating or listing in Hong Kong or mainland China must audit their AI tool server locations, map data flows, and subject AI-agent software updates to mandatory risk assessments and expert reviews.",
   "quotes": [
     {
-      "text": "Most significantly, over-the-air upgrades are now subject to expert review.",
+      "text": "Devices with pre-installed AI agents must undergo a risk assessment before network access, and agent developers must strengthen adaptation verification and data security management.",
       "supports": "summary"
     },
     {
@@ -26,34 +26,44 @@
   "dates_mentioned": [
     {
       "date": "2026-11-11",
-      "what": "Anhui Province branch of the Cyberspace Administration of China issued the Anhui FTZ data export negative list",
+      "what": "Anhui FTZ data export negative list, 2026 edition, and its implementing measures issued",
       "quote": "On 11 Nov., the Anhui Province branch of the Cyberspace Administration of China and other provincial authorities jointly issued the Anhui FTZ data export negative list, 2026 edition, and its implementing measures."
     }
   ],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "CN",
+      "HK"
+    ],
+    "theme": "regulator-guidance",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 0,
     "significance": 3,
-    "significance_reason": "Introduces concrete regulatory hurdles and compliance requirements for AI agents, software updates, and cross-border data transfers in major Asian jurisdictions.",
+    "significance_reason": "Details concrete regulatory expectations and cross-border transfer rules for AI systems in major Asian jurisdictions.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "3.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "270f6e305cd2b4c086360240497cbcee1fd2faab99da4ec9f1e3ca97a3f3d729",
     "textChars": 3912,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:49:25.435Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:18:00.903Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

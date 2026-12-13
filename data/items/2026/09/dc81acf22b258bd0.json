@@ -1,0 +1,58 @@
+{
+  "id": "dc81acf22b258bd0",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-ag-2026-09-08.html",
+  "title": "Fireside Chat at the AFR Property Summit",
+  "publishedAt": "2026-09-08T03:20:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.002Z",
+  "status": "summarised",
+  "headline": "RBA monitors AI data centre construction as a driver of domestic economic demand",
+  "summary": "The Reserve Bank of Australia is tracking the rapid growth of AI data centre construction as a significant, albeit unexpected, driver of domestic demand. While these projects contribute to business investment, the RBA notes that much of the specialised equipment is imported, which offsets some of the domestic economic impact. The Bank is also monitoring potential risks regarding labour being drawn away from other construction sectors to support these developments.",
+  "why_it_matters": "The RBA's increased focus on AI infrastructure as a material economic factor highlights the need for organisations to account for AI-related capital expenditure and resource competition in broader economic and operational risk assessments.",
+  "quotes": [
+    {
+      "text": "it’s certainly been a lot larger than we were anticipating, than a lot of people were anticipating. And you’re right, what we hear in our liaison program actually when we talk to the developers that are working on these projects is that there’s a lot of appetite to get this work done.",
+      "supports": "summary"
+    },
+    {
+      "text": "So we are hearing some anecdotes about that, about labour that’s being drawn into these projects, and therefore being drawn away from other parts of the construction sector. Still pretty early to know the size of that, though.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The RBA has identified AI data centre construction as a notable economic variable, though it does not yet constitute a systemic financial risk.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1b32d720aeaf0f90ac02ccb002677f17ba6a2f270139ee24255b02be28e20067",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:27:06.268Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "968c32634dc2a1cb",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
+  "title": "Perplexity trusts GPT-6 Astra with end-to-end systems",
+  "publishedAt": "2026-09-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.847Z",
+  "status": "summarised",
+  "headline": "Perplexity deploys GPT-6 Astra for end-to-end systems and testing",
+  "summary": "Perplexity is utilising OpenAI's GPT-6 Astra to craft communications, edit real-world systems, and monitor production software. Cofounder Johnny Ho notes that the model is trusted to build testing programs that stand in for external services to check workflows from start to finish.",
+  "why_it_matters": "Deploying frontier models for end-to-end system monitoring and autonomous code testing changes the risk profile for software engineering pipelines, requiring robust oversight mechanisms for automated code execution.",
+  "quotes": [
+    {
+      "text": "“We can have the model craft communications, edit real-world systems, and monitor our production software in a way that previous generations were not able to.”",
+      "supports": "summary"
+    },
+    {
+      "text": "“We’re actually able to trust it with full end-to-end systems and check in on it much less frequently than previous generations of models.”",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It illustrates a vendor customer case study on autonomous code editing and system testing, highlighting operational deployment trends without detailing formal assurance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "11805f7ee665eebfd2977d98d8d155e7691ebaddf57f5b69fa1596e527006f88",
+    "textChars": 1493,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:36.168Z",
+    "attempts": 1
+  }
+}

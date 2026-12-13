@@ -1,0 +1,64 @@
+{
+  "id": "6009c361b3bace7c",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-ag-2026-07-08.html",
+  "title": "Understanding Supply Shocks and Their Implications for Monetary Policy",
+  "publishedAt": "2026-07-08T01:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.004Z",
+  "status": "summarised",
+  "headline": "RBA identifies AI as a key driver of future potential economic productivity",
+  "summary": "The Reserve Bank of Australia (RBA) has identified artificial intelligence as a significant factor that may influence potential output growth over the medium term. While acknowledging the potential for AI to lift productivity, the RBA notes that the precise scale and timing of these effects remain highly uncertain. This assessment is part of the RBA's ongoing efforts to understand long-run structural drivers of the economy to inform monetary policy.",
+  "why_it_matters": "For Australian organisations, the RBA's formal recognition of AI as a potential productivity driver signals that AI adoption is now a core variable in national economic forecasting and long-term strategic planning.",
+  "quotes": [
+    {
+      "text": "One is the outlook for population growth and labour force participation. Another is AI, which has the potential to significantly lift productivity growth over the medium term, though the precise scale and timing of any such effect is highly uncertain.",
+      "supports": "summary"
+    },
+    {
+      "text": "As part of this ongoing reassessment, there are several factors that are going to be important in driving potential output growth.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-07-08",
+      "what": "Speech delivery date",
+      "quote": "Speech delivered by Sarah Hunter, Assistant Governor (Economic), to the Australian Conference of Economists, Canberra – 8 July 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The RBA's inclusion of AI in its economic framework highlights its growing importance to national economic policy and long-term productivity assumptions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7fd557880032cc97b2cc1e513a625e91d9e4cbdba3d5a2a41a3ee7aee74ca4aa",
+    "textChars": 19998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:28:22.266Z",
+    "attempts": 1
+  }
+}

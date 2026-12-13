@@ -1,0 +1,59 @@
+{
+  "id": "eb6b9d4a020df653",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/ai-act-enforcement-gets-independent-expert-support",
+  "title": "AI Act enforcement gets independent expert support",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-13T08:13:59.485Z",
+  "status": "summarised",
+  "headline": "European Commission establishes expert bodies to support AI Act enforcement",
+  "summary": "The European Commission has appointed a Scientific Panel and an Advisory Forum to assist the AI Office and national authorities in enforcing the AI Act. The Scientific Panel consists of 60 experts focused on general-purpose AI, systemic risks, and evaluation methodologies. The Advisory Forum will provide broader technical advice on implementation and standardisation, incorporating perspectives from academia, civil society, and industry.",
+  "why_it_matters": "The establishment of these expert bodies signals the formalisation of technical oversight and auditing standards for AI, providing a global benchmark for how regulators may structure independent verification of frontier AI models.",
+  "quotes": [
+    {
+      "text": "The European Commission has appointed a Scientific Panel and an Advisory Forum to support enforcement of the Artificial Intelligence (AI) Act.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Scientific Panel brings together 60 world-leading independent experts with experience in frontier AI, engineering, technical auditing, industry and societal impact.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The creation of dedicated expert panels for AI Act enforcement sets a critical precedent for the operationalisation of AI regulation and technical auditing frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d9f7eb7b7e687cb8777850c580e7affef75fd8e75a2c7c20bab1867c03977e8f",
+    "textChars": 1304,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:23:58.514Z",
+    "attempts": 1
+  }
+}

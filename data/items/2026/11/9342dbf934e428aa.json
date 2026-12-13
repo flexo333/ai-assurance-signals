@@ -9,9 +9,27 @@
   "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
   "publishedAt": "2026-11-19T08:00:00.000Z",
   "fetchedAt": "2026-11-25T08:18:16.737Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "OpenAI builds autonomous 'Performance Factory' for regression fixing",
+  "summary": "OpenAI details the Performance Factory, an autonomous system using Codex to investigate, diagnose, and propose fixes for performance regressions in ChatGPT. The system automates workflows from alert detection to root-cause analysis, adversarial review, and verification after deployment. In three months, the first regression workflow tracked over 1,700 investigations and root-caused more than 600 cases.",
+  "why_it_matters": "Autonomous software engineering loops require rigorous backtesting and adversarial review mechanisms to ensure that AI-proposed fixes and diagnoses are accurate before human engineers review them.",
+  "quotes": [
+    {
+      "text": "The Performance Factory, which runs in the cloud and automates investigating and resolving performance problems, enables us to keep pace with the ambition of our roadmap.",
+      "supports": "summary"
+    },
+    {
+      "text": "To catch these mistakes, we added an adversarial review: a separate Codex session that tries to disprove the proposed diagnosis.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -19,33 +37,24 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Demonstrates a practical, large-scale implementation of agentic governance and automated safety testing for production AI systems.",
+    "significance_reason": "Provides concrete operational and architectural insights into autonomous agentic software engineering and rigorous internal evaluation practices at a major frontier lab.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    },
-    {
-      "found": true,
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "db2c54c11058c92dcf2bbaf90b4e486b3df485f4a5841147f16c62f2d5dc11bb",
     "textChars": 19996,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:29:41.759Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:18:23.499Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

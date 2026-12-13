@@ -36,7 +36,8 @@
     "significance_reason": "The item reports on industry discussions regarding AI governance challenges rather than a formal policy or regulatory change.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
@@ -47,5 +48,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-25T08:30:38.611Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-13T08:19:18.468Z"
   }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "653d51b284e67ca2",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/ai-governance-skills-framework-professional-profiles",
+  "title": "AI Governance Skills Framework — Part II: Professional Profiles",
+  "publishedAt": "2026-09-30T14:53:42.767Z",
+  "fetchedAt": "2026-12-13T08:13:59.486Z",
+  "status": "summarised",
+  "headline": "IAPP Releases AI Governance Skills Framework Professional Profiles",
+  "summary": "The IAPP has published a framework categorizing AI governance work into eight distinct professional profiles: policy, governance, technical, product, ethics, risk, legal, and assurance. This classification is based on an analysis of public job profiles collected throughout 2026 across various industries and regions. The framework adopts a standardized template inspired by the European Cybersecurity Skills Framework to help organizations structure their AI governance teams.",
+  "why_it_matters": "This framework provides a structured approach for organisations to define roles and responsibilities, helping practitioners and boards identify the necessary expertise to operationalise AI governance and compliance.",
+  "quotes": [
+    {
+      "text": "we categorized the work into eight types; policy, governance, technical, product, ethics, risk, legal, and assurance.",
+      "supports": "summary"
+    },
+    {
+      "text": "Governance professionals build and manage the processes, committees, inventories, risk registers, and accountability structures that make responsible AI operational.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides a standardized taxonomy for AI governance roles which assists organisations in building internal capability and defining accountability structures.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "478bcbc7a2756631b71220aa518fbc0d9b3711ea0d13dee94260d0e3c3077937",
+    "textChars": 4458,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:24:51.614Z",
+    "attempts": 2
+  }
+}

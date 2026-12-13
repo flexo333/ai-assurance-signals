@@ -1,0 +1,59 @@
+{
+  "id": "52608811d8661244",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/eu-launches-investai-initiative-mobilise-eu200-billion-investment-artificial-intelligence",
+  "title": "EU launches InvestAI initiative to mobilise €200 billion of investment in artificial intelligence",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-13T08:13:59.485Z",
+  "status": "summarised",
+  "headline": "EU launches InvestAI initiative to mobilise €200 billion for AI infrastructure",
+  "summary": "The European Commission has launched InvestAI, a public-private initiative aimed at mobilising €200 billion for AI development. The initiative includes a €20 billion fund specifically for the creation of European AI gigafactories. This infrastructure is intended to support open, collaborative development of large-scale AI models across the region.",
+  "why_it_matters": "The initiative signals a major shift toward state-backed, large-scale AI infrastructure, which will likely influence global standards for AI model development and the competitive landscape for organisations operating in the EU.",
+  "quotes": [
+    {
+      "text": "Commission President Ursula von der Leyen has launched InvestAI, an initiative to mobilise €200 billion for investment in AI, including a new European fund of €20 billion for AI gigafactories.",
+      "supports": "summary"
+    },
+    {
+      "text": "This unique public-private partnership, akin to a CERN for AI, will enable all our scientists and companies – not just the biggest - to develop the most advanced very large models needed to make Europe an AI continent.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Represents a major shift in European industrial policy for AI infrastructure, with potential implications for global AI development standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "185e7d91ebdf7b7c236f8422cabba66f832ba7e71d46375d215ac70c109d0067",
+    "textChars": 1280,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:23:53.774Z",
+    "attempts": 1
+  }
+}

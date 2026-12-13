@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-17T10:30:35.411Z",
   "fetchedAt": "2026-11-26T02:26:51.674Z",
   "status": "summarised",
-  "headline": "UK AISI research on the effectiveness of pretraining data filtering in protein models",
-  "summary": "The UK AI Security Institute evaluated the effectiveness and durability of filtering viral proteins from the pretraining data of ESM-2 protein language models. Researchers found that while filtering degrades model performance on viral proteins, this safeguard is not durable against fine-tuning with modest computational resources. The study highlights that performance on removed viral families can be restored for approximately 80 USD of H100 compute time even for large models.",
-  "why_it_matters": "This research demonstrates that pretraining data filtering is a limited security control for high-risk domains, as it can be easily bypassed by fine-tuning, necessitating more robust assurance strategies for dual-use AI models.",
+  "headline": "UK AISI research finds pretraining data filtering for protein models is not durable",
+  "summary": "The UK AI Security Institute evaluated the effectiveness of filtering viral proteins from the training data of ESM-2 protein language models. Researchers found that while filtering degrades performance on viral proteins, this safeguard is not durable because fine-tuning can restore performance using modest computational resources. The study concludes that filtering is only moderately effective as a long-term safety measure.",
+  "why_it_matters": "Organisations relying on pretraining data filtering as a primary safety control for dual-use biological models should be aware that these safeguards can be bypassed through fine-tuning, necessitating additional layers of security.",
   "quotes": [
     {
       "text": "This work establishes pretraining filtering as moderately effective at selectively degrading performance on viral proteins, but not durable against fine-tuning with modest computational resources and access to relevant data.",
       "supports": "summary"
     },
     {
-      "text": "Although the cost to recover performance increases with model scale, even for the largest models it costs about 80 USD of H100 time.",
+      "text": "However, fine-tuning on sequences from the removed viral families restores the lost performance.",
       "supports": "why_it_matters"
     }
   ],
@@ -33,26 +33,34 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides empirical evidence on the limitations of a common AI safety control (data filtering) for dual-use models, relevant for organisations assessing AI safety and security frameworks.",
+    "significance_reason": "Provides empirical evidence on the limitations of a common AI safety control for dual-use models, impacting how labs and regulators assess model security.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "846f6f0b0c4f787efb1b4d8fb95f99c90636f960956b4847740878331ee0d979",
     "textChars": 1446,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:32:10.226Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:21:49.469Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

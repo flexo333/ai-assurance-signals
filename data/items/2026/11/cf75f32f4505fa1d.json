@@ -11,12 +11,12 @@
   "publishedAt": "2026-11-20T00:00:00.000Z",
   "fetchedAt": "2026-11-25T23:34:01.592Z",
   "status": "summarised",
-  "headline": "APRA highlights AI use in vulnerability patching and market risks",
-  "summary": "APRA published remarks by Deputy Chair Therese McCarthy Hockey addressing market sensitivities to AI developments and noting that well-prepared firms are using AI to detect and patch system vulnerabilities. The regulator also highlighted broader financial stability concerns, including bond yield risks and non-performing loans.",
-  "why_it_matters": "Financial institutions must note APRA's expectation that well-prepared firms actively use AI for vulnerability detection and risk management while navigating equity market sensitivities to AI developments.",
+  "headline": "APRA highlights financial sector AI usage for vulnerability patching and risk reduction",
+  "summary": "The Australian Prudential Regulation Authority published remarks by Deputy Chair Therese McCarthy Hockey addressing market sensitivities to AI developments and financial stability risks. The remarks highlight that well-prepared firms are actively utilising artificial intelligence to urgently detect and patch system vulnerabilities. APRA also noted that equity markets remain sensitive to AI developments and that a sharp repricing could impact funding costs and investment values in Australia.",
+  "why_it_matters": "APRA's acknowledgement of AI as a tool for vulnerability management signals that prudential regulators expect regulated financial institutions to leverage AI for operational resilience and proactive risk mitigation.",
   "quotes": [
     {
-      "text": "Meanwhile equity markets have been sensitive to AI developments. A sharp repricing could raise funding costs and reduce investment values in Australia.",
+      "text": "Well-prepared firms are reducing risk now. They are using AI to urgently detect and patch system vulnerabilities, mapping sanctions and geopolitical exposures, protecting staff and communications and rehearsing their preparedness to respond to “severe but plausible” scenarios.",
       "supports": "summary"
     },
     {
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,19 +39,23 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "APRA explicitly identifies AI vulnerability patching as a practice of well-prepared firms and notes market sensitivity to AI, signaling supervisory awareness for Australian regulated entities.",
+    "significance_reason": "APRA's public remarks directly signal prudential expectations around AI deployment for operational risk management and system security in Australian financial institutions.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "221471d4f39d6921de272a567b6f25516cbb1b9d83ac230bc576341ac279bad9",
     "textChars": 2459,
     "textSource": "article",
     "extractMethod": "main-text",
-    "analysedAt": "2026-11-25T23:48:39.549Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:16:56.126Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

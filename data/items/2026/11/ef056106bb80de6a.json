@@ -10,42 +10,57 @@
   "publishedAt": "2026-11-16T13:00:00.000Z",
   "fetchedAt": "2026-11-25T08:18:23.154Z",
   "status": "summarised",
-  "headline": "Integrating AI agents into enterprise operating models and governance frameworks",
-  "summary": "As organisations transition from isolated AI pilots to autonomous workflows, they must integrate AI into their broader enterprise operating models. This shift requires a robust data foundation and a strategic approach to evaluating use cases based on impact, feasibility, and scalability. Effective governance, including clear policies and monitoring, is essential to manage risks as AI agents take on more mission-critical responsibilities.",
-  "why_it_matters": "Organisations must implement structured governance and oversight to prevent the accumulation of risk as they scale AI agents, as the absence of such controls can lead to disruptive audits and operational failures.",
+  "headline": "Enterprise AI Adoption: Moving from Isolated Pilots to Governed Autonomous Workflows",
+  "summary": "Enterprises are shifting from fragmented AI experiments to integrating AI agents into mission-critical business processes. This transition requires a robust, semantically rich data foundation and a move away from treating AI as a siloed IT initiative. Success depends on evaluating use cases through impact, feasibility, and scalability lenses while embedding governance throughout the AI lifecycle.",
+  "why_it_matters": "For Australian organisations, shifting from experimental AI to production-grade autonomous workflows necessitates a rigorous focus on data governance and process-specific accuracy to avoid the risks of 'rogue' agents and operational failure in critical business functions.",
   "quotes": [
     {
-      "text": "Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: rethinking how data, business processes, governance, and people fit together",
+      "text": "Clear policies, access controls, monitoring, and oversight are necessary to ensure agents remain trustworthy and aligned with business requirements.",
       "supports": "summary"
     },
     {
-      "text": "The absence of governance doesn’t speed up AI adoption,” Singh says. “It creates a risk backlog” that can ultimately force a more disruptive stop and audit.",
+      "text": "The absence of governance doesn't speed up AI adoption,” Singh says. “It creates a risk backlog” that can ultimately force a more disruptive stop and audit.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "AI is absolutely dependent on the data foundation,” he says, arguing that companies need a connected, semantically rich layer that reflects their business before they can reliably deploy AI across processes.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Highlights the shift from experimental AI to enterprise-wide deployment, emphasising the necessity of governance frameworks for scaling autonomous systems.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a strategic framework for scaling enterprise AI, highlighting the critical role of data governance and operational oversight in moving beyond pilot phases.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
-    "sourceSha256": "aa58f0888f17973e14d87af68a3b20487c71cd88bf3ff42855f73f4c9033e175",
-    "textChars": 4000,
-    "textSource": "feed",
-    "extractMethod": "http-403",
-    "analysedAt": "2026-11-25T08:33:36.498Z",
-    "attempts": 1
+    "promptVersion": 5,
+    "sourceSha256": "59c79e17ad7ec4129f337ea7e104910ffaf0268181faecce5c6468017f195f6b",
+    "textChars": 19997,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:23:49.030Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

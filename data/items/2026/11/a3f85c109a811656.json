@@ -10,44 +10,52 @@
   "publishedAt": "2026-11-19T22:40:38.970Z",
   "fetchedAt": "2026-11-25T23:34:02.392Z",
   "status": "summarised",
-  "headline": "Nearly 60% of Legal Leaders Say AI Adoption Outpaces Governance",
-  "summary": "A report by the Diligent Institute and Wilson Sonsini reveals that nearly six in ten legal leaders believe AI adoption is outpacing governance. Furthermore, 41% of respondents lack an established basic AI governance framework, and legal professionals rate their boards' readiness to oversee AI risk at an average of 2.9 out of 5.",
-  "why_it_matters": "Low board readiness and missing governance frameworks highlight an urgent need for organisations to strengthen AI oversight and involve legal and risk teams earlier in AI deployment decisions.",
+  "headline": "Diligent Institute Report: AI Adoption Outpacing Governance",
+  "summary": "A report by the Diligent Institute and Wilson Sonsini reveals that nearly 60 percent of legal leaders believe AI adoption is outpacing governance within their organisations. Furthermore, 41 percent of respondents lack an established basic AI governance framework, and legal professionals rate their boards' AI risk oversight readiness at an average of 2.9 out of 5.",
+  "why_it_matters": "The governance gap identified in the report highlights that organisations must involve legal and risk teams earlier to establish robust guardrails, clarify accountability, and strengthen board oversight as AI deployments scale.",
   "quotes": [
     {
       "text": "Nearly six in 10 legal leaders say AI adoption is outpacing governance. That gap is a risk in itself: as AI spreads across an organisation, it becomes harder to maintain clear visibility into how it is used, what data it touches and who is accountable",
       "supports": "summary"
     },
     {
-      "text": "Boards do not need every director to be an AI expert, but they do need enough fluency to challenge assumptions and ensure oversight keeps pace with adoption.",
+      "text": "Legal leaders have a critical role to play in connecting these risks across the enterprise, working alongside Risk, Compliance and Security to translate complex challenges into actionable insights.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "Provides benchmark data on corporate board readiness and governance gaps in AI adoption from a major governance institute study.",
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides survey data on governance maturity and board readiness, but represents general commentary rather than binding regulatory changes.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "a80b1a5c7a0d690e79360b0bf3af17901b248efa65e5a2d2be1b16c5fec4c17a",
     "textChars": 3760,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:48:48.757Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:17:05.366Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

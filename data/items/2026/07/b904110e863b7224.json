@@ -1,0 +1,72 @@
+{
+  "id": "b904110e863b7224",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+  "title": "AI Omnibus enters into force",
+  "publishedAt": "2026-07-27T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.004Z",
+  "status": "summarised",
+  "headline": "EU AI Omnibus regulation enters into force to simplify compliance and extend timelines",
+  "summary": "The EU AI Omnibus has entered into force, introducing targeted simplifications to the AI Act while maintaining safety and fundamental rights protections. The regulation extends compliance support to small mid-cap companies, expands access to regulatory sandboxes, and introduces new prohibitions on non-consensual sexually explicit AI content. It also provides updated timelines for high-risk AI system compliance and clarifies governance oversight powers for the AI Office.",
+  "why_it_matters": "Organisations operating in or with the EU must adjust their compliance roadmaps to account for the extended implementation timelines for high-risk AI systems and the expanded scope of support for small mid-cap companies.",
+  "quotes": [
+    {
+      "text": "The AI Omnibus, proposed as part of the digital omnibus package on 19 November 2025, delivers a targeted simplification of the AI rulebook while preserving strong safeguards for people’s safety and fundamental rights.",
+      "supports": "summary"
+    },
+    {
+      "text": "It supports innovation and competitiveness by easing compliance for smaller businesses, extending timelines, expanding testing and experimentation opportunities, and providing greater legal clarity for companies developing and deploying AI in Europe.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-12-02",
+      "what": "Rules apply for High-risk AI systems in Annex III",
+      "quote": "High-risk AI systems in Annex III : Rules apply starting 2 December 2027"
+    },
+    {
+      "date": "2028-08-02",
+      "what": "Rules apply for High-risk AI embedded in physical products",
+      "quote": "High-risk AI embedded in physical products (machinery, toys, lifts, etc.) in Annex I : Rules apply starting 2 August 2028"
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 5,
+    "significance_reason": "This is a major legislative update to the EU AI Act, which serves as a global benchmark for AI regulation and directly impacts the compliance obligations of multinational organisations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "1.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e6dcebe3a0b280d73aa8785995759d510be2399d2048a35c542e9974c7983107",
+    "textChars": 2441,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:28:13.289Z",
+    "attempts": 1
+  }
+}

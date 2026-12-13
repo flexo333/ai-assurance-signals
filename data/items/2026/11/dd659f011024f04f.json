@@ -9,11 +9,27 @@
   "title": "Strengthening the fight against online child sexual abuse with new tools and support",
   "publishedAt": "2026-11-16T17:00:00.000Z",
   "fetchedAt": "2026-11-26T02:26:56.252Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "OpenAI releases CSAM detection tools and safety guidance for developers and investigators",
+  "summary": "OpenAI has released a new image classifier designed to detect child sexual abuse material (CSAM), including AI-generated content. The company is providing this tool to vetted organizations via its API and has introduced new product warnings in ChatGPT to interrupt harmful user behavior. These initiatives are supported by new developer guidance and specialized tools for law enforcement investigators.",
+  "why_it_matters": "The release of open-access detection tools and collaborative safety frameworks provides critical infrastructure for organisations to meet their operational and ethical obligations in preventing the exploitation of AI systems for illegal activities.",
+  "quotes": [
+    {
+      "text": "We’re building on our current protections with the release of a new image classifier that can detect potential CSAM, including AI-generated material.",
+      "supports": "summary"
+    },
+    {
+      "text": "Individual companies like OpenAI have a responsibility to prevent our technology from being exploited by predators to harm children, and we also must work together with the broader industry, child safety organizations and law enforcement to advance our collective efforts to protect children online.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
@@ -21,29 +37,24 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides industry-standard tools and guidance for AI safety and abuse detection that can be adopted by organisations globally.",
+    "significance_reason": "Provides industry-standard tooling and guidance for addressing high-risk illegal content in AI systems, relevant to Australian organisations managing AI safety.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "cee4d4a7a10e4ba599545ad0e4956c6563adf62dc5a4654da0d37c00c027e1c7",
     "textChars": 8888,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:34:02.940Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:23:35.490Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

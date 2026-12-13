@@ -10,43 +10,50 @@
   "publishedAt": "2026-11-20T19:18:51.530Z",
   "fetchedAt": "2026-11-25T23:34:01.481Z",
   "status": "summarised",
-  "headline": "Navigating DROP compliance after 1 Aug.",
-  "summary": "The California Privacy Protection Agency is strictly enforcing data brokers' compliance with consumer data deletion requests via the Delete Request and Opt-Out Platform. Because data brokers use artificial intelligence and machine learning to generate inferences and consumer profiles, simple database deletion is insufficient. The Delete Act requires brokers to delete all personal information, including AI-derived inferences and profiles.",
-  "why_it_matters": "Organisations relying on AI to generate consumer profiles and inferences must ensure deletion mechanisms capture derived data to comply with strict regulatory enforcement.",
+  "headline": "California Privacy Protection Agency enforces DROP compliance for data brokers",
+  "summary": "The California Privacy Protection Agency is strictly enforcing data brokers' compliance with consumer data deletion requests submitted through its Delete Request and Opt-Out Platform. Because data brokers use AI and machine learning to derive sophisticated consumer profiles and inferences, simple database deletion of raw data is no longer sufficient to meet regulatory standards under the Delete Act.",
+  "why_it_matters": "Organisations utilizing AI to generate consumer profiles and inferences must ensure compliance mechanisms extend beyond raw data deletion to cover AI-derived personal information, as legal enforcement intensifies.",
   "quotes": [
     {
       "text": "As of 1 Aug., the California Privacy Protection Agency is strictly enforcing data brokers' compliance with consumer data deletion requests submitted through its Delete Request and Opt-Out Platform , implemented under California's \"Delete Act.\"",
       "supports": "summary"
     },
     {
-      "text": "the Delete Act demands that brokers delete all \" personal information ,\" including inferences derived from the data they collect, that is data used \"to create a profile about a consumer reflecting the consumer's preferences, characteristics, psychological trends, predispositions, behavior, attitudes, intelligence, abilities, and aptitudes.\"",
+      "text": "Today, deletion alone is insufficient to satisfy CalPrivacy's standards considering data brokers ' use of AI and machine learning to operate their businesses.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "enforcement",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 0,
-    "significance": 2,
-    "significance_reason": "Highlights regulatory enforcement challenges regarding AI-derived data deletion under California law, offering useful insights for data governance practices.",
+    "significance": 3,
+    "significance_reason": "Highlights strict regulatory enforcement regarding AI-derived consumer profiles and data deletion mandates under the California Delete Act.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "974f90c1603c9632dc96e8529861a53c4864dfb0d0ac94b2df20618126c9e01a",
     "textChars": 1996,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:48:12.103Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:16:05.540Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,76 @@
+{
+  "id": "3802aa15c4b6ae22",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/expanding-ai-access-us-government",
+  "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments",
+  "publishedAt": "2026-09-10T07:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:02.280Z",
+  "status": "summarised",
+  "headline": "OpenAI and GSA expand subsidized AI access and cyber defense tools for US public sector",
+  "summary": "OpenAI and the U.S. General Services Administration announced a multi-year agreement providing free license fees, discounted usage, and expanded cyber defense access for federal, state, local, and tribal government entities. The partnership extends eligibility to approximately 23 million public-sector workers, incorporating safeguards such as data privacy protections that prevent government data from training OpenAI models. The agreement also provides specialized cybersecurity access tools like Daybreak Blue and Daybreak Red for defending critical systems.",
+  "why_it_matters": "Public-sector adoption of commercial AI under structured vendor agreements highlights how government agencies balance efficiency gains and cyber defense enhancement with data privacy safeguards.",
+  "quotes": [
+    {
+      "text": "This first-of-its-kind agreement will provide $0 access—normally $15 per user per month—for the license fee and 50% off usage, alongside expanded support for public-sector cyber defenders.",
+      "supports": "summary"
+    },
+    {
+      "text": "ChatGPT Enterprise does not use business data, including inputs or outputs, to train or improve OpenAI models, and participating organizations will retain the protections associated with the eligible services they choose",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-01",
+      "what": "Agreement commencement date",
+      "quote": "The agreement runs for 27 months, from October 1, 2026, through December 31, 2028, giving agencies a stable foundation for AI adoption"
+    },
+    {
+      "date": "2028-12-31",
+      "what": "Agreement end date",
+      "quote": "The agreement runs for 27 months, from October 1, 2026, through December 31, 2028, giving agencies a stable foundation for AI adoption"
+    },
+    {
+      "date": "2026-09-14",
+      "what": "Webinar on OpenAI OneGov 2.0",
+      "quote": "Join our webinar, OpenAI OneGov 2.0: What Government Leaders Need to Know, on Monday, September 14, 2026, at 11:15 a.m. ET for a practical overview of the agreement and how to get started."
+    }
+  ],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Sets a significant precedent for large-scale, discounted vendor agreements and security-focused AI deployment across government workforces.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "73897e112c10d8336bf93ee0eccd559b648b705216ad102ef704d859cd8f5cee",
+    "textChars": 5189,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:45.964Z",
+    "attempts": 1
+  }
+}

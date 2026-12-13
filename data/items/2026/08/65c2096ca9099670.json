@@ -1,0 +1,57 @@
+{
+  "id": "65c2096ca9099670",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-ag-2026-08-13.html",
+  "title": "The Restrictive Stance of Monetary Policy",
+  "publishedAt": "2026-08-13T00:15:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.003Z",
+  "status": "summarised",
+  "headline": "RBA notes global AI investment as a factor influencing Australian financial conditions",
+  "summary": "The Reserve Bank of Australia (RBA) has identified substantial global investment in AI-related infrastructure as a key factor supporting aggregate demand. The RBA notes that this activity influences financial conditions by potentially requiring higher policy rates than otherwise. Consequently, the RBA is monitoring these global AI investment trends as part of its assessment of the restrictiveness of monetary policy in Australia.",
+  "why_it_matters": "For Australian financial institutions, the RBA's acknowledgement of AI investment as a macroeconomic driver highlights that AI-related capital expenditure is now a formal consideration in the central bank's assessment of financial conditions and interest rate policy.",
+  "quotes": [
+    {
+      "text": "Substantial investment in data centres and AI-related infrastructure has helped to support growth in aggregate demand of late.",
+      "supports": "summary"
+    },
+    {
+      "text": "By itself, this AI activity means that policy rates need to be higher than otherwise, at least in the short run.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The RBA has formally integrated AI-related investment into its macroeconomic analysis, signalling that AI deployment trends are now a factor in Australian monetary policy settings.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "bf14df879829e3f50723f76b3f25e2a6c765bd9d862b5b493c400553a5c88e02",
+    "textChars": 11330,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:27:33.508Z",
+    "attempts": 1
+  }
+}

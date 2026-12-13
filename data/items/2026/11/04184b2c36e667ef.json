@@ -10,42 +10,54 @@
   "publishedAt": "2026-11-22T22:48:53.488Z",
   "fetchedAt": "2026-11-25T08:18:12.442Z",
   "status": "summarised",
-  "headline": "DigiCert 2027 security predictions for AI agents and enterprise trust",
-  "summary": "DigiCert’s 2027 security predictions highlight an increasing enterprise demand for verifiable AI agent identities, accountable ownership, and the implementation of kill switches. The report suggests that organisations will shift toward requiring proof of security and content provenance to manage the risks associated with autonomous AI systems and AI-generated code. These measures aim to ensure that AI actions are authorised and that companies can intervene when systems malfunction.",
-  "why_it_matters": "Australian organisations must prepare for a shift where proof of security, verifiable agent identity, and clear accountability become essential prerequisites for maintaining supplier contracts and enterprise trust.",
+  "headline": "DigiCert 2027 predictions focus on AI agent accountability and verification",
+  "summary": "DigiCert's 2027 security predictions highlight that as AI agents take on more autonomous tasks, businesses will demand verifiable agent identities, explicit permissions, accountable owners, and emergency kill switches. The report notes that AI-assisted code generation will increase the need for proof of origin, integrity, and approval history for every software release. It also outlines emerging requirements for content provenance, cryptographic agility, and compliance with the EU Cyber Resilience Act.",
+  "why_it_matters": "Organisations deploying autonomous AI agents and AI-written code will need to implement verifiable agent identities, strict access controls, and transparent audit trails to meet growing enterprise and regulatory demands for accountability.",
   "quotes": [
     {
-      "text": "AI agents will do more work in 2027 and businesses will demand clearer answers about who owns them, what they can do, and how to stop them with a kill switch.",
+      "text": "Giving AI agents responsibility means being able to answer for their actions",
       "supports": "summary"
     },
     {
-      "text": "DigiCert, a global leader in intelligent trust, predicts that proof of security will increasingly determine which agents get access, which suppliers win contracts, and which products reach market.",
+      "text": "As software production accelerates, proving the origin, integrity, and approval history of agent-produced code will become a more pressing release requirement.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "regulator-guidance",
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "The report outlines emerging industry standards for AI accountability and security that are likely to influence global procurement and compliance expectations.",
+    "significance": 2,
+    "significance_reason": "This is a vendor prediction piece highlighting emerging security and trust trends for AI agents and software development, offering directional insight rather than establishing new regulatory rules.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "3.1",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "3cef048d446050d1ed54e2da234a53a5b5dc0801e956ba7dbafe5d7a4eb6546a",
     "textChars": 6990,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:23:49.211Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:15:38.304Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

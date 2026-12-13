@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-23T12:27:56.000Z",
   "fetchedAt": "2026-11-25T08:18:09.316Z",
   "status": "summarised",
-  "headline": "AI solves major mathematical problems, raising disciplinary concerns",
-  "summary": "Frontier AI models and multi-agent systems developed by companies like OpenAI and Anthropic have autonomously solved hundreds of long-standing mathematical problems, including the Navier-Stokes problem and the Riemann Hypothesis. Mathematicians and Fields medallists have warned that this rapid, automated mass production of mathematical proofs risks undermining traditional research methods and training ecosystems. The developments highlight tensions between commercial AI capabilities and academic mathematical practices.",
-  "why_it_matters": "The shift toward automated, black-box problem solving in rigorous fields highlights the broader societal and economic risks of relying on autonomous AI agents without human-centred oversight and training ecosystems.",
+  "headline": "AI mass-production of mathematical proofs raises discipline concerns",
+  "summary": "Frontier AI models and autonomous agent swarms developed by companies like OpenAI and Anthropic have solved hundreds of longstanding mathematical problems with minimal human intervention. This mass production of proofs has alarmed mathematicians, who warn that the goals of AI developers and the mathematics community are severely misaligned. Over 8,000 mathematicians have signed a declaration warning that the rapid generation of true-or-false statements risks harming the discipline.",
+  "why_it_matters": "The mass generation of complex, unverified-by-humans outputs threatens traditional research ecosystems and training pipelines relied upon by sectors from finance to cybersecurity.",
   "quotes": [
     {
       "text": "Frontier (cutting edge) AI models made by OpenAI and Anthropic made stunning progress on hundreds of open problems that have baffled mathematicians for decades – and centuries in some cases.",
@@ -26,34 +26,41 @@
   "dates_mentioned": [
     {
       "date": "2026-09-11",
-      "what": "Terence Tao and other Fields medallists produced a declaration regarding AI goals misalignment",
+      "what": "Declaration by Terence Tao and 25 other Fields medallists regarding AI goals misalignment",
       "quote": "On September 11, 2026, Tao and 25 other Fields medallists produced a declaration stating that “the goals of the AI companies and the goals of the mathematical community are severely misaligned”."
     }
   ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Highlights the disruptive capability and systemic governance challenges posed by autonomous multi-agent AI systems solving complex domain problems.",
+    "significance": 2,
+    "significance_reason": "An expert commentary on the societal, research and capability implications of frontier AI models automating advanced mathematical proofs.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "7cbd2908b4e07b7efa328b6efe56dcd03bab34b08439782cf4673ed2ab1f9f47",
     "textChars": 7339,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:13:43.256Z",
+    "analysedAt": "2026-12-13T08:14:43.094Z",
     "attempts": 2,
     "via": "recheck"
   }

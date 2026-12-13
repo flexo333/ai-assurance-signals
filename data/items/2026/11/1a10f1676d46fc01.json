@@ -36,7 +36,15 @@
     "significance_reason": "Proposes a concrete technical metric (perplexity) and cross-lab transparency standards for tracking frontier AI capability growth and setting development limits.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.2"
+    ],
+    "jurisdictions": [
+      "INTL"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -47,5 +55,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-25T08:25:39.465Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-13T08:16:01.030Z"
   }
 }

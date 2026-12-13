@@ -1,0 +1,65 @@
+{
+  "id": "402803ae8da90ab8",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content",
+  "title": "Commission publishes Code of Practice on marking and labelling AI-generated content",
+  "publishedAt": "2026-08-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.003Z",
+  "status": "summarised",
+  "headline": "European Commission publishes Code of Practice for AI content labelling",
+  "summary": "The European Commission has released a voluntary Code of Practice to assist providers and deployers of generative AI in meeting upcoming transparency obligations under the EU AI Act. The guidance provides practical steps for labelling deepfakes, AI-generated text on public interest matters, and interactive AI systems like chatbots. These measures aim to help users identify AI-altered content and mitigate risks of deception.",
+  "why_it_matters": "This framework provides a practical benchmark for organisations preparing for the EU AI Act's transparency requirements, which become mandatory from August 2026.",
+  "quotes": [
+    {
+      "text": "The Code is voluntary and sets out practical steps to help providers and deployers of generative artificial intelligence (AI) systems meet the AI Act transparency obligations",
+      "supports": "summary"
+    },
+    {
+      "text": "These transparency requirements help people recognise when content has been generated or altered by AI, reducing the risk of deception and manipulation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-02",
+      "what": "AI Act transparency obligations apply",
+      "quote": "meet the AI Act transparency obligations that will apply from 2 August 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Provides critical operational guidance for complying with the transparency requirements of the EU AI Act, which serves as a global reference point for AI regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "70472f3d2e4b5119b85ea39e4567cc0427e67678311d377498a2bd82ced3d36a",
+    "textChars": 1132,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:27:56.446Z",
+    "attempts": 1
+  }
+}

@@ -10,21 +10,37 @@
   "publishedAt": "2026-11-22T12:51:27.000Z",
   "fetchedAt": "2026-11-25T08:18:12.875Z",
   "status": "summarised",
-  "headline": "Managing social licence for AI data centre developments",
-  "summary": "Communities are increasingly debating the 'social licence to operate' for AI data centres, focusing on public support and local impact. Unlike formal government permits, this informal relationship requires ongoing acceptance from affected residents. The debate highlights challenges in determining who represents community interests and how to maintain support after a facility becomes operational.",
-  "why_it_matters": "Organisations deploying AI infrastructure must recognise that formal regulatory approval does not guarantee community acceptance, necessitating proactive engagement and accountability mechanisms to maintain their social licence.",
+  "headline": "Community pushback and the debate over AI data centre social licence",
+  "summary": "Communities in Canada are grappling with how to assess public support and social licence for proposed AI data centres amid concerns about local impacts such as resource consumption and noise. The article explores how concepts of social licence differ from formal legal permits and how community sentiment can shift over time as projects operate. It highlights the challenges of representation, municipal zoning controls, and respecting Indigenous rights in infrastructure development.",
+  "why_it_matters": "Understanding community expectations and social licence is critical for organisations deploying resource-intensive AI infrastructure, as local opposition can arise even when government permits are secured.",
   "quotes": [
     {
       "text": "Having a “social licence to operate” refers to the ongoing acceptance of a project by people affected by it",
       "supports": "summary"
     },
     {
-      "text": "A council’s approval may allow construction to proceed, but it does not guarantee lasting community acceptance. Residents must have opportunities to hold operators accountable",
+      "text": "A social licence, then, is not something a developer keeps indefinitely. It largely depends on whether a project continues to meet the expectations of the people affected by it.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-07",
+      "what": "Protest march against a proposed AI data centre in southern Cape Breton on the streets of Halifax",
+      "quote": "Hundreds of protesters march against a proposed AI data centre in southern Cape Breton on the streets of Halifax on Nov. 7, 2026."
+    },
+    {
+      "date": "2026-11-04",
+      "what": "Community information meeting about EverWind Fuels’ proposed AI data centre in Port Hawkesbury, N.S.",
+      "quote": "A resident of Richmond County asks a question at a community information meeting about EverWind Fuels’ proposed AI data centre in Port Hawkesbury, N.S., on Nov. 4, 2026."
+    }
+  ],
   "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "CA"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -33,19 +49,23 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Highlights the growing intersection of AI infrastructure, community engagement, and social risk management, which are relevant considerations for Australian organisations planning large-scale AI deployments.",
+    "significance_reason": "Discusses community acceptance and social licence for AI infrastructure, but offers high-level academic commentary rather than concrete regulatory or legal requirements.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.6"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c20e5f53a142d7a1b034cc7c6406533676d243ea4ac0dba3081922f50c4330f5",
     "textChars": 5991,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:25:37.749Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:15:52.839Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

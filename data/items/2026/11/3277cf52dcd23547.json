@@ -36,7 +36,8 @@
     "significance_reason": "Demonstrates advanced autonomous reasoning and formal verification capabilities in AI, relevant to the future of automated assurance and scientific research.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
@@ -47,5 +48,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-26T02:32:38.445Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-13T08:22:52.988Z"
   }
 }

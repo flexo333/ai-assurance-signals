@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-17T10:30:35.411Z",
   "fetchedAt": "2026-11-26T02:26:51.674Z",
   "status": "summarised",
-  "headline": "UK AISI research on pretraining data filtering for biological AI models",
-  "summary": "The UK AI Security Institute (AISI) investigated whether filtering pretraining data can effectively suppress dual-use capabilities in open-weight protein language models. Findings indicate that while filtering successfully degrades targeted capabilities without impacting general performance, the effect is not a robust safeguard. The suppressed capabilities can be restored at a low cost through fine-tuning, suggesting that data filtering must be combined with other measures like access controls.",
-  "why_it_matters": "Organisations developing or deploying specialised scientific AI models cannot rely on pretraining data filtering alone to mitigate safety risks, as the low cost of capability recovery necessitates additional security layers such as data access controls.",
+  "headline": "UK AISI research on pretraining data filtering for open-weight biological AI models",
+  "summary": "The UK AI Security Institute (AISI) investigated whether filtering pretraining data can effectively suppress specific capabilities in open-weight protein language models. Findings indicate that while filtering can selectively degrade performance on targeted domains like viral proteins without impacting other capabilities, the lost functionality is easily recoverable through fine-tuning at a low cost. Consequently, the report concludes that data filtering is not a standalone safeguard and must be combined with other measures such as data access controls.",
+  "why_it_matters": "Organisations deploying or governing open-weight scientific models cannot rely on pretraining data filtering alone to mitigate dual-use risks, as the targeted capabilities can be cheaply restored by malicious actors using publicly available data.",
   "quotes": [
     {
       "text": "Our findings show that data filtering can suppress a targeted capability in protein language models, without significantly impacting adjacent capabilities. However, it does not constitute a robust safeguard on its own",
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
@@ -34,19 +38,25 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides empirical evidence on the limitations of a commonly proposed safety technique for open-weight models, relevant for AI assurance frameworks.",
+    "significance_reason": "Provides empirical evidence on the limitations of a commonly cited safety technique for open-weight models, directly informing risk management strategies for dual-use AI.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "67f6924f634a184bfe4142383425d4be5a5c22935640d610753178204d65bb53",
     "textChars": 8970,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:30:17.303Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:22:28.413Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

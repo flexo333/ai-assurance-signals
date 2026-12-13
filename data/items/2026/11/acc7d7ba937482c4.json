@@ -10,41 +10,53 @@
   "publishedAt": "2026-11-19T22:54:18.649Z",
   "fetchedAt": "2026-11-25T08:18:14.840Z",
   "status": "summarised",
-  "headline": "Diligent report finds 29% of APAC boards see AI adoption outpacing governance",
-  "summary": "A report by Diligent Institute shows that 29% of surveyed Asia-Pacific governance leaders believe AI adoption is outpacing governance within their organisations. Only 15% of respondents felt very confident in their board's ability to oversee significant risks, citing insufficient time and lack of relevant expertise. Furthermore, 62% of respondents identified digital technology, including AI and data management, as their primary board skills gap.",
-  "why_it_matters": "The findings highlight a critical gap in board-level technical fluency and risk oversight across the region as organisations accelerate AI deployment ahead of formal governance controls.",
+  "headline": "Diligent Institute report highlights APAC board AI governance gaps",
+  "summary": "New research from the Diligent Institute indicates that nearly one-third of Asia-Pacific leaders believe AI adoption is moving faster than organisational governance. The report reveals that while AI deployment is a top priority for over half of surveyed boards, digital technology skills are the most frequently cited gap among directors, and only fifteen percent feel very confident in their risk oversight.",
+  "why_it_matters": "For Australian organisations, these findings underscore the urgent need for boards to bridge digital expertise gaps and map how artificial intelligence is deployed to maintain effective risk oversight.",
   "quotes": [
     {
-      "text": "29% of respondents say AI adoption is ahead of governance.",
+      "text": "nearly one-third of leaders say AI adoption is moving faster than governance",
       "supports": "summary"
     },
     {
-      "text": "Digital technology, including AI and data management, is the most frequently cited board skills gap (62%), more than twice as often as cybersecurity (29%), the second-most cited option.",
+      "text": "Digital technology, including AI and data management, is the most frequently cited board skills gap",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "Provides empirical survey data on board-level AI governance gaps, skills shortages, and unapproved AI tool usage across the APAC region.",
+    "significance": 2,
+    "significance_reason": "Survey findings highlighting regional board oversight challenges and skills gaps in AI governance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.6-flash",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6e13001b6414f886bf49ef6b321c30dd703e836952e4fb8d70aef80a0b665eb8",
     "textChars": 4101,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:27:17.107Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:17:00.717Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

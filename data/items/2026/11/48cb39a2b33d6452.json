@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-23T03:50:25.501Z",
   "fetchedAt": "2026-11-25T08:18:11.321Z",
   "status": "summarised",
-  "headline": "Cisco innovation chief highlights ethics and governance for AI",
-  "summary": "Cisco global innovation officer Dr Guy Diedrich argued at Cisco Live in Melbourne that the rapid advancement of AI makes ethical judgement, philosophy, and the humanities increasingly essential for technical professionals. He stated that setting clear organisational boundaries and guardrails actually gives teams the confidence to innovate faster rather than slowing them down. Diedrich also pointed to Cisco's responsible AI framework, which covers transparency, fairness, accountability, privacy, security, and reliability alongside executive oversight.",
-  "why_it_matters": "Establishing early organisational guardrails and integrating ethical oversight into technical development provides teams with the clarity needed to deploy AI systems securely and rapidly.",
+  "headline": "Cisco innovation chief highlights ethics and governance in AI deployment",
+  "summary": "Cisco global innovation officer Dr Guy Diedrich argued at an event in Melbourne that accelerating AI capabilities require technical professionals to combine engineering skills with grounding in the humanities and ethics. He noted that establishing clear organizational guardrails gives teams the confidence to innovate faster rather than slowing them down. Diedrich pointed to Cisco's responsible AI framework, which covers principles like transparency, fairness, accountability, privacy, security, and reliability alongside executive oversight and incident management.",
+  "why_it_matters": "Establishing clear internal guardrails and ethical boundaries can give technical teams the confidence to innovate more rapidly within safe operational limits.",
   "quotes": [
     {
-      "text": "In his account, setting boundaries before Cisco pursued AI gave teams confidence to move faster because they understood the limits within which they could work.",
+      "text": "He rejected the idea some give that establishing guardrails necessarily slowed innovation. In his account, setting boundaries before Cisco pursued AI gave teams confidence to move faster because they understood the limits within which they could work.",
       "supports": "summary"
     },
     {
-      "text": "He rejected the idea some give that establishing guardrails necessarily slowed innovation.",
+      "text": "In his account, setting boundaries before Cisco pursued AI gave teams confidence to move faster because they understood the limits within which they could work.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,19 +38,23 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Offers industry perspective on internal AI governance frameworks and ethical engineering practices presented at a major event in Melbourne, but introduces no new regulatory or legal obligations.",
+    "significance_reason": "Provides executive commentary and industry perspective on integrating ethics, humanities, and governance guardrails into AI engineering practice, though it announces no new regulations or binding standards.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.1",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "2caf14b9c453e26c0ddebb4afe562fda05f74bdd50ac0ceb58679154e3227e62",
     "textChars": 6425,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:14:06.127Z",
+    "analysedAt": "2026-12-13T08:15:06.268Z",
     "attempts": 1,
     "via": "recheck"
   }

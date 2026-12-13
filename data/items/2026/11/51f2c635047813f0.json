@@ -14,17 +14,24 @@
   "classification": {
     "item_kind": "regulation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 0,
     "significance": 3,
-    "significance_reason": "It details major emerging regulatory frameworks for automated decision-making technologies across major US jurisdictions, setting compliance precedents that may influence global practice.",
+    "significance_reason": "Outlines major upcoming compliance frameworks for automated decision-making technologies across major US states, impacting cross-border AI operations.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "7.4",
+      "6.5"
+    ]
   },
   "grounding": [
     {
@@ -39,12 +46,13 @@
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "0d61a2e4168b9152864e23268a05c0221c69f0314ac85011552aa8d1d2c449c4",
     "textChars": 11050,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:48:17.776Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:16:15.759Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

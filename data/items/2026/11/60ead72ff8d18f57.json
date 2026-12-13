@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-17T13:10:56.402Z",
   "fetchedAt": "2026-11-26T02:26:51.674Z",
   "status": "summarised",
-  "headline": "IAPP launches AI Legal Ethics and Responsibilities Tracker",
-  "summary": "The International Association of Privacy Professionals has released a tracker consolidating guidance, orders, and rules from bar associations and courts regarding AI in legal services. The resource documents key recommendations, emerging legal standards, risks, and professional obligations associated with AI use in legal practices and proceedings. It highlights how the duty of competence increasingly extends to the use of artificial intelligence.",
-  "why_it_matters": "Legal and compliance professionals must account for how professional duties of competence now extend to AI adoption as courts and bar associations establish formal rules for AI-generated evidence and practice.",
+  "headline": "IAPP Launches AI Legal Ethics and Responsibilities Tracker",
+  "summary": "The IAPP has released a tracker consolidating global guidance, orders, and rules from bar associations and judicial bodies regarding AI use in legal services. The resource documents emerging legal standards and professional obligations for lawyers and courts. It aims to address how AI integration aligns with existing ethical duties and the practical steps required for responsible implementation.",
+  "why_it_matters": "Legal professionals must recognise that the duty of competence increasingly encompasses the responsible use of AI, necessitating a proactive approach to managing ethical and professional risks in their practice.",
   "quotes": [
     {
       "text": "The AI Legal Ethics and Responsibilities Tracker consolidates these emerging guidelines, orders and rules, identifying the risks with AI use as well as documenting key recommendations and emerging legal standards and obligations.",
@@ -25,29 +25,37 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "other",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "It provides a useful jurisdictional reference for legal ethics and AI rules, though it is a tracker resource rather than binding regulation.",
+    "significance_reason": "Provides a centralized resource for tracking the evolving legal and ethical standards governing AI in the legal profession.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "698ab1f9a7645383156d769fd4aa3da2212dc00f6e5e7930bc002f9d4c825ae8",
     "textChars": 1864,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:29:53.922Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:21:44.747Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

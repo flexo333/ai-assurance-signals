@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-18T10:00:00.000Z",
   "fetchedAt": "2026-11-25T08:18:19.501Z",
   "status": "summarised",
-  "headline": "Addressing the risk of human disempowerment in AI development",
-  "summary": "The author argues against the 'silent consensus,' a belief that the forfeiture of human primacy to superintelligent machines is inevitable. The essay advocates for maintaining human accountability and control over AI systems, suggesting that developers and users must ensure AI remains a tool that supports rather than replaces human agency. It calls for technical and institutional frameworks that preserve human authority in governance and commerce.",
-  "why_it_matters": "For Australian organisations, this highlights the necessity of embedding human-in-the-loop accountability and robust auditability into AI deployment strategies to prevent the erosion of institutional oversight.",
+  "headline": "The Silent Consensus: The Risk of Forfeiting Human Primacy to AI",
+  "summary": "An essay adapted from a Harvard lecture argues that the technology industry and society are drifting toward a 'silent consensus'—the quiet, unstated assumption that human primacy over commerce and governance will inevitably be forfeited to autonomous AI systems. The author contends that even if alignment and safety challenges are solved, market and economic incentives could lead humans to hand over control of institutions, companies, and decision-making to superhuman systems. The piece calls for openly rejecting this inevitability, maintaining human accountability and agency, and designing technical and legal guardrails to ensure humans retain the steering wheel.",
+  "why_it_matters": "Organisations and policymakers assuring advanced AI must design technical guardrails, audit mechanisms, and accountability structures that preserve human control rather than defaulting to autonomous delegation.",
   "quotes": [
     {
-      "text": "Regardless of the specifics, the common thread that constitutes the silent consensus is the termination of human primacy in the world as we know it.",
+      "text": "The consensus is simply that the forfeiture of human primacy over world affairs is inevitable, or at least that it is very difficult to imagine another vision for a future that is truly robust to superintelligent machines.",
       "supports": "summary"
     },
     {
@@ -25,7 +25,13 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "policy-legislation",
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -33,19 +39,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The essay provides a high-level philosophical and strategic framework for AI governance from a major frontier lab, influencing how organisations should approach long-term AI safety and accountability.",
+    "significance_reason": "Articulates a prominent AI lab insider's perspective on long-term governance risks, human disempowerment, and institutional design for superhuman AI.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ed25b8670ef8ea890f520d3110ddc3f1272b314569c9035a0494c4efa3a4f33e",
     "textChars": 15197,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:32:11.732Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:19:51.736Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

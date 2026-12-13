@@ -1,0 +1,71 @@
+{
+  "id": "7948c39493cbd65e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/teen-development-research-grants",
+  "title": "Funding grants for new research into AI and teen development",
+  "publishedAt": "2026-09-08T09:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:07.029Z",
+  "status": "summarised",
+  "headline": "OpenAI announces $5 million research grant program for AI and teen development",
+  "summary": "OpenAI is providing $5 million in funding for independent research into the effects of generative AI on the social and emotional development of young people aged 13–17. The program seeks to build an evidence base to inform product design, safety interventions, and regulatory policy. Researchers are encouraged to submit proposals covering topics such as emotional well-being, social relationships, and the efficacy of age-appropriate design.",
+  "why_it_matters": "This initiative aims to generate empirical evidence on AI impacts that can directly inform future regulatory approaches and safety standards for AI products used by minors.",
+  "quotes": [
+    {
+      "text": "We want to build a stronger evidence base about the way teens use AI, as well as the impacts of AI on their lives, to inform development of AI products for teens and to help answer major questions facing policymakers and regulators.",
+      "supports": "summary"
+    },
+    {
+      "text": "Preference may be given to research involving ChatGPT, interdisciplinary teams, underrepresented populations or regions, and projects capable of producing clear evidence that can inform near- or medium-term policy and regulatory decisions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-06",
+      "what": "Application submission deadline",
+      "quote": "Submissions are open today through October 6, 2026."
+    },
+    {
+      "date": "2026-11-13",
+      "what": "Notification of selected proposals",
+      "quote": "A panel of internal experts and advisors will review applications on a rolling basis and notify selected proposals on or before November 13, 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The program provides a mechanism for generating evidence that may influence global and local regulatory standards regarding AI safety for minors.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ce60e988ddd935438ce82856e23baa8bde4543936fb3894a6f676cf8c2337ba9",
+    "textChars": 9709,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:27:01.809Z",
+    "attempts": 1
+  }
+}

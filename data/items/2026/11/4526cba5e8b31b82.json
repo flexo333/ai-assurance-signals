@@ -10,41 +10,51 @@
   "publishedAt": "2026-11-20T18:15:15.000Z",
   "fetchedAt": "2026-11-25T08:18:13.753Z",
   "status": "summarised",
-  "headline": "METR report updates AI performance metrics for verifiable and judgment-based tasks",
-  "summary": "The nonprofit METR has updated its time horizon plot, which tracks AI performance by comparing model capabilities against human-timed tasks. While frontier models continue to double their performance on verifiable tasks like coding every four months, they struggle with tasks requiring human judgment. The updated report incorporates more open-ended tasks to better assess AI's potential in research and development.",
-  "why_it_matters": "Organisations relying on AI for complex research or decision-making must recognise that current performance gains in verifiable tasks do not necessarily translate to high-level judgment, necessitating human oversight for critical evaluation design.",
+  "headline": "METR updates AI time horizon plot to test open-ended and judgment tasks",
+  "summary": "AI evaluation nonprofit METR has updated its time horizon plot to include open-ended tasks and tasks requiring judgment, such as designing AI evaluations and scoring philosophical arguments. While frontier models excel at verifiable tasks like coding, the report indicates they currently fall short of human performance on these harder-to-verify tasks. Researchers note that evaluating models on open-ended tasks remains difficult and expensive, making it challenging to extrapolate future trends in automating AI research and development.",
+  "why_it_matters": "Organisations assuring AI must look beyond easily verifiable benchmarks like coding to evaluate how frontier models handle open-ended tasks and judgment.",
   "quotes": [
     {
-      "text": "frontier AI models are doubling their performance on measurable tasks every four months.",
+      "text": "The updated plot adds more tasks—some that are estimated to take humans far longer than those in the original suite, and others that are more open-ended.",
       "supports": "summary"
     },
     {
-      "text": "Not one of the AI-designed evaluations was good enough for METR employees to consider it useful for their research.",
+      "text": "“We’re at the point where AI evaluations need to get more creative,” says Sayash Kapoor, a computer scientist and incoming professor at UC Berkeley.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "standards-frameworks",
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The report provides a critical methodology for benchmarking AI capabilities, which is essential for organisations developing internal AI assurance frameworks.",
+    "significance_reason": "Introduces new evaluation methodology for open-ended AI capabilities, directly addressing limitations in current frontier model testing.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
-    "sourceSha256": "177904ae37251136ff1ebe6f17ff01c74a716b659f263767b22fc2d3f26e0ff3",
-    "textChars": 4000,
-    "textSource": "feed",
-    "extractMethod": "http-403",
-    "analysedAt": "2026-11-25T08:25:54.989Z",
-    "attempts": 1
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "96605e52673749b20fd714ba00bb14960f26152c96341c522d6217e7753ba1bc",
+    "textChars": 7719,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:16:10.347Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

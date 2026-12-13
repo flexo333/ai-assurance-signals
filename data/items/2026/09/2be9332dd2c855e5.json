@@ -1,0 +1,61 @@
+{
+  "id": "2be9332dd2c855e5",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-gov-2026-09-18.html",
+  "title": "Opening Statement to the House of Representatives Standing Committee on Economics",
+  "publishedAt": "2026-09-17T23:30:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.487Z",
+  "status": "summarised",
+  "headline": "RBA notes global AI boom contributing to inflation and technology pricing pressures",
+  "summary": "In his opening statement to the House of Representatives Standing Committee on Economics, the Reserve Bank of Australia Governor noted that the global artificial intelligence boom is driving stronger growth in AI supply chain economies and higher global prices for supply-constrained AI technologies. The RBA also highlighted stakeholder submissions from its payments regulation review that raised issues regarding agentic commerce and mobile wallets, alongside ongoing work on financial innovation and tokenisation.",
+  "why_it_matters": "Australian financial regulators are factoring global AI adoption and emerging payment technologies like agentic commerce into macroeconomic assessments and regulatory reviews, requiring supervised institutions to monitor technology-driven supply and cost pressures.",
+  "quotes": [
+    {
+      "text": "Global cost pressures have increased – the Middle East conflict, the AI boom and extreme weather events are contributing to upward pressure on a range of energy, agricultural and technology-related prices.",
+      "supports": "summary"
+    },
+    {
+      "text": "The global AI boom is driving stronger growth in economies that are key parts of the AI supply chain. It is also driving higher global prices for some AI-related technologies that are supply constrained.",
+      "supports": "summary"
+    },
+    {
+      "text": "In the submissions, stakeholders frequently raised issues relating to mobile wallets, three-party card schemes, account-to-account payments and agentic commerce.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides official central bank commentary on AI's macroeconomic impacts and payments landscape implications in Australia, though without new binding AI regulations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "eb1e412972d177d53e180171312e59086997399de377a03e0c121dc6e133cb62",
+    "textChars": 16021,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:22.693Z",
+    "attempts": 1
+  }
+}

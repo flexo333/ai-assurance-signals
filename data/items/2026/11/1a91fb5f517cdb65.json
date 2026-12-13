@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-19T16:32:52.250Z",
   "fetchedAt": "2026-11-25T23:34:02.392Z",
   "status": "summarised",
-  "headline": "Tracking AI use and meeting GDPR obligations effectively",
-  "summary": "Organisations must decide whether to track AI use at the tool, category, or individual use-case level to manage personal data risks under the GDPR. A practical middle ground is using predefined AI scenarios to group similar activities and risks under common rules. This approach avoids administrative overburden while ensuring compliance depends on the context and purpose of data processing.",
-  "why_it_matters": "Organisations deploying AI that processes personal data can streamline compliance by structuring governance around predefined AI scenarios rather than individual use cases, balancing administrative burden with regulatory obligations.",
+  "headline": "Managing AI use and GDPR compliance through defined operational scenarios",
+  "summary": "Organisations processing personal data with AI must determine whether to record and approve usage at the tool, category or individual use case level. To balance regulatory compliance with adoption speed, organisations can use predefined AI scenarios to group similar activities and risks under common rules. This middle-ground approach allows activities like general administrative support to be governed collectively without requiring separate approvals for each action.",
+  "why_it_matters": "Organisations striving to meet privacy obligations can streamline their governance frameworks by grouping AI deployments into risk-based scenarios rather than assessing every individual use case.",
   "quotes": [
     {
-      "text": "An AI scenario is a predefined set of AI-supported activities with similar characteristics and risks, governed by common rules.",
+      "text": "To manage the associated risks and meet EU General Data Protection Regulation requirements effectively, organizations need to decide at what level AI use should be recorded and approved: at the level of the AI tool or system, categories of use or individual use cases.",
       "supports": "summary"
     },
     {
@@ -27,26 +27,34 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Offers practical compliance commentary on aligning AI tracking with data protection law, relevant for general governance practice.",
+    "significance_reason": "Provides practical commentary on aligning AI governance with GDPR obligations, useful for privacy and compliance professionals.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "0559cccbbb076b44ae02af2615490588c6c6e223b347eae6a61fdf5ff54685f0",
     "textChars": 1744,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:49:19.950Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:17:42.127Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

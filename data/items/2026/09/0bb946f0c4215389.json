@@ -1,0 +1,60 @@
+{
+  "id": "0bb946f0c4215389",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-chatgpt-financial-services",
+  "title": "Introducing ChatGPT for Financial Services",
+  "publishedAt": "2026-09-10T07:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:03.108Z",
+  "status": "summarised",
+  "headline": "OpenAI Launches ChatGPT for Financial Services with Enterprise Controls",
+  "summary": "OpenAI has introduced ChatGPT for Financial Services, a tailored enterprise product combining financial data providers with reasoning capabilities and administrative governance controls. Developed with design partners including Morgan Stanley and Evercore, the tool provides built-in premium data, citations, role-based access, and workspace logging. It features security options such as encryption, non-training data default policies, and administrative management of templates and data connections.",
+  "why_it_matters": "Financial institutions adopting enterprise AI tools must ensure that security configurations, access controls, and compliance logging align with stringent regulatory obligations regarding client confidentiality and data protection.",
+  "quotes": [
+    {
+      "text": "ChatGPT for Financial Services builds on ChatGPT Enterprise’s SAML SSO, SCIM provisioning, and role-based access controls.",
+      "supports": "summary"
+    },
+    {
+      "text": "Protecting material non-public information and client confidentiality is critical for financial institutions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It represents a vendor product launch tailored for financial institutions with built-in security and governance controls, but lacks specific regulatory mandates or localized compliance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "dd624a54de7ec04a7d2a62d040e2155a23073be0795d74f69e1d8581e2d67643",
+    "textChars": 8530,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:40.997Z",
+    "attempts": 1
+  }
+}

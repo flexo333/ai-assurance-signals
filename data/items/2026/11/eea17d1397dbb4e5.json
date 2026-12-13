@@ -10,28 +10,29 @@
   "publishedAt": "2026-11-23T14:22:33.000Z",
   "fetchedAt": "2026-11-25T23:34:01.481Z",
   "status": "summarised",
-  "headline": "Governing with agentic AI: OECD working group on public sector AI agents",
-  "summary": "An OECD Working Group on Agentic AI in Government has been established under the E-Leaders network to examine how public sector bodies can maintain standards of safe and trustworthy AI as systems gain autonomy. Authored by officials from Australia, Canada, Estonia, Israel, Japan, Korea, the UK and Singapore, the report details potential public sector use cases, governance implications, and international regulatory approaches. It highlights how agentic systems differ from traditional generative AI by breaking down tasks and pursuing complex objectives with minimal supervision.",
-  "why_it_matters": "Australian organisations and public agencies deploying autonomous AI agents must build governance and technical controls into systems from the start rather than relying on broad principles or after-the-fact reviews.",
+  "headline": "Governing with agentic AI: OECD Working Group on Agentic AI in Government",
+  "summary": "The OECD has established a Working Group on Agentic AI in Government under the E-Leaders group to examine the governance implications of deploying autonomous AI systems in the public sector. The initiative brings together officials from multiple countries to address how governments can maintain safety, security and trust as AI systems move from answering questions to acting autonomously. The report reviews emerging approaches across jurisdictions including Australia, Canada, Estonia, Singapore and Israel.",
+  "why_it_matters": "As governments adopt agentic AI for public services and bureaucratic processes, organisations must build governance and technical controls into systems from the start to manage risks around autonomous actions and ensure meaningful human oversight.",
   "quotes": [
     {
       "text": "Agentic AI raises new questions about how governments can maintain standards of safe, secure and trustworthy AI while machines act on their behalf.",
       "supports": "summary"
     },
     {
-      "text": "That is why governments have a higher duty than the private sector to explain, justify and correct the actions they take.",
-      "supports": "summary"
-    },
-    {
-      "text": "Australia’s addendum to its AI technical standard keeps the standard’s existing criteria and adds agent-specific practices across the AI lifecycle, with an emphasis on human oversight, auditable logs and the ability to halt or roll back an agent’s actions.",
+      "text": "Once an AI system can initiate actions, such as updating records or triggering processes, governance cannot rely only on broad principles or after-the-fact review alone. It has to be built into the system from the start.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "jurisdictions": [
+      "INTL",
+      "AU",
+      "CA"
+    ],
+    "theme": "international",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -39,19 +40,25 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Outlines emerging international public sector governance approaches for agentic AI, featuring direct contributions from the Australian Digital Transformation Agency.",
+    "significance_reason": "Establishes an international OECD working group on agentic AI in government with direct input from Australian representation, highlighting public sector governance frameworks and technical controls.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "119d3fcf953dc701f68568dfb395166ff6508b11b11a91f602c476066ef2ad00",
     "textChars": 14196,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:47:52.358Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:14:29.476Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

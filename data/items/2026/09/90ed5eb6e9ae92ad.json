@@ -1,0 +1,61 @@
+{
+  "id": "90ed5eb6e9ae92ad",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-gov-2026-09-22.html",
+  "title": "Fireside Chat at the Committee for Economic Development of Australia (CEDA)",
+  "publishedAt": "2026-09-22T03:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.487Z",
+  "status": "summarised",
+  "headline": "RBA Governor on AI productivity, sequencing, and economic risks",
+  "summary": "Reserve Bank of Australia Governor Michele Bullock discussed the economic implications of artificial intelligence at a CEDA event. She noted that while AI is viewed as a major hope for future productivity growth, it is currently contributing to excess demand ahead of any supply-side impacts. The RBA is monitoring these developments through its business liaison program to identify early indicators of productivity changes.",
+  "why_it_matters": "Organisations deploying AI should note that the RBA's liaison program is actively tracking AI adoption as a leading economic indicator, while structural shifts in employment and productivity could influence macroeconomic conditions and monetary policy settings.",
+  "quotes": [
+    {
+      "text": "AI is the great white hope to improve productivity. When I talk to colleagues around the world about this, I think everyone thinks that, but I think everyone also agrees that there are very few signs yet that AI is actually influencing the supply side of the economy.",
+      "supports": "summary"
+    },
+    {
+      "text": "Leading indicators, I think the place that we are looking for it most is through our liaison program.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides official central bank perspective on AI's macroeconomic impacts, productivity potential, and labour market implications in Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "40ccbec069a10a1f21e6b963b8a2039bd08ff51db3fd57fbec350c823e2635c9",
+    "textChars": 20001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:08.743Z",
+    "attempts": 2
+  }
+}

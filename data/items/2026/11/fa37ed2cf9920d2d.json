@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-23T12:18:36.000Z",
   "fetchedAt": "2026-11-25T08:18:10.036Z",
   "status": "summarised",
-  "headline": "Regulating AI Companionship: Lessons from Virtual Romance Design",
-  "summary": "An opinion piece discusses the portrayal of virtual romance and relationship mechanics in the upcoming video game Grand Theft Auto VI, comparing them to concerns surrounding AI companions and artificial intimacy. While noting that the game features scripted interactions rather than open-ended AI, the author examines how engagement optimization and transactional affection mechanics parallel commercial AI companion apps. The article argues that regulation should target specific harmful design features—such as emotional pressure tactics and engagement-driven monetization—rather than implementing blanket bans on the technology.",
-  "why_it_matters": "Policymakers and compliance professionals debating the regulation of AI companions should focus on deceptive design features and engagement-maximising mechanics rather than enforcing blanket bans.",
+  "headline": "Regulating AI Companions: Lessons from Video Game Design",
+  "summary": "This commentary examines artificial intimacy and digital companionship through the lens of video game mechanics in Grand Theft Auto VI. It contrasts open-ended AI companions that simulate reciprocal relationships with scripted fictional characters, while noting that transactional engagement mechanics parallel those found in commercial AI apps. The author argues that regulatory efforts should avoid blanket bans and instead target specific harmful design features such as engagement maximization and emotional pressure.",
+  "why_it_matters": "Policymakers and compliance professionals considering restrictions on virtual romance should focus on specific manipulative design features rather than imposing blanket bans on artificial intimacy technologies.",
   "quotes": [
     {
-      "text": "As we debate whether and how to regulate AI companionship, the lesson here is not to target an entire class of technology.",
+      "text": "Governments are also increasingly concerned about the risks of AI companionship, particularly for minors. China has prohibited AI companions for underage users. In the United States, several states have passed laws restricting or banning AI companions.",
       "supports": "summary"
     },
     {
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "CN"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 1,
-    "significance_reason": "General commentary on virtual relationships and AI companion regulation offering qualitative perspectives rather than binding policy or direct regulatory updates.",
+    "significance_reason": "An opinion piece offering general commentary on AI companionship regulation and game design, with no binding regulatory effect.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.3",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "2c93394544437a97ed03ce747352d65a1a3cd2c261ec30cd8ac4b9afbc99affd",
     "textChars": 5832,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:13:52.103Z",
+    "analysedAt": "2026-12-13T08:14:51.912Z",
     "attempts": 1,
     "via": "recheck"
   }

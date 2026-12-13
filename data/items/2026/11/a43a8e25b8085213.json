@@ -38,7 +38,16 @@
     "significance_reason": "Provides insights into global regulatory expectations and enforcement priorities regarding AI, privacy, and data training from major data protection authorities including the Australian Privacy Commissioner.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
+    "jurisdictions": [
+      "INTL",
+      "AU",
+      "CA"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -49,5 +58,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-25T23:52:08.069Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-13T08:19:46.625Z"
   }
 }

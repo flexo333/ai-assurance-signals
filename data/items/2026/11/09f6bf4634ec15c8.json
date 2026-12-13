@@ -11,9 +11,9 @@
   "publishedAt": "2026-11-18T00:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:20.347Z",
   "status": "summarised",
-  "headline": "ASIC 2027 enforcement priority targets poorly implemented AI systems",
-  "summary": "The Australian Securities and Investments Commission announced its 2027 enforcement priorities, establishing consumer harm from poorly implemented technologies, including AI and automated systems, as a key regulatory focus. ASIC emphasised that while artificial intelligence, automated decision-making and chatbots may improve financial service delivery, they do not alter a firm's legal obligations. The regulator will target poorly designed or inadequately supervised systems that produce misleading information, make inappropriate decisions or block customer support access.",
-  "why_it_matters": "Australian financial institutions deploying AI and automated systems must ensure rigorous oversight and governance, as inadequate supervision leading to misleading outcomes or poor customer support will directly attract ASIC enforcement scrutiny.",
+  "headline": "ASIC identifies poorly implemented AI and automated systems as a 2027 enforcement priority",
+  "summary": "The Australian Securities and Investments Commission (ASIC) has announced its 2027 enforcement priorities, explicitly including consumer harm arising from poorly implemented technologies, such as AI and automated systems. The regulator stated that while these technologies may improve financial services, they do not alter a firm's existing legal obligations. ASIC will focus its scrutiny on inadequately supervised systems that produce misleading information, make inappropriate decisions, or hinder customer access to support.",
+  "why_it_matters": "Financial institutions must ensure that their AI and automated systems are subject to robust oversight and human review, as ASIC has signalled it will actively target systems that fail to meet legal standards for consumer protection and complaint handling.",
   "quotes": [
     {
       "text": "Our fourth priority concerns consumer harm arising from poorly implemented technologies, including AI and automated systems.",
@@ -22,12 +22,19 @@
     {
       "text": "Artificial intelligence, automated decision-making, and chatbots may improve the delivery of financial services, but do not alter a firm’s legal obligations.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "ASIC will focus on poorly designed or inadequately supervised systems that produce misleading information, make inappropriate decisions or prevent customers from accessing effective support and assistance.",
+      "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,19 +43,25 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "ASIC formally establishing consumer harm from poorly implemented AI and automated systems as a core 2027 enforcement priority signals direct regulatory scrutiny for financial services deploying these technologies.",
+    "significance_reason": "ASIC has formally elevated AI and automated system implementation to a specific enforcement priority for the 2027 calendar year, signalling increased regulatory scrutiny for financial institutions.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "f63b7ec034eee6d184a9278428c6da986af3fb0e218514e033e2fbc64ee1e900",
     "textChars": 19654,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:15:06.150Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:20:48.295Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

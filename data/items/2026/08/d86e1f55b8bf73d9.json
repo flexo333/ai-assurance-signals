@@ -1,0 +1,60 @@
+{
+  "id": "d86e1f55b8bf73d9",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-dg-2026-08-19.html",
+  "title": "Fireside Chat at the Queensland Futures Institute Annual Regions Summit",
+  "publishedAt": "2026-08-19T02:45:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.003Z",
+  "status": "summarised",
+  "headline": "RBA Deputy Governor notes AI-driven global economic boom as an inflationary risk",
+  "summary": "The Reserve Bank of Australia (RBA) has identified the global AI and technology sector boom as a significant upside risk to inflation. Deputy Governor Andrew Hauser noted that increased demand in these sectors, particularly for components like memory, is contributing to inflationary pressures from overseas. The RBA is monitoring these developments closely as it balances interest rate settings against inflation, labour market conditions, and household spending.",
+  "why_it_matters": "For Australian organisations, the RBA's explicit identification of the global AI boom as an inflationary risk highlights that AI adoption is no longer just a technical or operational consideration, but a factor influencing national macroeconomic policy and interest rate trajectories.",
+  "quotes": [
+    {
+      "text": "there’s an extraordinarily boom going on in the global economy, in AI and the tech sector, and particularly in trading partners that we have. Anyone who has tried to buy a laptop recently will know that the price of memory has gone up sharply. That threatens inflation from overseas",
+      "supports": "summary"
+    },
+    {
+      "text": "If those upside risks to inflation crystallise and we don’t see inflation coming down we will, and we’ll have to, raise interest rates again and we’ll do so.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The RBA has formally identified the global AI boom as a macroeconomic risk factor that could influence future monetary policy decisions, including interest rate adjustments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c6627e1bdc7d16732cce2f665b3a5f1d4b6e051b0d06ea87005451678184fd55",
+    "textChars": 19998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:27:29.144Z",
+    "attempts": 1
+  }
+}

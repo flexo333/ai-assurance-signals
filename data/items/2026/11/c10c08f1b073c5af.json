@@ -10,48 +10,55 @@
   "publishedAt": "2026-11-19T14:22:33.000Z",
   "fetchedAt": "2026-11-25T23:34:02.392Z",
   "status": "summarised",
-  "headline": "OECD and Southeast Asian nations focus on practical AI governance implementation",
-  "summary": "The OECD and Southeast Asian partner countries held dialogues to transition from defining AI principles to practical implementation and policy coordination. Discussions highlighted challenges such as language and cultural relevance, compute capacity constraints, and operationalising risk management frameworks. Regional initiatives are adapting AI systems to local contexts and building capabilities for testing, evaluation, and safety.",
-  "why_it_matters": "Organisations must move beyond high-level principles to operationalise risk management and address local context, testing, and evaluation challenges when deploying AI.",
+  "headline": "Making AI governance work in Southeast Asia: OECD dialogue",
+  "summary": "An OECD report details AI governance dialogues across Southeast Asia, highlighting practical implementation challenges, safety frameworks, and the need to move from principles to action. Countries are addressing language and cultural relevance, compute capacity constraints, and sector-specific uses in education and healthcare. Regional cooperation is expanding through ongoing workshops supported by Japan and the United Kingdom.",
+  "why_it_matters": "Organisations operating across or within Southeast Asia must adapt AI systems to local linguistic and cultural contexts while navigating practical assurance tools like Singapore's AI Verify and the Hiroshima AI Process Reporting Framework.",
   "quotes": [
-    {
-      "text": "The OECD AI Policy Toolkit is a practical resource that helps governments map their AI policy landscape, identify priorities, and draw on concrete international experience to inform policy design and implementation.",
-      "supports": "summary"
-    },
     {
       "text": "A clear message emerges from these exchanges: the real challenge is no longer defining principles but making them work in practice.",
       "supports": "summary"
     },
     {
-      "text": "Across these examples, outcomes are shaped less by the technology itself than by how it is embedded, monitored and combined with existing institutional arrangements, governance processes and service delivery systems over time.",
+      "text": "Singapore has taken an approach that builds on existing legislation, complemented by voluntary guidance and assurance tools such as AI Verify , alongside ongoing testing.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "SG",
+      "JP",
+      "INTL"
+    ],
     "theme": "international",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Outlines regional international cooperation and practical implementation toolkits for AI governance across Southeast Asia.",
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Provides a useful regional overview of AI governance and assurance initiatives in Southeast Asia, but primarily summarises policy discussions and toolkits rather than introducing new binding laws.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.3",
+      "6.5",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "71951df896c0fefb4f0bda6ac629ded7b906156fe3f85fd456c490ac1d0446d6",
     "textChars": 10578,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:49:32.539Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:18:05.152Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

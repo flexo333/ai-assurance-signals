@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-23T03:14:58.402Z",
   "fetchedAt": "2026-11-25T08:18:11.961Z",
   "status": "summarised",
-  "headline": "Cisco study identifies trust as a key factor for Australian AI adoption",
-  "summary": "A Cisco study of 25 Australian organisations highlights that trust, built through evidence and safeguards, is essential for scaling AI adoption. The research suggests that organisations must move beyond simple AI assistance to more autonomous actions by establishing clear accountability and monitoring frameworks. It emphasises that successful adoption requires employees to maintain a critical approach to AI outputs rather than accepting them blindly.",
-  "why_it_matters": "For Australian organisations, the report underscores that effective AI governance requires moving beyond usage metrics to measuring whether employees appropriately challenge AI outputs and operate within defined, bounded autonomy.",
+  "headline": "Cisco study examines role of trust and governance in Australian AI adoption",
+  "summary": "A Cisco study drawing on 25 Australian organisations examines how trust, evidence, and safeguards determine the level of responsibility and autonomy granted to AI systems. The research highlights approaches used by companies like Flight Centre, Culture Amp, Funlab, and AustralianSuper to build confidence through training, cross-departmental sharing, and measured oversight. It identifies key risks to trust, including privacy breaches, incorrect outputs, and opaque decision-making, while noting that many organisations require infrastructure and governance upgrades for more autonomous AI.",
+  "why_it_matters": "Organisations must calibrate employee trust to avoid blind reliance on AI while establishing rigorous boundaries, monitoring, and accountability before granting systems greater autonomy.",
   "quotes": [
     {
-      "text": "Its central argument is that trust grows through experience, evidence and safeguards. Those foundations help determine whether organisations are comfortable moving from relatively simple assistance into more consequential decisions and autonomous actions.",
+      "text": "Research with 25 Australian organisations finds that visible results, clear accountability, and people willing to challenge AI help determine how much responsibility it can take on.",
       "supports": "summary"
     },
     {
@@ -25,7 +25,12 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "news-commentary",
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -33,19 +38,25 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides qualitative insights into how Australian organisations are practically managing AI risks and scaling adoption.",
+    "significance_reason": "Provides practical insights from Australian organisations on AI governance, trust, and autonomy limits, though it reports qualitative study findings rather than new regulation.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.1",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "bc77f655a6b63f10534fc2e4a52bad9917b0cde24f6f04fa1d61291b6d4487a1",
     "textChars": 5720,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:22:59.159Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:15:10.477Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

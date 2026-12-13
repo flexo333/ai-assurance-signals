@@ -1,0 +1,66 @@
+{
+  "id": "e80312ced00a18ef",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/distillation-defenses",
+  "title": "Strengthening our defenses against distillation attacks",
+  "publishedAt": "2026-10-12T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.486Z",
+  "status": "summarised",
+  "headline": "Anthropic implements new technical defenses against AI distillation attacks",
+  "summary": "Anthropic has deployed a multi-layered defense system to prevent the illicit extraction of its models' internal reasoning processes, known as distillation. The measures include restricting the ability to edit prior context, implementing a two-stage classifier to detect extraction attempts, and enforcing stricter usage limits on suspicious accounts. These interventions have reportedly reduced the volume of extracted reasoning data by 90 to 99%.",
+  "why_it_matters": "Organisations deploying frontier AI models must implement robust technical controls to prevent the unauthorized extraction of model capabilities, which can otherwise be used to bypass safety safeguards and facilitate malicious activities.",
+  "quotes": [
+    {
+      "text": "Early evidence suggests that these methods have reduced the amount of data harvested by distillers by around 90 to 99%.",
+      "supports": "summary"
+    },
+    {
+      "text": "Preventing distillation is important both for our national security and for ensuring that powerful models, especially publicly available ones, are released with adequate safeguards.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-31",
+      "what": "Date after which new API accounts are subject to preserved thinking restrictions",
+      "quote": "With Claude Fable 5.1 and Claude Opus 5.5, we introduced preserved thinking , a measure that prevents new API accounts (those created on or after August 31, 2026) from editing Claude’s prior context."
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates advanced technical controls for model security and IP protection that are becoming standard for frontier model developers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1a68978a86b2449e37f447fd1c2f043fe81bc2089487f41a03b76ccb04ab882a",
+    "textChars": 12603,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:24:27.015Z",
+    "attempts": 1
+  }
+}

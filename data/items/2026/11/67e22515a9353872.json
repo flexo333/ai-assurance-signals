@@ -42,7 +42,15 @@
     "significance_reason": "The EU's comprehensive digital rulebook updates, including specific provisions for AI chatbot interactions, set a notable precedent for global AI governance and digital regulation.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "1.1",
+      "6.5"
+    ],
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ]
   },
   "provenance": {
     "model": "models/gemini-2.5-flash",
@@ -53,5 +61,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-25T23:50:14.229Z",
     "attempts": 2
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-13T08:18:19.514Z"
   }
 }

@@ -1,0 +1,58 @@
+{
+  "id": "2b1d3d3d155808ba",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-ag-2026-10-19.html",
+  "title": "Fireside Chat at the Commonwealth Bank's Global Markets Conference",
+  "publishedAt": "2026-10-18T23:05:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.486Z",
+  "status": "summarised",
+  "headline": "RBA Assistant Governor discusses AI's role in global economic resilience and neutral rates",
+  "summary": "The Reserve Bank of Australia's Assistant Governor, Christopher Kent, identified AI as a significant factor supporting global economic growth and resilience. He noted that AI-driven investment and expectations of future productivity growth are contributing to upward pressure on neutral interest rates. The RBA is monitoring these developments as part of its assessment of global financial conditions and monetary policy settings.",
+  "why_it_matters": "For Australian financial institutions, the RBA's focus on AI as a structural driver of neutral interest rates and capital expenditure cycles highlights the need for organisations to account for AI-related macroeconomic shifts in their long-term risk and investment planning.",
+  "quotes": [
+    {
+      "text": "And the most obvious one is everything to do with AI. So if it was not for AI, maybe global growth would not have been nearly as strong as it has been.",
+      "supports": "summary"
+    },
+    {
+      "text": "And some of that is fiscal, a lack of fiscal savings and spending more broadly, which a lot of that is AI and investment and the prospect of future productivity growth.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The RBA's public acknowledgement of AI as a key macroeconomic driver influencing neutral interest rates and capital expenditure cycles is a notable development for financial sector governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4a6c0a735c9b1185433483157b85d81512bd04cca0565d9645a54b47035a7c5c",
+    "textChars": 19995,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:24:16.446Z",
+    "attempts": 1
+  }
+}

@@ -36,7 +36,8 @@
     "significance_reason": "The program provides a framework for academic data governance and access to frontier models, though it is not a regulatory or policy development.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
@@ -47,5 +48,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-26T02:33:58.418Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-13T08:23:29.908Z"
   }
 }

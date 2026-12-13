@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-17T16:16:36.449Z",
   "fetchedAt": "2026-11-26T02:26:51.674Z",
   "status": "summarised",
-  "headline": "The gap between legal responsibility and technical visibility in AI systems",
-  "summary": "When AI-assisted decisions are challenged, organizations face a disconnect between who holds legal duty and who possesses the technical evidence to reconstruct how a decision was made. Because AI outcomes emerge from complex supply chains involving multiple vendors, models, and data sources, critical configuration and version records are often missing.",
-  "why_it_matters": "Organizations deploying AI must implement robust vendor management and logging practices to capture model versions, prompts, and configurations, otherwise they cannot meet their accountability obligations when outcomes are contested.",
+  "headline": "Addressing the Gap Between Legal Responsibility and AI Technical Visibility",
+  "summary": "AI-assisted decisions often involve complex chains of models, data sources, and third-party suppliers, making it difficult to reconstruct how a specific outcome was reached. While legal frameworks increasingly assign responsibility to organisations, these entities often lack the necessary technical evidence to explain decisions. The absence of comprehensive version records and change logs for AI systems complicates accountability when outcomes are challenged.",
+  "why_it_matters": "Organisations must recognise that legal accountability for AI decisions requires robust technical documentation and audit trails that extend beyond simple input-output logging to include model versions, configurations, and surrounding logic.",
   "quotes": [
     {
       "text": "The organization that must explain a decision often does not hold the evidence it needs to do so.",
@@ -27,27 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Highlights a critical operational and governance challenge regarding accountability and auditability in complex AI supply chains.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights a critical operational and governance challenge in AI accountability that is relevant to all organisations deploying AI systems.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "0b51bcbea9514e6076e3e8475fd88b629e5842ced4c2629e2f40397b162decb7",
     "textChars": 1897,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:29:49.004Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:21:37.792Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

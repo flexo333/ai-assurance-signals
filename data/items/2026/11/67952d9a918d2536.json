@@ -39,7 +39,14 @@
     "significance_reason": "Provides a technical blueprint for implementing security controls in agentic AI systems, which is a critical area for enterprise risk management.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
+    "jurisdictions": [
+      "INTL"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
@@ -50,5 +57,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-25T08:32:36.447Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-13T08:20:09.351Z"
   }
 }

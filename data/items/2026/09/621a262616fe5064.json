@@ -1,0 +1,62 @@
+{
+  "id": "621a262616fe5064",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-ag-2026-09-14.html",
+  "title": "Fireside Chat at the Regional Australia Institute's Regions Rising National Summit",
+  "publishedAt": "2026-09-14T02:30:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.487Z",
+  "status": "summarised",
+  "headline": "RBA discusses AI boom, investment impacts, and productivity challenges",
+  "summary": "Reserve Bank of Australia Assistant Governor Sarah Hunter discussed the economic impacts of the global artificial intelligence boom during a regional summit. She noted that AI-related data centre investments are boosting business investment and driving up consumer electronics prices through chip demand. Hunter also discussed the relationship between AI, productivity growth, and economic uncertainty.",
+  "why_it_matters": "Understanding how global AI adoption influences inflation, capital expenditure, and productivity helps Australian organisations anticipate macroeconomic conditions and monetary policy pressures.",
+  "quotes": [
+    {
+      "text": "Business investment is actually picking up a bit, but partly that's an AI data centre story.",
+      "supports": "summary"
+    },
+    {
+      "text": "The AI boom is being part of that. Anyone who's bought a new iPhone recently might have noticed that the price went up quite a bit. That's actually true for consumer electronics more generally, and that's directly related to the AI boom.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides central bank perspective on macroeconomic and inflationary impacts of the AI boom, though without specific regulatory or governance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "28db9b637d5bbbe2b09aaefa1843e3b462596badc58f448428ec463f82c2a667",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:31.837Z",
+    "attempts": 1
+  }
+}

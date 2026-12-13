@@ -1,0 +1,64 @@
+{
+  "id": "f63a3802bb2583bb",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-gov-2026-07-28.html",
+  "title": "Monetary Policy in an Era of Shocks",
+  "publishedAt": "2026-07-28T03:05:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.004Z",
+  "status": "summarised",
+  "headline": "RBA notes business investment driven by data centres and AI",
+  "summary": "In a speech on monetary policy and supply shocks, RBA Governor Michele Bullock noted that business investment has been stronger than expected, largely driven by investment in data centres. The RBA is also closely watching business investment in new technologies, including artificial intelligence, while noting that considerable uncertainty remains about the size and timing of their effects. Meanwhile, productivity growth remains persistently weak, posing a fundamental challenge for the Australian economy.",
+  "why_it_matters": "As Australian businesses increase technology investments in data centres and artificial intelligence to boost productivity, organisations must navigate ongoing uncertainty around the timing and operational impacts of these deployments.",
+  "quotes": [
+    {
+      "text": "Business investment has been stronger than expected, largely driven by investment in data centres.",
+      "supports": "summary"
+    },
+    {
+      "text": "One element of this that we’re watching closely is investment in new technologies, including artificial intelligence. Considerable uncertainty remains about the size and timing of these effects.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-11",
+      "what": "August Statement on Monetary Policy release",
+      "quote": "As usual, we’ll provide a more fulsome update of how things are playing out across the economy, and what that means for the outlook, in the August Statement on Monetary Policy , to be released on 11 August 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "The Reserve Bank of Australia speech makes a passing reference to AI as a factor in business investment and productivity discussions, with no specific regulatory guidance or governance mandates for AI.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "483ccd0f90fa284fe4f7d083d7575bb4b974f5fb094370681de257d5d00e59ca",
+    "textChars": 19996,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:28:07.841Z",
+    "attempts": 1
+  }
+}

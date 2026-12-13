@@ -9,12 +9,28 @@
   "title": "Video interview: Atturra's Stephen Kowal and Brett Auton on Scholarion going Gold, going global and the AI relief teacher",
   "publishedAt": "2026-11-18T07:36:41.740Z",
   "fetchedAt": "2026-11-25T23:34:04.673Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Atturra releases Gold version of Scholarion student platform",
+  "summary": "Atturra has launched the Gold version of Scholarion, its student information system built on Microsoft Dynamics 365, following development accelerated by AI tools. The platform is designed to simplify school administration and reduce manual workloads for teachers, with initial deployments proven at Brisbane Grammar School. Atturra is focusing on Australian adoption before considering international expansion.",
+  "why_it_matters": "Organisations adopting enterprise AI platforms must balance productivity gains in software development with rigorous testing and practical community feedback before scaling deployment.",
+  "quotes": [
+    {
+      "text": "Atturra hosted a lunch in Sydney today for the launch of the Gold version of Scholarion , its student information system built on Microsoft Dynamics 365.",
+      "supports": "summary"
+    },
+    {
+      "text": "We've used AI where it naturally fits best in terms of trying to increase some productivity to get that through. But at the end of the day, it's got to get in the hands of the people. And it's got to be right for them,",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
-    "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
     "audiences": [
       "practitioners",
       "risk-compliance",
@@ -22,35 +38,21 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Demonstrates practical AI integration and accelerated software development in an Australian enterprise deployment, but represents a commercial product release rather than a major regulatory shift.",
+    "significance_reason": "Demonstrates practical enterprise software development acceleration using AI in an Australian education context, but represents a commercial product deployment rather than a regulatory or systemic governance shift.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "b104c8485686feb85955c060b8821342870872e5c6e22f3e40f3faeab019c221",
     "textChars": 16231,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:52:15.130Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:20:14.078Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

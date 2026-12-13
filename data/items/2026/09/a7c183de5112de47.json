@@ -1,0 +1,62 @@
+{
+  "id": "a7c183de5112de47",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/ai-policy-window",
+  "title": "The AI policy window is open. We need to act.",
+  "publishedAt": "2026-09-09T13:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:03.966Z",
+  "status": "summarised",
+  "headline": "OpenAI calls for mandatory national AI safety regulation and state-level legislation",
+  "summary": "OpenAI is advocating for mandatory, capability-based national AI safety regulation in the United States to address risks associated with frontier AI models. The company is also supporting specific California legislation, including bills focused on independent safety assessments, auditor standards, youth protections, and biological threat safeguards. Additionally, OpenAI is pursuing industry-led standards for monitoring frontier AI and is calling for compatible international approaches to manage AI risks.",
+  "why_it_matters": "The shift toward supporting mandatory, capability-based regulation and independent auditing standards signals a move away from purely voluntary self-governance, which may influence future global AI compliance expectations for organisations developing or deploying frontier-scale systems.",
+  "quotes": [
+    {
+      "text": "We want to work with Congress on mandatory, capability-based national AI safety regulation.",
+      "supports": "summary"
+    },
+    {
+      "text": "Democratically accountable standards, independent verification, and meaningful transparency would replace that fragmented system of private governance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "OpenAI's formal shift to supporting mandatory, capability-based federal regulation and specific state-level audit requirements marks a significant change in the industry's approach to AI governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9ee88c09c4a8853656ba78d7fdf186e4994299baeee3dead4b49b1ee5ff1acae",
+    "textChars": 13413,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:26:18.248Z",
+    "attempts": 1
+  }
+}

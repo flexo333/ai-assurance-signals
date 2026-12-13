@@ -11,9 +11,9 @@
   "publishedAt": "2026-11-19T00:00:00.000Z",
   "fetchedAt": "2026-11-26T02:26:50.191Z",
   "status": "summarised",
-  "headline": "ANZ Group CRO on AI risk management and governance",
-  "summary": "ANZ Group Chief Risk Officer Christine Palmer outlines the evolving role of risk leadership in the context of AI adoption and increasing cyber threats. The article highlights that while AI offers productivity and analytical benefits, it simultaneously empowers criminals, necessitating a focus on defensive capabilities and human accountability. ANZ emphasises that as AI systems become more autonomous, governance frameworks must ensure that responsibility for system outcomes remains with humans.",
-  "why_it_matters": "For Australian financial institutions, this highlights a shift toward integrating AI risk management into enterprise-wide governance, where human oversight and resilience are prioritised over mere speed of adoption to maintain regulatory and customer trust.",
+  "headline": "ANZ Group CRO on AI risk leadership and governance",
+  "summary": "ANZ Group Chief Risk Officer Christine Palmer highlighted the dual nature of artificial intelligence in increasing productivity while empowering criminals with sophisticated fraud and cyberattack tools. Speaking at a risk conference, she emphasised that human accountability must remain central as organisations adopt agentic AI systems that initiate actions autonomously. ANZ reported preventing and recovering over $100 million in scam and fraud-related funds between October 2025 and June 2026 using defensive technologies like advanced analytics.",
+  "why_it_matters": "Financial institutions adopting autonomous and agentic AI must maintain unequivocal human accountability and adapt enterprise-wide governance to preserve customer, board, and regulator trust.",
   "quotes": [
     {
       "text": "Agentic AI raises the stakes further because systems may move beyond generating recommendations to initiating actions or interacting with other systems with varying degrees of autonomy. Accountability for the outcomes of those systems must remain unequivocally human.",
@@ -24,10 +24,19 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-17",
+      "what": "Panel session at RiskMinds International conference where the remarks were delivered",
+      "quote": "This article is adapted from a panel session joined by ANZ Group Chief Risk Officer Christine Palmer at the RiskMinds International conference on November 17, 2026."
+    }
+  ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,19 +45,25 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Provides clear strategic guidance from a major Australian bank's CRO on the governance of agentic AI and the necessity of maintaining human accountability in financial operations.",
+    "significance_reason": "Provides direct executive perspective from a major Australian bank on managing AI risks, agentic systems, and fraud prevention controls.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "5.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "3b16fe569ebf5f621d65e58674b534796b218370052c6ccefd75757e005c857d",
     "textChars": 7805,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:27:52.676Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:19:09.895Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

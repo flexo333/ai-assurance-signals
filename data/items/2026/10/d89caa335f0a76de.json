@@ -1,0 +1,61 @@
+{
+  "id": "d89caa335f0a76de",
+  "sourceId": "rba",
+  "sourceName": "Reserve Bank of Australia (media releases)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/media-releases/2026/mr-26-28.html",
+  "title": "Release of Financial Stability Review – October 2026",
+  "publishedAt": "2026-10-01T01:30:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.486Z",
+  "status": "summarised",
+  "headline": "RBA identifies AI as an emerging operational vulnerability in financial stability review",
+  "summary": "The Reserve Bank of Australia's October 2026 Financial Stability Review identifies advances in artificial intelligence as a key threat to the financial system. The report emphasises that financial institutions must strengthen their resilience to operational shocks and enhance crisis preparedness plans in light of these evolving risks.",
+  "why_it_matters": "The RBA's explicit inclusion of AI as an operational threat signals that financial institutions should expect increased regulatory focus on AI-related operational risk management and resilience frameworks.",
+  "quotes": [
+    {
+      "text": "The Review highlights elevated threats from ongoing geopolitical tensions, growing vulnerabilities in global financial markets, advances in artificial intelligence and critical service provider disruptions.",
+      "supports": "summary"
+    },
+    {
+      "text": "In this environment, it is important that financial institutions continue to build resilience to financial, operational and geopolitical shocks and that crisis preparedness plans are strengthened.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The RBA formally categorising AI as an operational vulnerability elevates the priority of AI risk management for all Australian financial institutions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "99dd8ce8feec306a689c9b161e24a2488c7b5fbc39be9f7c3f28545a8b8b2a86",
+    "textChars": 1274,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:24:33.255Z",
+    "attempts": 1
+  }
+}

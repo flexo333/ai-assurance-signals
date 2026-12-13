@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-17T00:00:00.000Z",
   "fetchedAt": "2026-11-26T02:26:54.971Z",
   "status": "summarised",
-  "headline": "OpenAI releases updated Astra for Law model with expanded legal search index",
-  "summary": "OpenAI has released an updated version of its Astra for Law model, which is built on the GPT-6.2 Astra frontier model. The update includes an expanded legal search index covering over 310 million URLs, including jurisdictions such as Australia, the UK, and Canada. The model is now available to ChatGPT Enterprise customers via the Trusted Access Program.",
-  "why_it_matters": "The inclusion of Australian legal data in the model's search index and its performance on legal benchmarks highlight the increasing availability of domain-specific AI tools that require rigorous validation against hallucination risks in professional legal practice.",
+  "headline": "OpenAI releases updated Astra for Law model configuration",
+  "summary": "OpenAI has released an updated version of its Astra for Law model, which is built on the GPT-6.2 Astra frontier model. The update includes an expanded legal search index and improved performance on legal research benchmarks, including the Harvey LAB-AA and Vals AI Legal Research Bench. The model is now available to ChatGPT Enterprise customers via the Trusted Access Program.",
+  "why_it_matters": "The model's reported reduction in material hallucinations and improved performance on legal benchmarks highlight the importance of rigorous, domain-specific evaluation for AI tools used in high-stakes professional services like law.",
   "quotes": [
     {
-      "text": "Since September, we’ve grown the index by 34%, adding over 80 million new URLs, including across international jurisdictions such as the UK, Australia, and Canada",
+      "text": "Astra for Law is a model configuration of GPT‑6.2 Astra ⁠ , our latest, most powerful frontier model.",
       "supports": "summary"
     },
     {
-      "text": "Hallucinations are unacceptable in legal work. A single invented citation can cost a lawyer a client’s trust, credibility in court, and a reputation built over years.",
+      "text": "A single invented citation can cost a lawyer a client’s trust, credibility in court, and a reputation built over years. That’s why reducing hallucinations has been a priority for Astra for Law.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,34 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "practitioners"
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "The update expands the model's jurisdictional coverage to include Australia, which is relevant for local legal practitioners assessing the tool's utility and risk profile.",
+    "significance_reason": "The update demonstrates advancements in domain-specific AI performance and hallucination reduction, relevant to legal and compliance professionals, though it remains a vendor product announcement.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "f197c1ff443d5b590a27e393cf2b10f583a9a706e1cc80fa1d305da5738ad0fc",
     "textChars": 11079,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:33:49.559Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:23:17.216Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

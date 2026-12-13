@@ -38,7 +38,15 @@
     "significance_reason": "The release of frontier models meeting critical safety thresholds under a major lab's preparedness framework is a notable development for AI governance and risk management.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "jurisdictions": [
+      "INTL"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -49,5 +57,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-26T02:29:41.122Z",
     "attempts": 2
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-13T08:21:28.252Z"
   }
 }

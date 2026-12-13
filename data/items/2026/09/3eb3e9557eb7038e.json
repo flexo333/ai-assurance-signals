@@ -1,0 +1,62 @@
+{
+  "id": "3eb3e9557eb7038e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/paul-christiano-joins-openai-foundation-board",
+  "title": "Paul Christiano joins OpenAI Foundation Board",
+  "publishedAt": "2026-09-09T17:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:03.564Z",
+  "status": "summarised",
+  "headline": "Paul Christiano appointed to OpenAI Foundation Board and Safety and Security Committee",
+  "summary": "OpenAI has appointed Paul Christiano to its Foundation Board and its Safety and Security Committee (SSC). Christiano, a former leader of alignment research at OpenAI and founder of the Alignment Research Center, currently serves as a Senior Tech Advisor at the U.S. AI Safety Institute. The SSC is responsible for providing governance over safety and security practices across OpenAI's operations.",
+  "why_it_matters": "The appointment of a prominent AI safety researcher and government advisor to a key governance committee signals an increased focus on independent oversight and the mitigation of catastrophic risks in frontier AI development.",
+  "quotes": [
+    {
+      "text": "The SSC provides governance over safety and security practices across all of OpenAI, including OpenAI Group PBC.",
+      "supports": "summary"
+    },
+    {
+      "text": "We believe the Foundation’s governance is stronger with people prepared to challenge prevailing assumptions and help strengthen the evidence, safeguards, and accountability underlying critical decisions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The appointment of a high-profile safety expert to a primary governance body of a leading frontier AI lab reflects evolving industry standards for internal AI safety oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.1",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "72294bd2cd96577a419620bd8a43b676befbc953e2b2bebc91c68a066ac642cd",
+    "textChars": 4189,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:26:09.679Z",
+    "attempts": 1
+  }
+}

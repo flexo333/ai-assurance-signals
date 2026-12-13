@@ -1,0 +1,59 @@
+{
+  "id": "7d2872733a614740",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/unlocking-new-ways-of-working",
+  "title": "How workers are unlocking new ways of working",
+  "publishedAt": "2026-09-16T09:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:02.567Z",
+  "status": "summarised",
+  "headline": "OpenAI research finds cross-occupation AI tasks become recurring workflows",
+  "summary": "An analysis of 1.5 million ChatGPT messages from April to July 2026 shows that workers frequently use AI for tasks outside their traditional job descriptions and incorporate these activities into ongoing routines. The research reveals that certain cross-occupation tasks, such as promotional writing and customer discussions, recur at higher rates than others like explaining financial information. These findings indicate that AI may reshape job responsibilities and the division of labour before formal job titles change.",
+  "why_it_matters": "Organisations adopting AI must update their work design strategies alongside tool deployment because workers are autonomously expanding their job boundaries through recurring cross-occupation AI use.",
+  "quotes": [
+    {
+      "text": "Analyzing more than 1.5 million work-related ChatGPT messages from April through July 2026, we find evidence that some cross-occupation AI use is recurring.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our findings suggest that work design deserves a place alongside access to AI tools in how organizations implement their AI strategies.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides empirical labour-market research on how AI transforms job roles in practice, informing workforce risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1ca6fff0842fd1e8df59c22db2b073a1e50dae917e4396854d5e7c3d08e785b9",
+    "textChars": 5251,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:26.998Z",
+    "attempts": 1
+  }
+}

@@ -9,47 +9,56 @@
   "title": "Agents multiply demand: AMD's Venice, Helion racks and ROCm Agentic Toolkit put the CPU back at the centre of AI",
   "publishedAt": "2026-11-19T07:50:58.895Z",
   "fetchedAt": "2026-11-25T23:34:03.561Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "AMD Unveils Agentic AI Toolkit and Infrastructure at In Depth 2026",
+  "summary": "AMD used its In Depth 2026 event to detail hardware and software architectures designed to support agentic AI workloads, including the 256-core EPYC Venice processor, Helion rack configurations, and the ROCm Agentic Toolkit. The toolkit features the AXIS open-source sandbox runtime, an agent control plane, and a model router designed to enforce policy boundaries by preventing confidential data from being silently routed to the cloud. Company executives discussed agent pipeline stages, power efficiency, and the growing prominence of server CPUs in multi-step AI agent workflows.",
+  "why_it_matters": "For Australian organisations bound by privacy regulations and data sovereignty expectations, a model router that prevents regulated data from being silently sent offshore provides a concrete technical safeguard when deploying agentic AI.",
+  "quotes": [
+    {
+      "text": "The ROCm Agentic Toolkit adds an open source sandbox called AXIS, an agent control plane and a model router that keeps confidential data on premises.",
+      "supports": "summary"
+    },
+    {
+      "text": "A router that won't silently send regulated data offshore is a practical tool for banks, health providers and government agencies working under the Privacy Act and the federal government's data centre expectations .",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "New AI toolkit features address data sovereignty and privacy for regulated Australian entities.",
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides operational and architectural details on agentic AI infrastructure and sovereignty-preserving controls, directly relevant to Australian infrastructure and data governance.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6c5afea136462ee7d786fee2bc51287794559ddd618327dad69f4c391dca3c76",
     "textChars": 16285,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:50:46.540Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:18:28.457Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

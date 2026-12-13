@@ -1,0 +1,57 @@
+{
+  "id": "06fb3981dd9a2482",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/second-wave-ai-factories-set-drive-eu-wide-innovation",
+  "title": "Second wave of AI Factories set to drive EU-wide innovation",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-13T08:13:59.485Z",
+  "status": "summarised",
+  "headline": "European Commission selects six additional AI Factories to support AI development",
+  "summary": "The European High Performance Computing Joint Undertaking has selected six new AI Factories across Austria, Bulgaria, France, Germany, Poland, and Slovenia. These facilities provide startups and SMEs with access to supercomputing power, data, and talent to support the development of trustworthy and ethical AI models. This initiative is part of a broader European strategy to scale AI innovation and infrastructure.",
+  "why_it_matters": "The focus on providing infrastructure for 'trustworthy and ethical AI models' highlights the EU's commitment to embedding safety and governance standards directly into the compute resources used for large-scale model development.",
+  "quotes": [
+    {
+      "text": "This will enable AI companies, particularly SMEs and startups, as well as researchers, to enhance the training and development of large-scale, trustworthy and ethical AI models.",
+      "supports": "summary"
+    },
+    {
+      "text": "The infrastructure and services provided by AI Factories are essential for unlocking the full potential of the sector in Europe.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Represents a significant regional infrastructure investment in AI development capacity, though it does not directly change Australian regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "447748c3786db0c3aa36dd07337f28cb2c90f62252117a5f94a968b2ce6ce250",
+    "textChars": 1655,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:24:03.070Z",
+    "attempts": 1
+  }
+}

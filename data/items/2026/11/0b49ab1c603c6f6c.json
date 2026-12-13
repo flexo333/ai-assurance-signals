@@ -42,7 +42,14 @@
     "significance_reason": "Demonstrates a major education technology provider's approach to embedding responsible AI, data privacy, and academic integrity into new product development for the Australian market.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "2.1"
+    ],
+    "jurisdictions": [
+      "AU",
+      "US"
+    ]
   },
   "provenance": {
     "model": "models/gemini-2.5-flash",
@@ -53,5 +60,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-25T23:51:13.549Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-13T08:18:37.281Z"
   }
 }

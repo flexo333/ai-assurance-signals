@@ -1,0 +1,58 @@
+{
+  "id": "48a21f3ecb9e60ea",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-ag-2026-09-22.html",
+  "title": "Interview on The Pay Off with Sylvia Jeffreys, 9Now Podcast",
+  "publishedAt": "2026-09-21T19:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.487Z",
+  "status": "summarised",
+  "headline": "RBA Grapples with AI Adoption and Workplace Integration",
+  "summary": "Reserve Bank of Australia Chief Economist and Assistant Governor Sarah Hunter discussed how the central bank is addressing artificial intelligence. She noted that the RBA, like all businesses and organisations, is grappling with how to bring AI into the bank, how it can assist in daily jobs, and what changes are needed to get the most out of the technology.",
+  "why_it_matters": "Financial institutions and regulatory bodies must actively navigate the operational and workforce challenges of safely integrating artificial intelligence into day-to-day operations.",
+  "quotes": [
+    {
+      "text": "right now, we’re, I think like all businesses and organisations, grappling with AI and how might we bring AI into the Bank.",
+      "supports": "summary"
+    },
+    {
+      "text": "How can it help us in our day-to-day jobs? What do we need to do to get the most out of it? How might we have to change how we work?",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "An executive interview mentioning internal exploration of AI adoption without detailing specific assurance controls or formal risk frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "aa2aa913dec796aa7383fa57c9dee326b560a4efa504da3b676b1b1fe5e55624",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:17.737Z",
+    "attempts": 1
+  }
+}

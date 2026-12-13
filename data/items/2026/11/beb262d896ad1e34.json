@@ -10,42 +10,53 @@
   "publishedAt": "2026-11-20T04:53:50.000Z",
   "fetchedAt": "2026-11-25T08:18:14.635Z",
   "status": "summarised",
-  "headline": "Anthropic IPO shifts focus from growth to AI safety and governance scrutiny",
-  "summary": "Anthropic has completed the largest initial public offering in history on the Nasdaq stock market, raising US$81 billion and achieving a massive valuation. The public listing brings heightened scrutiny regarding how the company's management will balance commercial returns with AI safety, privacy, and social responsibility. Meanwhile, rival OpenAI has delayed its own public listing until 2027, citing safety concerns.",
-  "why_it_matters": "Public listing introduces intense corporate governance scrutiny, forcing organisations to balance commercial returns against severe AI safety and risk management obligations.",
+  "headline": "Anthropic lists publicly amid growing scrutiny on AI safety and governance",
+  "summary": "AI developer Anthropic has completed the largest initial public offering in history on the Nasdaq stock market, raising US$81 billion. The public listing brings heightened scrutiny on corporate governance, specifically how management balances commercial returns with AI safety, privacy, and social responsibility. Meanwhile, rival OpenAI has delayed its own planned public listing until 2027, citing safety concerns.",
+  "why_it_matters": "Public listing introduces intense scrutiny on AI companies regarding how management balances commercial returns with AI safety and governance.",
   "quotes": [
     {
-      "text": "Now, there’ll be a renewed focus on corporate governance.",
+      "text": "Previously, the focus on Anthropic has centred on its technology and growth potential. Now, there’ll be a renewed focus on corporate governance.",
       "supports": "summary"
     },
     {
-      "text": "investors will now more closely scrutinise how management balances commercial returns with AI safety, privacy and social responsibility.",
+      "text": "Beyond the financial metrics of revenue growth, profitability, cash flow and more, investors will now more closely scrutinise how management balances commercial returns with AI safety, privacy and social responsibility.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "frontier-labs",
+    "item_kind": "business",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Anthropic's record-breaking public listing transitions a major frontier AI lab into public markets, increasing scrutiny on corporate governance and AI safety balancing acts.",
+    "significance": 2,
+    "significance_reason": "While a landmark financial market event for the AI industry, it is primarily a business and market development rather than a direct regulatory or governance framework change.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.1",
+      "7.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "66678bf6ee866aa57539857ae95406e582b74b7b84d02df31d1728de6119ffff",
     "textChars": 5739,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:26:03.429Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:16:37.870Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

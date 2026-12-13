@@ -9,41 +9,57 @@
   "title": "AI-found Ghostscript flaw turned file uploads into remote code execution",
   "publishedAt": "2026-11-22T20:32:00.000Z",
   "fetchedAt": "2026-11-25T08:18:13.695Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
-  "classification": {
-    "item_kind": "incident",
-    "is_financial_services": false,
-    "theme": "news-commentary",
-    "audiences": [
-      "risk-compliance",
-      "practitioners"
-    ],
-    "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Demonstrates the real-world utility of AI in finding severe software vulnerabilities, impacting secure deployment practices globally.",
-    "is_consultation": false,
-    "closing_date": null
-  },
-  "grounding": [
+  "status": "summarised",
+  "headline": "AI-assisted discovery reveals critical Ghostscript remote code execution flaw",
+  "summary": "Researcher Paulos Yibelo used artificial intelligence to discover a critical Ghostscript vulnerability dubbed Upload2Shell, tracked as CVE-2026-125396. The flaw allows attackers to disguise PostScript code inside image or PDF files to achieve remote code execution via vulnerable web services and file upload handlers. Artifex released a patched version in September, and multiple organisations have awarded bug bounties with no wild exploitation reported.",
+  "why_it_matters": "Organisations must scrutinise document-processing pipelines and file-upload mechanisms that rely on underlying interpreters like Ghostscript to prevent severe remote code execution vulnerabilities.",
+  "quotes": [
     {
-      "found": true,
+      "text": "Paulos Yibelo of pwn.ai found the vulnerability with the help of artificial intelligence (AI), and it is a variant of a class of Ghostscript sandbox escapes that keeps recurring.",
       "supports": "summary"
     },
     {
-      "found": false,
-      "reason": "not-in-source",
+      "text": "The useful place to look for more of these flaws, Yibelo said, is the processing that follows an accepted file: thumbnail generation, metadata extraction, document import and print conversion.",
       "supports": "why_it_matters"
     }
   ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-08",
+      "what": "Artifex released Ghostscript version 10.08.0",
+      "quote": "Tracked as CVE-2026-125396, the bug affects unpatched Ghostscript builds before version 10.08.0, which Artifex released on 8 September"
+    }
+  ],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates the use of AI in discovering a critical software vulnerability affecting widely used document processing interpreters, highlighting software supply chain and security assurance risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "d522e458fcf137eab1e35aabb0798831ec7b28bf84d2f1ec67ccb7219c2915ca",
     "textChars": 4763,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:53:37.332Z",
+    "analysedAt": "2026-12-13T08:15:42.613Z",
     "attempts": 2,
     "via": "recheck"
   }

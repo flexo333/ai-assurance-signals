@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-17T10:30:35.411Z",
   "fetchedAt": "2026-11-26T02:26:51.674Z",
   "status": "summarised",
-  "headline": "UK AISI evaluation assesses coding agents' ability to reproduce biological AI tools",
-  "summary": "The UK AI Security Institute introduced ReproBAIT, an evaluation framework measuring the capacity of coding agents to design and implement biological AI tools from limited descriptions. Researchers tested agents against tools including ProteinMPNN and RFdiffusion3 within a sandboxed environment. The study found significant reproduction capabilities in some agents and evidence of memorisation from pretraining data.",
-  "why_it_matters": "The findings suggest that public disclosure of technical information about sensitive AI tools may inadvertently enable the reconstruction of those tools, potentially bypassing dual-use access controls.",
+  "headline": "UK AISI research evaluates AI agent capability to reconstruct biological AI tools",
+  "summary": "The UK AI Security Institute has introduced ReproBAIT, an evaluation framework testing the ability of coding agents to design and implement biological AI tools based on limited information. The study assessed several models against tools like ProteinMPNN and RFdiffusion3 within a secure, sandboxed environment. Findings indicate that while some agents demonstrate significant reproduction capabilities, others show evidence of memorisation from pretraining data.",
+  "why_it_matters": "The research highlights that public disclosure of technical information about sensitive AI tools may inadvertently enable third parties to reconstruct them, potentially undermining commercial value and dual-use safety controls.",
   "quotes": [
     {
       "text": "We introduce an evaluation titled ReproBAIT (Reproducing Biological AI Tools), which measures the ability of coding agents to design, implement, and train biological AI tools taken from published research",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -34,19 +37,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides a methodology for assessing dual-use risks in AI coding agents, relevant to organisations managing sensitive intellectual property or dual-use AI systems.",
+    "significance_reason": "Provides a methodology for assessing the risk of AI-assisted replication of sensitive dual-use technologies.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "ccbda05b94b8737801c62db827cf394091d9657d3f0c0a60fa56ec384afbb933",
     "textChars": 2004,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:32:08.342Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:22:03.839Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

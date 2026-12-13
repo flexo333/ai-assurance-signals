@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-18T00:00:00.000Z",
   "fetchedAt": "2026-11-26T02:26:52.806Z",
   "status": "summarised",
-  "headline": "OpenAI reports AI-assisted chip design improvements in production hardware",
-  "summary": "OpenAI has demonstrated the use of its frontier models to optimize chip design, achieving performance, power, and area (PPA) improvements in its custom Jalapeño chip and AMD hardware. The company utilized its models to rewrite SystemVerilog RTL code, which was subsequently verified using Synopsys electronic design automation tools. These optimizations have been integrated into production design files for future hardware versions.",
-  "why_it_matters": "The integration of AI models into critical hardware engineering workflows requires rigorous verification processes, such as the use of established EDA tools, to ensure that automated code rewrites maintain functional integrity and performance specifications.",
+  "headline": "OpenAI reports AI-assisted chip design improvements for internal and AMD hardware",
+  "summary": "OpenAI has utilised its frontier models to optimise chip design, achieving performance improvements in its custom Jalapeño chip and AMD’s flagship GPU and CPU hardware. The process involved using models to rewrite SystemVerilog RTL code, which was then verified using Synopsys electronic design automation tools. OpenAI also conducted evaluations on open-source RISC-V cores to measure the progression of model capabilities in chip design tasks.",
+  "why_it_matters": "The integration of AI models into hardware engineering workflows, supported by automated verification tools, demonstrates a shift toward AI-assisted physical design that requires robust assurance of circuit integrity and performance trade-offs.",
   "quotes": [
     {
-      "text": "It used Synopsys tools to verify that each rewrite preserved the block’s behavior and to evaluate the trade-offs in power, performance, and area.",
+      "text": "We’ve observed the model reason about RTL at the level of an expert microarchitect. The model can rewrite circuits that perform calculations, control operations, or move data.",
       "supports": "summary"
     },
     {
-      "text": "To ground model development in trusted evaluators and broaden the design challenges addressed , we’re partnering with Synopsys to train GPT‑Synopsys",
+      "text": "It used Synopsys tools to verify that each rewrite preserved the block’s behavior and to evaluate the trade-offs in power, performance, and area.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,25 +27,33 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Demonstrates a specific, high-stakes application of AI in hardware engineering with integrated verification controls.",
+    "significance_reason": "Demonstrates advanced AI application in critical hardware engineering, though it is a vendor-led case study rather than a governance framework.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "d0589aca257addfe396919ad3dcc810d1dabce2aee079da2ce4256bee22d2447",
     "textChars": 7320,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:28:49.286Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:21:01.280Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

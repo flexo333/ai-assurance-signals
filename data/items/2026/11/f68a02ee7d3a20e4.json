@@ -10,43 +10,52 @@
   "publishedAt": "2026-11-23T14:19:39.000Z",
   "fetchedAt": "2026-11-25T23:34:01.481Z",
   "status": "summarised",
-  "headline": "OECD explores interoperability between HAIP 2.0 and EU AI Act",
-  "summary": "The OECD examined how version 2.0 of the Hiroshima AI Process (HAIP) reporting framework interoperates with the EU AI Act and its General-Purpose AI Code of Practice. A mapping exercise by the Centre pour la Sécurité de l’IA found that 80% of HAIP 2.0 questions refer to requirements covered by the EU regime. While the EU framework is binding and confidential in much of its reporting, HAIP 2.0 is voluntary and provides open public transparency through the OECD.AI Policy Observatory.",
-  "why_it_matters": "Organisations that comply with the EU AI Act can reuse their underlying compliance evidence to streamline reporting under the voluntary Hiroshima AI Process framework.",
+  "headline": "Interoperability between HAIP 2.0 and the EU AI Act",
+  "summary": "The OECD examined how version 2.0 of the Hiroshima AI Process reporting framework aligns with the EU AI Act and General-Purpose AI Code of Practice. A mapping exercise found that 80 percent of HAIP 2.0 questions cover requirements in the EU regime, allowing organisations to reuse compliance evidence. While EU instruments are binding and mostly confidential, HAIP 2.0 provides a voluntary layer focused on public transparency and global comparability.",
+  "why_it_matters": "Organisations complying with the EU AI Act can reuse their existing compliance evidence as a baseline to file public transparency reports under HAIP 2.0, reducing duplication of effort while extending their governance reach globally.",
   "quotes": [
     {
-      "text": "In May 2026, the OECD launched version 2.0 of the Hiroshima AI Process (HAIP) reporting framework , on the margins of France’s G7 presidency.",
+      "text": "In May 2026, the OECD launched version 2.0 of the Hiroshima AI Process (HAIP) reporting framework , on the margins of France’s G7 presidency. The voluntary reporting framework provides a global, public and comparable tool for organisations across the AI value chain to report on their actions to promote trustworthy AI.",
       "supports": "summary"
     },
     {
-      "text": "information and evidence prepared for EU AI Act compliance can serve as an information base to file a HAIP report, thereby facilitating reporting for EU companies.",
+      "text": "For companies operating in the EU market, submitting a HAIP report also provides an opportunity to make their practices visible through a common international framework, compare their approaches with those of peers and demonstrate their commitment to trustworthy AI to a wider set of stakeholders.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides a detailed interoperability analysis between two major international and regional AI governance reporting standards.",
+    "significance_reason": "Details structural mapping between major global governance frameworks, aiding compliance efficiency for international organisations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "6bff1537a6d7950386f92765613a96896f5f867fa648696a41f4c5f809ef8d2e",
     "textChars": 11207,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:48:05.593Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:14:38.580Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

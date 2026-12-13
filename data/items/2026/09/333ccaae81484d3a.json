@@ -1,0 +1,61 @@
+{
+  "id": "333ccaae81484d3a",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
+  "title": "GPT-6 Astra: The next generation in intelligence for work",
+  "publishedAt": "2026-09-09T11:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:04.405Z",
+  "status": "summarised",
+  "headline": "OpenAI releases GPT-6 Astra with new enterprise safety and control features",
+  "summary": "OpenAI has launched GPT-6 Astra, a model designed for professional tasks including software engineering and cybersecurity. The release includes new enterprise administrative controls, such as restricted access to applications and websites, and confirmation policies for consequential actions. It is the first model to reach the Critical cybersecurity capability threshold under OpenAI's Preparedness Framework.",
+  "why_it_matters": "Organisations deploying high-capability models must implement granular administrative controls and human-in-the-loop confirmation policies to mitigate risks associated with autonomous computer use and unauthorised actions.",
+  "quotes": [
+    {
+      "text": "Astra ⁠ (opens in a new window) is also the first model to reach the Critical cybersecurity capability threshold ⁠ under our Preparedness Framework ⁠ .",
+      "supports": "summary"
+    },
+    {
+      "text": "ChatGPT Work and Codex also include safeguards such as confirmation policies, which can require approval before consequential actions, and automated review of potentially unsafe or unauthorized tool calls.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release introduces new safety controls for enterprise AI deployment, though it is a commercial product launch rather than a regulatory change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "de056a18a160b5510da31d5fa734664e8e5b6f97c676f306a6a924c0b275d260",
+    "textChars": 4585,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:26:20.067Z",
+    "attempts": 2
+  }
+}

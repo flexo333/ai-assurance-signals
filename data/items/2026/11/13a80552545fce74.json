@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-19T17:20:39.043Z",
   "fetchedAt": "2026-11-25T23:34:02.392Z",
   "status": "summarised",
-  "headline": "EU Digital Omnibus proposals for AI training face legislative delays",
-  "summary": "Discussions at the IAPP Europe Congress 2026 indicate that the European Union's Digital Omnibus reforms, which include provisions affecting AI training and data protection, are likely to miss the February 2027 deadline. Stakeholders highlighted ongoing debates over legitimate-interest provisions for AI model development and trade secret exemptions. Officials noted that resolving divergent views between deregulation advocates and privacy defenders will extend the legislative timeline.",
-  "why_it_matters": "Uncertainty around the legal basis for AI training under European data protection rules risks driving businesses toward non-European providers if clear legal certainty is not established.",
+  "headline": "EU Digital Omnibus GDPR reforms face potential timeline delays",
+  "summary": "Stakeholders discussing the European Commission's Digital Omnibus Regulations Proposal indicate that the timeline for parliamentary agreement could be extended beyond February 2027. The reforms touch on significant AI-related provisions, including the legitimate-interest legal basis for AI model training and data protection impact assessments. Industry representatives warn that ongoing regulatory uncertainty regarding AI training data could impact European AI development.",
+  "why_it_matters": "Organisations relying on European data for AI training face continued legal uncertainty as legislative negotiations for the Digital Omnibus are expected to extend past early 2027.",
   "quotes": [
     {
       "text": "Google Public Policy Manager Pierre Devoize identified the legitimate-interest provision for AI training as among the most important proposed changes. He suggested that companies need legal certainty for AI model development and warned that uncertainty here could drive European businesses toward non-European AI providers.",
@@ -25,9 +25,12 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "consultation",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,19 +38,24 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Changes to EU data protection laws and legal bases for AI training have global extraterritorial implications for AI developers and compliance teams.",
+    "significance_reason": "The proposed EU Digital Omnibus reforms address critical intersections of data protection and AI training foundations, carrying broad implications for global AI compliance standards.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a848bcbf87066bf8ea11a1295d1d549a78b17ea3d3baf63e6f83f3c2a00db312",
     "textChars": 4185,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:49:18.376Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:17:33.329Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

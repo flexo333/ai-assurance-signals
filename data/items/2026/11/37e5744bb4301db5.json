@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-17T23:48:28.287Z",
   "fetchedAt": "2026-11-26T02:26:51.789Z",
   "status": "summarised",
-  "headline": "BeyondTrust Cybersecurity Predictions for 2027 and Beyond",
-  "summary": "BeyondTrust has released a forecast identifying emerging risks from autonomous AI agents, including challenges related to over-privileged identities and machine-speed cyberattacks. The report highlights a shift toward increased regulatory and board-level scrutiny, requiring organisations to move from policy-based AI governance to demonstrable control and accountability. It also notes that AI-assisted vulnerability research is expected to accelerate the discovery of security flaws in open-source software.",
-  "why_it_matters": "Organisations must prepare for a shift where regulators and auditors demand verifiable evidence of AI governance controls, moving beyond high-level policy commitments to operational accountability.",
+  "headline": "BeyondTrust Forecasts Shift to Demonstrable AI Governance and Autonomous Agent Risks",
+  "summary": "BeyondTrust has released a cybersecurity forecast for 2027 and beyond, highlighting the risks posed by autonomous AI agents and machine-speed cyberattacks. The report predicts that regulatory and board-level scrutiny will shift from policy-based AI governance to requirements for demonstrable control and accountability. It also identifies the emergence of autonomous breaches and the need for new incident response models for AI-driven threats.",
+  "why_it_matters": "Organisations must prepare for a shift in regulatory and audit expectations where they will be required to provide verifiable evidence of AI governance controls to avoid financial and legal consequences.",
   "quotes": [
     {
       "text": "Growing regulatory and board-level scrutiny will shift AI governance from policies and promises to demonstrable control, oversight, and accountability",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "prediction",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,19 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides industry-level foresight on the evolution of AI governance and audit expectations, though it is a vendor-led prediction piece.",
+    "significance_reason": "The item provides industry-led foresight on the evolution of AI governance and security, though it remains a vendor-led prediction piece rather than a direct regulatory change.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "7272f4575b47480391bc5310c4487cd0678c1adf9139b7ef24c3157ef5185b0a",
     "textChars": 6155,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:29:32.784Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:21:08.877Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

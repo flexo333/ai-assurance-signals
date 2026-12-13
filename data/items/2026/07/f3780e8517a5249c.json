@@ -1,0 +1,60 @@
+{
+  "id": "f3780e8517a5249c",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/ust-claude",
+  "title": "UST is bringing Claude to physical AI",
+  "publishedAt": "2026-07-09T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.004Z",
+  "status": "summarised",
+  "headline": "UST integrates Claude into engineering and financial services platforms",
+  "summary": "UST is partnering with Anthropic to integrate Claude into its engineering and production platforms, including its iDEC hardware validation system and various industry-specific tools. The deployment includes automating regression testing for chip design and embedding AI agents into banking, healthcare, and telecommunications workflows. UST is also training 20,000 staff to support the deployment of these AI-led systems.",
+  "why_it_matters": "The integration of AI into high-stakes engineering and financial systems relies on human-in-the-loop approval processes and audit controls to manage operational risk and ensure governance in regulated environments.",
+  "quotes": [
+    {
+      "text": "UST is now integrating Claude into that pipeline as its reasoning layer. Claude Code reads chip pinouts and hardware schematics directly, then writes and runs regression tests",
+      "supports": "summary"
+    },
+    {
+      "text": "Human approval steps and audit controls are important forms of governance that make it possible for the systems to run in production.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The deployment involves integrating AI into critical infrastructure and core banking systems, necessitating robust human-in-the-loop governance and audit controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9e5711a557fe150263412147847d6b66b59ff9310db8c2af4a85b420528f4cb9",
+    "textChars": 6640,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:28:17.937Z",
+    "attempts": 1
+  }
+}

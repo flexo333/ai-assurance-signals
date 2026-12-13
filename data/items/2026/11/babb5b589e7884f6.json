@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-19T05:52:47.584Z",
   "fetchedAt": "2026-11-25T23:34:03.797Z",
   "status": "summarised",
-  "headline": "Rubrik announces data protection capabilities for Azure Cosmos DB AI workloads",
-  "summary": "Rubrik has introduced expanded data protection and cyber resilience capabilities for Microsoft Azure Cosmos DB, securing the data layer behind enterprise AI applications. The solution provides immutable, air-gapped backups, precision container-level recovery, and extended compliance retention outside the native Azure identity boundary. This aims to safeguard mission-critical vector databases and memory stores used by scaling AI workloads against operational disruptions or attacks.",
-  "why_it_matters": "Organisations scaling AI workloads on cloud databases must ensure robust, independent, air-gapped backup and compliance retention to maintain operational resilience and meet regulatory audit requirements if production environments are compromised.",
+  "headline": "Rubrik announces data protection for Azure Cosmos DB AI workloads",
+  "summary": "Rubrik has expanded its cloud data protection capabilities to cover Microsoft Azure Cosmos DB, securing the vector and database layers used by enterprise AI applications. The solution provides immutable, air-gapped backups and application-consistent recovery to protect against cyberattacks and operational disruptions. It allows organisations to maintain independent isolation outside native identity boundaries and extend data retention beyond native limits for compliance.",
+  "why_it_matters": "Securing the underlying vector and database layers of enterprise AI applications ensures that organisations can maintain operational resilience and meet strict regulatory compliance requirements when recovering from cyberattacks.",
   "quotes": [
     {
       "text": "The expanded Rubrik Cloud Data Protection capabilities protect the data layer behind enterprise AI applications with immutable, application-consistent protection built for scale.",
       "supports": "summary"
     },
     {
-      "text": "Organisations can enforce SLA-driven retention policies to store data for months or years, which surpasses the native thirty-five day limit to meet the requirements for strict regulatory compliance.",
+      "text": "Financial services, healthcare, and retail organisations require a recovery strategy built for both operational continuity and cyber resilience.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,33 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Announces vendor product features for backing up AI data layers, which assists with resilience and compliance but does not alter regulatory obligations.",
+    "significance_reason": "A vendor product launch providing data backup and recovery tooling for AI databases, relevant to operational risk but not changing regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "a26e76f44ca4ea28d2eeb7c67d61ee52cb12137a5f2a92577d443cd69a7943d5",
     "textChars": 3708,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:51:23.921Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:18:41.860Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

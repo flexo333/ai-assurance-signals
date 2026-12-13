@@ -11,16 +11,12 @@
   "publishedAt": "2026-11-17T00:00:00.000Z",
   "fetchedAt": "2026-11-25T23:33:54.978Z",
   "status": "summarised",
-  "headline": "ANZ completes major cloud data migration using AI-assisted engineering",
-  "summary": "ANZ has migrated its Enterprise Big Data platform to AWS in six months using AI-assisted engineering and agentic AI. The project moved 1.7 petabytes of data supporting payments, business banking and customer remediation. The bank used Amazon Bedrock-powered tools to analyse, convert, test, and optimise workloads, reducing migration effort by 35 per cent.",
-  "why_it_matters": "The deployment demonstrates how a major Australian financial institution is using agentic AI and AI-assisted engineering to accelerate complex legacy data migrations while maintaining security and resilience controls.",
+  "headline": "ANZ completes cloud data migration using AI-assisted engineering",
+  "summary": "ANZ has migrated its Enterprise Big Data platform to Amazon Web Services, moving 1.7 petabytes of data to support its AI and analytics capabilities. The project utilised AI-assisted engineering and agentic AI to analyse, convert, and test workloads, reducing migration effort by 35 per cent and defects by 50 per cent. This transformation is part of the bank's 2030 Strategy to modernise infrastructure and enable AI at scale.",
+  "why_it_matters": "The project demonstrates how financial institutions can use agentic AI to accelerate complex infrastructure migrations while maintaining security and quality controls, setting a benchmark for AI-assisted engineering in regulated environments.",
   "quotes": [
     {
-      "text": "ANZ has completed the migration of one of its largest data platforms to Amazon Web Services (AWS), establishing a modern, scalable foundation to support the bank's growing use of data, analytics and AI.",
-      "supports": "summary"
-    },
-    {
-      "text": "The transformation moved 1.7 petabytes of data, equivalent to more than 340 million smartphone photos, across 300 million files, 142,000 tables, 4,500 automated data workflows and 4,000 views.",
+      "text": "The migration was completed in six months instead of an anticipated 18 months using AI-assisted engineering to help analyse, convert, test and optimise workloads.",
       "supports": "summary"
     },
     {
@@ -32,6 +28,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -39,21 +38,25 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "A significant production-scale deployment of agentic AI and AI-assisted engineering for core banking infrastructure by a major Australian bank.",
+    "significance": 4,
+    "significance_reason": "A major, large-scale production deployment of AI-assisted engineering in a critical banking data environment, demonstrating significant operational efficiency and risk reduction metrics.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "cd3220cd5db2554414003cb4b6f870c226e4796c057b184429915d4ce63c8343",
     "textChars": 4243,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:34:19.575Z",
+    "analysedAt": "2026-12-13T08:23:26.174Z",
     "attempts": 1,
-    "via": "seed-url"
+    "via": "recheck"
   }
 }

@@ -10,42 +10,55 @@
   "publishedAt": "2026-11-17T16:25:49.000Z",
   "fetchedAt": "2026-11-25T08:18:20.182Z",
   "status": "summarised",
-  "headline": "Applying high-reliability organisational theory to AI safety and governance",
-  "summary": "The article argues that AI governance should move beyond one-off technical testing to adopt frameworks from high-hazard industries like aviation and nuclear energy. It suggests that normal accident theory and high-reliability theory offer models for managing complex, autonomous systems. The author emphasises that building a professional safety culture and robust assurance infrastructure is essential for managing the risks of frontier AI.",
-  "why_it_matters": "For Australian organisations, this highlights that effective AI assurance requires moving beyond static compliance to embedding continuous monitoring, redundancy, and independent oversight into organisational culture.",
+  "headline": "Applying high-reliability organisational theory to AI governance and safety",
+  "summary": "The article argues that AI governance should move beyond one-off technical testing to adopt frameworks from high-hazard industries like nuclear energy and aviation. It highlights the relevance of 'normal accident theory' and 'high reliability theory' to manage the risks of complex, autonomous, and interconnected AI systems. The author suggests that building a professional safety culture and robust assurance infrastructure is essential for managing AI risks that legislation alone cannot address.",
+  "why_it_matters": "For Australian organisations, this perspective shifts the focus of AI assurance from static model validation to the development of continuous safety cultures, independent oversight, and redundant systems capable of managing complex, cascading failures.",
   "quotes": [
     {
-      "text": "This suggests that AI safety cannot be reduced to a model passing a one-off technical test before deployment. It must span different organisations and transcend international boundaries.",
+      "text": "The institutional challenge is not simply to produce more AI regulation, but to create the professional safety culture that makes regulation meaningful.",
       "supports": "summary"
     },
     {
-      "text": "The institutional challenge is not simply to produce more AI regulation, but to create the professional safety culture that makes regulation meaningful.",
+      "text": "Instead of asking simply, “how do we regulate AI?” we should ask: “what would a high-reliability organisation look like if AI was embedded throughout it?”",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "regulator-guidance",
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "UK",
+      "US"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "Provides a conceptual framework for evolving AI governance from simple compliance to high-reliability safety management.",
+    "significance": 2,
+    "significance_reason": "Provides a conceptual framework for AI safety and assurance that is relevant to Australian risk management practice, though it is an opinion piece rather than a regulatory change.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "7235d14450ded04aec6a76cabe2f72a6710fed96782558dc004819ef3139c641",
     "textChars": 7824,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:32:45.377Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:21:33.725Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

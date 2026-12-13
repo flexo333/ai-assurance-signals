@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-17T00:00:00.000Z",
   "fetchedAt": "2026-11-26T02:26:55.650Z",
   "status": "summarised",
-  "headline": "OpenAI provides AI cybersecurity models to NATO and European national agencies",
-  "summary": "OpenAI is providing its 'Daybreak' AI tool to NATO’s Communications and Information Agency and various European national cyber agencies for security operations. The tool assists defenders in reviewing software, investigating suspicious activity, and identifying and testing fixes for vulnerabilities. NATO and other agencies have utilized these models to identify and remediate software vulnerabilities in critical infrastructure.",
-  "why_it_matters": "The integration of frontier AI models into national security and critical infrastructure protection highlights the shift toward AI-augmented vulnerability management, requiring organisations to balance rapid AI-driven discovery with rigorous human oversight and verification processes.",
+  "headline": "OpenAI provides Daybreak AI tools to NATO and European cyber agencies for security",
+  "summary": "OpenAI is providing its 'Daybreak' AI tools to NATO and national cyber agencies in Europe, including those in France, Germany, Poland, and Ukraine, to assist in cybersecurity operations. These agencies are using the models to identify software vulnerabilities, investigate suspicious activity, and develop security fixes. The initiative emphasizes the integration of AI with human expertise to protect critical digital infrastructure.",
+  "why_it_matters": "The deployment of frontier AI models for vulnerability research and remediation by national security agencies demonstrates a shift toward AI-augmented cyber defence, highlighting the need for robust human-in-the-loop oversight and validation processes in high-stakes security environments.",
   "quotes": [
     {
       "text": "Through Daybreak, we’re putting advanced AI into the hands of trusted defenders for authorized security work, from reviewing software and investigating suspicious activity to validating vulnerabilities, and developing and testing fixes.",
@@ -21,32 +21,46 @@
     {
       "text": "The training put participants alongside AI agents as operators, with an emphasis on maintaining human oversight.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "Across the models tested, 95% of the 88 potential issues assessed by software maintainers were confirmed as genuine, demonstrating the value of combining AI with human expertise.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Demonstrates the operational application of frontier AI in critical infrastructure security and vulnerability management at a state-actor level.",
+    "significance": 4,
+    "significance_reason": "The large-scale adoption of frontier AI models by NATO and national security agencies for critical infrastructure protection sets a significant precedent for AI-assisted cyber defence operations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "5.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "330927010f75d45dcae3f8663cc77256480042393e82ceaee224ab0860498067",
     "textChars": 5009,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:33:41.762Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:22:49.582Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

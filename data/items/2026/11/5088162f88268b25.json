@@ -10,42 +10,52 @@
   "publishedAt": "2026-11-19T19:05:25.000Z",
   "fetchedAt": "2026-11-25T08:18:16.139Z",
   "status": "summarised",
-  "headline": "Australian workplace laws ill-equipped for AI-driven job cuts",
-  "summary": "Recent job cuts across several Australian companies have been linked to AI disruption, prompting concerns that workers bear the costs while shareholders gain the benefits. The federal government recently released a draft voluntary guide encouraging businesses to collaborate with workers on AI implementation. However, analysts argue that voluntary measures and current workplace regulations do not go far enough to protect employees or ensure fair compensation.",
-  "why_it_matters": "Organisations implementing AI in Australia face growing scrutiny regarding workforce impacts, highlighting the need for enforceable worker consultation and fair sharing of productivity gains rather than relying solely on voluntary guides.",
+  "headline": "Managing AI-driven workplace change and job cuts in Australia",
+  "summary": "Recent corporate restructures at major Australian companies including Qantas and major banks have been linked to AI disruption, prompting debate over the fairness of AI-driven job losses. The federal government recently released a draft voluntary guide encouraging businesses to collaborate with workers on AI, but analysts argue voluntary measures and current workplace laws are insufficient. Key reforms proposed include mandatory consultation, reduced barriers to industrial action, and stronger compensation or retraining protections for displaced workers.",
+  "why_it_matters": "Organisations implementing AI-driven workplace restructures face growing scrutiny and potential erosion of their social licence unless productivity gains and benefits are genuinely shared with the workforce.",
   "quotes": [
     {
-      "text": "Recent job cuts at Bunnings , Canva , Atlassian , National Australia Bank and Commonwealth Bank have also been linked to AI disruption and technological change – at least in part.",
+      "text": "Last week, the government released a draft voluntary guide encouraging businesses to collaborate with their workers when implementing AI.",
       "supports": "summary"
     },
     {
-      "text": "Workers need enforceable rights and be empowered to collectively influence AI-driven workplace change, rather than hoping employers will voluntarily act in their interests.",
+      "text": "Unless the benefits of AI for business are shared with the workforce, public trust in AI will erode, along with its social licence.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "theme": "policy-legislation",
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Highlights critical policy and regulatory gaps in Australia regarding AI-driven workplace restructuring and workforce protection.",
+    "significance": 2,
+    "significance_reason": "Provides valuable commentary on Australian workplace governance, regulatory gaps regarding AI-driven restructuring, and the limits of voluntary guidance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "27eb247b53fbd836814e733ad5bdffac907c09bb4e5654da14b3e9c6d9797027",
     "textChars": 6110,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:29:17.468Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:17:15.009Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

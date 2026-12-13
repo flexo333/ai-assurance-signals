@@ -14,6 +14,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -22,30 +25,39 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Details comprehensive enterprise safety, monitoring, and governance frameworks for frontier AI development across the model lifecycle.",
+    "significance_reason": "Provides concrete operational detail on how a leading frontier lab structures internal safety cases, multi-layered containment, monitoring, and incident reporting across the model lifecycle.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4",
+      "7.3"
+    ]
   },
   "grounding": [
     {
-      "found": false,
-      "reason": "not-in-source",
+      "found": true,
       "supports": "summary"
     },
     {
       "found": false,
       "reason": "not-in-source",
       "supports": "why_it_matters"
+    },
+    {
+      "found": true,
+      "supports": "summary"
     }
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "e6da3af8c42e8ea27b69d2ab499c6df4814cea853b71d6a3abef80e97b8a7512",
     "textChars": 16611,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:52:24.405Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:20:28.240Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

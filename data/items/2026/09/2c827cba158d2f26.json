@@ -1,0 +1,56 @@
+{
+  "id": "2c827cba158d2f26",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/navier-stokes-solution",
+  "title": "On the Navier–Stokes Millennium Prize Problem",
+  "publishedAt": "2026-09-08T10:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:06.700Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates a significant leap in AI reasoning and multi-agent coordination capabilities, which impacts long-term AI safety and governance strategies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.2",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d86ac192aba876a354bb9bbfd07ea95d30732967f3379eb88bde26c2bb82f012",
+    "textChars": 9625,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:26:48.593Z",
+    "attempts": 2
+  }
+}

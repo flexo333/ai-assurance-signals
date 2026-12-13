@@ -1,0 +1,59 @@
+{
+  "id": "aea7bc5cbd1fb834",
+  "sourceId": "rba-speeches",
+  "sourceName": "Reserve Bank of Australia (speeches)",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://rba.gov.au/speeches/2026/sp-dg-2026-09-08.html",
+  "title": "Interview with Andrew Hauser, Deputy Governor, on ABC 7.30",
+  "publishedAt": "2026-09-08T09:30:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:04.405Z",
+  "status": "summarised",
+  "headline": "RBA Deputy Governor discusses AI investment as a potential inflationary risk",
+  "summary": "Reserve Bank of Australia Deputy Governor Andrew Hauser identified the current global AI investment boom as a potential upside risk to inflation. He noted that while AI may eventually drive productivity, the initial phase involves significant capital expenditure on data centres and hardware that can be inflationary. Hauser also highlighted uncertainty regarding the long-term valuation and economic utility of these AI investments.",
+  "why_it_matters": "The RBA's focus on AI-driven investment as a macroeconomic risk factor signals that Australian organisations should prepare for potential volatility in capital allocation and inflationary pressures linked to large-scale AI infrastructure deployment.",
+  "quotes": [
+    {
+      "text": "One is a really unexpected global boom driven by AI, and one is the weakness of the supply potential of the Australian economy.",
+      "supports": "summary"
+    },
+    {
+      "text": "These are really important questions about the valuation of AI stocks, and they're also a reason why we should all be nervous about whether the valuations in AI today will end up being where the valuations are when all of this shakes out.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The RBA has explicitly identified AI investment as a macroeconomic risk factor, which may influence future monetary policy and institutional risk assessments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "dcaa29e4ebbc4368d2425be3d1508f748ae35cbf11be5fcea2bb5dad64c29d50",
+    "textChars": 14698,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:26:56.928Z",
+    "attempts": 1
+  }
+}

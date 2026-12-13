@@ -1,0 +1,65 @@
+{
+  "id": "3c46e9ed83a7c809",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/gradient-gathering-what-is-ai-asking-of-us",
+  "title": "Gradient Gathering: What Is AI Asking of Us?",
+  "publishedAt": "2026-09-23T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:13:59.486Z",
+  "status": "summarised",
+  "headline": "Gradient Gathering: What Is AI Asking of Us?",
+  "summary": "Gradient Institute is hosting an event in Sydney featuring Fr Paolo Benanti, UN advisor and ethicist, alongside Australian speakers to discuss AI ethics and governance. The event explores the ethical development and use of AI, examining societal concerns regarding human dignity, decision-making, and institutional readiness. Discussions focus on how human values and agency are challenged by the pace of artificial intelligence deployment.",
+  "why_it_matters": "Organisations navigating AI adoption must consider broader ethical questions regarding human agency, institutional capacity, and social trust alongside technical risk management.",
+  "quotes": [
+    {
+      "text": "People wrote about the dignity of their work, about what their children should be learning, about whether they still understand the decisions being made around them, about who is being left out, and about a pace of change that existing institutions weren’t built to absorb.",
+      "supports": "summary"
+    },
+    {
+      "text": "AI is pressing on long-held ideas about what a human being is and what a human life is for: what work is for, what learning is for, what it means to decide, to pay attention, to create, to be answerable for something.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-08",
+      "what": "Gradient Gathering event in Sydney",
+      "quote": "Thursday 8 October 2026, 5:45 pm - 8 pm · Sydney Knowledge Hub, Merewether Building, The University of Sydney"
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "It is an announcement for an academic and ethical panel event rather than a binding regulatory or operational development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "05357acb8619d1b9d1142b8823874cacb9093b9b0fbca02366e9ba9b154007b6",
+    "textChars": 5572,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:25:04.169Z",
+    "attempts": 1
+  }
+}

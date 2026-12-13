@@ -10,45 +10,53 @@
   "publishedAt": "2026-11-19T16:14:24.000Z",
   "fetchedAt": "2026-11-25T08:18:16.398Z",
   "status": "summarised",
-  "headline": "Impact of AI on scientific research integrity and peer review processes",
-  "summary": "The rapid integration of AI into scientific research is causing significant disruption to traditional peer review systems and academic publishing. Mathematicians and researchers have expressed concerns that AI-generated outputs often lack conceptual insight and transparency, potentially undermining the quality of scientific inquiry. Academic institutions are now grappling with the challenge of maintaining critical thinking and rigorous standards as AI accelerates the volume of research submissions.",
-  "why_it_matters": "Organisations and research bodies must implement robust human-in-the-loop verification processes to mitigate the risks of opaque or incorrect AI-generated research outputs.",
+  "headline": "Maths and science communities grapple with AI-enabled research",
+  "summary": "OpenAI has faced backlash from mathematicians after allegedly using AI to solve hundreds of longstanding math problems with opaque reasoning. At the same time, academic journals and conferences are experiencing exponential growth in submissions, straining traditional peer review processes. Researchers warn that overreliance on AI tools threatens conceptual understanding, critical thinking, and the future training of scientists.",
+  "why_it_matters": "Organisations and researchers adopting AI for complex analytical work must ensure human oversight and domain expertise remain central, as opaque or incorrect AI outputs risk undermining scientific rigour and professional capability.",
   "quotes": [
     {
-      "text": "Mathematicians who have gone through some of the solutions offered by AI say they are opaque in their reasoning",
+      "text": "OpenAI has sparked a backlash in the mathematics community by apparently using AI to solve more than 700 longstanding maths problems in a short space of time.",
       "supports": "summary"
     },
     {
-      "text": "But, as with peer review and maths proofs, humans have to check and interpret these.",
+      "text": "They can only be sorted out with human time and domain expertise.",
       "supports": "why_it_matters"
-    },
-    {
-      "text": "AI is undoubtedly accelerating the process.",
-      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
     "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "The article highlights systemic risks to research integrity and academic governance, which are critical for Australian universities and research institutions relying on AI tools.",
+    "significance": 2,
+    "significance_reason": "Discusses broader governance, assurance, and critical thinking implications of AI adoption in scientific research and peer review.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.1",
+      "5.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6e2d530bccfc5fb1c6aa846c39476ce7917bb54c38704948d49f194228b9e35b",
     "textChars": 6654,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:29:32.336Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:17:51.451Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

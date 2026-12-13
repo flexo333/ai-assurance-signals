@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-23T14:21:33.000Z",
   "fetchedAt": "2026-11-25T23:34:01.481Z",
   "status": "summarised",
-  "headline": "OECD working paper explores deployment and governance of agentic AI",
-  "summary": "An OECD working paper examines how 25 organisations across 11 countries are developing and deploying agentic AI systems in practice. The findings show that while adoption is expanding into workflows like software development and public administration, organisations maintain careful control through human-in-the-loop checkpoints. However, the shift from recommendation to action amplifies governance challenges such as traceability, multi-agent complexity, and cybersecurity.",
-  "why_it_matters": "Organisations deploying agentic AI must adapt existing frameworks like ISO/IEC 42001 and NIST RMF by implementing layered safeguards and dynamic oversight to manage the unique risks of autonomous multi-step actions.",
+  "headline": "OECD report explores agentic AI deployment and governance practices",
+  "summary": "The OECD published a working paper examining how 25 organisations across 11 countries are developing and deploying agentic AI systems. The research reveals that while adoption is expanding across sectors, organisations are maintaining careful oversight through human-in-the-loop checkpoints and bounded autonomy. Practitioners report that agentic systems introduce heightened governance challenges, including traceability, multi-agent complexity, and expanded cybersecurity risks.",
+  "why_it_matters": "Organisations deploying agentic AI must move beyond static controls to adopt layered safeguards and dynamic oversight, as autonomous multi-step actions amplify accountability and security risks.",
   "quotes": [
     {
-      "text": "Agentic AI in organisations: Early insights from practitioner interviews examines how agentic AI systems are being developed and deployed in real-world contexts.",
+      "text": "The resulting OECD working paper , Agentic AI in organisations: Early insights from practitioner interviews examines how agentic AI systems are being developed and deployed in real-world contexts.",
       "supports": "summary"
     },
     {
-      "text": "Instead, they are adopting layered approaches that combine calibrated human oversight, domain expertise embedded in system design, and technical controls such as sandbox testing, least-privilege access, continuous monitoring and registries of approved agents.",
+      "text": "As organisations continue to expand what agentic AI is trusted to do, governance approaches will need to evolve in tandem to enable the deployment of safe, secure and trustworthy AI systems.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,36 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "international",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides valuable empirical insights from 25 international organisations on managing the operational and governance risks of agentic AI.",
+    "significance_reason": "Provides valuable cross-jurisdictional empirical insights into the governance and operational deployment of emerging agentic AI systems.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "5fdeee5564f5e1d30090a30d9de0dadce882dbcd6e96539431d0c588443ae0d5",
     "textChars": 7485,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:47:56.304Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:14:33.555Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

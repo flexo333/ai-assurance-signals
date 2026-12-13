@@ -10,41 +10,50 @@
   "publishedAt": "2026-11-20T00:00:00.000Z",
   "fetchedAt": "2026-11-25T08:18:15.440Z",
   "status": "summarised",
-  "headline": "OpenAI releases MedChemBench to evaluate AI reasoning in medicinal chemistry",
-  "summary": "OpenAI has introduced MedChemBench, a benchmark designed to evaluate AI model performance on medicinal chemistry reasoning tasks. The benchmark tests model capabilities across molecular structure reconstruction, scientific reasoning, compound ranking, and property predictions. OpenAI's evaluations showed high performance on structure reconstruction and reasoning, but highlighted ongoing challenges in compound selection and numerical property prediction.",
-  "why_it_matters": "The findings demonstrate that frontier AI models still face significant reliability gaps when predicting complex scientific properties, reinforcing the need for rigorous capability and risk evaluations before deploying AI in high-stakes research environments.",
+  "headline": "OpenAI introduces MedChemBench for evaluating AI in medicinal chemistry",
+  "summary": "OpenAI has introduced MedChemBench, a benchmark designed to evaluate AI models on reasoning tasks derived from medicinal chemistry research. The benchmark tests models across 99 problems involving molecular structures, scientific reasoning, compound ranking, and property predictions. Evaluations showed performance variations across eleven GPT models, with stronger results in structural reconstruction than in compound selection and property prediction.",
+  "why_it_matters": "Evaluating AI models on domain-specific scientific reasoning helps researchers and practitioners identify capability gaps and reliability limits before deploying AI in complex, high-stakes fields like drug discovery.",
   "quotes": [
     {
-      "text": "MedChemBench measures these abilities through 99 problems drawn from published research.",
+      "text": "We’re introducing MedChemBench, a benchmark that evaluates AI models on reasoning tasks drawn from medicinal chemistry research. It tests whether models can connect a molecule’s structure with experimental evidence to explain results, compare compounds, and predict their properties.",
       "supports": "summary"
     },
     {
-      "text": "These results do not establish whether models can discover new drugs or improve laboratory decisions.",
+      "text": "These results do not establish whether models can discover new drugs or improve laboratory decisions. Prior exposure to the published sources cannot be ruled out, and each response was a single attempt without tools, feedback, or new experiments.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Introduces a specialised benchmark from a frontier lab to evaluate domain-specific scientific reasoning capabilities and model limitations.",
+    "significance_reason": "Provides a domain-specific evaluation benchmark for AI reasoning in chemistry, relevant to technical risk assessment but not altering legal or regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.6-flash",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "8d9007ef227769528b6e81131b61a9a530696a15dd1264b1932e68f06260f2a1",
     "textChars": 7341,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:26:16.894Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:16:51.597Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

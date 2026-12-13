@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-19T02:23:47.218Z",
   "fetchedAt": "2026-11-25T23:34:03.653Z",
   "status": "summarised",
-  "headline": "Genetec launches Security Center MCP connector for controlled AI assistant integration",
-  "summary": "Genetec has announced the Security Center Model Context Protocol (MCP) connector, enabling enterprise organisations to link AI assistants like Microsoft Copilot, Claude, and ChatGPT to their physical security platform. The tool is designed around predefined, outcome-based skills that restrict AI access, requiring human approval for consequential actions and preventing direct database modifications. It aims to streamline tasks such as configuration deployments, device health checks, and site validation while maintaining operational control.",
-  "why_it_matters": "Organisations deploying enterprise AI assistants into physical security environments can use predefined, permission-controlled connectors to mitigate the risk of unrestricted agent access while automating repetitive configuration workflows.",
+  "headline": "Genetec launches Security Center MCP connector for AI assistants",
+  "summary": "Genetec Inc. has introduced a Model Context Protocol connector that allows enterprise organisations to connect AI assistants such as Microsoft Copilot, Anthropic's Claude, and OpenAI's ChatGPT to its Security Center platform. The tool is designed around predefined, outcome-based skills for deployment and configuration, restricting AI assistants from having unrestricted access or performing independent database operations. Administrators retain control over permissions and privileges, determining whether assistants can only view information or also execute actions.",
+  "why_it_matters": "Organisations deploying physical security AI integrations must ensure systems rely on predefined, outcome-based skills and human-in-the-loop approvals rather than granting AI agents unrestricted access to underlying operational infrastructure.",
   "quotes": [
     {
       "text": "The new Security Center MCP connector gives organisations a controlled way to use their preferred AI assistants with Security Center and streamline everyday system management.",
       "supports": "summary"
     },
     {
-      "text": "Administrators control which Security Center MCP permissions and privileges are made available and whether the assistant can only view information or also take actions.",
+      "text": "This means an AI assistant can help gather information, identify issues, or prepare a configuration change, but users remain responsible for approving consequential actions before they are carried out.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,36 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Vendor product release introducing access-control mechanisms for AI assistants in physical security platforms, but lacks direct regulatory or policy impact.",
+    "significance_reason": "Introduces a vendor product integration utilizing the Model Context Protocol for enterprise security systems, providing useful access-control and permission mechanisms but representing standard commercial product tooling.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "b5b45702a6510fc63e1265de8214ebfad788836ae5d4452ef0d315d6525f8f40",
     "textChars": 3970,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:51:51.453Z",
-    "attempts": 1
+    "analysedAt": "2026-12-13T08:19:05.036Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

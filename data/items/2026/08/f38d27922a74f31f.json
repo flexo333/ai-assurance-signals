@@ -1,0 +1,61 @@
+{
+  "id": "f38d27922a74f31f",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/new-report-examines-risks-and-controls-for-ai-agents-interacting-across-organisational-boundaries",
+  "title": "New report examines risks and controls for AI agents interacting across organisational boundaries",
+  "publishedAt": "2026-08-11T00:00:00.000Z",
+  "fetchedAt": "2026-12-13T08:14:05.003Z",
+  "status": "summarised",
+  "headline": "Report on risks and governance of multi-agent AI systems across organisational boundaries",
+  "summary": "The Australian AI Safety Institute has published a report, commissioned from Gradient Institute, examining the risks of AI agents interacting across organisational boundaries. It argues that a system composed of individually safe agents is not inherently safe, as emergent behaviours can arise from multi-agent interactions. The report introduces a three-tier framework—singular, federated, and open governance—to help organisations and policymakers manage risks where no single entity has full control.",
+  "why_it_matters": "Organisations must shift their risk management focus from individual agent performance to the systemic risks of multi-agent interactions, particularly when agents operate across organisational boundaries where traditional internal controls are insufficient.",
+  "quotes": [
+    {
+      "text": "a system made up of individually safe and reliable agents is not necessarily a safe and reliable system",
+      "supports": "summary"
+    },
+    {
+      "text": "The problem becomes harder again when the agents belong to different organisations, and no organisation's controls reach all of them. The result is risks that none of them can fully see, control or manage alone.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Provides a foundational framework for governing multi-agent AI systems, a critical emerging risk area for Australian organisations and regulators.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "488cc41292ed53730c90fb5baeab8591f214f7235ae82a093e26d1c565380ca1",
+    "textChars": 4274,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-13T08:27:43.475Z",
+    "attempts": 1
+  }
+}

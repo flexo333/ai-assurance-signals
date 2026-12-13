@@ -9,9 +9,27 @@
   "title": "Research acceleration: The jagged frontier",
   "publishedAt": "2026-11-18T08:00:00.000Z",
   "fetchedAt": "2026-11-25T08:18:22.176Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "OpenAI reports on AI research acceleration and recursive self-improvement",
+  "summary": "OpenAI has published an updated report on how coding agents and AI tools are accelerating its internal AI research and development cycle. The document measures agent usage intensity, task delegation success rates, researcher time allocation, and capability growth metrics like the OpenAI ECI. It aims to contribute to industry measurement norms around recursive self-improvement and maintain human oversight.",
+  "why_it_matters": "Tracking indicators of recursive self-improvement and AI research acceleration is essential for labs and regulators to understand capability scaling, maintain human oversight, and inform governance frameworks for increasingly powerful systems.",
+  "quotes": [
+    {
+      "text": "Today, we’re providing an update on the state of research acceleration at OpenAI, based on internal measurements of how coding agents have accelerated and changed the AI development cycle.",
+      "supports": "summary"
+    },
+    {
+      "text": "Transparency about indicators of RSI is therefore essential to inform a public discussion of the capabilities, risks, and required safeguards for increasingly powerful AI; however, our reporting should not be read as an intention to pursue full RSI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -20,29 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The report establishes a transparency framework for tracking AI-driven research acceleration, which is a critical component of emerging global AI safety and governance standards.",
+    "significance_reason": "Provides rare quantitative metrics and operational insights from a frontier lab into AI-driven research acceleration and recursive self-improvement indicators.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "cd89a5467c69326f732a6ef3c8ac2430fe22fe84560cffad965c0332e15a400e",
     "textChars": 20000,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:32:30.053Z",
-    "attempts": 2
+    "analysedAt": "2026-12-13T08:20:00.588Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }
