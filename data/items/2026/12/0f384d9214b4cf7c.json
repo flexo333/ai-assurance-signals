@@ -1,0 +1,58 @@
+{
+  "id": "0f384d9214b4cf7c",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/policy/health-and-education/leading-university-approves-ai-use-in-marking-20261214-p61lsy",
+  "title": "Leading university approves AI use in marking",
+  "publishedAt": "2026-12-14T04:08:28.000Z",
+  "fetchedAt": "2026-12-14T08:48:16.162Z",
+  "status": "summarised",
+  "headline": "Monash University updates procedures to permit AI use in student assessment marking",
+  "summary": "Monash University has updated its internal procedures to allow educators to use artificial intelligence when reviewing certain student work. This change formalises the integration of AI tools into the assessment and marking process.",
+  "why_it_matters": "This development highlights the shift toward institutionalising AI in high-stakes educational assessment, requiring clear governance frameworks to manage risks related to consistency and academic integrity.",
+  "quotes": [
+    {
+      "text": "Monash has updated its procedures to allow educators to use artificial intelligence when reviewing some student work.",
+      "supports": "summary"
+    },
+    {
+      "text": "Monash has updated its procedures to allow educators to use artificial intelligence when reviewing some student work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Represents a shift in institutional policy for AI in assessment, relevant to broader organisational AI adoption and governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5d492568c553e958b9b2fc47d14fb818bf9e350efde0fa26a4f02998d25618a9",
+    "textChars": 117,
+    "textSource": "feed",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-14T08:57:33.282Z",
+    "attempts": 1
+  }
+}

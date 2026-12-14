@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-13T01:04:14.666Z",
   "fetchedAt": "2026-11-27T02:27:38.904Z",
   "status": "summarised",
-  "headline": "Microsoft 365 and Copilot outage impacts Australian workers",
-  "summary": "A major global and Australian outage affecting Microsoft 365 services—including Exchange Online, Teams, SharePoint, and Microsoft 365 Copilot—caused widespread operational disruption for organisations. Microsoft reported that servers failed automated health checks and experienced core process overloads, prompting intervention from the Department of Home Affairs National Cyber Security Coordinator. The incident highlighted systemic risks associated with single-vendor cloud reliance and the vulnerability of integrated productivity and AI tools.",
-  "why_it_matters": "Organisations relying heavily on single-cloud ecosystems like Microsoft 365 need robust multi-vendor continuity plans and outage resilience strategies to maintain operations when core productivity and AI tools fail.",
+  "headline": "Microsoft 365 outage disrupts Copilot and cloud services across Australia",
+  "summary": "A major Microsoft 365 cloud outage knocked out key business services including Outlook, Teams, SharePoint, and Microsoft 365 Copilot for Australian and global workers. Microsoft confirmed there was no sign of a cyber attack, while the National Cyber Security Coordinator looked into the incident. The disruption highlighted operational vulnerabilities and concentration risks for organisations relying heavily on a single cloud and software ecosystem.",
+  "why_it_matters": "The incident demonstrates the operational resilience risks organisations face when centralising core business functions and AI tools like Copilot within a single cloud provider, reinforcing the need for multi-vendor redundancy and robust outage contingency plans.",
   "quotes": [
     {
       "text": "Outlook, Teams, SharePoint, Copilot and a growing list of Microsoft 365 services fell over for Australian workers this morning. Microsoft says there's no sign of a cyber attack and that recovery will be gradual.",
       "supports": "summary"
     },
     {
-      "text": "Outage resilience costs money, and most organisations treat it as somebody else's problem until a Friday like this one.",
+      "text": "Plenty of Australian and global businesses are what the industry calls Microsoft shops: Windows on the desktop, Exchange for email, Teams for chat, SharePoint for files and now Copilot, which Microsoft chairman and CEO, Satya Nadella , has made the centrepiece of the company's AI pitch. That's tidy and efficient. It also means one bad morning in Redmond can stop an Australian business cold.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,37 @@
   "classification": {
     "item_kind": "incident",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Demonstrates operational vulnerability and continuity risks for Australian businesses heavily reliant on single-vendor cloud and AI ecosystems like Microsoft 365.",
+    "significance_reason": "Widespread disruption of enterprise AI and productivity tools across Australia highlights critical dependency and resilience risks for cloud-reliant organisations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "947c44e1930ac3a1e2ed9ae403faf5ba9bb78a158d62acd4fad203311faf32dc",
     "textChars": 14572,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:30:50.582Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:49:47.792Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

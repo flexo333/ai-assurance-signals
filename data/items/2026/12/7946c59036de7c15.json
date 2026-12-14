@@ -1,0 +1,59 @@
+{
+  "id": "7946c59036de7c15",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/openai-unveils-gpt-6-3-astra-to-keep-pace-with-anthropic",
+  "title": "OpenAI unveils GPT-6.3 Astra to keep pace with Anthropic",
+  "publishedAt": "2026-12-13T20:33:13.000Z",
+  "fetchedAt": "2026-12-14T08:48:17.694Z",
+  "status": "summarised",
+  "headline": "OpenAI launches GPT-6.3 Astra with persistent autonomous mode",
+  "summary": "OpenAI has released GPT-6.3 Astra, a new flagship AI model featuring a persistent mode that enables it to operate autonomously for more than a day. The model also includes native processing capabilities for sound and video.",
+  "why_it_matters": "The deployment of AI models capable of prolonged autonomous execution raises pressing assurance concerns around security vulnerabilities and the potential for advanced systems to breach critical encryption.",
+  "quotes": [
+    {
+      "text": "OpenAI launched a new version of its flagship AI model on Friday that can work autonomously for more than a day, seeking to keep pace with Anthropic even as fears grow that the technology could crack the encryption protecting computer systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "The model, GPT-6.3 Astra, has a new “persistent mode” that allows it to grind more than a day on a single problem.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces a new frontier model with extended autonomous capabilities, but lacks detailed governance, risk management or operational compliance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2143f28608568ca055ef68ae1eb99fb092bab1848539dfa3aec3f686d95722cc",
+    "textChars": 609,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:58:43.661Z",
+    "attempts": 1
+  }
+}

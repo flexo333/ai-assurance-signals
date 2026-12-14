@@ -14,20 +14,29 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides substantive technical guidance on safety evaluations and testing frameworks from a leading frontier lab, directly relevant for AI assurance practitioners.",
+    "significance_reason": "Provides detailed technical methodology from a leading frontier lab on AI safety evaluations, serving as a practical benchmark for assurance practitioners.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ]
   },
   "grounding": [
     {
-      "found": true,
+      "found": false,
+      "reason": "not-in-source",
       "supports": "summary"
     },
     {
@@ -38,12 +47,13 @@
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "41a03a2fdc3b3b1b3ee047fa458ab65e42feacaca9aae56499cb3f24aa80ad8e",
     "textChars": 19995,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:30:55.044Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:49:52.329Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

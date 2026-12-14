@@ -1,0 +1,67 @@
+{
+  "id": "453dc28b057eae28",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-starts-enforcing-ai-act-rules-and-new-transparency-requirements-2-august",
+  "title": "Commission starts enforcing AI Act rules and new transparency requirements on 2 August",
+  "publishedAt": "2026-08-02T00:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:22.762Z",
+  "status": "summarised",
+  "headline": "European Commission commences enforcement of AI Act transparency requirements",
+  "summary": "The European Commission and national authorities have begun enforcing the Artificial Intelligence Act as of 2 August 2026. New transparency rules mandate that users be informed when interacting with AI systems and require labelling for AI-generated or altered content, including deepfakes. These measures aim to reduce deception and provide businesses with clear compliance obligations.",
+  "why_it_matters": "Organisations operating in or providing services to the EU market must now adhere to mandatory transparency and labelling requirements for AI-generated content to ensure regulatory compliance.",
+  "quotes": [
+    {
+      "text": "From 2 August 2026, the European Commission’s AI Office, together with national authorities, will begin enforcing the Artificial Intelligence (AI) Act.",
+      "supports": "summary"
+    },
+    {
+      "text": "The measures are intended to reduce deception and manipulation and help people make informed choices. They also give businesses clearer obligations and a practical way to show compliance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-02",
+      "what": "Commencement of AI Act enforcement and transparency rules",
+      "quote": "From 2 August 2026, the European Commission’s AI Office, together with national authorities, will begin enforcing the Artificial Intelligence (AI) Act."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 5,
+    "significance_reason": "The commencement of enforcement for the world's first comprehensive AI legislation sets a global benchmark for AI governance and compliance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "fc0aed2528f8644f6e5803fc60c23bfd87c7b0a2a74ad9b9a1e09b902e14829f",
+    "textChars": 1509,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T09:00:54.092Z",
+    "attempts": 1
+  }
+}

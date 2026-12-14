@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-11T01:43:31.378Z",
   "fetchedAt": "2026-11-29T00:52:56.724Z",
   "status": "summarised",
-  "headline": "Datadog report highlights risks from long-lived AI API keys in cloud workloads",
-  "summary": "Datadog's State of Cloud Security 2026 report reveals a fourfold increase in high or critical cloud vulnerabilities and highlights the widespread use of long-lived AI API keys. The report notes that attackers are actively probing stolen cloud credentials for AI access, urging organisations to transition to temporary credentials. Local leadership highlights that Australian and New Zealand businesses face similar credential risks in older applications and integrations.",
-  "why_it_matters": "Organisations deploying AI must audit and replace long-lived static API keys with temporary credentials to prevent persistent attacker access following a cloud compromise.",
+  "headline": "Datadog report highlights risks of long-lived AI API keys in cloud environments",
+  "summary": "Datadog's State of Cloud Security 2026 report reveals that over one in five organisations use cloud AI services, often relying on long-lived API keys that remain valid until revoked. The report notes that attackers are actively testing stolen cloud credentials to access AI services such as Amazon Bedrock. Security leaders recommend transitioning to temporary credentials and treating supply chain and credential risks as core business resilience issues.",
+  "why_it_matters": "Organisations deploying cloud AI services must audit and replace static API keys with temporary credentials to prevent extended unauthorised access if systems are compromised.",
   "quotes": [
     {
       "text": "More than one in five organisations analysed by Datadog uses cloud AI services. To make these services easier to adopt, cloud providers offer long-lived API keys that can remain valid until revoked, giving an attacker more time to use them if stolen.",
@@ -27,6 +27,11 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -34,20 +39,24 @@
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "Provides empirical threat intelligence on AI credential security and cloud vulnerabilities, informing risk management practices without altering regulatory obligations.",
+    "significance": 3,
+    "significance_reason": "Provides empirical evidence on prevalent AI credential management vulnerabilities and supply chain risks in cloud deployments.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "0df9327487cb073bda5693cf3eaa6f556a1292d3e09ee73e0f86b58a295ff994",
     "textChars": 4037,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:54:13.202Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:52:43.465Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

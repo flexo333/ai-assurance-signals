@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-10T00:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:25.640Z",
   "status": "summarised",
-  "headline": "Cogent and OpenAI deploy autonomous cyber defense agents for enterprises",
-  "summary": "Cogent Security has deployed AI-driven Cyber Defense Factories using OpenAI models to automate enterprise vulnerability investigation and remediation. The system integrates enterprise context graphs, agent policies, deterministic policy enforcement, and isolated sandboxes to safely execute fixes. Clients such as MarketAxess and Fortune 500 enterprises are utilizing the platform to scale vulnerability triage and reduce remediation times.",
-  "why_it_matters": "Autonomous security agents capable of executing remediation workflows require strict policy enforcement mechanisms, such as deterministic checks and isolated sandboxes, to manage operational risk.",
+  "headline": "Cogent and OpenAI deploy autonomous cyber defense factories for enterprises",
+  "summary": "Cogent Security has deployed AI-driven Cyber Defense Factories using OpenAI models to automate enterprise vulnerability investigation, risk assessment, and remediation. The system incorporates deterministic policy enforcement, isolated sandboxes, and enterprise context graphs to manage automated security fixes. Customers including financial and IT enterprises report reduced remediation times and increased triage throughput.",
+  "why_it_matters": "Autonomous security remediation agents require strict policy enforcement, deterministic guardrails, and clear approval workflows to safely execute changes in enterprise environments without human intervention.",
   "quotes": [
     {
       "text": "Cogent builds Cyber Defense Factories for enterprises to autonomously find and eliminate those risks.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,19 +38,24 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Demonstrates advanced enterprise adoption of autonomous AI agents for critical cybersecurity tasks, highlighting operational controls like deterministic policy enforcement and sandboxing.",
+    "significance_reason": "Demonstrates advanced enterprise adoption of autonomous security agents for vulnerability remediation with operational risk controls.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "dc5c0f2deac33432b8cfb94c171981e0582578d4eba1d9d95abf7e65b78a0608",
     "textChars": 6740,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:17:09.913Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:54:05.421Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

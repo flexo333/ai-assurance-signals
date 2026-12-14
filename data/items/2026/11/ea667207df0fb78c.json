@@ -11,15 +11,19 @@
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
   "headline": "Treasury Address on Economic Security and AI Access Risks",
-  "summary": "The Australian Treasury has highlighted accelerating artificial intelligence development alongside growing uncertainty regarding access to frontier AI models as part of a more volatile international environment. In an address on economic security, Treasury noted that technological change and the weaponisation of economic dependencies are increasing resilience risks. The department also outlined its expanded economic security functions and coordination with intelligence agencies to manage strategic vulnerabilities.",
-  "why_it_matters": "Australian organisations must account for potential supply chain chokepoints and access constraints regarding frontier artificial intelligence models when planning their digital infrastructure and technology deployments.",
+  "summary": "The Australian Treasury has highlighted accelerating artificial intelligence development alongside growing economic and geopolitical uncertainty as key drivers of global imbalances and strategic vulnerability. In an address to the United States Studies Centre, Treasury noted that constraints on access to frontier AI models have brought economic chokepoints and national security dependencies into sharp relief. The department also observed that the tempo of cyberattacks disrupting critical services has increased, with concerns that such incidents will become more common due to advances in AI.",
+  "why_it_matters": "Australian organisations must factor geopolitical restrictions on frontier AI access and AI-driven cyber threats into their risk management and economic security planning.",
   "quotes": [
     {
       "text": "AI development is accelerating, yet our access to the frontier has become less certain.",
       "supports": "summary"
     },
     {
-      "text": "And more concentrated global production for certain inputs has raised awareness about vulnerabilities in a globally connected world to economic chokepoints. This year’s blockage of crude oil shipments through the Strait of Hormuz, last year’s curbs on exports of rare earth elements, and constraints on access to frontier AI models have brought these issues into sharp relief.",
+      "text": "This year’s blockage of crude oil shipments through the Strait of Hormuz, last year’s curbs on exports of rare earth elements, and constraints on access to frontier AI models have brought these issues into sharp relief.",
+      "supports": "summary"
+    },
+    {
+      "text": "And the tempo of cyberattacks disrupting critical services has increased, with concerns such incidents will become more common owing to advances in artificial intelligence.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +31,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU",
+      "US"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides official Australian government perspective on strategic risks surrounding AI access and economic security, though it does not introduce new regulatory obligations for AI.",
+    "significance_reason": "High-level official speech outlining macroeconomic and strategic risks including AI frontier access constraints, but does not introduce specific new AI regulations or technical governance standards.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "5fea79de9e04792dc05c37486706bfa161784c6fdaeafda3b9696513f5d7ecbc",
     "textChars": 16809,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:33:41.058Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:54:47.016Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

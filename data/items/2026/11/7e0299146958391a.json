@@ -11,8 +11,8 @@
   "fetchedAt": "2026-11-25T08:18:27.823Z",
   "status": "summarised",
   "headline": "ADM+S researchers provide evidence to Digital Duty of Care inquiry",
-  "summary": "Researchers from the ARC Centre of Excellence for Automated Decision-Making and Society provided expert evidence to a parliamentary inquiry regarding the proposed Digital Duty of Care. They advocated for a shift from reactive content removal to proactive safety-by-design and proactive risk mitigation. The submission and hearing emphasised the necessity of independent research access, platform transparency, and stronger accountability mechanisms such as a private right of action.",
-  "why_it_matters": "The proposed Digital Duty of Care will impact how Australian organisations and platforms must proactively identify, prevent, and mitigate systemic risks arising from automated systems and digital services.",
+  "summary": "Researchers from the ARC Centre of Excellence for Automated Decision-Making and Society provided expert evidence to a parliamentary inquiry examining the proposed Digital Duty of Care. They argued that current reactive compliance models should be replaced with proactive obligations requiring online service providers to identify, prevent, and mitigate systemic harms. The submission and testimony highlighted the necessity of safety-by-design, independent research access to platform data, and strengthened accountability mechanisms including potential private rights of action.",
+  "why_it_matters": "The inquiry highlights how future Australian digital safety regulation may mandate proactive risk management and independent research access for automated systems and recommendation engines.",
   "quotes": [
     {
       "text": "The proposed Digital Duty of Care would instead require online service providers to take proactive steps to identify, prevent, and mitigate harms arising through their services.",
@@ -31,6 +31,11 @@
     }
   ],
   "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -39,19 +44,24 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Involves expert academic submissions and parliamentary committee evidence regarding major proposed digital safety and automated systems legislation in Australia.",
+    "significance_reason": "Involves expert academic submissions and parliamentary committee hearings on proposed Australian statutory duties of care and platform accountability frameworks.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "dc5a4d6c3850b7170328dca7249519d3302d9fe99d4bdb0cae7bb0d85839b62a",
     "textChars": 5352,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:35:32.654Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:51:19.813Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

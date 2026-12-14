@@ -1,0 +1,60 @@
+{
+  "id": "c0f313a4bac5088c",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/briefing/openai-says-its-models-arent-involved-in-recent-cyberattacks-in-australia-e6a287d0-e1b7-414d-8b07-3d87301ebcbb",
+  "title": "OpenAI says its models aren’t involved in recent cyberattacks in Australia",
+  "publishedAt": "2026-12-13T22:50:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:18.498Z",
+  "status": "summarised",
+  "headline": "OpenAI finds no evidence of models linked to Australian cyberattacks",
+  "summary": "OpenAI stated that a review of activity on its platform found no evidence connecting its models to recent cyberattacks in Australia. The investigation follows recent security incidents and scrutiny regarding the misuse of frontier models in malicious campaigns. The company's findings suggest platform monitoring has not surfaced direct involvement of its AI systems in these events.",
+  "why_it_matters": "Organisations assessing AI threat vectors and security resilience can note that platform-level reviews may help clarify whether frontier models were exploited in domestic security incidents.",
+  "quotes": [
+    {
+      "text": "OpenAI says a review of activity on its platform has found no evidence linking its models to recent Australian cyberattacks.",
+      "supports": "summary"
+    },
+    {
+      "text": "OpenAI says a review of activity on its platform has found no evidence linking its models to recent Australian cyberattacks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners",
+      "boards"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides factual clarification regarding foreign AI model involvement in Australian cyberattacks, though lacking deep technical or regulatory detail.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "840f51aef537fa51e80b39faf7e2d774f51bf0b13cb17ba165a9740254e7ae6a",
+    "textChars": 124,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-14T08:58:34.528Z",
+    "attempts": 1
+  }
+}

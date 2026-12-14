@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-16T06:00:00.000Z",
   "fetchedAt": "2026-11-26T02:26:59.347Z",
   "status": "summarised",
-  "headline": "OpenAI announces healthcare AI tools with access controls and audit logs",
-  "summary": "OpenAI has introduced new healthcare-focused AI features, including computer-use agents capable of multi-step tasks across clinical software, updated clinical search, and developer configurations. The platform includes access controls, audit logs, and Business Associate Agreements to support HIPAA compliance. Several healthcare organizations, including Cigna Healthcare and CVS Health, are deploying these agents.",
-  "why_it_matters": "Organisations deploying AI agents in clinical and administrative workflows must establish clear controls, audit logs, and human review steps to manage operational and regulatory risks.",
+  "headline": "OpenAI announces healthcare AI tools with computer-use agents and privacy controls",
+  "summary": "OpenAI has announced new healthcare capabilities for ChatGPT, including computer-use agents capable of multi-step workflows across healthcare software, improved clinical search citing medical evidence, and a new healthcare model configuration for developers. The offerings include access controls, audit logs, and Business Associate Agreements to support HIPAA-compliant workflows, with named enterprise customers such as Cigna Healthcare and CVS Health. Content shared with the platform is not used to train models.",
+  "why_it_matters": "Organisations deploying healthcare AI agents must establish clear access controls and configuration settings to ensure human review of sensitive clinical and administrative tasks.",
   "quotes": [
     {
-      "text": "Today, we’re sharing advances in computer-use agents for healthcare, including more capable, safe, and affordable models for clinical and administrative workflows, and access controls and audit logs for secure deployments.",
+      "text": "Today, we’re sharing advances in computer use that help AI agents carry out multi-step work across existing healthcare software.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": true,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,19 +39,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Product launch introducing healthcare-specific AI agent capabilities and controls, relevant for health insurers and providers.",
+    "significance_reason": "Announces enterprise healthcare AI products with specific governance and compliance controls for medical use, though primarily vendor product marketing.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "fefc7782e3c1e4392b2f8564b290b7e8684f8caabb0248b5f80f6fc88dd2d92e",
-    "textChars": 8393,
+    "promptVersion": 5,
+    "sourceSha256": "4f842e087209825e8a832fc6e30701922c781bf244719aef212aec9f949e21bb",
+    "textChars": 8369,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:34:38.437Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:48:47.839Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "4862f3d2c68fb1ad",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/supporting-california-bill-advance-ai-youth-safety",
+  "title": "OpenAI supports California’s bill to advance youth AI safety",
+  "publishedAt": "2026-08-31T07:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:24.259Z",
+  "status": "summarised",
+  "headline": "OpenAI supports California Senate Bill 1119 for youth AI safety",
+  "summary": "OpenAI has publicly endorsed California Senate Bill 1119, which mandates safety protections for young AI users. The legislation requires age verification, independent audits, and risk assessments for AI products used by minors. OpenAI states that these requirements align with its existing internal policies and product features, such as ChatGPT for Teens.",
+  "why_it_matters": "This support signals a shift toward industry-backed, mandatory safety frameworks for youth-facing AI, setting a potential regulatory benchmark for other jurisdictions to follow.",
+  "quotes": [
+    {
+      "text": "OpenAI supports California Senate Bill 1119, legislation that establishes meaningful safeguards for how young people use AI while preserving their access to tools that can help them learn, create, and prepare for the future.",
+      "supports": "summary"
+    },
+    {
+      "text": "In the absence of federal action, California has an opportunity to set a strong standard for youth AI safety.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The endorsement of specific legislative safety requirements by a major AI lab influences the development of global AI governance standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "378fb3fe1154ddacdbb46d1920504137f116a2b2e707a96c5ca52e91b9cee15d",
+    "textChars": 5288,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T09:00:50.607Z",
+    "attempts": 1
+  }
+}

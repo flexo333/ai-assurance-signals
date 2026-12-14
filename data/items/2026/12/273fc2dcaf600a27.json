@@ -1,0 +1,59 @@
+{
+  "id": "273fc2dcaf600a27",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/us-senate-gives-trump-control-over-copyright-office",
+  "title": "US Senate gives Trump control over Copyright Office",
+  "publishedAt": "2026-12-13T10:29:18.000Z",
+  "fetchedAt": "2026-12-14T08:48:18.258Z",
+  "status": "summarised",
+  "headline": "US Senate passes stopgap funding bill giving president control over Copyright Office",
+  "summary": "The Republican-led US Senate has passed a stopgap funding bill containing a provision that grants the president power to appoint the director of the Copyright Office. This change paves the way for a more AI-friendly copyright policy and allows President Donald Trump to replace the current director, Shira Perlmutter.",
+  "why_it_matters": "Changes to US copyright leadership and policy directly impact the global training data practices of frontier AI labs, with international implications for copyright and intellectual property governance.",
+  "quotes": [
+    {
+      "text": "The Republican-led US Senate has passed a stopgap funding bill that also paves the way for a more AI-friendly copyright policy by giving President Donald Trump more control of the Library of Congress’ Copyright Office.",
+      "supports": "summary"
+    },
+    {
+      "text": "The funding bill incorporates a provision giving the president the power to appoint the director of the Copyright Office, clearing the way for Trump to replace Shira Perlmutter, an attorney and law professor who is …",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Changes to US Copyright Office leadership could shift US AI-related copyright policy, but direct operational impact on Australian organisations is indirect.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "95c50e3e810adf11c4824f6ab51f4e69da12dd0ea660b94821a563561a8bf8c2",
+    "textChars": 648,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:58:57.411Z",
+    "attempts": 1
+  }
+}

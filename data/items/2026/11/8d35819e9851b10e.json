@@ -9,42 +9,54 @@
   "title": "Qualys Expands Global mROC Alliance with New Technology Alliances Across Every Major Attack Surface and Partner Certification Tracks",
   "publishedAt": "2026-11-11T22:34:05.169Z",
   "fetchedAt": "2026-11-28T02:13:22.644Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Qualys expands mROC alliance for AI-driven vulnerability management",
+  "summary": "Qualys has expanded its global mROC program and technology alliances to integrate risk telemetry from mobile, OT/IoT, and identity sources into its Enterprise TruRisk Management platform. The expansion responds to frontier AI models enabling adversaries and researchers to discover and weaponise vulnerabilities faster than traditional triage cycles. The company has also introduced new partner authorisation tracks to support organisations in standing up Risk Operations Centres.",
+  "why_it_matters": "Organisations must manage cyber risk aggregation across disparate attack surfaces where frontier AI accelerates vulnerability discovery and exploitation beyond manual triage capabilities.",
+  "quotes": [
+    {
+      "text": "Frontier AI models discover software vulnerabilities faster than any security team can triage by hand, and adversaries have access to the same capability.",
+      "supports": "summary"
+    },
+    {
+      "text": "The vulnerability existed for years, but AI dramatically changed the economics of discovery and exploitation, enabling adversaries to weaponise exposures at a speed that far exceeds traditional response cycles",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "A vendor product and partner ecosystem expansion addressing AI-driven cyber threats, but without direct regulatory or legal obligation changes.",
+    "significance_reason": "A vendor product and partner ecosystem expansion addressing AI-driven vulnerability exploitation, offering enterprise risk tooling rather than direct regulatory change.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "07d5c9dabc8551e92b2965fc42bfe1fcaf6c3d19da40631cfe962b9cc9f0b7fb",
     "textChars": 4846,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:16:00.948Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:51:38.119Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

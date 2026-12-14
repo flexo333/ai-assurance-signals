@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-11T22:58:36.317Z",
   "fetchedAt": "2026-11-28T02:13:21.922Z",
   "status": "summarised",
-  "headline": "Rubrik extends data protection and backup to Google BigQuery and Cloud Storage",
-  "summary": "Rubrik has announced extended data protection for Google Cloud Storage and the general availability of agentless, immutable backup for Google BigQuery. The offering addresses the vulnerability of enterprise data warehouses that AI agents reason over and act on in production. It provides independent long-term protection, compliance reporting, and recovery capabilities to help organisations secure their AI data layers.",
-  "why_it_matters": "As AI agents increasingly rely on enterprise data warehouses like BigQuery for reasoning and operational actions, assuring the recoverability and integrity of that data layer becomes critical to risk management and governance.",
+  "headline": "Rubrik extends data protection and backup to Google BigQuery and Cloud Storage for AI",
+  "summary": "Rubrik has announced extended Google Cloud data protection for Google Cloud Storage and general availability of agentless, immutable backup for Google BigQuery. The company highlights that as AI agents move to production, securing the data repositories they reason over is critical to ensure operational resilience. The solution addresses vulnerabilities like credential theft by providing independent, long-term protection outside the production environment.",
+  "why_it_matters": "Organisations scaling AI deployments must ensure their underlying data repositories are recoverable from deletion, corruption, or cyberattacks to maintain agent reliability.",
   "quotes": [
     {
       "text": "Rubrik (NYSE: RBRK), the Security and AI Operations Company, today announced extended Google Cloud data protection to include Google Cloud Storage, and the general availability of agentless, immutable backup for Google BigQuery.",
       "supports": "summary"
     },
     {
-      "text": "As agents move from pilots to production, BigQuery is no longer just a warehouse. It’s the layer agents reason over and act on, making it critical for organisations to secure.",
+      "text": "Rubrik now makes BigQuery recoverable and extends that protection to Google Cloud Storage, so customers can scale AI knowing they can recover from deletion, corruption or an attack.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,35 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "This is a vendor product announcement providing backup and recovery tooling for AI data layers, which assists with operational risk management but does not introduce new legal or regulatory obligations.",
+    "significance_reason": "Announces enterprise data protection and backup tooling for AI workloads, but represents vendor product news rather than a regulatory or compliance obligation.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "d9692cfe380b695858de17475fb96016382657bea337c592055a5c949fe26ea3",
     "textChars": 2704,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:15:47.115Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:51:28.859Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-06T00:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:28.748Z",
   "status": "summarised",
-  "headline": "OpenAI introduces BioBasicsBench to measure wet-lab AI agent analysis",
-  "summary": "OpenAI has introduced BioBasicsBench, a new benchmark developed with Ligo to measure how well AI agents handle routine wet-lab analysis, including raw experimental data and troubleshooting. The benchmark tests 100 tasks across five areas of wet-lab work, such as protein methods and molecular cloning. Evaluations at the high reasoning-effort setting showed GPT-6 Astra earning an average of 66.7% of available credit compared to 43.8% for GPT-5.6 Sol. The release aims to track capabilities that have implications for biosafety and biosecurity.",
-  "why_it_matters": "Tracking these capabilities helps organisations and developers understand the implications of advanced AI reasoning for biosafety and biosecurity as models take on complex scientific tasks.",
+  "headline": "OpenAI introduces BioBasicsBench to measure wet-lab AI performance",
+  "summary": "OpenAI has introduced BioBasicsBench, a new benchmark developed with biotech firm Ligo to measure how well AI agents handle routine wet-lab analysis using raw experimental data. The benchmark features 100 tasks across five areas of routine wet-lab work, testing skills such as interpreting images, checking controls, and recognizing insufficient evidence. Evaluations across seven models showed that GPT-6 Astra achieved a mean reward of 66.7% at its highest reasoning effort setting, outperforming earlier models.",
+  "why_it_matters": "Tracking these capabilities helps organisations and developers understand the practical reliability of AI agents in biological research while monitoring the implications for biosafety and biosecurity.",
   "quotes": [
     {
       "text": "That’s why we’re introducing BioBasicsBench, a new benchmark developed with Ligo, a biotech company focused on enzyme design, to measure how well agents handle routine wet-lab analysis.",
@@ -27,26 +27,35 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
-    "au_relevance": 0,
-    "significance": 3,
-    "significance_reason": "The release of a specialised benchmark for wet-lab biology provides valuable evaluation methods for assessing frontier model capabilities and biosecurity risks.",
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces a new evaluation benchmark for AI agents in biological research and notes biosecurity implications, but represents a research release rather than a binding regulatory change.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "3223169e5d41d98a6e57f5de39efed48abace82696f196838fdd850a8f515870",
-    "textChars": 11695,
+    "promptVersion": 5,
+    "sourceSha256": "089d96e2dedb097ba3e3eaa57a3414e1c3905fb4b228b2d0d2fc697a5c054435",
+    "textChars": 14433,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:18:05.422Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:55:33.054Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

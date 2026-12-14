@@ -10,44 +10,52 @@
   "publishedAt": "2026-11-05T17:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:29.467Z",
   "status": "summarised",
-  "headline": "Australian universities collaborate with OpenAI on AI education frameworks",
-  "summary": "Australian universities including UNSW, University of Sydney, La Trobe, and Adelaide University are partnering with OpenAI to provide students and staff access to tools like ChatGPT Edu. Alongside tool deployments, the institutions are establishing assessment frameworks, responsible AI policies, and specialised degree programs to prepare students for the workforce. Survey research indicates high student demand for AI skills alongside a recognized need for safe and structured academic integration.",
-  "why_it_matters": "Higher education frameworks and responsible AI assessment models developed for university rollouts offer practical governance lessons for organizations designing internal training and setting expectations for AI usage in professional workflows.",
+  "headline": "Australian Universities Implement AI Frameworks and Governance for Student Access",
+  "summary": "Several Australian universities are partnering with OpenAI to provide students and staff with access to AI tools while establishing institutional frameworks for responsible use. These universities are integrating AI into curricula, assessment, and research, including the development of 'Can, Can’t, Must' frameworks and responsible AI guidelines. The initiatives aim to balance AI-enabled learning with the requirement for students to demonstrate foundational knowledge and professional judgment.",
+  "why_it_matters": "The adoption of institutional AI frameworks and 'responsible AI' modules by universities provides a model for how organisations can govern AI use by setting clear expectations for human oversight and accountability in professional settings.",
   "quotes": [
     {
       "text": "Alongside this work, universities are developing frameworks for where and how AI can be used in learning and assessment, helping students build practical skills while knowing when to rely on their own judgment.",
       "supports": "summary"
     },
     {
-      "text": "For teachers, employers and industry practitioners, these examples offer practical lessons in designing AI-supported learning, setting clear expectations for AI use and preparing Australians for an AI-enabled workplace.",
+      "text": "The University of Sydney is pairing its rollout with a responsible AI framework alongside its assessment approach that ensures students demonstrate their own capabilities in supervised settings, then show how they can use AI effectively in open assessments.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "deployment",
+    "item_kind": "other",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Highlights institutional AI adoption and governance frameworks across multiple Australian universities, though primarily focused on education rather than binding regulation.",
+    "significance_reason": "The item highlights the development of institutional AI governance frameworks in the higher education sector, which informs broader professional standards for AI literacy and responsible deployment.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.1",
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "198693872249bd4dfd62e0e0ea88ded0b697763fba37dd75bf410648973edd0e",
     "textChars": 10160,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:18:14.991Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:56:01.921Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

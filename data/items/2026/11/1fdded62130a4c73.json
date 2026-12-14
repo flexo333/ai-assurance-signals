@@ -10,43 +10,52 @@
   "publishedAt": "2026-11-16T05:16:43.886Z",
   "fetchedAt": "2026-11-26T02:26:58.189Z",
   "status": "summarised",
-  "headline": "Commvault expands AI data governance and security via NVIDIA, Databricks and Zscaler",
-  "summary": "Commvault has announced collaborations with NVIDIA and Databricks to integrate protected enterprise data into AI workflows while retaining governance and context. Additionally, a partnership with Zscaler aims to provide AI visibility, runtime policy enforcement, and recovery capabilities following security incidents.",
-  "why_it_matters": "Organisations must ensure that enterprise data pipelines preserve governance, ownership, and lineage when feeding generative AI models and autonomous agents.",
+  "headline": "Commvault expands AI data workflows and security partnerships with NVIDIA and Zscaler",
+  "summary": "Commvault has announced collaborations with NVIDIA and Databricks to integrate protected enterprise data into AI workflows using its Data Activate platform while retaining business context. It also partnered with Zscaler to cover AI visibility, policy enforcement, and recovery capabilities.",
+  "why_it_matters": "Organisations adopting enterprise AI must ensure that data governance, access controls, and recovery mechanisms are maintained as protected information flows into AI models and autonomous agents.",
   "quotes": [
     {
-      "text": "Commvault Data Activate is central to the NVIDIA and Databricks initiatives. It is intended to prepare data already managed by Commvault for additional uses while retaining the business context and governance associated with it.",
+      "text": "Commvault is expanding the role of its protected enterprise data in AI workflows through collaborations with NVIDIA and Databricks, alongside a Zscaler partnership covering AI visibility, policy enforcement and recovery.",
       "supports": "summary"
     },
     {
-      "text": "The planned solution will carry forward source details, ownership, access permissions and lineage, while preserving retention and recoverability.",
+      "text": "Zscaler Security for AI identifies enterprise AI application use and enforces policies on user and agent activity.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "product",
-    "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "financial-services",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Vendor product integrations and partnerships that incorporate governance features into data pipelines for AI, without altering direct legal or regulatory obligations.",
+    "significance_reason": "Vendor product integrations improving enterprise AI data governance and security controls, but without direct regulatory mandates.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "0057b66817d46c85c228e54167536e51336ce621785a4d5974f58b114c7871f7",
     "textChars": 3585,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:34:46.888Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:48:52.627Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "fc40ddafdd41e0cc",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/daybreak-for-frontline-defenders",
+  "title": "Daybreak for Frontline Defenders: $1B to protect essential services",
+  "publishedAt": "2026-09-03T13:15:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:19.957Z",
+  "status": "summarised",
+  "headline": "OpenAI Launches $1B Initiative for Frontline Cyber Defense",
+  "summary": "OpenAI has introduced Daybreak for Frontline Defenders, a $1 billion global initiative to provide subsidized access to frontier AI cyber models, training, and technical support for essential service operators. The program targets resource-constrained organizations such as water utilities, electric grid operators, local governments, and community banks. It includes a pilot with the Multi-State Information Sharing and Analysis Center (MS-ISAC) and integrations across more than 35 enterprise security products.",
+  "why_it_matters": "Resource-constrained critical infrastructure operators can leverage subsidized frontier AI models to accelerate vulnerability detection, legacy code review, and remediation before attackers exploit aging systems.",
+  "quotes": [
+    {
+      "text": "Today OpenAI is introducing Daybreak for Frontline Defenders, a new global initiative to help frontline defenders use frontier AI cyber capabilities to protect essential services in the United States and around the world.",
+      "supports": "summary"
+    },
+    {
+      "text": "Many of these teams defend complex and often aging systems against faster-moving threats without the budgets, tools, or specialized expertise available to large enterprises.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A major lab initiative providing subsidized cyber tools and training to critical infrastructure and financial institutions, though primarily a vendor program rather than binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a16e68430c87f5d87ca39672169eafcd8b754e3fff2841da34f2fa4810b1ec7a",
+    "textChars": 8735,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:59:48.114Z",
+    "attempts": 1
+  }
+}

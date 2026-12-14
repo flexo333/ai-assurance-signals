@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-06T08:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:27.704Z",
   "status": "summarised",
-  "headline": "OpenAI partners with Hacktron to test frontier system vulnerabilities",
-  "summary": "OpenAI has announced a partnership with security firm Hacktron to test vulnerabilities in OpenAI's systems, with a focus on third-party service interactions. Hacktron will gain expanded access to frontier models through Daybreak Red. The collaboration builds on findings from OpenAI's Security Bug Bounty program and aims to address security challenges as AI agents connect services in new ways.",
-  "why_it_matters": "Frontier AI developers expanding third-party red teaming partnerships highlights the growing operational security focus on how interconnected AI agents interact with external infrastructure.",
+  "headline": "OpenAI partners with Hacktron to test frontier model security",
+  "summary": "OpenAI has announced a partnership with security firm Hacktron to test high-priority areas and third-party service interactions within OpenAI's systems. The collaboration expands Hacktron's access to frontier models via Daybreak Red and builds upon previous findings from the Security Bug Bounty program.",
+  "why_it_matters": "Organisations deploying frontier models must proactively stress-test how AI systems interact with external cloud and identity infrastructure to mitigate emerging integration vulnerabilities.",
   "quotes": [
     {
-      "text": "Today we’re announcing a partnership with Hacktron to find vulnerabilities in OpenAI’s systems.",
+      "text": "Today we’re announcing a partnership with Hacktron to find vulnerabilities in OpenAI’s systems. Our engineers and Hacktron’s security researchers will choose high-priority areas to test together, with a focus on how our systems interact with third-party services.",
       "supports": "summary"
     },
     {
-      "text": "As AI agents connect services in new ways, that combination of skills becomes even more valuable.",
+      "text": "As AI agents connect services in new ways, that combination of skills becomes even more valuable. Working alongside Hacktron will help us test those connections more deeply and use what we learn to strengthen our defenses.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,33 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "An operational security and red-teaming partnership for a major frontier lab, highlighting testing methodologies for agentic system integrations.",
+    "significance_reason": "Demonstrates frontier lab security testing practices and collaboration models, but has indirect operational impact for Australian adopters.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "6a6528e42ed1a56dd238a5360519d99c776cdca3504caeef320725f2ee84eefe",
     "textChars": 1830,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:18:00.584Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:55:18.896Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

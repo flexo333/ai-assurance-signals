@@ -38,7 +38,13 @@
     "significance_reason": "Provides an international precedent for EU AI Act national implementation, though with indirect relevance to Australian practice.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "6.5"
+    ],
+    "jurisdictions": [
+      "EU"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -49,5 +55,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-27T02:32:55.088Z",
     "attempts": 2
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-14T08:53:29.063Z"
   }
 }

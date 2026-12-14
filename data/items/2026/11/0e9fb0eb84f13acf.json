@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-10T12:02:28.000Z",
   "fetchedAt": "2026-11-25T08:18:27.156Z",
   "status": "summarised",
-  "headline": "Google DeepMind uses AI agents to formally verify Signal cryptographic protocol code",
-  "summary": "Google DeepMind has introduced AlphaProof Code, an agentic framework that uses AI to perform formal verification of software code. The system was used to mathematically prove the security properties of the Signal cryptographic protocol, identifying potential vulnerabilities by checking the implementation against security specifications. This process reduced the time required for formal verification from years to four weeks.",
-  "why_it_matters": "This development demonstrates a significant advancement in automated security assurance, offering organisations a method to mathematically verify that critical software implementations meet security requirements, which is essential for managing high-stakes AI and digital infrastructure risks.",
+  "headline": "Google DeepMind uses AI agents to formally verify Signal protocol code",
+  "summary": "Google DeepMind researchers developed AlphaProof Code, an agentic framework that mathematically proves key security properties of the code underlying the Signal protocol. The multi-LLM system generated over six million lines of Lean code to verify implementation security down to the exact code running on devices. The framework reduced a task that historically takes years to just four weeks while maintaining human expert review for critical sections.",
+  "why_it_matters": "The breakthrough demonstrates how AI agents combined with automated theorem proving can bring high-standard formal verification to complex cryptographic code, offering organisations an advanced method to assure software security against sophisticated cyber threats.",
   "quotes": [
     {
-      "text": "Formal verification—mathematically proving code runs correctly without flaws—is the highest standard of security assurance; however, it is difficult and often labor-intensive.",
+      "text": "Today, we’re sharing a milestone in software security long considered to be a grand challenge: Google DeepMind researchers guided AI agents to mathematically prove key security properties of the actual code underlying the Signal protocol",
       "supports": "summary"
     },
     {
@@ -23,28 +23,44 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-10",
+      "what": "Publication date of the research blog post",
+      "quote": "November 10, 2026 Research"
+    }
+  ],
   "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 4,
-    "significance_reason": "Formal verification is the gold standard for security; automating this process at scale represents a major shift in how critical infrastructure and software security can be assured.",
+    "significance": 3,
+    "significance_reason": "Represents a notable technical advancement in using AI agents for formal software verification, expanding the state-of-the-art in security assurance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "9b795f8bd78dc9f55a1f22f4eb98281171b57f9be142ee989801ba864a23a507",
     "textChars": 5447,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:36:39.856Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:53:47.152Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

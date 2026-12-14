@@ -1,0 +1,60 @@
+{
+  "id": "215162dbd0144352",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/as-ai-accelerates-closing-the-vulnerability-gap-becomes-essential-20261214-p61kzl",
+  "title": "As AI accelerates, closing the vulnerability gap becomes essential",
+  "publishedAt": "2026-12-13T22:23:51.000Z",
+  "fetchedAt": "2026-12-14T08:48:16.955Z",
+  "status": "summarised",
+  "headline": "AI accelerates cyber vulnerability discovery and exploitation",
+  "summary": "Artificial intelligence is assisting researchers in identifying cyber vulnerabilities while simultaneously providing attackers with faster methods to convert published details into usable exploit code.",
+  "why_it_matters": "Organisations must strengthen their security assurance and vulnerability management practices to keep pace with attackers leveraging AI to accelerate exploitation.",
+  "quotes": [
+    {
+      "text": "Artificial intelligence is helping researchers find cyber vulnerabilities and giving attackers a quicker way to turn published details into code they can use.",
+      "supports": "summary"
+    },
+    {
+      "text": "Artificial intelligence is helping researchers find cyber vulnerabilities and giving attackers a quicker way to turn published details into code they can use.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights a growing operational security risk regarding AI-accelerated vulnerability exploitation, though it is a brief commentary piece.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9dbe0311109477aed2209210bd771735dfabfe4ba106967879f14ef736f53e93",
+    "textChars": 158,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-14T08:58:38.845Z",
+    "attempts": 1
+  }
+}

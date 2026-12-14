@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-09T20:11:39.418Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
-  "headline": "Centralized vs. decentralized AI governance in organisations",
-  "summary": "Organisations structuring their AI compliance programs face a choice between centralized and decentralized governance models. Decentralized models keep AI risk within existing risk domains like legal and security, leveraging established processes and building broad fluency. Conversely, centralized models concentrate AI risks and strategic decisions into a single function, simplifying reporting, audits, and dedicated AI expertise. Most organisations are likely to benefit from a hybrid model featuring central accountability and distributed execution.",
-  "why_it_matters": "Choosing the right AI governance structure helps risk and compliance professionals balance operational efficiency, domain expertise, and enterprise-wide risk oversight.",
+  "headline": "Centralised vs decentralised AI governance models in organisations",
+  "summary": "Organisations adopting AI face choices between centralised and decentralised governance structures, each carrying distinct operational advantages and strains. Decentralised models leverage existing domain expertise and integrate AI risk into trusted processes, but struggle with holistic oversight and cross-domain ownership gaps. Centralised models offer clear accountability, streamlined reporting and dedicated AI expertise, but risk creating organisational bottlenecks and duplication.",
+  "why_it_matters": "Understanding the structural trade-offs between centralised and decentralised AI governance helps compliance and risk professionals design more effective operating models that balance domain expertise with enterprise-wide risk visibility.",
   "quotes": [
     {
-      "text": "Most organizations will not land purely on one side. The practical question is not centralized or decentralized, but rather, which responsibilities must be centralized, and which are better distributed across existing teams?",
+      "text": "Both centralized and decentralized AI governance models carry both genuine advantages and genuine costs, and the \"right answer\" depends less on an organization's maturity than on how an organization's risk landscape, culture and workforce actually operate.",
       "supports": "summary"
     },
     {
-      "text": "Regardless of whatever structure an organization chooses, the choice should be deliberate.",
+      "text": "The practical question is not centralized or decentralized, but rather, which responsibilities must be centralized, and which are better distributed across existing teams?",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -35,19 +38,23 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides structural guidance for AI compliance and risk programs without establishing new legal mandates or standards.",
+    "significance_reason": "Provides structural analysis for designing internal AI governance and compliance programmes, useful for practitioners but lacking binding legal or regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "0cd6b0af7a1dce45eb2de084f2c62ab5da2bff06408d09fd84b3da9a90231820",
     "textChars": 7500,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:33:27.424Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:54:10.000Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

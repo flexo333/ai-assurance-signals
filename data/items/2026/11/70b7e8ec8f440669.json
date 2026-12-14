@@ -9,12 +9,39 @@
   "title": "Copilot Readiness for SMEs: Fix the Foundations Before You Buy",
   "publishedAt": "2026-11-13T01:39:40.762Z",
   "fetchedAt": "2026-11-27T02:27:38.767Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "SME AI readiness: permissions, data hygiene and governance before Copilot",
+  "summary": "Small and medium enterprises rolling out Microsoft 365 Copilot Business face risks from loose permissions, stale data and unmanaged access rather than tool failure. Successful deployments require assessing data environments, cleaning up over-shared files, establishing usage rules for sensitive data and training staff. Australian managed service providers and industry groups recommend readiness assessments and pilot groups before scaling up licences.",
+  "why_it_matters": "Organisations adopting AI assistants must audit permissions and data hygiene first, because Copilot exposes any over-shared content that employees previously could not easily find through search.",
+  "quotes": [
+    {
+      "text": "For most small and medium enterprises, the real risk is not that Copilot fails to work. It is that Copilot works exactly as designed on top of loose permissions, stale files and staff who were never shown how to get good results from it.",
+      "supports": "summary"
+    },
+    {
+      "text": "Copilot does not create new access. It reflects the access you already have. A team site shared with the whole organisation years ago, or a payroll spreadsheet sitting in a channel everyone can open, was once hidden by obscurity. With an assistant that can find and summarise content on request, obscurity stops being a control.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-12-01",
+      "what": "Microsoft 365 Copilot Business became available worldwide for organisations with fewer than 300 users",
+      "quote": "Microsoft 365 Copilot Business became available worldwide on 1 December 2025 for organisations with fewer than 300 users"
+    },
+    {
+      "date": "2026-12-31",
+      "what": "Expiry of Microsoft's Australian promotional add-on pricing offer",
+      "quote": "Microsoft's Australian site lists the add-on from AU26.91 on offer until 31 December 2026."
+    }
+  ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -22,29 +49,24 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides practical guidance on foundational data hygiene, permissions and governance for SMEs adopting enterprise AI assistants.",
+    "significance_reason": "Provides practical governance and data hygiene advice for SMEs deploying workplace AI, highlighting foundational security controls.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "66523824efc50a1b39b0b31c64b5b2db601073b8266bbab526114cc6a008fa17",
     "textChars": 5781,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:30:41.761Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:49:43.471Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

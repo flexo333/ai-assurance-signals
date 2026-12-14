@@ -1,0 +1,59 @@
+{
+  "id": "f1e787963349df70",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/banks-seek-greater-control-over-ai-as-cyber-carnage-increases-4124c79d-4f98-45de-b415-bfce744e135c",
+  "title": "Banks seek greater control over AI as cyber carnage increases",
+  "publishedAt": "2026-12-14T01:24:39.000Z",
+  "fetchedAt": "2026-12-14T08:48:18.594Z",
+  "status": "summarised",
+  "headline": "Australian banks seek greater AI control amid rising cyber threats",
+  "summary": "Australian businesses are expanding their artificial intelligence options due to cybersecurity concerns. Organisations are attempting to balance data control with the use of powerful foreign AI models.",
+  "why_it_matters": "Australian organisations must carefully balance the governance of sensitive data against the deployment of external AI models as cybersecurity risks escalate.",
+  "quotes": [
+    {
+      "text": "Cybersecurity fears are pushing Australian businesses to broaden their AI options, balancing control over sensitive data with access to powerful foreign models.",
+      "supports": "summary"
+    },
+    {
+      "text": "Cybersecurity fears are pushing Australian businesses to broaden their AI options, balancing control over sensitive data with access to powerful foreign models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights strategic risk management priorities for Australian banks regarding data control and foreign AI models, but lacks operational detail due to paywall.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e297b605a1b13f700a52fb596ed8a5ed2649b1273edbd18fee35355d106e4397",
+    "textChars": 160,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-14T08:58:20.406Z",
+    "attempts": 1
+  }
+}

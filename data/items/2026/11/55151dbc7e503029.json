@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-14T13:45:28.355Z",
   "fetchedAt": "2026-11-27T02:27:37.988Z",
   "status": "summarised",
-  "headline": "Legal and governance challenges of AI world models",
-  "summary": "The article examines the legal and governance challenges posed by AI world models, which learn physical dynamics from sensor and video data to simulate future states. It explores the difficulties in auditing generative and latent world models, which lack standardized benchmarks or certification methods. It also highlights legal questions around supply-chain liability allocation and regulatory fragmentation.",
-  "why_it_matters": "Organisations deploying physical AI systems face significant assurance and liability hurdles because existing legal frameworks and audit methodologies lack established standards for certifying whether a world model's understanding of physics is safe and reliable.",
+  "headline": "Legal and assurance challenges of physical AI world models",
+  "summary": "World models represent an emerging category of artificial intelligence that simulates physical dynamics from sensor and video data to power autonomous systems and robotics. These systems present unique assurance challenges because they operate interactively, and latent world models do not produce visible outputs that can be easily inspected. Lawyers and compliance professionals face unresolved issues regarding supply chain liability, the lack of physics-based certification standards, and regulatory fragmentation.",
+  "why_it_matters": "Organisations deploying physical AI systems will face significant legal and auditing hurdles due to undefined supply chain liability and a lack of established standards to certify that an AI model's understanding of physics is safe and reliable.",
   "quotes": [
     {
       "text": "Both generative and latent world models raise the same fundamental legal question: How can organizations demonstrate that AI systems acting on their understanding of the physical world are safe and reliable?",
       "supports": "summary"
     },
     {
-      "text": "Both generative and latent world models are learned approximations of physics. Existing high-risk industries such as finance , aviation and nuclear , have agreed statistical evidence standards and reference datasets for compliance, while world models lack equivalent benchmarks.",
+      "text": "Liability allocation across the world model supply chain is undefined",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -34,20 +38,26 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides legal and risk analysis of emerging physical AI world models, but serves as commentary rather than binding regulatory guidance or legislation.",
+    "significance": 3,
+    "significance_reason": "Highlights foundational legal, auditing, and liability challenges for emerging physical AI and world models that current regulatory frameworks fail to address.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "e9ca2bf70d8877261cbec411fb9f8d1cf20f90a63039c9bcbbf99e915bd7c169",
     "textChars": 8565,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:30:10.809Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:49:15.625Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

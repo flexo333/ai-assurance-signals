@@ -10,44 +10,59 @@
   "publishedAt": "2026-11-04T16:45:47.777Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
-  "headline": "Moving from AI governance principles to implementation",
-  "summary": "Discussions at the IAPP Privacy. Security. Risk. + AI Governance conference in Seattle highlighted a shift toward practical implementation, focusing on risk assessment, accountability, auditability, and human oversight. Organizations must connect each AI use case to a responsible owner, define permissions for agentic systems, and maintain clear evidence supporting approval and auditability.",
-  "why_it_matters": "Data leakage, model security and agents with excessive permissions make AI security a board-level issue that requires visibility into material exposures and evidence that management can detect and contain failures.",
+  "headline": "Practical AI Governance: Accountability, Risk Assessment and Human Oversight",
+  "summary": "This article outlines the shift from AI governance principles to operational implementation, emphasizing the need for clear accountability, auditability, and human oversight in AI use cases. It highlights the specific challenges posed by agentic AI and third-party vendor risks, which require ongoing monitoring and reassessment. The author advocates for integrating privacy, legal, and security teams to build compliance directly into the deployment process.",
+  "why_it_matters": "For organisations, effective AI governance requires moving beyond initial procurement assessments to continuous oversight of vendor capabilities and clear, documented accountability for AI-driven decisions.",
   "quotes": [
     {
-      "text": "Along with optimism about AI’s productivity benefits, discussions focused on risk assessment, accountability, auditability and human oversight.",
+      "text": "A practical governance framework should connect each AI use case to a responsible owner, an assessment of its risks and evidence supporting its approval.",
       "supports": "summary"
     },
     {
-      "text": "Data leakage, model security and agents with excessive permissions can affect customer trust and business continuity.",
+      "text": "Someone must own the decision to reassess a service when its capabilities change.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "Human oversight must include the authority and ability to stop an action.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL",
+      "EU",
+      "US"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides practical practitioner commentary on implementing AI governance, accountability, and vendor risk management, but introduces no new laws or binding standards.",
+    "significance_reason": "Provides a practical framework for operationalising AI governance, relevant to Australian organisations navigating similar global regulatory environments.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "e220ac15a963573c32a4b0a579ee9a11605d48576b8ed747748f68010d75c1d6",
     "textChars": 5420,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:34:33.560Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:56:59.323Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

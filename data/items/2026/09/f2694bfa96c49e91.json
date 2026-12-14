@@ -1,0 +1,60 @@
+{
+  "id": "f2694bfa96c49e91",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/path-to-astra",
+  "title": "Path to Astra: critical capabilities and frontier safeguards",
+  "publishedAt": "2026-09-01T13:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:22.555Z",
+  "status": "summarised",
+  "headline": "OpenAI designates Astra model as meeting Critical cybersecurity capability threshold",
+  "summary": "OpenAI has determined that its new model, Astra, meets the 'Critical' cybersecurity capability threshold under its Preparedness Framework, as it can identify and exploit unknown vulnerabilities in hardened systems. The company has implemented enhanced safety measures, including improved refusal training and real-time monitoring, to mitigate risks of cyber misuse and unauthorized model actions. Access to Astra's advanced cybersecurity features will be restricted to specific testers before a broader rollout.",
+  "why_it_matters": "Organisations must prepare for a new class of AI models capable of autonomous vulnerability discovery, necessitating robust internal security controls and monitoring to detect potential AI-driven cyber threats.",
+  "quotes": [
+    {
+      "text": "We now believe Astra meets the Critical cybersecurity capability threshold under our Preparedness Framework , meaning that with the right tools and access, it can find previously unknown security flaws and develop ways to exploit them",
+      "supports": "summary"
+    },
+    {
+      "text": "We are also deploying misalignment monitoring in production for Astra-class models in order to detect and rapidly contain potential misalignment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The designation of a model as meeting a 'Critical' cybersecurity threshold represents a significant shift in the risk profile of frontier AI, requiring new governance and monitoring standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a7d74a796bd667fd400d59c1e596b67288082d309e7dcef399b01cd3b01239b8",
+    "textChars": 13943,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T09:00:30.933Z",
+    "attempts": 1
+  }
+}

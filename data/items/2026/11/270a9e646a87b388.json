@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-13T15:16:21.409Z",
   "fetchedAt": "2026-11-27T02:27:38.064Z",
   "status": "summarised",
-  "headline": "John Deere's unified approach to AI and digital risk governance",
-  "summary": "John Deere implements a unified enterprise framework that brings together cybersecurity, privacy, data governance, third-party risk, product security, and AI oversight. Company executives Jason Stanley and Brett Leighton discuss lessons learned from building this digital risk program over nearly a decade. They highlight strategies for managing AI governance, shadow AI, regulatory uncertainty, and intellectual property risk.",
-  "why_it_matters": "Organisations can look to unified enterprise frameworks as a model for integrating AI oversight with existing cybersecurity, privacy, and third-party risk functions rather than managing AI in isolation.",
+  "headline": "John Deere's unified digital risk framework for enterprise AI governance",
+  "summary": "John Deere outlines its enterprise digital risk program, which integrates AI oversight, cybersecurity, privacy, data governance, product security, and third-party risk under a unified framework. Executives Jason Stanley and Brett Leighton discuss lessons learned from building this approach over nearly a decade to handle regulatory uncertainty and shadow AI.",
+  "why_it_matters": "Organisations facing complex regulatory environments can look to unified governance models that combine AI oversight with privacy and cybersecurity to manage enterprise digital risk effectively.",
   "quotes": [
     {
-      "text": "Long before digital risk governance became a mainstream topic, John Deere was building a program designed to bring together cybersecurity, privacy, data governance, third-party risk, product security, and AI oversight under a unified framework.",
+      "text": "John Deere was building a program designed to bring together cybersecurity, privacy, data governance, third-party risk, product security, and AI oversight under a unified framework.",
       "supports": "summary"
     },
     {
-      "text": "In this in-depth conversation, Stanley and Leighton discuss how one of the world's most recognizable and technologically advanced manufacturers approaches digital trust; the lessons they've learned from nearly a decade of building an enterprise digital risk program; and how they're navigating everything from AI governance and shadow AI to regulatory uncertainty and intellectual property risk.",
+      "text": "how one of the world's most recognizable and technologically advanced manufacturers approaches digital trust; the lessons they've learned from nearly a decade of building an enterprise digital risk program; and how they're navigating everything from AI governance and shadow AI to regulatory uncertainty and intellectual property risk.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 1,
-    "significance_reason": "An interview discussing enterprise risk management approaches in the manufacturing sector, offering general insights rather than specific regulatory or legal changes.",
+    "significance": 2,
+    "significance_reason": "Provides high-level qualitative insights into enterprise AI risk governance practices from an established multinational, but lacks specific technical or regulatory compliance details.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "619f95247e460997f3c6781f19b53ffc5b16c6b3e6ef56d1cb224334cc1bd3f2",
     "textChars": 1123,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:30:22.761Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:49:33.836Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

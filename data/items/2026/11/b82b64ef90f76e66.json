@@ -10,48 +10,57 @@
   "publishedAt": "2026-11-16T09:30:00.000Z",
   "fetchedAt": "2026-11-26T02:26:58.130Z",
   "status": "summarised",
-  "headline": "Revolut deploys AI agents for financial crime screening and software engineering",
-  "summary": "Revolut has integrated OpenAI models into its operations to automate financial crime investigations and software development tasks. The company uses a FinCrime agent to screen transactions and Codex to assist engineers with code generation and review. These deployments aim to manage increasing transaction volumes and development demands without scaling headcount proportionally.",
-  "why_it_matters": "Revolut’s approach demonstrates that delegating operational tasks to AI requires a robust governance framework where human accountability remains central to code review and security decision-making.",
+  "headline": "Revolut deploys OpenAI models for financial crime screening and code generation",
+  "summary": "Financial technology firm Revolut has integrated OpenAI models, including GPT-5.5 and Codex, into its operations to automate financial crime investigations, accelerate software development, and process accumulated design documentation. The organisation uses an AI-powered FinCrime agent to screen transactions and handle initial investigation workflows without increasing investigator headcount at the same rate as demand. Engineering teams maintain human accountability by retaining review steps for code changes, security tasks, and case approvals.",
+  "why_it_matters": "Financial institutions scaling AI agents for transaction screening and code generation must maintain strict human oversight and systematic verification frameworks to preserve security and accountability.",
   "quotes": [
     {
-      "text": "That’s why one of Revolut’s largest AI applications is a FinCrime agent powered by OpenAI models.",
+      "text": "That’s why one of Revolut’s largest AI applications is a FinCrime agent powered by OpenAI models. Rather than requiring investigators to work through every eligible case manually, the agent can examine information, apply Revolut’s rules and complete the defined process automatically.",
       "supports": "summary"
     },
     {
-      "text": "Every developer is responsible for the code they produce, and we don’t blindly trust AI",
+      "text": "“The most critical decision is always about accountability,” he says. “If an AI tool suggests a code change, a human engineer needs to understand that change well enough to stand by it. That directly drives how we design the review process, giving developers the context they need without cluttering their everyday workflow.”",
       "supports": "why_it_matters"
     },
     {
-      "text": "You earn real confidence in AI by making thoughtful decisions upfront and testing as you go.",
-      "supports": "why_it_matters"
+      "text": "“We have a systematic framework where anyone in the company who’s building anything with AI has the same set of standards across development, A/B testing, and business metric prediction,” he says.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
-    "significance": 4,
-    "significance_reason": "This is a high-scale production deployment of AI in a regulated financial services environment, specifically addressing critical financial crime and security workflows.",
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a detailed enterprise case study of a major global financial services provider deploying frontier models for financial crime screening and software engineering with explicit human-in-the-loop governance controls.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ff432367011595796ce833c27cc1b5fec534b35480f88a43fec80c1070cf31c2",
     "textChars": 10396,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:34:17.372Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:48:34.485Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

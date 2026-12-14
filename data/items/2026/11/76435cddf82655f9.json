@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-09T13:47:02.420Z",
   "fetchedAt": "2026-11-28T02:13:23.739Z",
   "status": "summarised",
-  "headline": "Companies face cyber risks as threat actors leverage AI capabilities",
-  "summary": "Recent commentary discusses how threat actors are using advanced artificial intelligence models to accelerate cyberattacks at a speed human security teams cannot match. Legal and compliance professionals are advised to brief senior leadership on AI-fueled cyber risks, reevaluate vendor retainers, review contractual notification terms, and scrutinize public reporting obligations.",
-  "why_it_matters": "Organisations must invest in AI-enhanced security monitoring and controls while adapting their incident response, vendor contracts, and reporting protocols to counter automated, high-speed threats.",
+  "headline": "Companies face cyber risks as threat actors leverage AI for attacks",
+  "summary": "Adversaries are utilising advanced artificial intelligence models to accelerate cyberattacks, exploiting legacy systems and vulnerabilities at a speed that human security teams cannot match. This surge in AI-fueled incidents requires organisations to reassess vendor contracts, breach notification obligations, retainers, and reporting thresholds. Legal and compliance professionals are advised to brief senior leadership, scrutinise notification triggers, and carefully verify facts before issuing privacy notices.",
+  "why_it_matters": "Organisations must update their cybersecurity controls, incident response protocols, and vendor contracts to manage the accelerated scale and persistence of AI-driven cyberattacks.",
   "quotes": [
     {
       "text": "Advanced AI models let hackers find and attack those open wounds at a speed no human security team can match.",
       "supports": "summary"
     },
     {
-      "text": "Senior leadership needs to understand that AI-fueled cyber risks are increasing.",
+      "text": "Senior leadership needs to understand that AI-fueled cyber risks are increasing. Companies need to respond with corresponding changes in investments in substantive cybersecurity protections, as well as incident response and business interruption protocols.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides practical governance and compliance advice for managing AI-accelerated cyber threats, though it is general commentary rather than binding regulation.",
+    "significance": 3,
+    "significance_reason": "Provides practical governance and legal guidance for managing the rising operational and compliance impact of AI-accelerated cyber threats.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "6690f0215215cfca24cf87fa7af0a82496de4cad78872eae7fd7aa5cb2f21b7f",
     "textChars": 6121,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:17:23.796Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:54:33.272Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

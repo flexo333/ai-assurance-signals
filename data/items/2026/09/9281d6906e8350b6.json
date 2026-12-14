@@ -1,0 +1,59 @@
+{
+  "id": "9281d6906e8350b6",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/legora-financial-statement-review-with-astra",
+  "title": "Legora reviewed 41 documents in minutes with GPT-6 Astra",
+  "publishedAt": "2026-09-03T12:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:20.198Z",
+  "status": "summarised",
+  "headline": "Legora uses GPT-6 Astra for financial statement review and audit workflows",
+  "summary": "Legal and professional operating system Legora has utilized GPT-6 Astra to automate financial-statement tie-out workflows across 41 documents. The AI agent completed the comparison in minutes by checking figures against trial balances and supporting schedules, surfacing discrepancies for human review. Legora reported that the new model improved performance by nearly forty percent on this workflow while successfully catching all four planted test errors.",
+  "why_it_matters": "Demonstrating agentic AI handling complex multi-document financial checks highlights the operational shift toward automated auditing and compliance workflows under human supervision.",
+  "quotes": [
+    {
+      "text": "Using GPT‑6 Astra, Legora’s Agent completed the tie-out across 41 documents in a single run.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Agent handles the exhaustive comparison, while the expert remains responsible for the judgment call on each result.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It describes a vendor deployment case study showcasing agentic AI capabilities for financial statement reviews, but lacks broader governance or regulatory framework impacts.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b71e5a63cc3103b5ffd5b13b06cf9957385e0a8739674aa49bea269edfb079cc",
+    "textChars": 2579,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:59:52.667Z",
+    "attempts": 1
+  }
+}

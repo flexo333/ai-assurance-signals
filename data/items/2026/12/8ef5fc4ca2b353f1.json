@@ -1,0 +1,61 @@
+{
+  "id": "8ef5fc4ca2b353f1",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/azul-runtime-inventory-exposes-unpatched-jdk-security-gaps-across-the-enterprise",
+  "title": "Azul Runtime Inventory Exposes Unpatched JDK Security Gaps Across the Enterprise",
+  "publishedAt": "2026-12-14T01:59:49.707Z",
+  "fetchedAt": "2026-12-14T08:48:16.879Z",
+  "status": "summarised",
+  "headline": "Azul Launches Java Inventory Tool to Counter AI-Accelerated Cyber Exploits",
+  "summary": "Azul has released Runtime Inventory Self-Managed to help enterprises govern their Java Virtual Machine estates and identify security blind spots. The tool addresses the growing risk of threat actors using AI agents to accelerate vulnerability exploitation beyond traditional patch cycles. It provides continuous visibility into patch levels, vulnerabilities, license usage, and application dependencies across enterprise Java environments.",
+  "why_it_matters": "Organisations managing enterprise software estates face heightened operational and security risks as automated attackers outpace standard patch cycles, making runtime visibility essential for effective AI risk governance.",
+  "quotes": [
+    {
+      "text": "That blind spot is getting more dangerous as AI-accelerated exploitation outpaces patch cycles.",
+      "supports": "summary"
+    },
+    {
+      "text": "Enterprises want to know what they are running, where they are exposed and whether their security and compliance policies are actually being followed, especially now that attackers are using AI to move at machine speed",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Releases a commercial product addressing enterprise software vulnerability management in the context of AI-accelerated threats, but does not alter regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b2a3c92fa43c00ef91d5e49a18ecad38297d3f38b4692249d06c2fa4fed74450",
+    "textChars": 7891,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:58:06.872Z",
+    "attempts": 1
+  }
+}

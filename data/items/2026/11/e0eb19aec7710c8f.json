@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-11T00:07:56.857Z",
   "fetchedAt": "2026-11-29T00:52:57.066Z",
   "status": "summarised",
-  "headline": "Cisco and NIIN launch live prototype of Australian Sovereign AI Cloud",
-  "summary": "Australia's National Industry Innovation Network has moved its Sovereign AI Cloud into a live prototype to test shared computing infrastructure and university governance for sensitive AI workloads. The initiative features four research use cases spanning emergency services, mining, healthcare, and scientific discovery, with the University of Queensland joining as the second node. Alongside the infrastructure trial, the network is pursuing an AI Skills Challenge targeting 200,000 Australians by 2028.",
-  "why_it_matters": "The pilot provides Australian institutions with a tested framework for maintaining data sovereignty and governance over sensitive AI workloads requiring sustained GPU access.",
+  "headline": "Cisco and NIIN launch Sovereign AI Cloud prototype for university research",
+  "summary": "Australia’s National Industry Innovation Network has launched a live prototype of its Sovereign AI Cloud, providing shared GPU infrastructure and university governance for sensitive research projects. Four university use cases spanning emergency services, mining, healthcare, and scientific discovery are testing the environment. The initiative also includes an AI skills challenge targeting 200,000 Australians by 2028.",
+  "why_it_matters": "The initiative offers Australian organisations a model for combining shared computing infrastructure with university governance to safely handle sensitive data and workloads.",
   "quotes": [
     {
       "text": "Australia’s National Industry Innovation Network (NIIN) has brought its Sovereign AI Cloud into a live prototype, testing whether shared computing infrastructure and university governance can help researchers work with sensitive data and move useful AI applications towards deployment.",
       "supports": "summary"
     },
     {
-      "text": "Importantly, Australian hosting and authority over the environment establishes firm Australian soveregnty.",
+      "text": "Cisco has placed university governance at the centre of the proposal, with clear arrangements for operating the infrastructure, accessing sensitive workloads and retaining control of data and research.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "public-sector",
     "audiences": [
       "boards",
@@ -34,20 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Demonstrates a concrete multi-sector Australian sovereign infrastructure prototype addressing data governance and GPU access for sensitive AI workloads.",
+    "significance": 2,
+    "significance_reason": "It establishes a live sovereign infrastructure and governance prototype for sensitive Australian research workloads, but remains at the testing phase rather than mandating regulatory or compliance changes.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "6a7bf179cf5945d70babddde9bcab606abccbaca76ae5899372643c16a9dc0ef",
     "textChars": 6635,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:54:45.343Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:53:05.831Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

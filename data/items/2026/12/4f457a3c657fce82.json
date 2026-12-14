@@ -1,0 +1,60 @@
+{
+  "id": "4f457a3c657fce82",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-is-making-cyber-crime-cheaper-can-australian-businesses-catch-up-298720",
+  "title": "AI is making cyber crime cheaper. Can Australian businesses catch up?",
+  "publishedAt": "2026-12-13T18:43:05.000Z",
+  "fetchedAt": "2026-12-14T08:48:17.319Z",
+  "status": "summarised",
+  "headline": "AI lowers cybercrime costs as Australian businesses face rising threats",
+  "summary": "Recent high-profile cyber incidents affecting Australian organisations coincide with a global drop in the cost of network access driven by artificial intelligence. While AI tools are helping businesses detect and respond to threats more quickly, they are also significantly lowering the cost of mounting cyber attacks. Organisations face strategic challenges in balancing AI-driven security automation with the need to develop experienced human cybersecurity professionals.",
+  "why_it_matters": "With Australia's Scams Prevention Framework taking effect in March 2027 to impose new legal obligations on regulated entities, businesses must shift from reactive detection to proactive cryptographic security measures to maintain consumer trust.",
+  "quotes": [
+    {
+      "text": "Cyber crime thrives when the likely payoff exceeds the cost – and artificial intelligence (AI) has dramatically changed that equation.",
+      "supports": "summary"
+    },
+    {
+      "text": "Australia’s Scams Prevention Framework comes into effect from March 2027, and will impose new legal obligations on banks, telcos and digital platforms to prevent scams, which could come to include stronger identity checks and transaction verification.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Discusses major Australian cyber incidents and upcoming regulatory obligations under the Scams Prevention Framework, highlighting systemic AI-driven cyber risks for local businesses.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "706ae8807f68f2155fd00b9e943a91eb5aa27e5523b05224b97ca63365ecbbfc",
+    "textChars": 6014,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:58:48.621Z",
+    "attempts": 1
+  }
+}

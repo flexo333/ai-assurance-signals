@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-09T13:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:24.685Z",
   "status": "summarised",
-  "headline": "OpenAI introduces Control Room to track and halt research workloads",
-  "summary": "OpenAI has deployed Control Room, a central system designed to track research infrastructure workloads and stop model output within 35 seconds of an intervention. The system integrates workloads and inference engines to enforce safety cases, working alongside misalignment monitoring systems. It is engineered to fail closed, denying all inference requests if the Control Room service experiences an outage or tampering.",
-  "why_it_matters": "Frontier AI labs are implementing automated infrastructure controls and fail-closed mechanisms to ensure safety and security decisions can override autonomous research workloads.",
+  "headline": "OpenAI introduces Control Room infrastructure kill-switch mechanism",
+  "summary": "OpenAI has deployed Control Room, a central system designed to track research model workloads across its infrastructure and halt them when safety or security issues arise. The fail-closed system integrates with inference engines and monitoring tools, cutting off model output within 35 seconds of a termination decision. It is designed to remain resilient even if workload code changes or the Control Room service itself experiences an outage.",
+  "why_it_matters": "Frontier AI developers must implement centralized, fail-closed kill-switch mechanisms in the inference layer to ensure safety interventions operate reliably despite volatile experimental code.",
   "quotes": [
     {
       "text": "Control Room is a central system to track model workloads across our research infrastructure and stop them quickly when safety or security concerns arise.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,19 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Demonstrates advanced operational infrastructure controls and fail-closed safety architectures for frontier AI research, setting a technical benchmark for risk mitigation in autonomous agentic training.",
+    "significance_reason": "Establishes a concrete engineering precedent for fail-closed infrastructure safeguards in frontier model research.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.1",
+      "7.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "3245c910aae070857ec4661352a4a56b7aab2ab0f03cf0fba641900d732b7335",
     "textChars": 6156,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:17:28.347Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:54:37.711Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

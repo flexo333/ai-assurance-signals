@@ -11,7 +11,7 @@
   "fetchedAt": "2026-11-27T02:27:42.132Z",
   "status": "summarised",
   "headline": "Data governance for AI in Thailand and Vietnam",
-  "summary": "Thailand and Vietnam are shaping responsible AI governance by intersecting personal data protection laws with emerging AI-specific regulatory regimes. In Thailand, governance relies on the Personal Data Protection Act alongside new digital platform rules and a draft AI act. In Vietnam, the legal framework is developing through a new Law on Artificial Intelligence and accompanying decrees.",
+  "summary": "Thailand and Vietnam are shaping responsible AI governance as personal data protection laws intersect with emerging AI-specific regulations. In Thailand, governance relies on the Personal Data Protection Act alongside new digital platform rules and a draft AI Act. In Vietnam, the Law on Artificial Intelligence and Decree No. 142/2026/ND-CP are supporting the evolving regulatory regime.",
   "why_it_matters": "The overlap between data privacy rules and emerging AI obligations presents material compliance considerations for stakeholders across all stages of AI development and use.",
   "quotes": [
     {
@@ -27,7 +27,7 @@
     {
       "date": "2026-07-02",
       "what": "Draft Principles of AI Act released for public consultation by the Electronic Transactions Development Agency",
-      "quote": "Draft Principles of AI Act , released by the Electronic Transactions Development Agency for public consultation 2 July 2026"
+      "quote": "released by the Electronic Transactions Development Agency for public consultation 2 July 2026"
     },
     {
       "date": "2026-04-30",
@@ -38,26 +38,36 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "OTHER",
+      "INTL"
+    ],
     "theme": "international",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 0,
     "significance": 2,
-    "significance_reason": "Provides regional analysis of converging privacy and AI regulations in Thailand and Vietnam for international practitioners.",
+    "significance_reason": "Provides a useful comparative overview of emerging AI governance and privacy intersections in Southeast Asia, though primarily informative commentary.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "3b383c3ea413fb68c251ba6b9c72b7c9e4a9dcd576bb86738dd47cec20ab757a",
     "textChars": 1704,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:33:04.181Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:53:33.487Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

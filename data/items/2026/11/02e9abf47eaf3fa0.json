@@ -11,15 +11,15 @@
   "fetchedAt": "2026-11-28T02:13:26.860Z",
   "status": "summarised",
   "headline": "CodeRabbit scales agentic software development and code review controls",
-  "summary": "AI code review platform CodeRabbit describes its use of OpenAI reasoning models and Codex to scale agentic software development, automate code reviews, and manage operational tasks. The company utilizes automated guardrails and agentic workflows to validate AI-generated code, triage incidents, and secure applications through its CodeRabbit Secure offering. The case study highlights practical operational workflows for maintaining human oversight as teams scale agentic output.",
-  "why_it_matters": "Organisations adopting coding agents must implement automated validation and control platforms to manage the bottleneck of reviewing and securing high volumes of AI-generated code.",
+  "summary": "CodeRabbit provides an AI-powered governance and control platform used by over 20,000 organisations to review, secure, and validate AI-generated code. The company utilises OpenAI reasoning models and Codex to scale software delivery and internal operations, while introducing automated validation and security scanning products to help developers maintain control over agentic output.",
+  "why_it_matters": "As organisations adopt AI coding agents that drastically increase software output, code review and security validation become primary bottlenecks requiring automated governance platforms and robust human oversight.",
   "quotes": [
     {
       "text": "CodeRabbit built an AI-powered governance and control platform designed to validate and trust AI-generated code.",
       "supports": "summary"
     },
     {
-      "text": "The opportunity is to help developers stay in control as agents do more of the building, with validation, explanations, and maintenance that keep pace with the code being produced.",
+      "text": "As background agents begin responding to alerts and incidents without a person initiating every task, Harjot expects teams to need more help deciding which changes to take to completion.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,36 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "boards"
     ],
     "au_relevance": 0,
     "significance": 2,
-    "significance_reason": "Provides a vendor-centric case study on scaling agentic coding workflows and automated code review controls, primarily informative rather than establishing new regulatory or assurance obligations.",
+    "significance_reason": "Provides a vendor case study on agentic software development and automated code security auditing, but lacks specific regulatory or jurisdictional mandates.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "2d2f82f333d7ff3ea3d643a57c515365378fa81974bb4dc9b7fece8672f94497",
     "textChars": 6296,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:17:37.544Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:54:56.026Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "a193e588aec550be",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/engineering-ai-for-the-real-world-three-shifts-to-watch-in-2027",
+  "title": "Engineering AI for the Real World: Three Shifts to Watch in 2027",
+  "publishedAt": "2026-12-14T02:22:54.607Z",
+  "fetchedAt": "2026-12-14T08:48:17.135Z",
+  "status": "summarised",
+  "headline": "Engineering AI for the Real World: Three Shifts to Watch in 2027",
+  "summary": "An opinion piece outlining three key shifts for enterprise AI in 2027: practical agent governance that moves beyond paper frameworks, data and environment sovereignty, and sustainable architecture choices to manage token consumption costs. Citing Australian survey research, the article emphasises that governance, security, and cost controls must be engineered into production systems from the outset rather than treated as afterthoughts.",
+  "why_it_matters": "Australian organisations must embed operational controls, human oversight, and data sovereignty directly into AI architecture rather than relying on high-level principles, as scaling constraints and cost pressures increasingly impact production deployments.",
+  "quotes": [
+    {
+      "text": "For CTOs, governance must become part of delivery, not something addressed after a promising demonstration.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations need the tools, skills and implementation of controls to put those principles into practice.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "It offers strategic predictions and survey metrics on enterprise AI governance, sovereignty, and cost challenges in Australia, but functions as a guest commentary rather than binding regulation or a direct standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ef92d8896e5d3ae5259baf46a8e7edb23128a839aaf47f234900448d458f104f",
+    "textChars": 7130,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:57:57.951Z",
+    "attempts": 1
+  }
+}

@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-11T00:19:14.625Z",
   "fetchedAt": "2026-11-29T00:52:56.628Z",
   "status": "summarised",
-  "headline": "SAS Predictions: 2027 is the year of AI consequences",
-  "summary": "Vendor executives from SAS outline predictions for 2027, focusing on the shift toward autonomous AI agents, increased accountability, and the need for robust governance and trust mechanisms. The commentary highlights challenges in financial decision-making, digital identity, permissions, and the economic reality check facing enterprise AI deployments. It argues that organisations must establish clear rules for independent agent actions, risk management, and human oversight.",
-  "why_it_matters": "As enterprise AI moves toward greater autonomy in 2027, organisations face mounting pressures from boards and regulators to establish clear accountability frameworks and robust governance to manage risks such as unauthorised agent actions.",
+  "headline": "SAS 2027 AI Predictions: Accountability, Autonomous Agents and Governance",
+  "summary": "Software vendor SAS has published executive predictions for 2027 focusing on AI governance, accountability, and autonomous agents in enterprise operations. The commentary highlights challenges around agentic workflows, financial transactions, brand liability, and the necessity of building trust, governance, and human oversight from the start.",
+  "why_it_matters": "As enterprises deploy autonomous AI agents capable of taking independent actions, boards and risk professionals must establish clear rules on accountability, authorization, and governance to prevent brand and operational crises.",
   "quotes": [
     {
-      "text": "Trust, governance and human oversight will need to be built in from the start so organisations can innovate quickly without losing control of the outcome.",
+      "text": "As AI moves deeper into business operations and gains more authority to act, its impact will extend far beyond the technology itself. Trust, governance and human oversight will need to be built in from the start so organisations can innovate quickly without losing control of the outcome.",
       "supports": "summary"
     },
     {
-      "text": "Companies that cannot answer it will eventually have to answer to their customers, boards or regulators.",
+      "text": "Companies will need clear rules for what an agent can decide independently, what needs human involvement and who has the authority to stop it.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "prediction",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -34,20 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Vendor commentary and predictions offering strategic foresight on AI governance and accountability challenges, though containing no binding policy or regulation.",
+    "significance": 1,
+    "significance_reason": "Vendor prediction article highlighting upcoming 2027 governance and accountability challenges for enterprise AI adoption.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.3",
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "7e98a719bdfa80485a0faa96508261f6880534a4b9c2aff228ed02b113310bb1",
     "textChars": 8781,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:54:36.403Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:52:56.531Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

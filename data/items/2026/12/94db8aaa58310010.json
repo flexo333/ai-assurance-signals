@@ -1,0 +1,61 @@
+{
+  "id": "94db8aaa58310010",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/what-is-artex-a-cybersecurity-expert-explains-hackers-new-ai-powered-tool-299078",
+  "title": "What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool",
+  "publishedAt": "2026-12-14T02:27:59.000Z",
+  "fetchedAt": "2026-12-14T08:48:15.737Z",
+  "status": "summarised",
+  "headline": "Emergence of ARTEX and agentic AI tools in cyber criminal operations",
+  "summary": "ARTEX is an autonomous penetration-testing framework that leverages external large language models to automate cyber attacks. Originally developed for legitimate security assessments, the tool has been repurposed by malicious actors to conduct reconnaissance and gain privileged access to systems. Its ability to operate independently and adapt to targets has led to widespread use against organisations globally, including those in Australia.",
+  "why_it_matters": "The proliferation of agentic AI tools like ARTEX necessitates that organisations shift from static perimeter defences to monitoring for behavioural anomalies, as these tools can rapidly exploit vulnerabilities in peripheral and legacy systems.",
+  "quotes": [
+    {
+      "text": "The difference with ARTEX is that it hands much of the work to AI agents: software that can pursue a goal, make decisions, use tools, and adapt based on the results.",
+      "supports": "summary"
+    },
+    {
+      "text": "Defenders are instead watching for behaviour that gives the AI agents away: bursts of rapid-fire activity, failed requests rewritten within milliseconds, and newly stolen credentials used almost immediately.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The widespread use of agentic AI tools for cyber attacks represents a significant shift in the threat landscape, directly impacting the security and governance of critical infrastructure and data-holding organisations in Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0dca38e0a575442c75bfcfc5d0375e93047de404a5b7d7b4a87215423d7c80ac",
+    "textChars": 5391,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:57:51.335Z",
+    "attempts": 1
+  }
+}

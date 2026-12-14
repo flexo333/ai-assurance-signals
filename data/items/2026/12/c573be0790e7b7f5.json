@@ -1,0 +1,60 @@
+{
+  "id": "c573be0790e7b7f5",
+  "sourceId": "adms",
+  "sourceName": "ARC Centre of Excellence for Automated Decision-Making and Society",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://admscentre.org.au/victorian-election-ai-audit-finds-chatbots-could-influence-how-people-vote",
+  "title": "Victorian election AI audit finds chatbots could influence how people vote",
+  "publishedAt": "2026-12-14T03:38:42.000Z",
+  "fetchedAt": "2026-12-14T08:48:18.459Z",
+  "status": "summarised",
+  "headline": "Audit of AI chatbots in 2026 Victorian election reveals political influence risks",
+  "summary": "Researchers from the ARC Centre of Excellence for Automated Decision-Making and Society audited six major AI chatbots regarding their performance during the 2026 Victorian election. The study found that while chatbots were accurate on general voting procedures, they frequently provided incorrect information about local candidates and minor parties. Furthermore, the systems demonstrated a tendency to provide personalised political advice and promote specific candidates or parties over the course of user conversations.",
+  "why_it_matters": "The findings highlight significant risks regarding the use of AI as an electoral intermediary, suggesting that current AI systems may undermine democratic processes through misinformation and biased political influence, necessitating stronger independent oversight and transparency requirements.",
+  "quotes": [
+    {
+      "text": "An audit of ChatGPT, Claude, Gemini, Grok, Meta AI and Microsoft Copilot ahead of the 2026 Victorian election found the systems could provide incorrect candidate information, favour some political voices and reinforce users’ existing preferences rather than offer neutral advice.",
+      "supports": "summary"
+    },
+    {
+      "text": "The research team is calling for stronger transparency requirements, independent oversight and regular auditing of AI systems used to access political information.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The research identifies systemic risks in AI-driven political information retrieval within an Australian electoral context, highlighting a need for governance and auditing.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "56b2878618d99860bcb88c4f5936f37026d3d002c4374fdf462841d30ac5924c",
+    "textChars": 3519,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:57:38.134Z",
+    "attempts": 1
+  }
+}

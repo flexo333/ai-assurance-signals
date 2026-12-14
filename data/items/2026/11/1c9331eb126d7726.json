@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-05T19:51:00.000Z",
   "fetchedAt": "2026-11-25T23:33:55.914Z",
   "status": "summarised",
-  "headline": "NAB deploys Anthropic-backed AI tool 'Ruby' to 40,000 staff",
-  "summary": "National Australia Bank has deployed an internal AI productivity tool named Ruby, built on an Anthropic platform, to over 40,000 employees. The bank has established cross-divisional squads and governance frameworks to progress around 50 additional AI use cases, citing efficiency gains in business loan approvals and change delivery cycles.",
-  "why_it_matters": "Financial institutions scaling internal AI deployments must establish clear governance frameworks, platforms, and operational controls while managing the workforce implications of automation.",
+  "headline": "NAB deploys internal AI tool 'Ruby' and establishes AI governance frameworks",
+  "summary": "National Australia Bank (NAB) has deployed an internal AI productivity tool called 'Ruby', built on an Anthropic platform, to over 40,000 staff. The bank has also established 50 cross-divisional squads to progress additional AI use cases, including automating credit memo writing and business loan approvals. To support these deployments, the bank has implemented specific frameworks and foundations to govern and manage its AI activities.",
+  "why_it_matters": "The deployment highlights how major Australian financial institutions are formalising internal AI governance frameworks and cross-divisional operating models to manage the operational risks associated with scaling agentic AI in production.",
   "quotes": [
     {
-      "text": "NAB has deployed an AI tool called Ruby, built on an Anthropic platform, to more than 40,000 staff for personal productivity.",
+      "text": "Over the last 12 months, NAB has set up our key AI squads and established clear frameworks and foundations to govern and manage AI activities including a single AI platform.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -34,21 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Major Australian bank-scale deployment of foundation model AI to 40,000 staff with structured governance frameworks and measured productivity metrics.",
+    "significance": 4,
+    "significance_reason": "Represents a major production deployment of generative and agentic AI by a Tier-1 Australian bank, accompanied by the establishment of internal governance frameworks.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "b5d25621424c870caf802246616796f4eccfb8ab5639e1170a08b05b6f0d047e",
     "textChars": 3669,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:34:59.671Z",
+    "analysedAt": "2026-12-14T08:55:56.660Z",
     "attempts": 1,
-    "via": "seed-url"
+    "via": "recheck"
   }
 }

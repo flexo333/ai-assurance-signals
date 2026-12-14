@@ -1,0 +1,62 @@
+{
+  "id": "6872c753b738ab73",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-people-news/enterprise-staff/gitlab-2027-predictions",
+  "title": "GitLab 2027 Predictions",
+  "publishedAt": "2026-12-14T02:40:11.565Z",
+  "fetchedAt": "2026-12-14T08:48:15.895Z",
+  "status": "summarised",
+  "headline": "GitLab 2027 Predictions on AI Governance and Model Independence",
+  "summary": "The report identifies that organisations are shifting focus from AI capability to governance, with a priority on model independence and digital sovereignty. It highlights that the ability to trace AI-generated code and attribute production incidents is becoming a critical differentiator for enterprise trust. Additionally, the rise of AI-powered cyberattacks is transforming long-standing vulnerability backlogs into urgent board-level security risks.",
+  "why_it_matters": "Organisations must move beyond basic AI adoption to establish robust, traceable AI governance frameworks that allow for model switching and incident attribution to mitigate emerging security and sovereignty risks.",
+  "quotes": [
+    {
+      "text": "In 2027, the distance between what AI can do and what enterprises let it do will come down to governance, not capability.",
+      "supports": "summary"
+    },
+    {
+      "text": "Those that can trace AI contributions through to production, and attribute incidents when they happen, will be the ones that extend more trust.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides industry-level strategic foresight on AI governance and security risks, though it is a vendor-authored prediction piece rather than a regulatory or standards document.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c9c9eec6bee91988ce0c268c2e438b73f25b2511cf52abab82f08d5b2a30af3d",
+    "textChars": 6563,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:57:46.256Z",
+    "attempts": 1
+  }
+}

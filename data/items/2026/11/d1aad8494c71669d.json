@@ -11,16 +11,16 @@
   "publishedAt": "2026-11-04T16:11:39.000Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
-  "headline": "RBA notes AI investment drives demand and inflation pressure without productivity gains",
-  "summary": "The Reserve Bank of Australia has raised the cash rate by 25 basis points to 4.85 per cent amid persistent inflation pressures. In its assessment, the RBA notes that heavy investment in artificial intelligence and data centres is currently contributing to global demand and inflation rather than expanding productive capacity, as expected productivity dividends have not yet materialized in forecasts.",
-  "why_it_matters": "For Australian financial institutions and corporate boards, the RBA's view that AI infrastructure spending is acting as a near-term inflationary demand driver underscores the broader economic and risk factors that must be accounted for in strategic AI investments.",
+  "headline": "RBA views AI investment as inflationary pressure in latest economic assessment",
+  "summary": "The Reserve Bank of Australia (RBA) has identified AI-related investment as a source of demand and inflationary pressure in its latest economic forecasts. The RBA notes that while spending on data centres and technology is high, the expected productivity gains from AI have not yet materialised. Consequently, the Bank's current calculations do not assume any AI-driven productivity improvements through 2028.",
+  "why_it_matters": "For Australian organisations, the RBA's stance signals that AI-related capital expenditure is currently being viewed by regulators as a contributor to economic demand and inflation, rather than a driver of immediate productive capacity.",
   "quotes": [
     {
-      "text": "Investment has been stronger than the RBA expected, helped by spending on data centres, while the AI boom is driving demand for technology-related goods globally.",
+      "text": "That leaves AI appearing in the RBA's current calculations mainly as another source of demand and inflation pressure, rather than as a technology that expands the economy's productive capacity.",
       "supports": "summary"
     },
     {
-      "text": "That leaves AI appearing in the RBA's current calculations mainly as another source of demand and inflation pressure, rather than as a technology that expands the economy's productive capacity.",
+      "text": "In her post-decision assessment, Westpac Chief Economist Luci Ellis noted the RBA's forecasts assume no AI-related improvement in productivity through 2028.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,19 +39,21 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides macroeconomic context on how central banks view AI-driven infrastructure investment and inflation, but does not impose direct AI regulatory or governance obligations.",
+    "significance_reason": "The RBA's explicit inclusion of AI investment as a macroeconomic factor influencing interest rate policy highlights the growing intersection between AI adoption and national economic governance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c5cbeebba44daf8308da8e466a33b8a92148299c812ac198dd5a4995956682d3",
     "textChars": 5369,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:34:42.995Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:57:04.491Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

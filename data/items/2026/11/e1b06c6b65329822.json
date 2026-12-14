@@ -11,15 +11,15 @@
   "fetchedAt": "2026-11-27T02:27:40.605Z",
   "status": "summarised",
   "headline": "CryspIQ v3.3.0 launches data governance tools for Microsoft Teams and Copilot",
-  "summary": "CryspIQ has released version 3.3.0 of its platform, enabling executives to query enterprise data directly within Microsoft Teams and Microsoft 365 Copilot. The release incorporates automated data mapping, early data quality checks, and role-based access controls linked to Microsoft Entra ID. Every generated answer runs under the user's personal permissions and displays underlying source evidence.",
-  "why_it_matters": "Organisations deploying generative AI tools like Microsoft Copilot can use integrated data governance layers to enforce user permissions and trace evidence, reducing the risk of unauthorized data exposure.",
+  "summary": "CryspIQ has released version 3.3.0 of its data efficiency platform, adding features designed to provide trusted, governed answers from enterprise data within Microsoft Teams and Microsoft 365 Copilot. The update includes guided data mapping, early data quality checks, and automated handling of unmapped records. Every query runs under the user's own Microsoft sign-in, restricted by Microsoft Entra ID security groups, while providing traceable evidence for generated answers.",
+  "why_it_matters": "Organisations integrating AI assistants into enterprise workflows must ensure that data access adheres to existing user permissions and security boundaries to maintain trust and regulatory compliance.",
   "quotes": [
     {
       "text": "With v3.3.0, executives can ask CryspIQ® questions directly in Microsoft Teams and Microsoft 365 Copilot, and get answers from governed enterprise data without raising a request or waiting for a report.",
       "supports": "summary"
     },
     {
-      "text": "Cyber and IT teams: One place to manage and protect data, through Microsoft Entra ID security groups. Stronger separation between organisations, and no separate Copilot data source to maintain.",
+      "text": "Every answer runs under the person's own Microsoft sign-in, is limited by their Microsoft Entra ID security groups, and shows the evidence behind it.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Vendor product release introducing data governance and access control features for enterprise AI tools.",
+    "significance_reason": "Vendor product release offering access control and data governance features for enterprise generative AI tools.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "9156b956f245199c1e5305b2e552fb85da2c4858d9b52d05ef95facb4c0fe7a1",
     "textChars": 6078,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:31:27.314Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:50:24.560Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

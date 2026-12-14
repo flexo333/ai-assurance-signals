@@ -9,42 +9,52 @@
   "title": "Setting a new standard for responsible AI infrastructure",
   "publishedAt": "2026-11-05T02:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:01.441Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "OpenAI releases community compact and policy blueprint for AI compute infrastructure",
+  "summary": "OpenAI has published a National Community Compact and a Compute Campus Policy Blueprint to guide the development of AI data centres. The framework outlines commitments for OpenAI-operated sites, including paying for infrastructure costs, protecting local resources, and providing public reporting on energy and water usage. The blueprint also advocates for policymakers to establish formal rules for the industry regarding utility costs, public accountability, and local economic participation.",
+  "why_it_matters": "This framework establishes a voluntary model for managing the significant physical and social externalities of AI infrastructure, setting expectations for transparency and community accountability that may influence future regulatory standards for large-scale AI deployments.",
+  "quotes": [
+    {
+      "text": "The compact sets out what communities can expect from OpenAI at future campuses that we own and operate. The blueprint proposes policies to help ensure that compute campus development gives communities a meaningful voice, protects families from new costs, and broadly shares the economic gains of AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "Voluntary commitments from companies are an important starting point, but our blueprint goes further—asking federal, state, and local policymakers to establish clear rules for how the industry builds.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Establishes voluntary industry commitments and policy proposals for AI infrastructure and community engagement, though primarily focused on the US context.",
+    "significance": 3,
+    "significance_reason": "Sets a precedent for corporate responsibility and transparency in the physical infrastructure layer of AI, which is increasingly subject to public and regulatory scrutiny.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "6.1",
+      "6.6"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    },
-    {
-      "found": true,
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c5369d0203f979084b5a15d8265c6d4b0cf717ec1dc2de1ba6629bb41f4c77f6",
     "textChars": 6194,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:55:21.951Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:56:38.949Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "c0364833b41073ca",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources",
+  "title": "Healthcare organizations can now connect EHR and additional industry data to ChatGPT",
+  "publishedAt": "2026-09-01T12:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:23.458Z",
+  "status": "summarised",
+  "headline": "OpenAI introduces EHR integration and public data plugins for healthcare AI",
+  "summary": "OpenAI has launched an electronic health record (EHR) integration for ChatGPT, allowing healthcare organisations to connect Epic environments to a governed AI workspace. The update also includes a 'Healthcare Public Data' plugin providing structured access to nine official datasets, such as PubMed and CMS Coverage. These tools are designed to support clinical workflows while maintaining enterprise controls like role-based access and audit logs.",
+  "why_it_matters": "The integration of sensitive patient data into generative AI workflows necessitates rigorous adherence to healthcare-specific compliance frameworks and robust internal governance to manage clinical risk and data privacy.",
+  "quotes": [
+    {
+      "text": "The integration supports two complementary experiences: EHR context in ChatGPT: Bring authorized patient information from a supported EHR into ChatGPT to review patient history, identify changes, and prepare for appointments.",
+      "supports": "summary"
+    },
+    {
+      "text": "ChatGPT for Healthcare gives clinical, research, and administrative teams a governed workspace for using AI. It combines healthcare-specific capabilities with enterprise controls such as role-based access, single sign-on, and audit logs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Represents a significant expansion of generative AI into clinical environments, requiring high-stakes assurance of data integrity and patient safety.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0e4aa5fcd78f73297f7a5d39671c53dafad82b66950ee83b1ac09c231331a41a",
+    "textChars": 6853,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T09:00:37.416Z",
+    "attempts": 1
+  }
+}

@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-11T23:13:13.938Z",
   "fetchedAt": "2026-11-28T02:13:21.801Z",
   "status": "summarised",
-  "headline": "Survey highlights AI deepfake risks and employee verification gaps",
-  "summary": "A global survey by WatchGuard Technologies reveals that employee trust in digital communications is rising while verification habits lag behind, exposing organisations to AI-driven impersonation and fraud. The report notes that 55 percent of respondents do not always independently verify senders before acting on sensitive requests, despite the proliferation of convincing deepfakes. Australia recorded the highest verification rate among surveyed countries at 69 percent.",
-  "why_it_matters": "Organisations must establish robust human-in-the-loop verification procedures and training to counter AI-enabled impersonation risks where employees rely blindly on familiar digital signals.",
+  "headline": "WatchGuard Survey Highlights Risks of Low Verification Rates in AI Era",
+  "summary": "A global survey by WatchGuard Technologies reveals that employee trust in digital communications is rising while independent verification of sensitive requests remains inconsistent. More than half of respondents fail to independently verify senders before acting on requests involving money, credentials, or confidential data. The findings emphasize the growing threat of AI-enabled impersonation and the need for stronger organisational verification training and controls.",
+  "why_it_matters": "Organisations must update their security controls and training to combat AI-enabled impersonation, as reliance on familiar trust signals leaves them vulnerable to fraud and cyberattacks.",
   "quotes": [
     {
-      "text": "Employee trust in digital communications is growing significantly during an era of indistinguishable deepfakes while verification remains inconsistent for sensitive requests involving money, credentials, and confidential information",
+      "text": "Employee trust in digital communications is growing significantly during an era of indistinguishable deepfakes while verification remains inconsistent for sensitive requests involving money, credentials, and confidential information, according to a new global survey announced today by WatchGuard Technologies",
       "supports": "summary"
     },
     {
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "Provides survey data on employee trust and verification behaviors regarding AI deepfakes, highlighting practical organisational risks but introducing no new regulatory mandates.",
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "The item is a vendor-commissioned survey report highlighting general employee trust and verification statistics rather than a direct regulatory mandate or standard.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "df002cb4ce46a5b924fee80ad27aeecb7afc3e414c6707db70a89dd983f7875d",
     "textChars": 5412,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:15:37.899Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:51:15.148Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

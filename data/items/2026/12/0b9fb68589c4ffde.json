@@ -1,0 +1,60 @@
+{
+  "id": "0b9fb68589c4ffde",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/policy/foreign-affairs/pm-is-taking-on-silicon-valley-why-not-china-20261214-p61m6o",
+  "title": "Albanese is taking on Silicon Valley. Why not China?",
+  "publishedAt": "2026-12-14T01:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:16.879Z",
+  "status": "summarised",
+  "headline": "Albanese is taking on Silicon Valley. Why not China?",
+  "summary": "The prime minister demands that humans must control AI, raising questions about geopolitical implications when those controlling individuals are CCP officials with conflicting interests and values.",
+  "why_it_matters": "Geopolitical tensions surrounding AI governance and foreign actor control highlight strategic challenges for Australian policymakers balancing regulation of Silicon Valley against risks from state adversaries.",
+  "quotes": [
+    {
+      "text": "The prime minister’s demand that humans must control AI seems sensible.",
+      "supports": "summary"
+    },
+    {
+      "text": "But what if those people are CCP officials with goals against our interests and values?",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "CN"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "This is a short opinion commentary piece raising geopolitical questions about AI human control and foreign actors, without introducing new regulatory obligations or operational frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ec65f9a6f4d4018359b82e49c285bc067ab026e8460c08f0b0e5553dfb90212d",
+    "textChars": 159,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-14T08:58:25.095Z",
+    "attempts": 1
+  }
+}

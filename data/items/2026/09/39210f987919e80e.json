@@ -1,0 +1,58 @@
+{
+  "id": "39210f987919e80e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/safety-overview-gpt-6-astra",
+  "title": "Safety overview: GPT-6 Astra",
+  "publishedAt": "2026-09-03T00:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:21.157Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides concrete risk, alignment, and evaluation data on a critical-tier frontier model, highlighting emerging challenges in model monitorability and adversarial evasion.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d0e2a9533c5eb4873d9679543ea7b0ab13e5328802b0167cadca90917d9ba00f",
+    "textChars": 6014,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T09:00:11.134Z",
+    "attempts": 2
+  }
+}

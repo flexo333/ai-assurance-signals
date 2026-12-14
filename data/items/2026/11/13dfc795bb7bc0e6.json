@@ -9,41 +9,53 @@
   "title": "Splunk aims to show whether AI agents are earning their keep",
   "publishedAt": "2026-11-11T00:35:56.676Z",
   "fetchedAt": "2026-11-29T00:52:56.900Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Splunk expands agent observability with cost and evaluation tools",
+  "summary": "Splunk has announced new observability capabilities designed to link AI agent operational costs with output quality and business outcomes. The releases include Eval-G1 evaluation models, an Evaluation Tuner for custom workflows, and enhanced Tokenomics for AWS environments. These features aim to address industry challenges around controlling AI expenditure and evaluating agent behavior at scale.",
+  "why_it_matters": "Organisations deploying AI agents need reliable methods to monitor operational costs and enforce guardrails against inaccurate or policy-violating behaviour.",
+  "quotes": [
+    {
+      "text": "Splunk’s latest observability announcements aim to help organisations see the difference by bringing the cost of running agents together with assessments of their work and the business outcomes they are meant to support.",
+      "supports": "summary"
+    },
+    {
+      "text": "Splunk says the resulting models can evaluate behaviour and support guardrails that steer agents or block inaccurate behaviour.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides new observability and evaluation tooling for tracking AI costs and output quality, though it is a vendor product update rather than a regulatory mandate.",
+    "significance_reason": "Introduces monitoring and evaluation tooling that assists with cost and compliance assurance for AI agents, though it remains a commercial product announcement.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "c84b666cd13a35520b328513eb6bc37709b0903823ef4098d79e7af3bf373524",
     "textChars": 4653,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:54:26.853Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:52:51.788Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

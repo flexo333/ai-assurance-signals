@@ -10,43 +10,53 @@
   "publishedAt": "2026-11-04T07:00:00.000Z",
   "fetchedAt": "2026-11-29T00:52:59.929Z",
   "status": "summarised",
-  "headline": "Daybreak Red and GPT-5.6 Cyber available in AWS GovCloud",
-  "summary": "OpenAI has made GPT-5.6 Cyber available through Daybreak Red in AWS GovCloud (US-East) for approved government security teams. The platform provides access to cybersecurity models for authorized vulnerability research, exploit validation, and security testing within established government workflows. Access requires specific Daybreak Red approval and AWS provisioning, with safeguards ensuring inference data is not used for model training.",
-  "why_it_matters": "Organisations deploying high-risk dual-use security models must implement strict identity verification, access controls, and human-in-the-loop validation of findings to meet operational and governance requirements.",
+  "headline": "OpenAI makes GPT-5.6 Cyber available in AWS GovCloud for security teams",
+  "summary": "OpenAI has expanded its Daybreak Red service to include availability of the GPT-5.6 Cyber model within AWS GovCloud (US-East). The service is designed for authorized cybersecurity tasks, including vulnerability research, exploit validation, and security testing. It includes specific operational controls such as data privacy protections and enhanced identity verification for government users.",
+  "why_it_matters": "The integration of frontier cybersecurity models into regulated cloud environments highlights the importance of balancing advanced AI capabilities with strict governance, identity verification, and data isolation requirements for critical infrastructure.",
   "quotes": [
     {
-      "text": "Building on the availability of Daybreak models on Amazon Bedrock, GPT‑5.6 Cyber is now available to approved customers in AWS GovCloud (US-East) ⁠ (opens in a new window) through Daybreak Red.",
+      "text": "Daybreak Red provides access to OpenAI’s purpose-trained cybersecurity models for authorized vulnerability research, exploit validation, and security testing.",
       "supports": "summary"
     },
     {
-      "text": "Qualified security practitioners should review findings and proposed fixes before implementation.",
+      "text": "Daybreak Red gives verified defenders greater latitude for authorized cybersecurity work, with fewer refusals for these tasks alongside stronger identity verification, monitoring, and access controls.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Announces availability of a frontier cybersecurity model in a specialized government cloud environment, demonstrating governance and deployment controls for dual-use models but limited direct local impact.",
+    "significance": 3,
+    "significance_reason": "Demonstrates a model for deploying high-risk AI capabilities in sensitive, regulated environments with specific governance and security controls.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6a8221d913c98fd5542bb41ba373b68375ae610b3ff3469810621c94c97a00bd",
     "textChars": 2040,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:55:49.592Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:57:10.871Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

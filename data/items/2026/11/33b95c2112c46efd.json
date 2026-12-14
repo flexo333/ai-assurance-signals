@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-15T22:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:39.151Z",
   "status": "summarised",
-  "headline": "OpenAI launches science blog detailing AI methodologies and research",
-  "summary": "OpenAI has launched a new blog dedicated to sharing how scientists and academic researchers use AI for scientific discovery, methodology guidance, and community perspectives. The post highlights recent developments across mathematics, physics, and biology, including automated proof generation and multi-agent biological data analysis. It also discusses the broader implications of these tools for scientific practice, verification, and training.",
-  "why_it_matters": "Understanding how AI models are applied to complex scientific research and verification helps organisations anticipate the operational and methodological shifts occurring in academic and applied research environments.",
+  "headline": "OpenAI launches science blog detailing AI use in research and methodology",
+  "summary": "OpenAI has launched a science blog to share discoveries, practical methods, and community perspectives on using AI for scientific research. The blog highlights recent AI applications in mathematics, physics, and biology, including automated proofs and analysis of mouse brain cell datasets. It also discusses the broader implications of these tools for scientific practice, training, and verification.",
+  "why_it_matters": "Organisations and researchers adopting AI for scientific discovery must address growing challenges regarding how automated outputs are checked, explained, and incorporated into established disciplines.",
   "quotes": [
     {
       "text": "We’re starting the OpenAI science blog to give scientists and academic researchers a place to share what they’re discovering with AI and how they’re doing the work.",
       "supports": "summary"
     },
     {
-      "text": "Across disciplines, researchers are considering what these tools mean for training, attribution, and the skills their work requires.",
+      "text": "In mathematics, systems that generate proofs raise questions about how new arguments are checked, explained, and incorporated into the field.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 1,
-    "significance_reason": "The announcement describes a new communications channel and summarises existing research milestones rather than establishing new governance obligations or regulatory frameworks.",
+    "significance": 2,
+    "significance_reason": "Provides insight into frontier AI capabilities and methodology sharing in scientific research, though primarily informational rather than regulatory or compliance-focused.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "bb8278080205ce4f3186abedd8faf06e44481ab7457ad02998e9f059a368ea8b",
     "textChars": 3606,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:30:04.522Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:49:10.744Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

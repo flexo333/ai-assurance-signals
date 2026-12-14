@@ -38,7 +38,8 @@
     "significance_reason": "Provides survey data on Australian market demand for AI security expertise and risk communication through managed service providers, serving as market commentary.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -49,5 +50,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-29T00:55:08.143Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-14T08:54:59.879Z"
   }
 }

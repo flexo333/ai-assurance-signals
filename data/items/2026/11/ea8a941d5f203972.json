@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-11T03:00:11.011Z",
   "fetchedAt": "2026-11-29T00:52:56.825Z",
   "status": "summarised",
-  "headline": "Cisco integrates Claude Mythos into AI Defense for enterprise red teaming",
-  "summary": "Cisco is incorporating Anthropic's Claude Mythos into its AI Defense platform to enhance enterprise AI red teaming capabilities. Announced at Cisco Live in Melbourne, the integration uses the model's reasoning capabilities to develop tailored attacks against customer-specified targets. Customer interactions occur within a structured testing interface rather than an open-ended prompting environment.",
-  "why_it_matters": "This development provides Australian enterprises deploying AI agents with advanced adversarial testing controls, while restricting the underlying attack generation model within a governed testing framework.",
+  "headline": "Cisco integrates Anthropic's Claude Mythos into AI red teaming platform",
+  "summary": "Cisco is integrating Anthropic's Claude Mythos into its AI Defense platform to enhance enterprise AI red teaming and security testing. The capability allows organisations to test AI applications and agents for vulnerabilities using a restricted, structured testing interface. Customers specify authorised targets and objectives while operators use named accounts and auditable sessions.",
+  "why_it_matters": "Risk and compliance professionals can use advanced reasoning models to stress-test enterprise AI agents against sophisticated attacks, provided they maintain strict operational guardrails and auditable scoping.",
   "quotes": [
     {
       "text": "Cisco is bringing Anthropic’s Claude Mythos into its AI Defense platform to help organisations discover how their AI applications and agents could be manipulated once connected to business tools and sensitive data.",
@@ -27,27 +27,37 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Introduces a commercial AI security and red teaming capability with specific controls for enterprise deployments, announced at an Australian event.",
+    "significance_reason": "Announces a commercial security testing product integration that helps organisations red-team AI agents, but represents vendor tooling rather than new regulation or binding standards.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "663dcd6b68c30a48a43bc2f2d8e1bb3f40d726a317fd65e65a2905c7a4d70ffa",
     "textChars": 4621,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:53:49.810Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:52:28.803Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

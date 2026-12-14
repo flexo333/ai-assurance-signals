@@ -1,0 +1,61 @@
+{
+  "id": "6a1afc326d7aca34",
+  "sourceId": "westpac",
+  "sourceName": "Westpac (Wire & Media Releases)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://westpac.com.au/news/in-depth/2026/12/a-message-from-anthony-miller",
+  "title": "A message from Anthony Miller",
+  "publishedAt": "2026-12-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:16.879Z",
+  "status": "summarised",
+  "headline": "Westpac reinforces security measures following AI-enabled cyber attacks",
+  "summary": "Westpac has issued a customer message addressing recent AI-enabled cyber attacks across Australia. The bank reassures customers that protecting data and funds is its top priority, noting that extra security checks have been implemented for certain transactions.",
+  "why_it_matters": "Financial institutions must continuously adapt their security controls and transaction monitoring to defend against escalating, AI-driven cyber threats.",
+  "quotes": [
+    {
+      "text": "You've probably seen the news about recent AI-enabled cyber attacks on businesses across Australia.",
+      "supports": "summary"
+    },
+    {
+      "text": "We have strong protections in place and where we see opportunities to improve our security, we act without delay.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Reflects an Australian major bank's operational response to AI-enabled threat landscapes without detailing specific internal AI architecture governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ddc40e7b7f57be34d51f5689da624f34824892d5f8d7acd8f801d9c6f719ceb3",
+    "textChars": 1921,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:58:29.539Z",
+    "attempts": 1
+  }
+}

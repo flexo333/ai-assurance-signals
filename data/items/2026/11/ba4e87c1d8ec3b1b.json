@@ -11,12 +11,12 @@
   "publishedAt": "2026-11-12T22:16:16.000Z",
   "fetchedAt": "2026-11-27T02:27:38.767Z",
   "status": "summarised",
-  "headline": "NAB CEO addresses AI workforce impacts and responsible use",
-  "summary": "In an opening statement to the House Economics Committee, National Australia Bank CEO discussed the bank's operational adjustments and the future impact of artificial intelligence on the banking workforce. The bank noted that while recent workforce changes were not driven by AI, artificial intelligence will ultimately have significant implications for the future workforce in banking and other industries. The bank emphasised the importance of using AI responsibly to improve customer and colleague experiences, increase productivity, and prepare people for technological transitions.",
-  "why_it_matters": "Australian financial institutions must prepare for the significant long-term workforce implications of artificial intelligence while ensuring the technology is deployed responsibly to maintain productivity and support customers.",
+  "headline": "NAB CEO addresses AI adoption and workforce impacts in parliamentary statement",
+  "summary": "In an opening statement to the House Economics Committee, the CEO of NAB discussed the bank's operational adjustments and the broader outlook for the Australian economy. The CEO noted that while recent workforce reductions were not driven by artificial intelligence, the technology will have significant implications for the future banking workforce. He emphasised that AI must be used responsibly to improve experiences and productivity while preparing people for the technological transition.",
+  "why_it_matters": "Financial institutions must proactively manage the workforce transitions and operational risks associated with adopting artificial intelligence while ensuring responsible deployment.",
   "quotes": [
     {
-      "text": "When used responsibly, AI improves customer and colleague experiences, increases productivity and helps colleagues spend more time serving customers.",
+      "text": "While NAB's recent workforce changes were not driven by AI, we must acknowledge the reality that artificial intelligence will ultimately have significant implications for the future workforce in banking and in many other industries.",
       "supports": "summary"
     },
     {
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,19 +39,24 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides executive commentary on AI workforce impacts and responsible deployment from a major Australian bank, though it lacks specific technical implementation details or binding policy announcements.",
+    "significance_reason": "A major Australian bank CEO's parliamentary statement acknowledging AI's future workforce impact and the necessity of responsible use, though it contains high-level commentary rather than detailed technical governance frameworks.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "d75c13e0972a3369a01cc07a2b2cb4e84fc6e329e31b78f172bd7d0c7a42b713",
     "textChars": 5186,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:31:04.343Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:50:01.519Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

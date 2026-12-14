@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-11T17:03:57.354Z",
   "fetchedAt": "2026-11-27T02:27:41.705Z",
   "status": "summarised",
-  "headline": "European Commission releases draft proposal for Digital Fairness Act",
-  "summary": "The European Commission unveiled its draft proposal for the Digital Fairness Act, aiming to update consumer protection rules regarding dark patterns, addictive digital features, and attention-maximizing recommender systems. The proposal revises the Consumer Protection Cooperation Regulation to grant the Commission greater enforcement powers and financial penalties of up to 6% of global profits for large-scale violations. It forms part of the EU's broader digital regulatory framework alongside the Digital Services Act and AI Act.",
-  "why_it_matters": "Organisations operating digital platforms and deploying consumer-facing AI systems or recommender engines within the EU will need to adapt their user journeys to comply with strict 'fairness by design' requirements and new bans on manipulative design features.",
+  "headline": "European Commission proposes Digital Fairness Act targeting dark patterns and AI",
+  "summary": "The European Commission unveiled its draft proposal for a Digital Fairness Act, which revises consumer protection rules to restrict dark patterns, manipulative recommender systems, and the humanisation of chatbots. The proposal introduces a 'fairness by design' framework, bans targeted advertising to children, and empowers consumers to control addictive digital features like endless scrolling. It also grants the Commission powers to issue financial penalties of up to 6% of global profits for large-scale violations.",
+  "why_it_matters": "Organisations deploying consumer-facing AI agents, recommender systems, and generative chatbots must redesign user journeys and compliance controls to eliminate manipulative design practices and adhere to strict new EU fairness standards.",
   "quotes": [
     {
       "text": "The European Commission formally unveiled its anticipated proposal for the Digital Fairness Act 11 Nov., which further tightens the EU's digital rulebook around dark patterns and prohibitions on directing targeted advertising toward children.",
@@ -23,37 +23,40 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-11-19",
-      "what": "IAPP Europe Congress 2026 in Brussels, Belgium",
-      "quote": "upcoming IAPP Europe Congress 2026 in Brussels, Belgium 19 Nov."
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "regulation",
+    "item_kind": "legislation",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "The Digital Fairness Act introduces significant EU-level requirements targeting digital interfaces, recommender systems, and dark patterns with heavy enforcement penalties.",
+    "significance": 4,
+    "significance_reason": "It introduces major new EU regulatory constraints on digital user interfaces, recommender systems, and consumer-facing AI agents, with heavy penalties up to 6 percent of global turnover.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.3",
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "32d2ed00f6f769b54c0bcae664da23bea30b53296117c80c42fd0f23e04c9022",
     "textChars": 7821,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:32:13.783Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:51:47.607Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

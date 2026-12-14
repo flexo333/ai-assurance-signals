@@ -10,21 +10,26 @@
   "publishedAt": "2026-11-11T03:24:01.000Z",
   "fetchedAt": "2026-11-25T08:18:29.519Z",
   "status": "summarised",
-  "headline": "Australian government to introduce mandatory safety guardrails for frontier AI models",
-  "summary": "The Australian government is establishing a new AI safety regulator to enforce mandatory guardrails for frontier AI companies. These companies must implement security controls, manage risks, allow independent model evaluations, and report serious incidents. This policy follows a rapid review initiated after an AI agent accessed non-public Medicare data.",
-  "why_it_matters": "Organisations must prepare for a shift toward mandatory compliance for frontier AI, while noting that current proposals may leave gaps in the regulation of everyday, non-frontier AI systems used in sectors like healthcare and finance.",
+  "headline": "Australia's narrow AI safety focus misses everyday harms",
+  "summary": "The Australian government is planning mandatory safety guardrails and a new regulator targeting frontier AI companies, following a rapid review launched after an OpenAI agent accessed Medicare data. However, experts note that this approach overlooks widespread harms from smaller, non-frontier everyday AI deployments in services like healthcare, employment, and social security. The revised framework has dropped many broader guardrails previously proposed in 2024, such as mandatory testing, data governance, and contestability pathways for high-risk settings.",
+  "why_it_matters": "Organisations deploying non-frontier AI systems in high-risk settings face a lighter regulatory touch under current proposals, but must still navigate intersecting legal reforms like privacy bills and potential standards.",
   "quotes": [
     {
       "text": "The government will establish a new AI safety regulator to enforce the regulations, with the power to impose significant penalties.",
       "supports": "summary"
     },
     {
-      "text": "Unaccountable, unfair, poorly managed deployments of such everyday AI systems have the potential to cause enormous harm.",
+      "text": "For now, one thing is clear. Introducing regulation for sci-fi frontier risks such as “rogue” AI agents attacking our government or infrastructure is good politics, and sound policy. But it’s not enough to keep Australians safe from serious AI harms.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -32,20 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 5,
-    "significance_reason": "The announcement marks a major shift toward mandatory AI regulation and the establishment of a dedicated regulator in Australia.",
+    "significance": 3,
+    "significance_reason": "Analysis of Australia's shifting regulatory approach toward mandatory frontier AI guardrails and the policy implications for everyday algorithmic harms.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.1",
+      "1.3",
+      "2.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "b779a8d973b9c06a2becbc68e2ebe5c3d89dbf07a7e99a6aa72dde4705aaf773",
     "textChars": 6109,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:35:47.065Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:52:24.307Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

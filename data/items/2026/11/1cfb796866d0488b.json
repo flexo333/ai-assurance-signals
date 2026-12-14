@@ -9,11 +9,27 @@
   "title": "A view from Brussels: What the Commission's Work Programme says about 2027 initiatives",
   "publishedAt": "2026-11-05T15:45:47.044Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "European Commission 2027 Work Programme outlines industrial AI and digital policy",
+  "summary": "The European Commission's 2027 Work Programme prioritises industrial AI adoption across five key sectors: health, transport, agri-food, advanced manufacturing, and defence and space. The Commission intends to reinforce the AI technology stack, including chips, data, and compute power, while potentially introducing sovereignty-related requirements. Additionally, the Commission plans a 'digital transformation package' and a 'Digital Fitness Check' to streamline digital economy regulations.",
+  "why_it_matters": "Organisations operating in the EU or with European subsidiaries should prepare for potential new compliance requirements linked to AI sovereignty and industrial policy as the Commission seeks to streamline and modernise its digital regulatory framework.",
+  "quotes": [
+    {
+      "text": "The Work Programme also confirms that the Commission might propose initiatives to support AI adoption. First, measures will be directed at five sectors of industrial AI: health, transport, agri-food, advanced manufacturing, and defense and space.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Commission hints at equity and investment actions that may translate into requirements akin to sovereignty measures, as was the case in the cybersecurity space.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -22,29 +38,24 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Outlines future European Commission policy directions and digital rulebook updates relevant to international AI deployment and compliance.",
+    "significance_reason": "Signals the strategic direction of EU AI policy, which often influences global regulatory standards and compliance requirements for multinational organisations.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "b4f47d82947d7c8e6cf2c91b8e22a594f2ca3c03f7fb71eabe0a67f0a7eecdff",
     "textChars": 3747,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:34:15.034Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:56:06.196Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

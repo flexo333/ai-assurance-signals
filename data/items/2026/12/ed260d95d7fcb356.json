@@ -1,0 +1,67 @@
+{
+  "id": "ed260d95d7fcb356",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/albanese-urges-human-control-of-ai-amid-wave-of-cyber-attacks",
+  "title": "Albanese urges human control of AI amid wave of cyber-attacks",
+  "publishedAt": "2026-12-14T03:06:09.000Z",
+  "fetchedAt": "2026-12-14T08:48:16.594Z",
+  "status": "summarised",
+  "headline": "Prime Minister advocates for human control of AI amid cyber-attack concerns",
+  "summary": "Prime Minister Anthony Albanese has emphasised the necessity of maintaining human control over artificial intelligence during discussions with major AI executives in the United States. He also proposed enhanced cooperation between these AI companies and Australian intelligence and cybersecurity agencies in response to recent cyber-attacks targeting Australian firms.",
+  "why_it_matters": "The push for closer collaboration between global AI developers and Australian national security agencies signals an increasing focus on the intersection of AI safety and critical infrastructure protection.",
+  "quotes": [
+    {
+      "text": "Anthony Albanese says he stressed the need to maintain human control over artificial intelligence during talks with leading AI executives in the United States",
+      "supports": "summary"
+    },
+    {
+      "text": "he had proposed closer cooperation between AI companies and Australia’s intelligence and cybersecurity agencies",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-14",
+      "what": "Date of publication",
+      "quote": "14 December 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Direct government engagement with frontier AI labs regarding national security and human oversight of AI systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "49bdbf80dfb4c82bd5af91677b2e4377a78e85f0d54ed46cbbae6c9fbf8252ca",
+    "textChars": 698,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:57:41.551Z",
+    "attempts": 1
+  }
+}

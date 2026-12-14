@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-10T20:19:30.115Z",
   "fetchedAt": "2026-11-27T02:27:42.132Z",
   "status": "summarised",
-  "headline": "New Zealand Privacy Commissioner findings highlight technology provider accountability",
-  "summary": "New Zealand's Office of the Privacy Commissioner published a phase 2 inquiry report on the Manage My Health data breach, revealing when technology providers can become independently accountable under privacy laws. The report highlights how technical decisions made independently by a provider can bypass standard controller-processor protections. This dynamic is increasingly relevant as complex cloud platforms, SaaS, and AI services complicate traditional accountability models.",
-  "why_it_matters": "Organisations must look beyond contractual arrangements to examine how processing relationships work in practice, ensuring vendor due diligence and privacy impact assessments account for situations where providers make autonomous technical decisions.",
+  "headline": "NZ privacy inquiry highlights vendor accountability limits for complex tech",
+  "summary": "The New Zealand Office of the Privacy Commissioner's phase 2 inquiry report into the Manage My Health data breach explores when technology providers become independently accountable under privacy law. The inquiry found that a provider making independent decisions about technical data matching acted on its own account, bypassing standard processor exemptions. This case and proposed legislative amendments highlight the growing gap between legal accountability and practical control in outsourced and AI service arrangements.",
+  "why_it_matters": "Organisations must look beyond contractual roles and vendor due diligence to examine how data processing and AI parameters work in practice, as legal accountability can follow actual control.",
   "quotes": [
     {
       "text": "The OPC's recently published phase 2 inquiry report provides further insights into what went wrong, and some important lessons for organizations well beyond the health sector.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "NZ"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -34,20 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "Provides valuable compliance and governance insights on controller-processor accountability and AI vendor risk management, though it is commentary on an existing regulatory report rather than a direct new mandate.",
+    "significance": 3,
+    "significance_reason": "Analysis of a significant regulatory inquiry addressing the legal boundaries of controller-processor accountability, directly relevant to governance of complex cloud and AI supply chains.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "f34e7cf5721def2ef30091397b8a4f9d00ad6f4bf3f42a514a582b6935c0a5e7",
     "textChars": 4223,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:32:50.028Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:53:19.324Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -11,16 +11,12 @@
   "fetchedAt": "2026-11-25T08:18:31.361Z",
   "status": "summarised",
   "headline": "Frontier Model Forum releases Jailbreak Rating Framework for cyber threats",
-  "summary": "The Frontier Model Forum has released Version 1.0 of its Jailbreak Rating Framework, which provides a structured methodology for assessing the risk profile of cyber-related model jailbreaks. The framework uses a tiered approach to evaluate capability gain, scope, and ease of deployment to help organizations prioritize security patching. It aims to create a consistent, evidence-based standard for the industry to interpret and respond to AI-related cyber threats.",
-  "why_it_matters": "This framework provides Australian organisations and security teams with a standardised, industry-backed methodology to consistently evaluate and prioritise the severity of AI model jailbreaks, enabling more efficient allocation of security resources.",
+  "summary": "The Frontier Model Forum has released Version 1.0 of its Jailbreak Rating Framework, which provides a structured, tiered methodology for assessing the risk profile of cyber-related AI jailbreaks. The framework evaluates jailbreaks based on capability gain, capability scope, ease of deployment, and ease of discovery. This initiative aims to standardise how organisations identify and prioritise the most significant cyber threats posed by model safeguard bypasses.",
+  "why_it_matters": "By providing a common, evidence-based methodology for rating jailbreak severity, this framework enables Australian organisations to more effectively prioritise their AI security resources and mitigation efforts against high-risk cyber threats.",
   "quotes": [
     {
       "text": "The framework uses a tiered assessment methodology that combines scores across four categories: capability gain, capability scope, ease of deployment, and ease of discovery.",
       "supports": "summary"
-    },
-    {
-      "text": "This framework provides an important shared approach so that organizations can assess jailbreaks consistently and focus efforts on the highest-risk issues first.",
-      "supports": "why_it_matters"
     },
     {
       "text": "The Frontier Model Forum’s new framework gives the industry a shared, evidence-based way to rate how serious a cyber bypass is, so teams can focus on what matters most.",
@@ -35,26 +31,37 @@
     }
   ],
   "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "The framework establishes a common industry standard for assessing AI cyber-security risks, which is likely to influence global best practices adopted by Australian organisations.",
+    "significance_reason": "Establishes a new industry-standard methodology for assessing AI security risks, which is likely to influence internal risk management practices for organisations deploying frontier models.",
     "is_consultation": true,
     "closing_date": "2026-12-21",
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
     "closing_date_quote": "To that end, we are opening a public comment period through December 21, 2026."
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "44e02245d6b21f396f5cde932ce7774bdf0afaa5c9cc5e37fbf6730fa26c4ddc",
     "textChars": 5757,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:37:29.988Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:56:16.711Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

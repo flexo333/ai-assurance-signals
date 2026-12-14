@@ -10,48 +10,51 @@
   "publishedAt": "2026-11-12T18:00:50.000Z",
   "fetchedAt": "2026-11-25T08:18:25.019Z",
   "status": "summarised",
-  "headline": "Google releases Gemini 4 Hydrogen with enhanced safety and agentic guardrails",
-  "summary": "Google DeepMind has introduced Gemini 4 Hydrogen, an AI model built for rapid execution across agentic workflows, developer tasks, and consumer applications. The release incorporates safety improvements from the Gemini 4 security stack, aiming to mitigate misalignment, reduce overreach, and improve robustness against prompt injection attacks. It features enhanced reasoning transparency and precise handling of biosecurity risks versus legitimate medical queries.",
-  "why_it_matters": "Risk and compliance professionals should examine how the model's reduced task shortcutting, improved permission boundary adherence, and chain-of-thought legibility can support safer deployment of enterprise agentic workflows.",
+  "headline": "Google DeepMind releases Gemini 4 Hydrogen model with enhanced safety controls",
+  "summary": "Google DeepMind has introduced Gemini 4 Hydrogen, an intelligence model designed for rapid execution across developer, enterprise, and consumer workflows. The release features improvements in safety and security, including a reduction in overreach and misaligned actions during agentic tasks. It also incorporates reasoning transparency measures such as chain-of-thought legibility and resilience against indirect prompt injection attacks.",
+  "why_it_matters": "Organisations deploying agentic AI workflows can utilise Hydrogen's enhanced safety stack and reasoning transparency features to mitigate risks such as misaligned actions and prompt injection attacks.",
   "quotes": [
     {
       "text": "Gemini 4 Hydrogen brings improvements from our latest Gemini 4 safety and security stack to our broadest audience yet, combining built-in training with real-time surface safeguards to help mitigate both misalignment and misuse.",
       "supports": "summary"
     },
     {
-      "text": "When faced with impossible or blocked tasks, it is up to 2x less likely to bypass permission boundaries and achieves a 94% honesty rate on our internal agent honesty evaluation.",
+      "text": "Building on our commitment to reasoning transparency , Hydrogen also preserves 99.9% chain-of-thought legibility with zero deceptive reasoning edits across more than 200,000 audited turns.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-11-12",
-      "what": "Gemini 4 Hydrogen release date",
-      "quote": "Nov 12, 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Major commercial foundation model release featuring notable advancements in safety stacks, guardrail enforcement, and reasoning transparency for agentic systems.",
+    "significance": 2,
+    "significance_reason": "It introduces safety and security features for a widely accessible model, but represents a product launch rather than a binding regulatory change.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "9031cf78e462acfceeed80f754cd935b0e8d08c800d8fb7cc4be193431bfa5c5",
     "textChars": 10588,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:35:23.960Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:50:10.634Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

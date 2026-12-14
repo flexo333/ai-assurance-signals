@@ -1,0 +1,58 @@
+{
+  "id": "039a4975e102cb53",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/gpt-6-astra",
+  "title": "GPT-6 Astra: A new generation of intelligence",
+  "publishedAt": "2026-09-03T11:00:00.000Z",
+  "fetchedAt": "2026-12-14T08:48:25.481Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "GPT-6 Astra reaches critical cybersecurity capability thresholds under a major lab's preparedness framework, setting new evaluation benchmarks and testing advanced alignment and monitoring controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7ecfbbb43c0c1bf65c9cc47c4bbe5c4a2ae7202fce56887a2fb3fbce2abe39f1",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T09:00:03.417Z",
+    "attempts": 2
+  }
+}

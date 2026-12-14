@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-11T00:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:44.369Z",
   "status": "summarised",
-  "headline": "JioStar chief architect on scaling production AI and evaluation",
-  "summary": "JioStar built a conversational video and cricket-stat discovery assistant using the OpenAI API to serve more than 500 million consumers in about eight weeks. Chief Architect Vijay Seshadri discussed engineering tradeoffs, evaluation frameworks, validation layers, and production monitoring. The deployment required strict guardrails, domain expert input, and human judgment to manage accuracy, latency, and cost at scale.",
-  "why_it_matters": "Organisations taking AI from demo to production must establish robust evaluation frameworks, validation layers, and monitoring for model efficacy rather than relying solely on traditional infrastructure metrics.",
+  "headline": "JioStar chief architect on deploying production AI at scale",
+  "summary": "JioStar built a conversational video and cricket-statistics discovery assistant for over 500 million users using the OpenAI API in approximately eight weeks. The system handles voice-based queries in more than 15 languages, balancing accuracy, latency, and cost tradeoffs. The project employed guardrails, a maker-checker validation pattern, and production monitoring to manage engineering risks.",
+  "why_it_matters": "Organisations scaling AI into production must establish rigorous evaluation frameworks, validation layers, and human oversight rather than relying solely on automated generation speed.",
   "quotes": [
     {
-      "text": "Using the OpenAI API, JioStar built a conversational video and cricket-stat discovery assistant into JioHotstar.",
+      "text": "Using the OpenAI API, JioStar built a conversational video and cricket-stat discovery assistant into JioHotstar. Viewers can speak naturally to find movies and shows, historical highlights, live-match moments, or cricket statistics, with results returned through a visual, conversational experience.",
       "supports": "summary"
     },
     {
-      "text": "Traditional infrastructure measures such as P99 latency remain important, but they are not enough. You also need to monitor model efficacy in production.",
+      "text": "Give a strong engineer a tool like Codex and the impact can multiply; without the judgment to validate production systems, the risk multiplies too.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,37 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "SG",
+      "IN",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
-    "significance": 2,
-    "significance_reason": "Provides practical insights on production AI deployment, evaluation frameworks, and guardrails at massive scale, but is a vendor interview rather than a binding regulatory development.",
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides concrete architectural and operational insights into deploying large-scale consumer AI with production guardrails and validation loops.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "5cc76b4336311b31e5871e3496ed18f74b57fabfc8a576b34c44474239cc9c44",
     "textChars": 5921,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:32:45.475Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:53:10.049Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

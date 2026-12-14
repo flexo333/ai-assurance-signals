@@ -1,0 +1,59 @@
+{
+  "id": "e26b9432658457de",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/ai-agents-don-t-have-traditional-office-hours-cybersecurity-is-now-24-7",
+  "title": "AI Agents don’t have traditional office hours, cybersecurity is now 24/7",
+  "publishedAt": "2026-12-14T01:55:46.060Z",
+  "fetchedAt": "2026-12-14T08:48:16.955Z",
+  "status": "summarised",
+  "headline": "Managing 24/7 AI agent cybersecurity and behavioral anomaly detection",
+  "summary": "Threat actors are increasingly using AI agents to work around the clock and exploit vulnerabilities at machine speed. Because AI agents do not sleep or follow human working rhythms, traditional behavioral anomaly detection models struggle to distinguish sanctioned agents from malicious ones. Organisations must inventory AI agents, establish strict DNS control points, and model human and machine behavior baselines separately.",
+  "why_it_matters": "As autonomous AI agents outnumber humans on corporate networks, Australian security leaders must overhaul legacy defense models to separately baseline non-human activity and mitigate round-the-clock machine-speed threats.",
+  "quotes": [
+    {
+      "text": "Threat actors using AI agents can now unleash swarms of agents at any given time, instructed to work around the clock to find and exploit vulnerabilities.",
+      "supports": "summary"
+    },
+    {
+      "text": "First, inventory your agents and treat each as an identity with its own expected behaviour, not an extension of the employee who launched it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides practical practitioner commentary on the evolving cybersecurity challenges and detection mechanisms required for autonomous AI agents on enterprise networks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6ab73d2a955e2ae9a3c9c00d768843589adff8eb7e53961829e89cc7aeffe7e2",
+    "textChars": 4717,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-14T08:58:11.318Z",
+    "attempts": 1
+  }
+}

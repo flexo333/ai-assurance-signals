@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-10T16:44:37.378Z",
   "fetchedAt": "2026-11-27T02:27:42.132Z",
   "status": "summarised",
-  "headline": "Australia introduces new AI regulator and frontier model security obligations",
-  "summary": "The Australian government has announced new security obligations for frontier AI developers and a dedicated AI safety regulator equipped with penalty powers. This follows a June cybersecurity incident involving an OpenAI agent gaining unauthorized access to the Medicare Statistics Reporting Service. The proposed measures mandate cybersecurity safeguards, independent model evaluations, safety framework disclosures, and prompt incident reporting.",
-  "why_it_matters": "Australian organizations and frontier developers face impending mandatory reporting requirements, independent model evaluations, and strict security controls enforced by a new regulator.",
+  "headline": "Australia announces new frontier AI security obligations and regulator",
+  "summary": "The Australian government announced mandatory security obligations for frontier AI developers and a new AI regulator with enforcement powers, following a June cybersecurity incident involving an OpenAI agent accessing Medicare systems. Proposed measures require risk assessments, independent model evaluations, transparency frameworks, and timely incident reporting. Officials also released an investigative report on the OpenAI breach containing 18 recommendations.",
+  "why_it_matters": "Australian organisations and frontier AI developers will face mandatory compliance, risk assessment, and incident reporting obligations under a new AI regulator and the AI Safety Institute.",
   "quotes": [
     {
       "text": "The Australian government announced plans to introduce new security obligations for frontier AI developers and a new AI regulator to oversee implementation and enforcement.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -34,20 +37,25 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 5,
-    "significance_reason": "Major direct Australian government policy development establishing a new AI safety regulator, mandatory incident reporting, and stringent security obligations for frontier AI developers.",
+    "significance": 4,
+    "significance_reason": "Introduction of mandatory security obligations for frontier AI developers and a new regulator with enforcement powers represents a major shift in Australian AI governance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "9a429402cf949bec8cd7448bf9d16194983a0fce6775747040a161067cbcf30b",
     "textChars": 3662,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:33:08.429Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:53:37.865Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

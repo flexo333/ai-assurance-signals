@@ -10,44 +10,52 @@
   "publishedAt": "2026-11-10T08:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:26.006Z",
   "status": "summarised",
-  "headline": "Singapore Airlines deploys governed AI across customer and internal workflows",
-  "summary": "Singapore Airlines uses OpenAI models for customer-facing applications like its Kris chatbot and Flight Recommender, and inside Jarvis, a governed internal platform for employees. The airline pairs these models with orchestration, internal data controls, validation, and human review to ensure responsible deployment. Across these implementations, the airline has reported operational improvements including increased customer satisfaction and software development productivity gains.",
-  "why_it_matters": "Organisations deploying generative AI can look to this case study as an example of combining API-driven models with orchestration, guardrails, and human review to maintain internal standards and operational control.",
+  "headline": "Singapore Airlines deploys OpenAI APIs and governed internal platform",
+  "summary": "Singapore Airlines uses OpenAI models across customer-facing tools, software development, and an internal platform named Jarvis. The airline pairs these models with orchestration, internal data controls, validation, and human review. Customer-facing applications include the Kris chatbot and a Flight Recommender tool, which have delivered efficiency gains and increased customer satisfaction.",
+  "why_it_matters": "The deployment demonstrates how an enterprise scales AI across customer service and software engineering by pairing foundation models with internal data controls, validation guardrails, and human review.",
   "quotes": [
     {
       "text": "Across these deployments, Singapore Airlines pairs OpenAI models with orchestration, internal data controls, validation, and human review, giving teams a consistent way to bring AI into production workflows responsibly.",
       "supports": "summary"
     },
     {
-      "text": "Beyond customer-facing experiences, Singapore Airlines is also using OpenAI models in parts of the software development lifecycle to help teams plan, refine, test, and review work more efficiently.",
+      "text": "The team has also implemented guardrails for input and output validation, malicious or inappropriate query handling, hallucination reduction, PII handling, and authenticated access to only the context required for each query.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
-    "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "SG"
+    ],
+    "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides a practical enterprise deployment and governance case study with operational details, though it does not create new regulatory obligations.",
+    "significance": 3,
+    "significance_reason": "Provides a detailed enterprise deployment case study showing operational integration of LLMs with governance controls.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "3.1",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "92e98b8c85978f2840ac9b74815e3d8c412259e442c354c94fd51f9a03183f8c",
     "textChars": 7859,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:17:00.756Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:54:00.824Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

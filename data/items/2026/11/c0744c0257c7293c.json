@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-09T08:02:00.000Z",
   "fetchedAt": "2026-11-25T23:33:57.038Z",
   "status": "summarised",
-  "headline": "ANZ implements enterprise AI control plane for centralised governance",
-  "summary": "ANZ Banking Group has deployed an enterprise AI control plane to manage its increasing use of AI agents. The system is designed to provide visibility, technical control, and traceability across models, users, and platforms. It aims to enforce defined operational limits on AI agents to ensure human oversight.",
-  "why_it_matters": "The implementation of a centralised control plane represents a significant operational risk management approach for Australian financial institutions seeking to scale AI agents while maintaining governance and traceability.",
+  "headline": "ANZ deploys enterprise AI control plane for centralised governance and agents",
+  "summary": "ANZ Banking Group has implemented an enterprise AI control plane to provide centralised governance, technical control, and traceability of decisions as the bank scales its use of AI agents. Group CEO Nuno Matos stated that the control plane enforces defined limits on agent activity and ensures human oversight. The initiative forms part of ANZ's targeted AI adoption strategy, which also encompasses AI-enabled CRM systems, engineering tooling, and contact centre applications.",
+  "why_it_matters": "For financial institutions and regulated entities, establishing centralised technical controls and oversight mechanisms like a control plane is essential to manage operational risks when deploying autonomous AI agents.",
   "quotes": [
     {
       "text": "ANZ Banking Group has stood up an ‘enterprise AI control plane’ that is providing centralised governance and control, particularly as the bank starts using more AI agents.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,20 +38,25 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "The deployment of a dedicated AI control plane by a major Australian bank demonstrates a significant shift toward formalised, centralised operational governance for AI agents in a highly regulated sector.",
+    "significance_reason": "Major Australian major bank deploying a centralised enterprise AI control plane for governance and autonomous agents, setting an operational assurance benchmark for the financial sector.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "feb51579464dd835a429d863bdb16ad3f5523a9e0046e2d4ed3daf294e256cd7",
     "textChars": 3483,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:34:31.950Z",
+    "analysedAt": "2026-12-14T08:54:51.441Z",
     "attempts": 1,
-    "via": "seed-url"
+    "via": "recheck"
   }
 }

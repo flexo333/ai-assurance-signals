@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-11T03:53:56.782Z",
   "fetchedAt": "2026-11-28T02:13:23.265Z",
   "status": "summarised",
-  "headline": "Cisco ANZ chief highlights AI governance, trust, and ROI demands",
-  "summary": "Cisco's ANZ leader Stefan Leitl reports that regional organisations are increasingly demanding proof of financial returns from AI deployments while scaling practical task automation. Leitl highlights that building trust and governance around agentic AI is essential, drawing parallels to onboarding a human employee with staged access and boundaries. He also notes regional concerns regarding data sovereignty and operational resilience, alongside an upcoming Sydney cloud control deployment.",
-  "why_it_matters": "Organisations deploying AI agents must implement structured governance, controls, and access boundaries akin to onboarding staff to build the trust required for broader adoption.",
+  "headline": "Cisco ANZ chief highlights AI governance, trust and ROI demands",
+  "summary": "Australian and New Zealand organisations are increasingly demanding evidence of financial returns from AI as deployments move into everyday work. Cisco ANZ chief Stefan Leitl notes that trust remains a major barrier to adopting agentic AI, requiring structured onboarding, governance, access boundaries, and controls similar to human employment. Leitl also highlighted regional concerns regarding data sovereignty and operational resilience, alongside plans for a Sydney cloud control instance by February 2027.",
+  "why_it_matters": "Organisations must establish robust governance, access boundaries, and progressive onboarding for AI agents to build the trust required for broader enterprise adoption.",
   "quotes": [
     {
       "text": "Australian and New Zealand customers are increasingly demanding evidence of the financial return from AI, according to Cisco regional chief Stefan Leitl (pictured), who says use cases are emerging while the picture of their true return on investment is still developing.",
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,19 +39,25 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides local executive commentary on AI deployment trends, governance practices, and operational trust in Australia and New Zealand, but does not introduce new regulations or binding standards.",
+    "significance_reason": "Provides industry commentary on enterprise AI adoption, trust barriers, and data sovereignty considerations in the Australian and New Zealand market.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "d5c0ac9ad05ab57fe02a0ea7bb6dcd575822e057f08dc3497953ba98c70896af",
     "textChars": 6246,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:16:42.687Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:52:19.681Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-11T22:39:42.078Z",
   "fetchedAt": "2026-11-28T02:13:22.163Z",
   "status": "summarised",
-  "headline": "Illumio featured in WWT's ARMOR framework for AI resilience and risk management",
-  "summary": "Illumio Inc. has announced it will be included in World Wide Technology's AI Readiness Model for Operational Resilience (ARMOR), a vendor-agnostic framework for assessing and managing AI risk. The integration aims to help organisations prevent single compromises in AI environments from becoming business-wide disruptions by applying breach containment, visibility, and least privilege segmentation.",
-  "why_it_matters": "The inclusion of breach containment platforms in vendor-agnostic AI risk frameworks highlights how organisations are expanding their technical controls to manage lateral movement risks in highly connected AI infrastructure.",
+  "headline": "Illumio featured in WWT's ARMOR framework for AI breach containment",
+  "summary": "Illumio has announced it will be included in World Wide Technology's AI Readiness Model for Operational Resilience (ARMOR), a vendor-agnostic framework for assessing and managing AI risk. The integration aims to help organisations contain cyberattacks, map risk across AI environments, and enforce least privilege segmentation to prevent single compromises from causing business-wide disruptions.",
+  "why_it_matters": "Organisations deploying AI need to implement infrastructure segmentation and breach containment strategies to prevent lateral movement and limit the operational impact of security compromises across connected AI systems.",
   "quotes": [
     {
       "text": "Illumio Inc. , the breach containment company, today announced it will be featured in World Wide Technology’s ( WWT ) AI Readiness Model for Operational Resilience (ARMOR), a vendor-agnostic framework for assessing and managing AI risk.",
       "supports": "summary"
     },
     {
-      "text": "With its differentiated ability to see and contain lateral movement across complex environments, Illumio contributes to ARMOR’s broader approach to helping organisations build secure, resilient AI environments.",
+      "text": "Organisations need to plan for the reality that prevention alone will not stop every attack. Resilience increasingly depends on what happens next and whether an organisation can contain an attack before it spreads across critical systems and disrupts operations.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
@@ -34,19 +38,23 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "This is a vendor product and partnership announcement regarding a risk management framework, representing standard commercial security tooling rather than a regulatory mandate.",
+    "significance_reason": "A vendor product integration into a third-party security framework, which informs operational risk management without establishing new regulatory or legal obligations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "a4d295e69e77df2b02fa388edc793890acf49e99b43ad5b417121074c02a07c1",
     "textChars": 4134,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:15:56.261Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:51:33.395Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

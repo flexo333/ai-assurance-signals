@@ -11,8 +11,8 @@
   "fetchedAt": "2026-11-27T02:27:38.905Z",
   "status": "summarised",
   "headline": "European Commission releases Digital Fairness Act proposal",
-  "summary": "The European Commission has released its proposal for the Digital Fairness Act as part of a consumer protection package updating rules for the online environment. The regulation aims to address issues like addictive design, dark patterns, and personalized advertising across member states. The proposal is currently an early-stage text that will undergo negotiations with the European Parliament and member states.",
-  "why_it_matters": "Organisations operating in scope should review the proposed Digital Fairness Act provisions now to assess potential compliance and governance challenges for product design and business models.",
+  "summary": "The European Commission has released its proposal for the Digital Fairness Act as part of a consumer protection package updating older digital rules. The proposed regulation directly applies across all 27 EU member states to provide stronger user protections, fair treatment, and harmonised compliance. The text addresses addictive design, dark patterns, personalized ads, and recommender systems alongside existing frameworks like the Digital Services Act.",
+  "why_it_matters": "Organisations operating digital products and recommender systems must review the proposed Digital Fairness Act provisions now to identify potential compliance challenges and product design changes.",
   "quotes": [
     {
       "text": "After months of speculation and anticipation, the European Commission finally released its proposal for the Digital Fairness Act.",
@@ -25,8 +25,11 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "regulation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -34,20 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "The Digital Fairness Act is an early-stage EU proposal that introduces broader consumer protection and dark pattern rules intersecting with digital platforms, but it is not yet finalized law.",
+    "significance": 3,
+    "significance_reason": "The proposed Digital Fairness Act introduces broad regulatory measures regarding consumer protection, recommender systems, and dark patterns across the EU market, impacting multi-jurisdictional compliance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.1",
+      "4.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "a41e48731574d654e944780c1daed805782ee1401789d6326ff8f053b68808cd",
     "textChars": 3079,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:31:13.475Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:50:15.308Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

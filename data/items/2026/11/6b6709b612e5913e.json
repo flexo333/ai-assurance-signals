@@ -10,27 +10,26 @@
   "publishedAt": "2026-11-09T19:51:47.000Z",
   "fetchedAt": "2026-11-25T08:18:29.336Z",
   "status": "summarised",
-  "headline": "Google DeepMind releases Gemini Robotics 2.5 with new safety and jailbreak benchmarks",
-  "summary": "Google DeepMind has introduced Gemini Robotics 2.5, a vision-language-action model designed to improve robot dexterity, reliability, and safety in real-world environments. The release includes new safety features such as real-time physical hazard steerability and the ASIMOV-Jailbreak benchmark to test against adversarial prompts. These developments aim to support the deployment of robots in unstructured settings, including industrial production lines.",
-  "why_it_matters": "Organisations deploying embodied AI must now account for emerging safety benchmarks and inference-time reasoning guidance to manage physical risks and adversarial threats in human-centric environments.",
+  "headline": "Google DeepMind Releases Gemini Robotics 2.5 with New Safety Controls",
+  "summary": "Google DeepMind has introduced Gemini Robotics 2.5, a vision-language-action model that improves robot dexterity, task breadth, and reliability. The model was tested on Mercedes-Benz production lines using Apptronik's Apollo 2 humanoid, achieving a 96 percent success rate in automotive kitting. The release also incorporates inference-time reasoning guidance for real-time physical hazard avoidance and introduces ASIMOV-Jailbreak, an open-source benchmark for testing adversarial jailbreaks.",
+  "why_it_matters": "The deployment of autonomous humanoids on active automotive production lines demonstrates the real-world operational integration of advanced robotics, requiring rigorous physical safety steerability and robust jailbreak testing to manage industrial deployment risks.",
   "quotes": [
     {
-      "text": "As robots move into everyday environments, we have improved physical safety steerability and introduced a new benchmark to test against adversarial jailbreaks specific to robotics.",
+      "text": "During a real-world proof-of-concept on Mercedes-Benz production lines, our models helped Apptronik’s Apollo 2 humanoid pick and pack automotive parts with a 96% success rate.",
       "supports": "summary"
     },
     {
-      "text": "Gemini Robotics 2.5 uses inference-time reasoning guidance to steer around physical hazards in real-time. Much like safety classifiers add a protective layer around Gemini’s responses, this guidance allows the robot to navigate complex environments securely.",
+      "text": "To test jailbreak robustness, we are releasing ASIMOV-Jailbreak , a new open-source benchmark containing hundreds of prompts that disguise unsafe requests across dozens of scenes.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-11-10",
-      "what": "Publication date of the announcement",
-      "quote": "November 10, 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -38,19 +37,24 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The release introduces specific safety benchmarks for embodied AI, setting a new technical standard for managing physical and adversarial risks in robotics.",
+    "significance_reason": "Introduces new safety benchmarks and real-world physical deployment evaluations for robotics, though it is a lab product release rather than binding regulation.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "17f324143a67b2a4a4442bb765571264f98a95f9040d11413f848044ae6631b4",
     "textChars": 7590,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:37:00.204Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:54:14.631Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

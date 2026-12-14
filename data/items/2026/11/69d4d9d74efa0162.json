@@ -38,7 +38,14 @@
     "significance_reason": "Provides insights into educational AI adoption and the guidance gap, but lacks binding regulatory impact or direct Australian operational directives.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "5.1"
+    ],
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -49,5 +56,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-28T02:16:51.877Z",
     "attempts": 2
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-14T08:53:56.066Z"
   }
 }

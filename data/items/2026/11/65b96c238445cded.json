@@ -10,20 +10,16 @@
   "publishedAt": "2026-11-12T00:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:44.087Z",
   "status": "summarised",
-  "headline": "Gilbert + Tobin adopts enterprise AI for legal workflows and governance",
-  "summary": "Australian law firm Gilbert + Tobin has progressed from initial experimentation to deploying ChatGPT Enterprise and ChatGPT Work. The firm instituted controls including Australian data residency, contractual protections, role-based access, and administrative controls to manage confidential client information. Leadership emphasised that staff retain responsibility for defining tasks, checking outputs, and applying professional judgement.",
-  "why_it_matters": "The deployment demonstrates how professional services firms in Australia can implement enterprise-grade AI controls—such as data residency and role-based access—to govern sensitive client information while scaling agentic workflows.",
+  "headline": "Gilbert + Tobin adopts enterprise AI for legal workflows",
+  "summary": "Australian law firm Gilbert + Tobin rolled out ChatGPT Enterprise and related tools through a phased approach of experimentation, personal productivity, and organisational productivity. The firm implemented controls including Australian data residency, contractual protections, and role-based access to manage confidential information securely while maintaining human review and accountability.",
+  "why_it_matters": "For Australian professional services firms, deploying generative AI safely requires balancing enterprise-grade administrative controls and data residency requirements with active leadership and human accountability for final work outputs.",
   "quotes": [
     {
-      "text": "Australian data residency, contractual protections, role-based access and administrative controls gave us the confidence to scale while meeting our requirements and those of our clients.",
+      "text": "We introduced ChatGPT Enterprise in a controlled environment and expanded from there. Australian data residency, contractual protections, role-based access and administrative controls gave us the confidence to scale while meeting our requirements and those of our clients.",
       "supports": "summary"
     },
     {
-      "text": "When ChatGPT first became available, we encouraged people to experiment with it and think about where it might create value. We were clear that no client data or confidential information should be entered.",
-      "supports": "summary"
-    },
-    {
-      "text": "Give teams examples tailored to their roles, create safe ways to test ideas and keep people responsible for the result.",
+      "text": "Pair that leadership with clear governance and practical enablement. Give teams examples tailored to their roles, create safe ways to test ideas and keep people responsible for the result.",
       "supports": "why_it_matters"
     }
   ],
@@ -31,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -38,20 +37,25 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Provides a concrete operational case study of enterprise AI deployment and governance within an Australian legal institution.",
+    "significance": 2,
+    "significance_reason": "Provides a practical enterprise deployment case study for an Australian professional services firm, highlighting governance, data residency, and adoption strategies.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "040c4d92cbcd3005370cadf4caf28dc8d8e9e8427bc6c33ab0e3d0458620d946",
     "textChars": 5596,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:32:08.816Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:50:52.015Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-13T15:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:40.926Z",
   "status": "summarised",
-  "headline": "OpenAI Introduces ChatGPT Wallet for Agentic Payments",
-  "summary": "OpenAI has announced ChatGPT Wallet, a new payment mechanism that allows AI agents to make purchases on behalf of users without exposing actual card details. Built in partnership with major payment networks and card issuers, the system requires biometric security checks for every purchase and utilizes tokenised payment methods. OpenAI is also releasing a Commerce Partner Playbook to help businesses adapt their websites, CDNs, and risk systems for agentic commerce.",
-  "why_it_matters": "The introduction of agentic payment capabilities increases operational and risk management considerations for businesses and financial institutions whose fraud detection systems must correctly distinguish legitimate agent transactions from unauthorised access.",
+  "headline": "OpenAI Introduces ChatGPT Wallet for Agentic Commerce",
+  "summary": "OpenAI has announced ChatGPT Wallet, a payment tool that allows AI agents to make purchases on behalf of users without exposing actual card details. Built in partnership with major financial institutions, the wallet requires a biometric security check for each transaction and issues a payment token. Alongside the rollout, OpenAI released a Commerce Partner Playbook to help businesses configure websites and risk systems for agent-led commerce.",
+  "why_it_matters": "Organisations and financial institutions must update their web security, CDNs, and risk systems to recognise agent-initiated transactions and prevent legitimate purchases from being incorrectly blocked or declined.",
   "quotes": [
     {
-      "text": "We’re introducing ChatGPT Wallet, setting a new bar for secure payments by agents. It’s the first wallet that lets agents pay without access to users’ actual card details and that requires a security check for every purchase",
+      "text": "We’re introducing ChatGPT Wallet, setting a new bar for secure payments by agents. It’s the first wallet that lets agents pay without access to users’ actual card details and that requires a security check for every purchase, while also preserving existing card rewards and protections for eligible disputes.",
       "supports": "summary"
     },
     {
-      "text": "Wallet’s payment tokens work with existing checkout flows, but risk systems may still flag legitimate purchases made by agents, leading to declines or cancellations.",
+      "text": "To accept payment from ChatGPT Wallet, websites need to ensure agents are not inadvertently blocked, and payment and risk systems need to recognize legitimate purchases made by agents.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": true,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "risk-compliance",
@@ -35,19 +39,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "It introduces a new product for agentic commerce and payment tokenisation with financial institutions, but it does not represent a direct regulatory or legal change for Australian compliance.",
+    "significance_reason": "Introduces a major product development for agentic payments involving financial institutions, requiring operational adjustments for online merchants and risk systems.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "e977e5dd2249351a0143cdfb1cb202a14e6b2dd8e5c1564f6275c4cc23413f17",
     "textChars": 5246,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:30:27.504Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:49:38.510Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

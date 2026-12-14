@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-12T01:01:15.478Z",
   "fetchedAt": "2026-11-27T02:27:41.308Z",
   "status": "summarised",
-  "headline": "Check Point Research: GenAI Data Leaks and AI-Powered Extortion Groups Rise",
-  "summary": "Check Point Research published its October 2026 global threat intelligence findings, showing that risky enterprise GenAI prompts continue to climb, with roughly one in 35 prompts carrying a high risk of leaking sensitive data. Australian organisations faced an average of 2,117 cyber attacks every week in October, representing a 39% increase compared to October 2025. Additionally, a new ransomware group named n0n climbed into the top three most active extortion groups by extensively using AI tooling to accelerate its operations.",
-  "why_it_matters": "Rising rates of sensitive data exposure in enterprise GenAI prompts highlight that organisations need tailored AI governance and clear visibility into what staff share with AI tools to mitigate severe data leakage risks.",
+  "headline": "Check Point Report Highlights Rising GenAI Data Leakage Risks and AI Extortion",
+  "summary": "Check Point Research's October 2026 threat intelligence findings reveal that approximately one in 35 enterprise GenAI prompts carried a high risk of leaking sensitive data, affecting 90% of organisations using GenAI tools regularly. The report also highlights that global cyber attacks remain a third higher than the previous year, with a new extortion group leveraging AI tooling to break into the top three most active ransomware operations. Financial information, legal material, and IT infrastructure details were among the most frequently exposed categories in employee prompts.",
+  "why_it_matters": "Organisations must establish robust AI governance and clear prompt-handling controls to prevent employees from exposing sensitive financial, legal and infrastructure data to corporate GenAI tools.",
   "quotes": [
     {
       "text": "Roughly 1 in 35 enterprise GenAI prompts in October (2.9%) carried a high risk of leaking sensitive data, and this affected 90% of the organisations that use GenAI tools regularly.",
@@ -25,8 +25,13 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -34,20 +39,26 @@
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "Provides empirical data on enterprise GenAI prompt risks and malicious actors leveraging AI tooling, signalling urgent governance needs for data leakage prevention.",
+    "significance": 2,
+    "significance_reason": "Provides empirical threat intelligence on enterprise GenAI data leakage rates and AI-assisted extortion, highlighting ongoing operational risks for risk and compliance practitioners.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "4.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "4373ec272151acc680c85c0a5377a15c75e0972722e760574aaa11af97f51918",
     "textChars": 9057,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:31:41.425Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:50:43.114Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

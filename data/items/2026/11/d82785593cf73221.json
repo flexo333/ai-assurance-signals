@@ -9,11 +9,28 @@
   "title": "Appian's Jake Rank on serious AI: put agents inside the process, measure the outcome, and use a business rule when it's cheaper",
   "publishedAt": "2026-11-11T18:21:42.945Z",
   "fetchedAt": "2026-11-28T02:13:23.087Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Appian executives urge process orchestration, determinism, and legacy AI readiness",
+  "summary": "Appian executives at the Sydney APJ roadshow emphasized that artificial intelligence must operate within structured, deterministic business processes to maintain mission alignment and manage risk. Product head Jake Rank noted that fragmented agent adoption risks creating shadow IT, and recommended using traditional business rules or robotic process automation when they offer cheaper, lower-risk solutions. The company also highlighted Australian deployments, including an insurer improving underwriting turnaround and accuracy using structured AI document processing.",
+  "why_it_matters": "Organisations scaling enterprise AI and autonomous agents must embed them within deterministic process controls and measurable governance layers to prevent agent sprawl, mitigate security token risks, and ensure regulatory compliance.",
+  "quotes": [
+    {
+      "text": "AI is probabilistic, and therefore it needs a deterministic layer of process in order to keep it aligned with the mission.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations are now running agents from multiple software and model providers, so how do CIOs stop agent sprawl becoming the next shadow IT?",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "US"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -21,30 +38,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 2,
-    "significance_reason": "Discusses vendor platform strategies, governance approaches, and Australian customer deployments, but functions primarily as industry commentary and roadshow coverage.",
+    "significance": 3,
+    "significance_reason": "Provides valuable practitioner insights into enterprise agent orchestration, legacy modernisation limits, and risk mitigation for regulated Australian entities.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "a36aa5734dece02950232cc20acc42f9a00723d712f007b442290584243a39b8",
     "textChars": 12343,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:16:24.225Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:51:43.126Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

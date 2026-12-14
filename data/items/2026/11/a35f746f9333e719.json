@@ -9,42 +9,59 @@
   "title": "Updating our coordinated vulnerability disclosure policy timelines",
   "publishedAt": "2026-11-16T00:00:00.000Z",
   "fetchedAt": "2026-11-26T02:26:57.250Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
-  "classification": {
-    "item_kind": "safety-framework",
-    "is_financial_services": false,
-    "theme": "frontier-labs",
-    "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
-    ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Reflects how frontier AI developers are adapting operational security and disclosure policies to account for AI-accelerated vulnerability discovery speed, though primarily an update to a lab's own policy.",
-    "is_consultation": false,
-    "closing_date": null
-  },
-  "grounding": [
+  "status": "summarised",
+  "headline": "Anthropic updates coordinated vulnerability disclosure policy timelines",
+  "summary": "Anthropic is shortening its coordinated vulnerability disclosure policy windows from 90 to 30 days for high- and critical-severity issues, and to 45 days for all other issues, citing faster AI-enabled vulnerability discovery and higher risks of independent rediscovery. The new timelines apply to vulnerabilities reported on or after January 1, 2027. The company is also shortening escalation and patch-sharing windows while maintaining a seven-day window for actively exploited vulnerabilities.",
+  "why_it_matters": "Organisations and software maintainers must adapt to compressed vulnerability disclosure timelines driven by accelerated AI capabilities, which increase the risk of rapid bug rediscovery.",
+  "quotes": [
     {
-      "found": true,
+      "text": "We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days for all other issues.",
       "supports": "summary"
     },
     {
-      "found": false,
-      "reason": "not-in-source",
+      "text": "A 90-day window made sense when a vulnerability could be expected to stay private for months. We no longer believe it can, and these changes are intended to keep pace with progress in AI capabilities and strike the right balance for defenders.",
       "supports": "why_it_matters"
     }
   ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-01",
+      "what": "New CVD policy timelines apply to vulnerabilities reported to vendors and maintainers",
+      "quote": "The new timelines apply to vulnerabilities reported to vendors and maintainers on or after January 1, 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Changes to frontier lab vulnerability disclosure policies set a new benchmark for dealing with AI-accelerated security vulnerabilities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "32c6fd15673bd7c72f81ec0630af631361010f48d1c64446de1d970b163db7d8",
     "textChars": 3833,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:34:55.704Z",
-    "attempts": 2
+    "analysedAt": "2026-12-14T08:49:01.814Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

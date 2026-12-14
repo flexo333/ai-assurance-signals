@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-16T08:00:00.000Z",
   "fetchedAt": "2026-11-26T02:26:57.250Z",
   "status": "summarised",
-  "headline": "OpenAI initiates embedded independent safety assessments with four external partners",
-  "summary": "OpenAI has engaged four independent assessors—Apollo Research, METR, Transluce, and Goodfire—to conduct embedded evaluations of its AI models and safety systems. These assessors are granted deep access to internal resources, including model checkpoints, source code, and training data, to test alignment and safeguard effectiveness. The program includes oversight by OpenAI's Safety and Security Committee and aims to establish shared standards for third-party AI assessment.",
-  "why_it_matters": "This model of deep-access, embedded third-party evaluation provides a potential blueprint for Australian organisations and regulators seeking to implement rigorous, evidence-based assurance for high-risk AI systems.",
+  "headline": "OpenAI announces first phase of embedded independent model safety assessments",
+  "summary": "OpenAI has signed agreements with four independent evaluation organizations—Apollo Research, METR, Transluce, and Goodfire—to conduct embedded safety and alignment assessments. These independent experts will receive deep access to internal models, training runs, code, data, and researchers over extended periods. The initiative is designed to test safety claims, evaluate model alignment and safeguards, and contribute to shared industry standards for third-party assessments.",
+  "why_it_matters": "Independent embedded evaluations provide external scrutiny and assurance over frontier AI development, setting a potential precedent for rigorous safety accountability and transparency.",
   "quotes": [
     {
-      "text": "Embedded assessments give independent experts deep access to a lab’s internal models and systems to assess model alignment and the effectiveness of safeguards over an extended period of time",
+      "text": "Embedded assessments give independent experts deep access to a lab’s internal models and systems to assess model alignment and the effectiveness of safeguards over an extended period of time, especially where relevant to our safety cases.",
       "supports": "summary"
     },
     {
-      "text": "These collaborations can contribute to stronger shared standards for independent assessment and public transparency across the industry.",
+      "text": "Public reporting on their findings will make that work more transparent and provide greater assurance about how risks are being identified and addressed.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,36 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Represents a significant shift in industry practice for independent AI safety assurance, establishing new protocols for deep-access third-party auditing.",
+    "significance_reason": "Establishes a concrete model for independent third-party embedded auditing and safety evaluation of frontier AI systems, influencing global governance standards.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.1",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6825242c9f04eb32bc0e1c951332cc65392d9f4c461a941af8eb1fe5a61c0de4",
     "textChars": 11385,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-26T02:34:30.944Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:48:38.891Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

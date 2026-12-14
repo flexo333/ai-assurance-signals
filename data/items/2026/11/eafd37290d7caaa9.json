@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-13T21:50:06.005Z",
   "fetchedAt": "2026-11-27T02:27:38.064Z",
   "status": "summarised",
-  "headline": "Managing AI connector risks and privacy certifications",
-  "summary": "Enterprise AI connectors and agents allow systems to retrieve information and execute actions across business applications, creating dynamic data flows that bypass conventional inventories. Existing privacy and security controls often focus on static applications rather than flexible AI integrations operating with user permissions. While technical security guidance and platform capabilities are advancing, privacy programs require a vendor-neutral approval workflow to govern configurations effectively.",
-  "why_it_matters": "Organisations must adapt their privacy assessment and third-party risk processes to evaluate dynamic AI connector configurations rather than relying solely on traditional application-level controls.",
+  "headline": "Addressing the AI connector blind spot in enterprise privacy governance",
+  "summary": "Enterprise AI connectors and agents introduce dynamic data flows that bypass conventional data inventories and point-in-time privacy assessments. Existing controls are typically designed around applications or vendors rather than dynamic AI integrations operating with user permissions. Privacy programs require a vendor-neutral approval workflow to govern these connectors effectively.",
+  "why_it_matters": "Organisations must adapt their privacy assessment and third-party risk processes to certify dynamic AI configurations rather than static connector names.",
   "quotes": [
     {
-      "text": "AI connectors are quickly becoming part of enterprise infrastructure. They allow assistants and agents to retrieve information from email, document repositories, customer relationship management systems, ticketing platforms and other business applications.",
+      "text": "Connectors create dynamic data flows that may not appear in a conventional data inventory or point-in-time privacy assessment.",
       "supports": "summary"
     },
     {
-      "text": "What privacy programs still need is a vendor-neutral approval workflow that answers four practical questions. What exactly is being approved? Who has the authority to approve it? What conditions apply? What changes require the decision to be reopened?",
+      "text": "What privacy programs still need is a vendor-neutral approval workflow that answers four practical questions.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,19 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides professional commentary and governance approaches for emerging enterprise AI integration risks, but introduces no binding regulatory or legal changes.",
+    "significance_reason": "Highlights an emerging governance blind spot regarding enterprise AI connectors and proposes a practical certification model.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "e98c2806890bdb5328c3fc35e05bc6a25bc6aa352bf05b0eb61eb5f101bc8d73",
     "textChars": 2017,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:30:20.361Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:49:29.163Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

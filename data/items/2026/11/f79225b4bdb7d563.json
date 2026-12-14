@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-11T06:50:10.000Z",
   "fetchedAt": "2026-11-25T08:18:29.418Z",
   "status": "summarised",
-  "headline": "Analysis of AI integration in search engines and user control options",
-  "summary": "The ARC Centre of Excellence for Automated Decision-Making and Society examines the integration of machine learning and generative AI within web search engines. It highlights that while traditional search components rely on machine learning, generative AI features like AI Overviews present specific challenges, including potential inaccuracies and reduced source diversity. The article notes that users currently lack an official setting to disable these generative features.",
-  "why_it_matters": "Understanding the distinction between foundational machine learning and generative AI is critical for organisations assessing the risks of overreliance on AI-generated summaries in information retrieval.",
+  "headline": "Navigating generative AI in search engines and options to bypass AI summaries",
+  "summary": "As generative AI features like AI Overviews become deeply integrated into commercial search engines such as Google, users seeking to avoid them face a lack of built-in disable toggles. Although foundational search infrastructure has long relied on machine learning, newer retrieval-augmented generation techniques introduce issues including hallucinations, reduced source diversity, and overreliance. Technical workarounds, such as appending specific parameters to search requests, currently allow users to default to traditional web results.",
+  "why_it_matters": "Organisations and practitioners must recognise the risks of user overreliance and reduced source diversity when generative AI features are embedded into everyday informational tools.",
   "quotes": [
     {
-      "text": "All of the components listed above are likely to involve some sort of machine learning and neural networks – that is, AI systems trained to analyse lots of data, learn patterns and make predictions.",
+      "text": "Overreliance on AI is also a well-known phenomenon in which users may trust an answer without verifying whether it’s correct.",
       "supports": "summary"
     },
     {
@@ -25,26 +25,36 @@
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "Provides an expert perspective on the technical reality of AI integration in common tools used by Australian professionals.",
+    "significance": 1,
+    "significance_reason": "Discusses consumer-facing generative AI integration in search engines and practical workarounds without introducing new regulatory or corporate compliance obligations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "1a0826d944ef49abe048c8fdd7e17c70e534bb435d658c11fe0b4e7956bf241c",
     "textChars": 3517,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:35:42.480Z",
-    "attempts": 1
+    "analysedAt": "2026-12-14T08:51:56.599Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }
