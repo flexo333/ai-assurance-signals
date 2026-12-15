@@ -10,44 +10,53 @@
   "publishedAt": "2026-10-01T14:01:14.000Z",
   "fetchedAt": "2026-11-29T00:53:04.641Z",
   "status": "summarised",
-  "headline": "Microsoft Digital Defense Report highlights AI and interconnected cyber risk",
-  "summary": "Microsoft's annual Digital Defense Report indicates that government agencies remain the sector most impacted by cyber threats and nation-state activity. The report highlights that AI is compressing the window for threat action and weaponisation, urging governments to build security into the broader AI ecosystem and adopt resilient public-private partnerships.",
-  "why_it_matters": "Organisations adopting AI must treat security as an interconnected ecosystem challenge rather than a narrow technical fix, integrating AI risk management into broader critical infrastructure resilience.",
+  "headline": "Microsoft report outlines AI-era cyber resilience priorities for government agencies",
+  "summary": "Microsoft's 2026 Digital Defense Report highlights that government agencies are the most targeted sector for cyber threats, with AI accelerating the speed of weaponization. The report advises governments to integrate AI security into broader national resilience frameworks rather than treating it as a narrow technical issue. It emphasizes the need for secure-by-design practices, robust supply chain protections, and enhanced public-private information sharing to manage interconnected risks.",
+  "why_it_matters": "For Australian organisations and government agencies, this report underscores that AI security must be managed as a systemic resilience challenge involving supply chains and cross-sector coordination, rather than a siloed IT function.",
   "quotes": [
     {
-      "text": "AI is compressing the window for action. Adversaries are moving faster. A vulnerability’s discovery in the wild to active weaponization can be well below 24 hours.",
+      "text": "As governments continue to adopt AI across public services and encourage its broader use, they should approach its security as a resilience challenge rather than a narrow technical issue.",
       "supports": "summary"
     },
     {
-      "text": "As governments continue to adopt AI across public services and encourage its broader use, they should approach its security as a resilience challenge rather than a narrow technical issue.",
+      "text": "Governments should promote security across this ecosystem through secure-by-design practices, testing and evaluation, stronger s upply chain protections, transparency, accountability, and international cooperation on AI risk.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides threat intelligence and strategic context on AI-enabled cyber risks for government and critical infrastructure.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a strategic framework for government and critical infrastructure operators to manage AI-related cyber risks in an interconnected threat environment.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "8e70c7a42df51dc8dff5fa37d2e8511e077103e37e29f8ef839ac4b836d88d17",
     "textChars": 8190,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:57:35.492Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:06:13.103Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

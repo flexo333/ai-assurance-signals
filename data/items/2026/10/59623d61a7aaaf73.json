@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-30T14:18:30.000Z",
   "fetchedAt": "2026-11-25T08:18:31.817Z",
   "status": "summarised",
-  "headline": "Google DeepMind expands AI planning tool pilot for UK local government",
-  "summary": "Google DeepMind is expanding the pilot of PlanAssist, an AI tool designed to automate routine householder planning application assessments for UK local authorities. The tool validates documents, checks against planning policies, and drafts reports, with human officers retaining final decision-making authority. Early pilots in three councils demonstrated a 58% reduction in assessment time, with over 70% of AI-generated reports requiring no edits.",
-  "why_it_matters": "This deployment demonstrates a human-in-the-loop model for public sector AI, where automation is used to streamline administrative workflows while maintaining professional oversight and accountability in regulatory decision-making.",
+  "headline": "Google DeepMind expands PlanAssist AI tool for UK local planning authorities",
+  "summary": "Google DeepMind is expanding the rollout of PlanAssist, an AI tool designed to automate routine householder planning applications, to 12 additional local authorities in England. The tool assists officers by validating documents, checking against planning policies, and drafting assessment reports. Pilot results indicate the tool can reduce officer assessment time by up to 58%, with human officers retaining final decision-making authority.",
+  "why_it_matters": "This deployment demonstrates a human-in-the-loop model for public sector AI, where automated drafting and validation are used to manage administrative backlogs while maintaining human accountability for final regulatory decisions.",
   "quotes": [
     {
       "text": "PlanAssist - an AI planning tool that handles the heavy lifting of routine applications so officers can focus their expertise where it matters most - is to be made available to an additional 12 local planning authorities across England.",
@@ -25,26 +25,36 @@
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
     "theme": "public-sector",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Illustrates a practical, scaled application of AI in government administrative decision-making with a clear human-in-the-loop governance framework.",
+    "significance_reason": "Provides a practical case study of AI integration in government administrative processes with a focus on human-in-the-loop oversight.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "d8addd4c5da26132a95ab591eb3fa4eb10672ca5f1653e5d5080a2b061dc0bb8",
     "textChars": 3825,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:37:59.002Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:54:08.355Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

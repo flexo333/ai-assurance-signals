@@ -1,0 +1,65 @@
+{
+  "id": "0bef4a273cae8088",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/328694-expect-more-outages-as-the-great-gov-au-cyber-clean-up-unfolds",
+  "title": "Expect more outages as the great .gov.au cyber clean-up unfolds",
+  "publishedAt": "2026-12-14T19:22:09.000Z",
+  "fetchedAt": "2026-12-15T14:51:46.677Z",
+  "status": "summarised",
+  "headline": "ATO disables remote access systems to mitigate AI-powered cyber threats",
+  "summary": "The Australian Taxation Office (ATO) has taken key remote-access IT systems offline to address security vulnerabilities. The agency described the action as urgent precautionary maintenance in response to systemic cyber threats described as being powered by AI.",
+  "why_it_matters": "The ATO's actions highlight the immediate operational impact of AI-enabled cyber threats on critical government infrastructure, necessitating rapid security responses that disrupt standard business operations.",
+  "quotes": [
+    {
+      "text": "The Australian Taxation Office spent Friday taking key remote-access IT systems offline, plugging and/or snipping insecure connections to mop up the latest outbreak of systemic cyber incontinence powered by AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "The work is expected to disrupt the ability to work from home",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-15",
+      "what": "Date of publication",
+      "quote": "Dec 15, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Direct operational impact on a major Australian government agency due to AI-powered cyber threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "41144a4d590e698d57b9e04e0ac7531a6e3768f78b0dff7a4c561cbb7467ebdd",
+    "textChars": 805,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:14:12.389Z",
+    "attempts": 1
+  }
+}

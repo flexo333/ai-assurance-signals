@@ -1,0 +1,61 @@
+{
+  "id": "aafb5be8eb219f97",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/economic-index-december-2026-report",
+  "title": "Anthropic Economic Index report: Undercurrents",
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:40.856Z",
+  "status": "summarised",
+  "headline": "Anthropic Economic Index Report: AI Impacts on Productivity and Labor Markets",
+  "summary": "This report examines the economic impact of AI on the US labor market, finding that labor productivity has accelerated significantly in AI-exposed industries since 2025. Despite these productivity gains, there is no visible impact on aggregate unemployment or wage growth to date. Survey data indicates that workers increasingly perceive AI as valuable for productivity, though concerns regarding job security and the future of work persist.",
+  "why_it_matters": "The decoupling of rapid productivity growth from wage growth in AI-exposed sectors suggests that organisations and policymakers must monitor the distribution of AI-driven economic benefits to ensure workers receive a fair share of output.",
+  "quotes": [
+    {
+      "text": "Labor productivity is growing faster in AI-exposed industries. Since 2025, labor productivity growth has increased in US industries like IT and finance, where AI is used for a larger share of work tasks.",
+      "supports": "summary"
+    },
+    {
+      "text": "That said, fast labor productivity growth without equally fast growth in pay means workers earn a smaller share of the output .",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical data on the economic impacts of AI adoption, which is critical for boards and policymakers assessing the long-term workforce and productivity implications of AI deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5808ef8ab63e2e31967de7a0b58fd20e2b01530d9a8e01f311b527aed8647de3",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:12:44.041Z",
+    "attempts": 2
+  }
+}

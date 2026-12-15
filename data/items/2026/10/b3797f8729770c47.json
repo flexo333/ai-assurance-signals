@@ -10,42 +10,58 @@
   "title": "Maintaining a thriving payments industry in the AI era",
   "publishedAt": "2026-10-09T00:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:02.148Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "AusPayNet outlines psychosocial risk management for AI adoption in payments",
+  "summary": "AusPayNet has implemented an enterprise AI solution to automate administrative tasks while addressing employee concerns regarding job security and role stability. The organisation established an internal AI policy with clear boundaries and expectations to support staff confidence during the transition. They emphasise the importance of monitoring psychosocial risks and maintaining psychological safety as AI changes work practices in the payments sector.",
+  "why_it_matters": "Financial services organisations must integrate psychosocial risk management into their AI governance frameworks to ensure workforce stability and operational resilience during technological transformation.",
+  "quotes": [
+    {
+      "text": "AusPayNet established clear boundaries and expectations for AI use. These expectations were communicated by our leadership team and then embedded in an AI policy.",
+      "supports": "summary"
+    },
+    {
+      "text": "Concerns about changing roles, future skills and job control are emerging as distinct psychosocial risks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-09",
+      "what": "Publication date of the article",
+      "quote": "9 October 2026"
+    }
+  ],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides industry commentary and practical internal governance insights on managing workplace psychosocial risks during AI adoption within the Australian payments sector.",
+    "significance_reason": "Provides an industry-specific perspective on managing the human-centric risks of AI deployment in the Australian payments sector.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.2"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "29c3f8806c3f2ff146fecc1a4f8d469c045c899362b783f8ed33cd1b5cb73fa9",
     "textChars": 5233,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:56:45.005Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T15:04:03.753Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,58 @@
+{
+  "id": "c5d0be776237af93",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/economic-index-data-release-december-2026",
+  "title": "Anthropic Economic Index data release: December 2026",
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:40.856Z",
+  "status": "summarised",
+  "headline": "Anthropic updates Economic Index methodology and shifts to monthly data releases",
+  "summary": "Anthropic has transitioned its Economic Index to a monthly publication schedule, providing standardized datasets on how Claude is used across industries and geographies. The company has rebuilt its data pipelines, updating sampling, classification, and filtering methods to improve accuracy and consistency. These changes mean that current data should be treated as a new baseline rather than a direct continuation of previous reports.",
+  "why_it_matters": "Organisations and policymakers can use this granular, longitudinal data to better understand AI adoption patterns and economic impacts, though they must account for methodological shifts when performing trend analysis.",
+  "quotes": [
+    {
+      "text": "Starting with this release, we’ll publish Anthropic Economic Index data monthly. Improvements to the systems behind the Index now let us track usage changes in near-real time",
+      "supports": "summary"
+    },
+    {
+      "text": "With these changes, this release’s data should be treated as a fresh baseline rather than a continuation of earlier reports.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides empirical data on AI adoption trends that can inform organisational risk assessments and strategic planning.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "9c6d2d5258be992abbc6bd2f3c472705a38921adab10b27645b0294b04d20265",
+    "textChars": 5694,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:12:38.235Z",
+    "attempts": 1
+  }
+}

@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-28T18:02:03.415Z",
   "fetchedAt": "2026-11-28T02:13:27.704Z",
   "status": "summarised",
-  "headline": "IAPP Digital Risk Report 2026 highlights AI governance challenges",
-  "summary": "The IAPP published its Digital Risk Report 2026, examining how generative and agentic artificial intelligence, fragmented regulations, and geopolitical tensions impact organizational risk. Based on surveys of digital governance professionals, executive interviews, and corporate reports, the findings identify key technological, organizational, and geopolitical risks. The report emphasizes that digital risk must evolve beyond a standalone compliance function into broader executive and board-level planning.",
-  "why_it_matters": "Organisations must move beyond defensive postures and integrate robust governance structures to manage complex digital risks while enabling sustainable innovation.",
+  "headline": "IAPP Digital Risk Report 2026: Navigating AI and Global Regulatory Fragmentation",
+  "summary": "The IAPP Digital Risk Report 2026 highlights that the rapid proliferation of generative and agentic AI, combined with a fragmented global regulatory environment, is forcing organizations to redefine their risk management practices. Nearly 600 professionals identified geopolitical and organizational factors as top risks, noting that conflicting national requirements create significant operational friction. The report emphasizes that digital risk can no longer be managed as a standalone compliance function but must be integrated into executive and board-level planning.",
+  "why_it_matters": "For Australian organisations, the report underscores that managing AI risk requires moving beyond defensive compliance to integrated, cross-functional governance strategies that can navigate the increasing volatility and conflicting requirements of the global regulatory landscape.",
   "quotes": [
     {
-      "text": "The current digital governance and risk landscape is undergoing profound and challenging transformation, driven by the rapid proliferation of generative and agentic artificial intelligence, an increasingly fragmented global regulatory environment and escalating geopolitical tensions.",
+      "text": "The current digital governance and risk landscape is undergoing profound and challenging transformation, driven by the rapid proliferation of generative and agentic artificial intelligence",
       "supports": "summary"
     },
     {
-      "text": "Organizations who recognize this can transform digital risk functions into enablers of sustainable and competitive innovation.",
+      "text": "It is unequivocal that digital risk can no longer be managed as a distinct, standalone function focused primarily on compliance.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides broader international survey data and risk taxonomies on digital and AI governance trends, though without specific Australian regulatory mandates.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a high-level overview of global digital and AI risk trends, highlighting the shift toward integrated governance that is relevant for Australian organisations operating internationally.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "02e1ee88912b3b33a5ae5c77ebd239e5461ead0771b34cc46ace2eb65c514989",
     "textChars": 5969,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:19:14.356Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T14:54:45.274Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

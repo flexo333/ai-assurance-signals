@@ -10,9 +10,9 @@
   "publishedAt": "2026-09-23T16:30:29.000Z",
   "fetchedAt": "2026-11-29T00:53:06.285Z",
   "status": "summarised",
-  "headline": "Microsoft announces AI infrastructure and governance framework for the Middle East",
-  "summary": "Microsoft has launched a new framework to expand cloud and AI infrastructure across Kuwait, Qatar, Saudi Arabia, and the United Arab Emirates by 2030. The initiative includes investments in subsea connectivity, cybersecurity, and digital resilience, alongside partnerships to support responsible AI adoption. Microsoft also plans to collaborate with regional entities to develop AI governance, assurance, and evaluation tools.",
-  "why_it_matters": "The commitment to support regional AI governance and assurance frameworks highlights the growing importance of aligning local AI deployments with emerging international practices to ensure system safety and public trust.",
+  "headline": "Microsoft announces AI infrastructure and governance investment in the Middle East",
+  "summary": "Microsoft has announced a new framework to invest in cloud and AI infrastructure, digital resilience, and workforce skills across Kuwait, Qatar, Saudi Arabia, and the United Arab Emirates. The initiative includes plans to invest over $10 billion in infrastructure by 2030 and deepen partnerships with national AI champions to support responsible AI adoption. Microsoft will also collaborate with regional stakeholders to strengthen AI governance, assurance systems, and cybersecurity cooperation.",
+  "why_it_matters": "The commitment to support regional AI governance and assurance frameworks highlights the growing importance of aligning local AI deployments with international responsible AI practices to ensure operational resilience and public trust.",
   "quotes": [
     {
       "text": "We will help strengthen AI governance capabilities across the region and support practical approaches to testing, evaluating, and assurance systems.",
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "business",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,19 +38,24 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "While a significant regional investment, it is primarily a business and infrastructure announcement rather than a direct change to global AI governance standards or Australian regulatory obligations.",
+    "significance_reason": "The announcement outlines a major regional investment strategy that includes specific commitments to AI governance, assurance, and sovereign cloud capabilities.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "f5e4e28ecafa362d7cf5890deb374e32e7394b1d657d545217e25f68ae8cd246",
     "textChars": 12230,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:51.589Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:08:50.566Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

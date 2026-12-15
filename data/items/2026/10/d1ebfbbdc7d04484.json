@@ -10,50 +10,53 @@
   "publishedAt": "2026-10-13T19:32:30.518Z",
   "fetchedAt": "2026-11-28T02:13:32.520Z",
   "status": "summarised",
-  "headline": "Legal responsibility and governance for autonomous AI agents",
-  "summary": "An upcoming broadcast discusses Singapore IMDA's discussion paper on legal responsibility for autonomous AI agents acting with limited human involvement. The paper examines how contract, tort, and agency laws apply when agents act unintentionally, and explores fault-based versus strict liability. Experts will also cover key takeaways on deployer liability, chain of responsibility, and record-keeping.",
-  "why_it_matters": "Organisations deploying autonomous AI agents must understand how legal liability applies to unintended actions and what evidentiary records may be required to demonstrate reasonable deployment.",
+  "headline": "Singapore IMDA discussion paper on legal liability for autonomous AI agents",
+  "summary": "Singapore's Infocomm Media Development Authority has released a discussion paper examining the legal responsibility of autonomous AI agents. The paper explores the application of contract, tort, and agency laws to AI actions that occur without human intent. It also evaluates the merits of fault-based versus strict liability frameworks for damages caused by these systems.",
+  "why_it_matters": "As AI agents increasingly perform autonomous transactions, organisations must prepare for potential legal liability gaps where existing agency and tort frameworks may not clearly account for unprompted AI behaviour.",
   "quotes": [
     {
       "text": "In May 2026, Singapore's Infocomm Media Development Authority published a discussion paper on legal responsibility for AI agents.",
       "supports": "summary"
     },
     {
-      "text": "What reasonable deployment might require and whether governance frameworks could come to set the standard of care.",
+      "text": "It looks at how contract, tort and agency laws apply when an agent acts in ways no one intended, compares fault-based and strict liability, and records where the group disagreed.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-12-01",
-      "what": "Broadcast date for discussion on legal responsibility for AI agents",
-      "quote": "Broadcast date: 1 Dec. 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "consultation",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "SG"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "Discusses emerging legal frameworks and liability for autonomous AI agents, offering valuable insights for risk and compliance professionals.",
-    "is_consultation": false,
+    "significance": 3,
+    "significance_reason": "Addresses the critical legal uncertainty regarding liability for autonomous AI agents, a key challenge for global AI governance.",
+    "is_consultation": true,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.1",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "75b7cce8b493e8f4abbe69324c19f33df9c64e224a55c635a9c5feed5fdf2e59",
-    "textChars": 2095,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1ba5bc5bca658183c376250a6e62d704f0ad929ed5267248ca4287cc0ad6f7ce",
+    "textChars": 970,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:21:27.994Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:03:38.715Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

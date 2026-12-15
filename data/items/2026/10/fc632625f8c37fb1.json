@@ -10,43 +10,50 @@
   "publishedAt": "2026-10-13T20:22:56.434Z",
   "fetchedAt": "2026-11-28T02:13:30.605Z",
   "status": "summarised",
-  "headline": "Leveraging privacy-enhancing technologies throughout the AI life cycle",
-  "summary": "Experts from the IAPP, OpenMined, CHEO Research Institute and Google discuss implementing privacy-enhancing technologies like differential privacy, federated learning and synthetic data generation across the artificial intelligence life cycle. The session explores strategies for addressing data minimization, model memorization, membership inference attacks, and the complexities of agentic AI. It also covers cutting-edge research and standardization efforts aimed at lowering barriers to use.",
-  "why_it_matters": "Organisations can use privacy-enhancing technologies to proactively manage privacy risks and meet data processing goals across every stage of the AI life cycle.",
+  "headline": "Leveraging Privacy-Enhancing Technologies Throughout the AI Life Cycle",
+  "summary": "This resource explores the integration of privacy-enhancing technologies (PETs) such as differential privacy, federated learning, and synthetic data to address privacy risks across the AI life cycle. It highlights specific challenges including data collection, model memorization, and membership inference attacks. The content also addresses the added complexity introduced by agentic AI systems that autonomously access tools and data.",
+  "why_it_matters": "Organisations must implement PETs at each stage of the AI life cycle to proactively mitigate privacy risks and ensure compliance with data protection principles as AI systems become more complex.",
   "quotes": [
     {
-      "text": "Privacy challenges exist at each stage in the artificial intelligence life cycle.",
+      "text": "Privacy challenges exist at each stage in the artificial intelligence life cycle. Collecting rich, quality training data at scale must be consistent with principles of user consent and data minimization",
       "supports": "summary"
     },
     {
-      "text": "Learn how privacy-enhancing technologies like differential privacy, federated learning and synthetic data generation are implemented at each stage in the AI life cycle to proactively address privacy risks and meet data processing goals.",
+      "text": "Learn how privacy-enhancing technologies like differential privacy, federated learning and synthetic data generation are implemented at each stage in the AI life cycle to proactively address privacy risks",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 1,
-    "significance_reason": "Educational resource and practitioner discussion on PETs integration without direct regulatory or legal binding effects.",
+    "significance": 2,
+    "significance_reason": "Provides technical guidance on integrating privacy controls into AI development, relevant for compliance and engineering teams.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "b4efe6b42032eeb667c163fc65f165b670cf63fc919aa0a994d194a968014d59",
     "textChars": 1812,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:21:13.883Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:03:26.145Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

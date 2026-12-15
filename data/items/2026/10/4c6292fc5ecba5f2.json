@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-20T12:00:22.000Z",
   "fetchedAt": "2026-11-28T02:13:32.520Z",
   "status": "summarised",
-  "headline": "Mistral AI Releases Voxtral 3 Models and Sovereign Voice SDK",
-  "summary": "Mistral AI has launched Voxtral 3, a suite of speech-to-text models, text-to-speech models, and a real-time voice agent SDK. The models support multiple languages with features such as diarization, context biasing, and end-of-turn detection. Organizations can access the models via Mistral's EU-hosted API or deploy them on-premises to ensure data sovereignty.",
-  "why_it_matters": "The availability of sovereign deployment options enables organisations to maintain control over audio data processing and retention when implementing real-time voice AI systems.",
+  "headline": "Mistral AI releases Voxtral 3 voice agent SDK and speech models",
+  "summary": "Mistral AI has launched Voxtral 3, a suite of speech-to-text and text-to-speech models alongside a voice agent SDK designed for real-time, multilingual conversational applications. The system supports sovereign deployment, allowing organisations to host models on their own infrastructure or via Mistral's EU-hosted API to maintain control over data handling and audio retention. It integrates listening, reasoning, and speech generation into a single streaming pipeline for use in contact centres and virtual assistants.",
+  "why_it_matters": "The emphasis on sovereign deployment and user-controlled data retention provides a pathway for Australian organisations with strict data residency or privacy requirements to implement real-time voice AI while maintaining control over sensitive conversational data.",
   "quotes": [
     {
-      "text": "Voxtral 3 introduces a cutting-edge voice agent SDK and state-of-the-art speech models designed for real-time, multi-step conversations across 50+ languages.",
+      "text": "As with other Mistral models, the Voxtral 3 family is designed for sovereign deployment. Available today through Mistral's EU-hosted API or for self-deployment on your own infrastructure, it gives organizations control over where audio is processed, how data is handled, and whether conversations are retained.",
       "supports": "summary"
     },
     {
-      "text": "Available today through Mistral's EU-hosted API or for self-deployment on your own infrastructure, it gives organizations control over where audio is processed, how data is handled, and whether conversations are retained.",
+      "text": "Keep sensitive conversations within your environment and control whether any audio is retained.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -34,19 +37,24 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "A frontier lab product release offering sovereign deployment options for voice agents, but lacking specific regulatory or assurance mandates.",
+    "significance_reason": "The release provides new options for sovereign AI deployment, which is a key consideration for Australian organisations managing sensitive customer data in voice-based AI systems.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "aeb6da65a742d70f13b9a8c090637d619304c9f047147f6f615e71c1ec1d2e39",
     "textChars": 15484,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:19:37.371Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:00:59.932Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

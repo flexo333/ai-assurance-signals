@@ -11,11 +11,11 @@
   "fetchedAt": "2026-11-29T00:53:04.641Z",
   "status": "summarised",
   "headline": "India AI Impact Summit 2026 to focus on practical AI implementation and governance",
-  "summary": "The India AI Impact Summit 2026 aims to shift the global AI discourse from abstract principles to measurable, real-world outcomes in public-sector deployment. The event will focus on translating international commitments into actionable pathways for healthcare, education, and welfare delivery. It seeks to address immediate societal challenges, including digital exclusion, privacy, and the need for robust accountability mechanisms in diverse, resource-constrained environments.",
-  "why_it_matters": "For Australian organisations, the summit highlights a global shift toward practical assurance frameworks, such as evaluation checklists and procurement templates, which are essential for managing AI risks in public-sector and critical service delivery.",
+  "summary": "The India AI Impact Summit 2026 aims to shift global AI discourse from abstract risks to measurable, real-world outcomes in public-sector deployment. The event will focus on translating collective principles into actionable pathways for healthcare, education, and social protection. It seeks to address implementation challenges such as evaluation, procurement, and accountability for countries with varying technical capacities.",
+  "why_it_matters": "The summit's focus on practical, scalable governance frameworks provides a model for Australian organisations and policymakers to move beyond high-level principles toward concrete AI assurance, procurement, and risk-mitigation strategies.",
   "quotes": [
     {
-      "text": "The India AI Impact Summit 2026 is more than just another international meeting because it represents a shift from abstract debates to concrete action.",
+      "text": "The India AI Action Summit represents the next step in this progression: translating these collective principles into measurable on-the-ground outcomes.",
       "supports": "summary"
     },
     {
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,19 +38,25 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "The summit signals a major shift in international AI governance toward practical implementation and public-sector assurance, which will influence global standards for responsible deployment.",
+    "significance_reason": "The summit represents a major shift in international AI governance toward practical implementation and public-sector assurance, which will influence global standards.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "451ca4ed8a0cfecdde95856812a28f864c5c195556bd47344e15fabfced31466",
     "textChars": 14552,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:12.353Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:08:13.316Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

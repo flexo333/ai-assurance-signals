@@ -1,0 +1,61 @@
+{
+  "id": "297804c941d40c1c",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "publishedAt": "2026-12-15T06:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:39.637Z",
+  "status": "summarised",
+  "headline": "OpenAI report highlights widening gap in enterprise AI agent adoption and governance",
+  "summary": "OpenAI's 2026 enterprise report indicates that while AI agent usage has become mainstream, a significant performance gap has emerged between frontier firms and typical organisations. The data shows that frontier firms are increasingly delegating complex, multi-step tasks to AI agents, whereas typical firms primarily use AI for simpler interactions. The report suggests that organisations must proactively redesign workflows and implement robust oversight to effectively transition to agentic enterprises.",
+  "why_it_matters": "As organisations shift toward persistent AI agents, they must implement structured governance frameworks that define agent autonomy, human approval requirements, and accountability to manage operational risks.",
+  "quotes": [
+    {
+      "text": "Even with this growth, the gap between typical and frontier firms (those in the top 10%) widened from 4.9× in May to 8.1× in November.",
+      "supports": "summary"
+    },
+    {
+      "text": "Define what agents can do independently, which actions require human approval, and who is accountable for outcomes.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides industry benchmarking and strategic guidance on AI agent deployment and governance, though it is a vendor-published report.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "f73fdc3ba24fc564bc39cc5797349ddebf142f648dbc9e7dddbdb10bf2c38acf",
+    "textChars": 8806,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:10:19.701Z",
+    "attempts": 2
+  }
+}

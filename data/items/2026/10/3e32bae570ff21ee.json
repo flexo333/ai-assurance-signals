@@ -9,40 +9,59 @@
   "title": "Gemini 4 Carbon: Our next frontier model",
   "publishedAt": "2026-10-28T17:00:58.000Z",
   "fetchedAt": "2026-11-25T08:18:31.601Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
-  "classification": {
-    "theme": "frontier-labs",
-    "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
-    ],
-    "au_relevance": 1,
-    "significance": 4,
-    "significance_reason": "The release of a frontier model with high-level autonomous cybersecurity capabilities represents a major development in AI safety and dual-use risk management.",
-    "is_consultation": false,
-    "closing_date": null
-  },
-  "grounding": [
+  "status": "summarised",
+  "headline": "Google DeepMind announces Gemini 4 Carbon with enhanced cybersecurity capabilities",
+  "summary": "Google DeepMind has released Gemini 4 Carbon, a frontier AI model designed for complex engineering and cybersecurity tasks. The model demonstrates improved performance in vulnerability detection, exploitation, and patching, alongside enhanced alignment and safety features. Access is currently limited to a subset of cyber defenders through the Fairwind Program, with broader availability planned following further testing and guardrail iteration.",
+  "why_it_matters": "The model's advanced capabilities in automated vulnerability discovery and patching present both significant opportunities for cyber defense and new risks that require robust internal governance and oversight for organisations integrating such tools.",
+  "quotes": [
     {
-      "found": true,
+      "text": "Gemini 4 Carbon is our strongest model with state-of-the-art cybersecurity and long horizon capabilities.",
       "supports": "summary"
     },
     {
-      "found": false,
-      "reason": "not-in-source",
+      "text": "Gemini 4 Carbon delivers a significant leap in cybersecurity capabilities. It achieves state-of-the-art performance across the cybersecurity defense lifecycle — vulnerability detection, validation, and remediation.",
       "supports": "why_it_matters"
     }
   ],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-28",
+      "what": "Announcement of Gemini 4 Carbon",
+      "quote": "Oct 28, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release of a frontier model with advanced autonomous cybersecurity capabilities represents a notable development in AI safety and dual-use risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "9d198a4cd621dec92fc803b68ebaa225d1b7b8ec130a91e67e28bde696dc0521",
     "textChars": 6959,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:39:14.446Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:54:49.312Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

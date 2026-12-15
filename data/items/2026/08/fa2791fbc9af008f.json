@@ -1,0 +1,59 @@
+{
+  "id": "fa2791fbc9af008f",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts",
+  "title": "Bringing ChatGPT for Teachers to more U.S. school districts",
+  "publishedAt": "2026-08-26T10:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:48.973Z",
+  "status": "summarised",
+  "headline": "OpenAI expands ChatGPT for Teachers with new multi-state data privacy framework",
+  "summary": "OpenAI is expanding its 'ChatGPT for Teachers' program to 55 additional school systems across the United States, providing access to over 100,000 more educators. The initiative includes a new 16-state National Data Privacy Agreement designed to help districts evaluate and adopt the tool in compliance with student data privacy requirements. The platform features administrative controls and education-grade privacy settings, ensuring data is not used for model training by default.",
+  "why_it_matters": "This initiative demonstrates a scalable model for institutional AI adoption by integrating vendor-provided privacy frameworks with existing state-level data protection requirements to reduce procurement and compliance burdens.",
+  "quotes": [
+    {
+      "text": "we’re also announcing a data privacy agreement spanning 16 states, a first for the industry, that provides a common framework for districts to evaluate ChatGPT for Teachers against their student data privacy requirements",
+      "supports": "summary"
+    },
+    {
+      "text": "For school systems, responsible AI adoption depends not only on access, but on governance, privacy, procurement, and trust.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a model for sector-specific AI governance and privacy compliance frameworks, though limited to the US education sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "23d66966a0ebaac186f92949fd2cff0462d8ca9e6e34fe116207023a0932f2a4",
+    "textChars": 9078,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:22:45.847Z",
+    "attempts": 1
+  }
+}

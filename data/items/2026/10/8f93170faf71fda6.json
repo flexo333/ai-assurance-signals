@@ -9,41 +9,52 @@
   "title": "Beyond tree cover: mapping the world’s forest types",
   "publishedAt": "2026-10-22T14:30:24.000Z",
   "fetchedAt": "2026-11-27T02:27:48.787Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Google DeepMind releases Forest Typology map for EU deforestation regulation compliance",
+  "summary": "Google DeepMind, in collaboration with WRI and IIASA, has released the Forest Typology (ForTy) 2020, a global map categorizing land into six forest and land-use types at 10-meter resolution. The tool includes a time series tracking changes from 2017 to 2025, designed to help identify conversions from natural forests to plantations or farms. This data serves as a baseline for organisations needing to comply with the EU's deforestation-free products regulation.",
+  "why_it_matters": "The tool provides a mechanism for companies and regulators to verify supply chain compliance with deforestation regulations by distinguishing between natural forests and managed plantations, which is critical for managing regulatory and environmental risk.",
+  "quotes": [
+    {
+      "text": "releasing Forest Typology (ForTy) 2020 , a global map that categorizes every 10-by-10-meter patch of land on Earth into six distinct forest and land-use types, a key baseline for the EU's deforestation regulation.",
+      "supports": "summary"
+    },
+    {
+      "text": "a company assessing deforestation risk under EUDR might set a strict threshold, only accepting pixels the model is highly certain about to avoid regulatory risks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides a high-resolution, AI-verified dataset for supply chain assurance and regulatory compliance regarding deforestation, relevant for firms with global environmental reporting obligations.",
+    "significance_reason": "Provides a technical tool for verifying compliance with international deforestation regulations, which is relevant for Australian entities with global supply chains.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    },
-    {
-      "found": true,
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "dbda60504a776c8723b27f7942cad7d93997af47d919bc118a9133a0e52464f6",
     "textChars": 8528,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:36:34.512Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T14:57:04.144Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

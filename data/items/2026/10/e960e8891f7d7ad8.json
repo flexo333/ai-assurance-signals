@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-27T16:01:38.000Z",
   "fetchedAt": "2026-11-27T02:27:47.551Z",
   "status": "summarised",
-  "headline": "Google DeepMind releases Genie 4 world model research preview with safety guardrails",
-  "summary": "Google DeepMind has announced Genie 4, a multimodal world model capable of real-time interactive simulation, including native audio and physics-based environments. The model is currently available as a research preview for trusted testers, with plans for broader release to Google AI Ultra subscribers and API partners. The system incorporates safety guardrails and SynthID digital watermarking to manage risks associated with generated content.",
-  "why_it_matters": "The integration of safety guardrails and digital watermarking in high-fidelity simulation models highlights the evolving industry standard for managing provenance and safety risks in generative AI deployments.",
+  "headline": "Google DeepMind releases Genie 4 world model for research preview",
+  "summary": "Google DeepMind has announced Genie 4, a multimodal world model capable of real-time interactive simulation, including native audio and physics-based environments. The model integrates with Gemini to provide reasoning for complex, multi-step tasks and is currently available to trusted testers. The release includes safety guardrails and SynthID digital watermarking to manage risks associated with generated content.",
+  "why_it_matters": "The integration of frontier models into high-fidelity simulation environments necessitates robust safety evaluations and provenance tracking to manage risks like misinformation and the creation of deceptive content.",
   "quotes": [
     {
       "text": "Genie 4 includes strict safety guardrails that are consistent with our safety policies across other models. Before launching this preview, we evaluated Genie 4 through internal rigorous safety evaluations to prevent the generation of harmful or malicious content.",
@@ -27,26 +27,33 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "The release demonstrates the application of safety-by-design principles, including watermarking and internal evaluation, to advanced generative simulation models.",
+    "significance_reason": "The release represents a significant advancement in generative simulation capabilities, though it remains in an experimental research preview phase.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "848885f37bbb071578916a839e67e47cd6b88b724f0138fbb872defd09ec5264",
     "textChars": 12105,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:36:04.430Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:55:09.666Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

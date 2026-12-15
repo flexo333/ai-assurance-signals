@@ -1,0 +1,64 @@
+{
+  "id": "f090abab6afc033f",
+  "sourceId": "ca-ised",
+  "sourceName": "Innovation, Science and Economic Development Canada",
+  "authority": "official",
+  "jurisdiction": "CA",
+  "paywalled": false,
+  "url": "https://canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html",
+  "title": "Government of Canada launches free course to help Canadians understand and use AI with confidence",
+  "publishedAt": "2026-12-14T15:30:16.000Z",
+  "fetchedAt": "2026-12-15T14:51:51.134Z",
+  "status": "summarised",
+  "headline": "Canada launches national AI literacy initiative and free online course",
+  "summary": "The Canadian government has launched 'AI for All: Essentials for Canadians,' a free, bilingual online course developed by the Alberta Machine Intelligence Institute. The initiative aims to equip citizens with foundational knowledge to navigate AI safely, covering topics such as privacy, digital safety, and misinformation. This program is a key deliverable under Canada’s National Artificial Intelligence Strategy.",
+  "why_it_matters": "This initiative highlights a government-led approach to building public AI literacy as a foundational component of national AI strategy, which may serve as a model for other jurisdictions seeking to manage public trust and responsible AI adoption.",
+  "quotes": [
+    {
+      "text": "The course addresses topics including AI fundamentals, AI-generated content and misinformation, privacy, digital safety, and responsible AI use.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI becomes increasingly integrated into everyday life, Canadians need practical knowledge and skills to use it safely, confidently and responsibly, making access to reliable AI literacy resources more important than ever.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-09",
+      "what": "Launch of Canada’s National AI Literacy Initiative",
+      "quote": "On September 9, 2026, Minister Solomon launched Canada’s National AI Literacy Initiative , a national partnership with Amii to help Canadians, including students and educators, build the knowledge and skills to understand and use AI."
+    }
+  ],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Represents a national-level policy intervention to improve AI literacy, which is a critical component of broader AI governance and public trust frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e807e739897c267091a39be92e8bb5433201464e0122c3966909a5eaec3c75a3",
+    "textChars": 5358,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:14:41.846Z",
+    "attempts": 1
+  }
+}

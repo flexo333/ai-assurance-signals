@@ -10,50 +10,56 @@
   "publishedAt": "2026-10-14T02:00:14.000Z",
   "fetchedAt": "2026-11-28T02:13:33.868Z",
   "status": "summarised",
-  "headline": "Google DeepMind and Singapore Gov build on-device scam detection AI",
-  "summary": "Google DeepMind and the Government Technology Agency of Singapore have fine-tuned a lightweight Gemma model to detect complex social engineering scams on-device. The system uses a two-stage pipeline to analyse conversation patterns locally without accessing user data or compromising encryption. Development followed strict governance controls, including a sovereign sandbox and training exclusively on anonymised datasets.",
-  "why_it_matters": "The project demonstrates a privacy-preserving governance model for deploying AI on-device to handle sensitive threat detection without cloud data exposure.",
+  "headline": "Google DeepMind and Singapore Government collaborate on on-device scam detection AI",
+  "summary": "Google DeepMind and GovTech Singapore have developed a privacy-preserving, on-device AI model to detect scam patterns in real-time. The model uses a two-stage pipeline to analyse conversation patterns locally on a user's device without accessing private data. This initiative aims to mitigate financial fraud by identifying manipulative social engineering tactics.",
+  "why_it_matters": "The project establishes a governance framework for deploying AI on messaging platforms that balances user protection with end-to-end encryption by keeping data processing entirely on-device.",
   "quotes": [
     {
       "text": "Together, we've fine-tuned a privacy-preserving, on-device scam detection model.",
       "supports": "summary"
     },
     {
-      "text": "Strict governance was maintained throughout development: Sovereign Sandbox: Fine-tuning took place within GovTech Singapore's managed and maintained GCP environment, keeping training data isolated.",
+      "text": "Strict governance was maintained throughout development",
       "supports": "why_it_matters"
-    }
-  ],
-  "dates_mentioned": [
+    },
     {
-      "date": "2026-10-14",
-      "what": "Publication of Google DeepMind blog post regarding the collaboration.",
-      "quote": "October 14, 2026 Responsibility & Safety"
+      "text": "As the model runs entirely on-device, neither the Singapore Government nor Google, will be able to access users’ conversations through its deployment.",
+      "supports": "summary"
     }
   ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "SG",
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Demonstrates a concrete operational deployment of fine-tuned frontier models for fraud and scam detection using strict on-device privacy and sovereign governance controls.",
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Demonstrates a concrete, privacy-preserving operational deployment of AI for fraud detection in a financial-adjacent context, providing a model for balancing security and privacy.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "4.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "58fa6fd4bfe041866a1855cb4f9e185a0397dec27f147fa7ec484fe003f66e2a",
     "textChars": 4787,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:20:55.555Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:02:57.669Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

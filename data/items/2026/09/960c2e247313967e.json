@@ -10,16 +10,16 @@
   "publishedAt": "2026-09-30T13:32:09.658Z",
   "fetchedAt": "2026-11-29T00:53:03.804Z",
   "status": "summarised",
-  "headline": "Privacy and AI governance in recruitment web conference",
-  "summary": "An IAPP web conference examines how AI is changing talent acquisition, covering résumé screening, candidate matching, assessments, and interview tools. The session highlights the introduction of hidden decisions, opaque data uses, and biases that employers may struggle to detect.",
-  "why_it_matters": "Organisations deploying AI in recruitment must address transparency, bias testing, accessibility, and the limits of nominal human oversight.",
+  "headline": "Governance considerations for AI-enabled recruitment processes",
+  "summary": "This IAPP session explores the integration of AI in recruitment, covering résumé screening, candidate matching, and interview tools. It highlights the risks of hidden decision-making, opaque data usage, and undetected bias. The discussion focuses on the responsibilities of privacy and AI governance professionals regarding transparency, bias testing, and meaningful human oversight.",
+  "why_it_matters": "Organisations must critically evaluate whether human-in-the-loop processes in recruitment actually provide meaningful oversight or merely mask automation bias in hiring decisions.",
   "quotes": [
     {
       "text": "Résumé screening, candidate matching, assessments, interview tools and AI-generated recommendations can make recruiting faster and more consistent — but they can also introduce decisions candidates cannot see, data uses they may not understand and biases employers may struggle to detect.",
       "supports": "summary"
     },
     {
-      "text": "And what should privacy and AI governance professionals be asking about transparency, bias testing, accessibility, vendor claims and meaningful human oversight?",
+      "text": "Through practical scenarios, we will examine where legitimate automation can become automation bias — and why having a recruiter \"in the loop\" does not necessarily mean a human is meaningfully making the decision.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 1,
-    "significance_reason": "General commentary and educational event announcement regarding AI in recruitment.",
+    "significance": 2,
+    "significance_reason": "Provides a framework for assessing operational risks and governance requirements in AI-driven HR processes.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.1",
+      "1.3",
+      "5.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "5a71bf7c8f4662eac53b62ba8814b812ad14ca4aef6e3e01704916f4e13b8618",
     "textChars": 1316,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:58:16.845Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T15:07:34.805Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

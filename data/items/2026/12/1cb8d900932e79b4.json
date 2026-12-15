@@ -1,0 +1,59 @@
+{
+  "id": "1cb8d900932e79b4",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/cyber-attacks-are-rising-is-it-time-to-keep-some-cash-at-home-299085",
+  "title": "Cyber attacks are rising. Is it time to keep some cash at home?",
+  "publishedAt": "2026-12-15T03:04:01.000Z",
+  "fetchedAt": "2026-12-15T14:51:40.374Z",
+  "status": "summarised",
+  "headline": "AI's role in escalating cyber threats and payment system vulnerabilities",
+  "summary": "The Australian Signals Directorate has identified AI as a defining force in the cyber threat landscape, enabling attackers to exploit system weaknesses with greater speed and scale. This development has contributed to an increase in sophisticated cyber attacks, including a recent distributed denial-of-service attack on National Australia Bank. The reliance on digital payment infrastructure has created new vulnerabilities, prompting discussions on the need for household resilience planning.",
+  "why_it_matters": "The integration of AI into cyber criminal operations necessitates that Australian organisations strengthen their operational resilience and incident response frameworks to mitigate the risks posed by faster, large-scale automated attacks.",
+  "quotes": [
+    {
+      "text": "Artificial intelligence (AI) has ushered in a new era of cyber crime. In its latest annual threat report , the Australian Signals Directorate called the technology “the defining force in the cyber threat landscape”, saying it lets attackers find and exploit weaknesses much faster and at greater scale.",
+      "supports": "summary"
+    },
+    {
+      "text": "As banks and businesses build backups and plan for things to go wrong, households should do the same.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights the systemic risk AI poses to critical financial infrastructure and the resulting shift in operational resilience expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "db04a07ba362a359457ed52d287ee4f75be081ee530e327c8871dc1576d48755",
+    "textChars": 5498,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:11:12.407Z",
+    "attempts": 1
+  }
+}

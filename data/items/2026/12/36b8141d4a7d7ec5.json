@@ -1,0 +1,61 @@
+{
+  "id": "36b8141d4a7d7ec5",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/policy/foreign-affairs/australia-looks-in-the-wrong-direction-on-ai-hacks-20261214-p61m71",
+  "title": "Australia looks in the wrong direction on AI hacks",
+  "publishedAt": "2026-12-14T09:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:44.073Z",
+  "status": "summarised",
+  "headline": "Concerns raised over security risks in Chinese open-weight AI models",
+  "summary": "The Australian government is engaging with major US technology companies regarding AI development. Simultaneously, there are concerns that criminals are exploiting a lack of built-in safety guardrails within Chinese open-weight AI models.",
+  "why_it_matters": "Organisations deploying open-weight AI models must evaluate the security and safety controls embedded within these systems to mitigate risks of exploitation by malicious actors.",
+  "quotes": [
+    {
+      "text": "criminals continue to exploit the lack of built-in guardrails on Chinese open-weight AI models.",
+      "supports": "summary"
+    },
+    {
+      "text": "criminals continue to exploit the lack of built-in guardrails on Chinese open-weight AI models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "CN"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights a specific security concern regarding the provenance and safety of open-weight models used in Australian contexts.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d858c07f33a26efbeb093706d64ec5587f6d4c88c75c81cfddd42f40d6dc5b53",
+    "textChars": 160,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-15T15:15:07.960Z",
+    "attempts": 1
+  }
+}

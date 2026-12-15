@@ -11,23 +11,30 @@
   "publishedAt": "2026-10-09T05:30:00.000Z",
   "fetchedAt": "2026-11-28T02:13:34.887Z",
   "status": "summarised",
-  "headline": "ABA Joint Select Committee opening statement on AI in banking",
-  "summary": "The Australian Banking Association presented its opening statement to the Joint Select Committee on Artificial Intelligence, outlining banks' current use of AI for fraud detection, customer service, and real-time payment monitoring. The ABA noted that existing technology-neutral regulation overseen by APRA and ASIC currently governs banking AI without requiring new AI-specific rules. However, the submission warned that offshore criminals are deploying AI for large-scale fraud, requiring banks to utilise AI defensively while advocating for exemptions from transparency obligations that could compromise security.",
-  "why_it_matters": "Banks and regulated financial entities must balance AI transparency mandates with the operational necessity of protecting fraud and scam-detection models from reverse-engineering by bad actors.",
+  "headline": "ABA urges balanced AI regulation to support fraud defence and productivity",
+  "summary": "The Australian Banking Association (ABA) appeared before the Joint Select Committee on Artificial Intelligence to advocate for AI adoption in banking to boost productivity and combat financial crime. The ABA argued that existing regulatory frameworks, such as those overseen by APRA and ASIC, are sufficient for managing AI risks without the need for new AI-specific standards. The submission highlights the urgent need to use AI to counter sophisticated, AI-driven fraud and scams while calling for clear liability frameworks for emerging agentic AI systems.",
+  "why_it_matters": "The ABA's position signals to regulators that the financial sector prefers leveraging existing technology-neutral governance frameworks over new AI-specific mandates, while seeking exemptions from transparency requirements that could compromise fraud detection capabilities.",
   "quotes": [
     {
-      "text": "Australia’s banks are not approaching artificial intelligence as a distant prospect. It is already at work in our industry, every hour of every day.",
+      "text": "Banking already operates under an extensive, technology neutral regulatory framework. APRA has set clear expectations already on AI governance, information security and third-party risk, without needing an AI-specific standard.",
       "supports": "summary"
     },
     {
       "text": "Transparency obligations should not require us to reveal how those systems work, because that simply hands criminals a blueprint.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "Where genuinely new risks are emerging, such as AI agents transacting on a customer’s behalf, we want frameworks on questions such as responsibility and liability built early, before volumes scale.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "government-policy",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,20 +42,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Outlines the Australian banking sector's official stance on AI regulation, APRA/ASIC oversight, and the tension between AI transparency and scam detection.",
+    "significance": 4,
+    "significance_reason": "The ABA's formal submission to a parliamentary committee outlines the banking sector's strategic approach to AI regulation, risk management, and the tension between transparency and security in fraud prevention.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.3",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "8e3ed73ab592a8f9975452bb6a68bb3f67063779ba95059714111d068c906207",
     "textChars": 4805,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:21:41.685Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:03:53.977Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

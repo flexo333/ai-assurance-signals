@@ -1,0 +1,61 @@
+{
+  "id": "062ab09e0119b326",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/preserving-human-understanding",
+  "title": "Preserving human understanding in the age of superintelligence",
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:44.073Z",
+  "status": "summarised",
+  "headline": "OpenAI outlines strategy for preserving human agency and understanding in AI development",
+  "summary": "OpenAI has published a framework aimed at ensuring human oversight and comprehension remain central as AI capabilities advance toward superintelligence. The strategy prioritises research into model interpretability, legibility, and training methods that allow humans to evaluate AI outputs effectively. The organisation emphasises that maintaining human accountability and the ability to pause development based on understanding benchmarks are critical to preventing overreliance and loss of control.",
+  "why_it_matters": "Organisations must balance the efficiency gains of AI delegation with the need for rigorous human oversight and accountability to ensure they retain control over consequential decision-making processes.",
+  "quotes": [
+    {
+      "text": "The field needs benchmarks that measure the gap between what AI systems can produce and what humans can understand or reliably verify.",
+      "supports": "summary"
+    },
+    {
+      "text": "Delegating more reasoning and decision-making to models will become increasingly tempting as they become faster and more capable. We need countervailing incentives for people to thoroughly scrutinize consequential model outputs and exercise independent judgement.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Sets a precedent for how frontier labs should manage the trade-off between rapid AI scaling and the maintenance of human-in-the-loop oversight and accountability.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "513d1fc7d7525e5b5bc787300ef2133e3d715ec9bd0256cb6008e20697a3dee2",
+    "textChars": 9677,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:14:44.323Z",
+    "attempts": 1
+  }
+}

@@ -39,7 +39,8 @@
     "significance_reason": "Provides empirical data on Australian SME AI adoption rates and capability gaps, relevant to commercial banking and advisory risk perspectives but not introducing new regulatory mandates.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -50,5 +51,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-28T02:19:46.742Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-15T15:01:05.365Z"
   }
 }

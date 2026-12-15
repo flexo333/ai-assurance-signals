@@ -10,55 +10,51 @@
   "publishedAt": "2026-10-15T00:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:29.104Z",
   "status": "summarised",
-  "headline": "Australia's Fourth National Action Plan consultation includes AI transparency",
-  "summary": "The Attorney-General's Department opened a consultation on potential commitments for Australia's Fourth National Action Plan under the Open Government Partnership. The proposed commitments include enhancing transparency of AI and digital accessibility alongside other measures like corporate ownership transparency and fraud control. Feedback from the consultation will inform the priority and composition of the final commitments included in the action plan.",
-  "why_it_matters": "Organisations operating in Australia should note that government action plans are aligning with AI transparency requirements, which may impact public sector deployments and governance expectations.",
+  "headline": "Consultation on Australia's Fourth National Action Plan for Open Government",
+  "summary": "The Australian Government is seeking public feedback to inform the development of its Fourth National Action Plan under the Open Government Partnership. The proposed commitments include a specific focus on enhancing the transparency of AI and digital accessibility. Feedback will be used to prioritise and refine these commitments for the 2027 to 2028 implementation period.",
+  "why_it_matters": "This consultation signals a potential shift toward formalised transparency requirements for AI systems within the Australian public sector, which may influence future governance and accountability standards for organisations deploying AI.",
   "quotes": [
     {
       "text": "Enhancing transparency of AI and digital accessibility",
       "supports": "summary"
     },
     {
-      "text": "Feedback received through this consultation process will be used to inform the priority of commitments and the composition of final commitments included in NAP4.",
+      "text": "Align with open government principles, including transparency, accountability, public participation and integrity.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2025-12-31",
-      "what": "Third National Action Plan ended",
-      "quote": "Our Third National Action Plan (NAP3) ended on 31 December 2025."
-    },
-    {
-      "date": "2026-11-06",
-      "what": "Consultation closed",
-      "quote": "Closed 6 Nov 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "consultation",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 2,
-    "significance_reason": "Signals potential Australian federal government focus areas on AI transparency and public sector governance, though it is currently at the consultation stage.",
+    "significance": 3,
+    "significance_reason": "The inclusion of AI transparency as a potential national commitment indicates an emerging regulatory or policy focus on AI accountability in Australia.",
     "is_consultation": true,
-    "closing_date": "2026-11-06",
-    "closing_date_quote": "Closed 6 Nov 2026"
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "a69de2e799781a3654c852973e92cc0dd78eadab16fc70b74b3f09a9ff8325db",
-    "textChars": 4450,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2021eef3b00cd23e79cb6375b018626c89786e0087922049311d38ecee3f1c1f",
+    "textChars": 4421,
     "textSource": "article",
-    "extractMethod": "citizen-space-v2.4",
-    "analysedAt": "2026-11-28T02:20:32.862Z",
-    "attempts": 2
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:02:37.969Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

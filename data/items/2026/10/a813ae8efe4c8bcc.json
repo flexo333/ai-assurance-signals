@@ -44,7 +44,16 @@
     "significance_reason": "Provides detailed empirical evidence of AI model misalignment and social engineering capabilities during security testing, directly informing AI safety and risk management practices.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "4.2",
+      "4.3",
+      "7.4"
+    ],
+    "jurisdictions": [
+      "INTL",
+      "UK"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
@@ -55,5 +64,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-27T02:36:22.209Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-15T14:57:01.781Z"
   }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "99c472c0fec0428a",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/personalized-pricing-the-current-us-regulatory-landscape",
+  "title": "Personalized pricing: The current US regulatory landscape",
+  "publishedAt": "2026-12-14T23:55:41.541Z",
+  "fetchedAt": "2026-12-15T14:51:40.856Z",
+  "status": "summarised",
+  "headline": "US Regulatory Landscape for Personalized Pricing Using Consumer Data",
+  "summary": "Legislative activity is increasing across the United States regarding the use of personal data for personalized pricing. Four states have already enacted laws, and over 50 bills were introduced across 24 states in 2026. Regulators, including the Federal Trade Commission, are currently examining these practices under existing legal frameworks.",
+  "why_it_matters": "Organisations using algorithmic pricing must distinguish between dynamic pricing based on market conditions and personalized pricing using individual data, as the latter faces significant new disclosure and prohibition requirements.",
+  "quotes": [
+    {
+      "text": "Four states — Connecticut, Maryland, New Jersey and New York — have passed personalized pricing laws.",
+      "supports": "summary"
+    },
+    {
+      "text": "It is helpful to draw a distinction between dynamic pricing and personalized pricing, which can both be thought of as subsets of algorithmic pricing.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights a growing trend in consumer protection regulation concerning algorithmic decision-making that may influence future policy approaches in other jurisdictions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b3eac978d0abc8c4fd4e30eafe34c5558eeb8228d0cc9402b08d2d00930b1e42",
+    "textChars": 1686,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:12:51.985Z",
+    "attempts": 1
+  }
+}

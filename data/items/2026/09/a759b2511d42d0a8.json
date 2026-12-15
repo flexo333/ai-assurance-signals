@@ -10,9 +10,9 @@
   "publishedAt": "2026-09-24T13:56:03.000Z",
   "fetchedAt": "2026-11-29T00:53:04.641Z",
   "status": "summarised",
-  "headline": "OECD report analyses AI deployment and governance across European Union sectors",
-  "summary": "The OECD and European AI Office have released a report series analysing the implementation of AI across key European sectors including agriculture, healthcare, manufacturing, and mobility. The research identifies that while AI is being applied to improve efficiency and sustainability, many initiatives remain at pilot stages due to barriers like fragmented data and infrastructure gaps. The report provides recommendations for scaling AI, including strengthening data foundations, expanding compute capacity, and enhancing regulatory coordination.",
-  "why_it_matters": "The report highlights that regulatory sandboxes and harmonised guidance are critical for organisations to manage compliance readiness under the EU AI Act while transitioning from pilot projects to large-scale deployment.",
+  "headline": "OECD report analyses EU progress in sector-specific AI deployment and governance",
+  "summary": "The OECD has released a report analysing the European Union's transition from high-level AI policy to practical implementation across priority sectors including agriculture, healthcare, manufacturing, and mobility. The publication examines national strategies, governance mechanisms, and sector-specific use cases while identifying persistent barriers to large-scale adoption. It provides recommendations to accelerate deployment, such as strengthening data foundations, expanding compute infrastructure, and enhancing regulatory coordination.",
+  "why_it_matters": "The report highlights that regulatory sandboxes and harmonised guidance are critical for organisations to manage compliance readiness under the EU AI Act while scaling AI deployments.",
   "quotes": [
     {
       "text": "The report supports efforts by the European Commission and EU Member States to promote the development, deployment, and use of AI technologies across priority sectors.",
@@ -27,26 +27,36 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides a comprehensive overview of the practical challenges and governance mechanisms required to scale AI in high-impact sectors, offering relevant lessons for international AI policy.",
+    "significance_reason": "Provides a comprehensive overview of the EU's strategic approach to AI implementation and regulatory challenges, offering insights relevant to international AI governance practices.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "8cc874e1248f2fd7122abdb47acf34f65d668dd81ce3f4e47295f7bf86deecb4",
     "textChars": 10529,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:39.806Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:08:39.851Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

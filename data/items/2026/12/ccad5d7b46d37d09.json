@@ -1,0 +1,62 @@
+{
+  "id": "ccad5d7b46d37d09",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/bunnings-joins-growing-list-of-hacked-australian-businesses.html",
+  "title": "Bunnings joins growing list of hacked Australian businesses",
+  "publishedAt": "2026-12-14T03:42:24.000Z",
+  "fetchedAt": "2026-12-15T14:51:44.578Z",
+  "status": "summarised",
+  "headline": "Bunnings confirms AI-powered cyberattack impacting customer and supplier data",
+  "summary": "Bunnings reported a data breach involving an AI-powered cyberattack that exploited a system vulnerability to access personal information of approximately 70,000 customers and suppliers. The incident affected retail and PowerPass app accounts, as well as e-commerce platforms, though the company stated that passwords, credit card details, and biometric data were not compromised. The retailer has since remediated the vulnerability.",
+  "why_it_matters": "The incident highlights the growing risk of AI-driven cyberattacks and raises significant concerns regarding the security of sensitive biometric data as organisations increasingly deploy facial recognition technology.",
+  "quotes": [
+    {
+      "text": "Bunnings confirmed the attack was “AI-powered” and involved a vulnerability related to accounts on its retail and PowerPass apps",
+      "supports": "summary"
+    },
+    {
+      "text": "Kanhere said Bunnings’ latest breach should prompt the retailer to reassess its cybersecurity and privacy risks before proceeding with its FRT rollout.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The incident demonstrates the real-world impact of AI-powered cyberattacks on major Australian infrastructure and raises critical questions about the security of biometric data in retail environments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "3f14959ce0f7c4a9e36c6c5ae2e13e9151b727cc18a86ddeb218c8ec163e21ba",
+    "textChars": 7296,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:15:14.100Z",
+    "attempts": 1
+  }
+}

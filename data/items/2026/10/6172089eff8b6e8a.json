@@ -11,11 +11,11 @@
   "fetchedAt": "2026-11-27T02:27:44.369Z",
   "status": "summarised",
   "headline": "Anthropic demonstrates large-scale AI-assisted formal software verification",
-  "summary": "Anthropic, in collaboration with Theorem, used LLMs to autonomously generate formal proofs for over 100 open-source software libraries at the assembly code level. The process involved converting existing fuzz tests into formal specifications and using Claude to prove that the code satisfies these security properties. During this process, the model identified and patched numerous bugs that had previously eluded detection.",
-  "why_it_matters": "This development suggests that AI can significantly lower the barrier to formal verification, potentially enabling organisations to achieve higher levels of software assurance and security for critical systems.",
+  "summary": "Anthropic collaborated with Theorem to use LLMs to generate formal proofs for over 100 open-source software libraries at the assembly code level. The process involved automatically converting existing fuzz tests into formal specifications, which the model then proved were free of crashes for specific inputs. This approach also enabled the automated discovery and patching of latent security bugs in production software.",
+  "why_it_matters": "This development suggests that AI-assisted formal verification may soon become a scalable, essential control for assuring the security and reliability of critical software infrastructure, reducing the historical reliance on manual expert effort.",
   "quotes": [
     {
-      "text": "To our knowledge, this represents the first large-scale effort to use AI to apply formal verification to production software at the assembly code level.",
+      "text": "In a collaboration with Theorem , however, we show this is no longer the case: LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees.",
       "supports": "summary"
     },
     {
@@ -27,26 +27,35 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Demonstrates a scalable method for improving software security and assurance, which is a critical component of AI risk management and secure systems engineering.",
+    "significance_reason": "Demonstrates a significant advancement in automated assurance tooling that could fundamentally change how critical software is verified for security.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "4b055d3598cd1bd480dc03b6bb270e27efb71303d24404ad25817645681cfca5",
     "textChars": 20000,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:37:13.471Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:00:32.589Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

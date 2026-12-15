@@ -11,23 +11,36 @@
   "publishedAt": "2026-11-01T00:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
-  "headline": "AusPayNet Reports on AI and Machine Speed Risks at Sibos 2026",
-  "summary": "The Australian Payments Network (AusPayNet) highlighted artificial intelligence developments from the Sibos 2026 conference, noting that AI is shifting the cyber and economic crime threat landscape. The report emphasises that frontier AI allows attack and defence to operate at machine speed, turning AI from an innovation topic into a trust and governance challenge for payments infrastructure.",
-  "why_it_matters": "Australian financial institutions and payment providers must ensure their governance, standards, and collective defences evolve at machine speed to counter AI-driven threats while preserving ecosystem trust.",
+  "headline": "AusPayNet highlights AI-driven security risks and governance in payments",
+  "summary": "The Australian Payments Network (AusPayNet) reports that AI is fundamentally altering the speed of cyber and economic crime, moving the industry from a focus on productivity to a critical need for trust and defensive governance. AusPayNet emphasises that AI-enabled threats require collective ecosystem-wide resilience and coordinated standards rather than isolated institutional responses. The organisation also advocates for a co-regulatory model to establish enforceable cryptography standards to address emerging technological threats.",
+  "why_it_matters": "For Australian financial institutions, this signals a shift toward mandatory, ecosystem-wide AI risk management and the potential for new enforceable cryptography standards to mitigate advanced cyber threats.",
   "quotes": [
     {
-      "text": "Frontier AI is changing the cyber and economic crime threat landscapes. Capabilities that once required time, specialist expertise and significant resources can increasingly be automated and scaled.",
+      "text": "The important question is no longer whether AI will affect payments, it is whether the ecosystem can adapt quickly enough to capture its benefits while protecting the trust on which payments depend.",
       "supports": "summary"
     },
     {
-      "text": "It means recognising that our governance, standards and collective defences must move at the same speed as the technology.",
+      "text": "The RBA should support this work through a co-regulatory model that establishes an enforceable cryptography standard for all critical payment systems",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "Frontier AI is changing the cyber and economic crime threat landscapes. Capabilities that once required time, specialist expertise and significant resources can increasingly be automated and scaled.",
+      "supports": "summary"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-01",
+      "what": "Commencement of new payment blocking requirements for illegal gambling services",
+      "quote": "commencing on 1 January 2027"
+    }
+  ],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,20 +48,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Provides authoritative industry commentary from AusPayNet on how AI is transforming cyber risk and defense requirements across Australian payment systems.",
+    "significance": 4,
+    "significance_reason": "Direct guidance from the Australian payments industry authority on AI-driven threat landscapes and the push for co-regulatory cryptography standards.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c1586e9847bc28b8d9f812a9efd4bc0a5ae58e86a62e3e2d4070f92c8abbb76c",
     "textChars": 17113,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:35:28.960Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:53:22.890Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

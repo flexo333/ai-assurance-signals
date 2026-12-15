@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-29T16:30:30.548Z",
   "fetchedAt": "2026-11-28T02:13:27.704Z",
   "status": "summarised",
-  "headline": "FTC and US lawmakers expand scrutiny on AI personalized pricing",
-  "summary": "The U.S. Federal Trade Commission ordered nine companies to provide information on how personal data and artificial intelligence are used to set consumer prices and worker compensation. The action follows increased scrutiny from congressional committees, state attorneys general, and new state and municipal regulations regarding algorithmic and surveillance pricing. Industry experts note that AI acts as a force multiplier by processing vast amounts of personal data to determine individual rather than uniform market prices.",
-  "why_it_matters": "Organisations deploying AI-driven pricing or worker compensation tools face escalating regulatory, enforcement, and litigation risks regarding transparency and data use.",
+  "headline": "FTC expands scrutiny of AI-driven personalized pricing and surveillance pricing practices",
+  "summary": "The U.S. Federal Trade Commission has ordered nine major companies to provide information on how AI and personal data are used to determine consumer prices and worker compensation. This action follows growing regulatory and legislative concern regarding the use of opaque algorithmic methodologies to set individual prices. The agency is investigating whether such practices, when conducted without adequate disclosure, violate consumer protection laws.",
+  "why_it_matters": "Organisations must ensure transparency in their pricing algorithms and data usage, as regulators are increasingly scrutinising how AI-driven personalization may lead to unfair outcomes or legal non-compliance.",
   "quotes": [
     {
       "text": "The spotlight on so-called personalized or surveillance pricing grew more intense this week after the U.S. Federal Trade Commission ordered nine companies to provide detailed information on how personal data and AI are used to set consumer prices and worker compensation.",
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "enforcement",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "regulator-guidance",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Major regulatory and legislative escalation in the US regarding AI-driven pricing practices, signalling compliance risks for algorithmic systems globally.",
+    "significance": 4,
+    "significance_reason": "The FTC's use of Section 6(b) orders to investigate AI-driven pricing signals a major shift in regulatory oversight of algorithmic decision-making and transparency requirements.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ed1e510369e3090a7c3b8f4a09fc702879e0d78b13ae43fafa0f780184ca9006",
     "textChars": 8890,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:19:09.914Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:54:23.713Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

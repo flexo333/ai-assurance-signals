@@ -11,8 +11,8 @@
   "fetchedAt": "2026-11-29T00:53:04.641Z",
   "status": "summarised",
   "headline": "Moving from participatory AI design to ongoing governance infrastructure",
-  "summary": "A review of 80 participatory AI initiatives indicates that most focus on early-stage consultation rather than providing communities with ongoing decision-making power. The author argues that AI systems are adaptive and require governance infrastructure that persists throughout the entire lifecycle, rather than just during design. Adopting commons-based governance models may help address power imbalances and ensure systems remain trustworthy after deployment.",
-  "why_it_matters": "Organisations must recognise that limiting stakeholder engagement to the design phase creates 'governance debt,' which can lead to system failure or loss of trust; effective assurance requires investing in ongoing governance infrastructure as an operational necessity.",
+  "summary": "A review of 80 participatory AI initiatives indicates that most fail to provide communities with genuine decision-making power, often limiting involvement to early design stages. The author argues that AI systems require ongoing governance infrastructure to maintain authority after deployment, rather than relying on superficial consultation. Drawing on commons governance models, the text suggests that meaningful participation requires long-term investment and a redistribution of power to ensure systems remain trustworthy.",
+  "why_it_matters": "Organisations must recognise that failing to establish ongoing governance mechanisms after AI deployment creates 'governance debt,' which risks long-term system failure and a loss of community trust.",
   "quotes": [
     {
       "text": "a recent review of 80 participatory AI initiatives revealed that, rather than providing participants with genuine decision-making power, the vast majority consult specific communities on narrow implementation details.",
@@ -21,16 +21,15 @@
     {
       "text": "Just as “ technical debt ” builds up when code is rushed, “governance debt” accumulates when engagement is overlooked. Eventually, the interest is paid in the form of lost trust or system failure.",
       "supports": "why_it_matters"
-    },
-    {
-      "text": "Moving from participation to power involves treating community governance authority as infrastructure: something that requires investment, upkeep, and institutional backing comparable to the technical systems it oversees.",
-      "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -39,19 +38,25 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Highlights a critical gap in AI governance frameworks regarding long-term accountability and power distribution, relevant for Australian organisations implementing AI systems.",
+    "significance_reason": "Highlights a critical gap in AI governance frameworks regarding the transition from design-phase consultation to post-deployment operational oversight.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.1",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "437d7bc462a9c3f232969dd4758d2379c58553095fd91b1690b44ad112876db0",
     "textChars": 13064,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:21.625Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:08:22.032Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

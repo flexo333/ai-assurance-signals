@@ -1,0 +1,59 @@
+{
+  "id": "7c59c352fde849b3",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+  "publishedAt": "2026-12-14T10:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:45.795Z",
+  "status": "summarised",
+  "headline": "Startups develop AI 'digital twins' of professionals for market research",
+  "summary": "Startups are creating AI clones of doctors and other individuals by training models on interview data to simulate their decision-making and preferences. These digital twins are being marketed to pharmaceutical companies and other industries as a faster, cheaper alternative to traditional market research. Researchers are questioning the accuracy of these models, noting that it is difficult to distinguish between unique insights captured from individuals and the general knowledge already embedded in large language models.",
+  "why_it_matters": "The use of synthetic personas for high-stakes decision-making raises significant assurance concerns regarding the reliability, representativeness, and potential for misleading outputs when these models are used to inform commercial or clinical strategies.",
+  "quotes": [
+    {
+      "text": "The question is whether the clones capture the views of individual people faithfully enough to predict how they would respond to entirely new questions. And that turns out to be exceedingly difficult to answer.",
+      "supports": "summary"
+    },
+    {
+      "text": "If a clone gives the same answer as its real-life counterpart, it’s difficult to know whether it learned something distinctive about that particular doctor through their interviews or simply drew on what it already knew about how doctors tend to think.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights emerging risks in synthetic data and AI-driven market research, relevant to organisations evaluating the validity of AI-generated insights.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "41c6a232a16bff91bc4ae7b632f5ca2fd3f489c95c706b72abbf5bfac5bf82ea",
+    "textChars": 7115,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:15:03.156Z",
+    "attempts": 1
+  }
+}

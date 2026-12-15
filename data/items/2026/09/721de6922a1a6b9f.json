@@ -10,9 +10,9 @@
   "publishedAt": "2026-09-23T15:25:14.000Z",
   "fetchedAt": "2026-11-29T00:53:09.328Z",
   "status": "summarised",
-  "headline": "Google releases Gemini 3.8 text-to-speech models with integrated safety features",
-  "summary": "Google has introduced Gemini 3.8 Flash TTS and Flash-Lite TTS, models designed for expressive voice generation and character design. The release includes built-in safety mechanisms for voice replication, specifically requiring verbal consent verification from voice owners. All generated audio clips are automatically watermarked with SynthID to ensure detectability and support content transparency.",
-  "why_it_matters": "The integration of mandatory consent verification and persistent watermarking in commercial voice generation models establishes a practical benchmark for organisations managing the operational and reputational risks associated with synthetic media and deepfake technology.",
+  "headline": "Google DeepMind introduces Gemini 3.8 text-to-speech models with safety safeguards",
+  "summary": "Google DeepMind has released Gemini 3.8 Flash TTS and Gemini 3.8 Flash-Lite TTS, which provide expressive, customizable voice generation capabilities for developers and enterprises. The models include built-in safety features for voice replication, including mandatory consent verification, SynthID watermarking, and C2PA credentials. These tools are designed to support applications ranging from creative media production to high-volume voice agents.",
+  "why_it_matters": "The integration of mandatory consent verification and technical provenance markers like SynthID and C2PA into commercial voice generation models establishes a baseline expectation for managing risks related to synthetic media and identity impersonation.",
   "quotes": [
     {
       "text": "For voice replication our system leverages consent verification: users must provide a verbal consent recording from the voice owner that matches the reference speaker before a voice can be created.",
@@ -27,26 +27,34 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "The release demonstrates industry-standard approaches to synthetic voice governance, including mandatory consent and watermarking, which are relevant for Australian organisations assessing AI-generated content risks.",
+    "significance_reason": "The release demonstrates industry-standard approaches to synthetic media governance, specifically regarding consent and provenance, which are relevant for organisations deploying voice-based AI.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "055bb3cd45d9e754f417d3f2abc41e9e5a12da57ce8286140cb9e15b9fc69478",
     "textChars": 7446,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:58.262Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:09:00.757Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

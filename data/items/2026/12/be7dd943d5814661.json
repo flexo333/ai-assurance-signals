@@ -1,0 +1,61 @@
+{
+  "id": "be7dd943d5814661",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/mixi-codex",
+  "title": "How teams across MIXI build software with Codex",
+  "publishedAt": "2026-12-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:45.433Z",
+  "status": "summarised",
+  "headline": "MIXI deploys Codex for internal software development and governance",
+  "summary": "Japanese technology company MIXI rolled out Codex company-wide to assist with software development, quality assurance testing, and prototyping across various departments. The company integrated security and legal reviews into its release process and established an AI Promotion Committee to monitor return on investment and time-to-market metrics. Non-engineering staff have utilized the tool to build software prototypes and connect hardware devices under established internal rules for security and confidential information.",
+  "why_it_matters": "Organisations scaling internal AI deployment can establish dedicated AI promotion committees, mandatory security and legal review gates, and department-level usage governance to manage operational risks as non-technical employees build software.",
+  "quotes": [
+    {
+      "text": "MIXI set rules for security and handling confidential information so employees could use AI with confidence.",
+      "supports": "summary"
+    },
+    {
+      "text": "As more employees build software, MIXI has made security and legal reviews part of the release process. Each month, departments report to MIXI’s AI Promotion Committee on their return on investment and how long it takes to bring an idea to market.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "JP"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A detailed corporate customer deployment story illustrating internal AI governance, security controls, and review processes within a technology company.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "dd62e27147778db724abb3441ac8b22d741a69d885f63b171bde268ba2da813b",
+    "textChars": 6506,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:19:51.514Z",
+    "attempts": 1
+  }
+}

@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-01T00:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:03.068Z",
   "status": "summarised",
-  "headline": "Barclays scales Anthropic Claude for legacy modernization and customer service",
-  "summary": "Barclays is expanding its strategic collaboration with Anthropic to integrate Claude across its global operations to accelerate software development, modernize legacy systems, and improve customer servicing. The deployment includes a Colleague Knowledge Assistant used by over 16,000 employees and an email processing platform handling approximately 120,000 daily emails in its Global Markets business. The bank applies robust governance, security controls, and human oversight to maintain responsible deployment across these workflows.",
-  "why_it_matters": "Financial institutions can safely scale frontier AI models across core software engineering and high-volume customer operations when backed by robust governance, security controls, and human oversight.",
+  "headline": "Barclays expands enterprise-grade AI deployment with Anthropic",
+  "summary": "Barclays is scaling the use of Anthropic's Claude models across its global operations to support software development, legacy system modernisation, and customer service. The bank has implemented a retrieval-augmented generation assistant for UK retail staff and uses AI to process 120,000 emails daily in its Global Markets business. Barclays aims for Claude Code adoption to reach 50% of its developer population by the end of 2026.",
+  "why_it_matters": "This deployment demonstrates how a major financial institution integrates frontier AI into critical operations through a combination of robust governance, security controls, and human oversight.",
   "quotes": [
     {
-      "text": "Barclays is extending Claude across the bank to accelerate software development, modernize legacy systems, and improve operational efficiency.",
+      "text": "Integrating AI across a large, complex, and highly regulated organization requires both capable technology and disciplined governance.",
       "supports": "summary"
     },
     {
@@ -27,27 +27,37 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Demonstrates enterprise-scale production deployment of frontier AI models within a major international bank, incorporating specific governance and security controls for legacy modernization and customer service.",
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The deployment represents a large-scale, operational integration of frontier AI in a major global financial institution, highlighting specific governance and oversight controls.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "e2b5dfbf5a091fe5040cb034f9eeb0cec029e94d50f73274129f38a630e70cc6",
     "textChars": 4747,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:57:49.483Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:06:29.061Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

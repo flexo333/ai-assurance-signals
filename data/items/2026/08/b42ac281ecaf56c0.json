@@ -1,0 +1,70 @@
+{
+  "id": "b42ac281ecaf56c0",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
+  "title": "Our decision on Cursor following its acquisition by SpaceX",
+  "publishedAt": "2026-08-28T06:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:48.052Z",
+  "status": "summarised",
+  "headline": "OpenAI updates agreement with SpaceX regarding model access in Grok Build",
+  "summary": "OpenAI initially announced plans to terminate its contract providing models to the developer tool Cursor following its acquisition by SpaceX, citing concerns over contract compliance. Following subsequent negotiations, OpenAI reached a new agreement with SpaceX to maintain model availability in the tool, now renamed Grok Build. The updated agreement includes enhanced protections regarding the use of models and their outputs.",
+  "why_it_matters": "This development highlights how AI labs are increasingly using contractual terms and change-of-control clauses as governance mechanisms to enforce safety and compliance standards with downstream partners.",
+  "quotes": [
+    {
+      "text": "The agreement puts stronger protections around how our models and their outputs can be used, alongside improvements and ongoing investments ⁠ we’ve made to our own safeguards.",
+      "supports": "summary"
+    },
+    {
+      "text": "To work with a large partner like SpaceX, we typically rely on custom contracts to ensure compliance with our terms of service and that the integration provides for safety at scale.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-02",
+      "what": "New agreement reached with SpaceX",
+      "quote": "Update on December 2, 2026: We’ve reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build (formerly Cursor) and will expand access to Astra models to more developers and businesses."
+    },
+    {
+      "date": "2026-11-12",
+      "what": "Original proposed contract shutoff date",
+      "quote": "Today, we notified SpaceX that we intend to wind down our contract providing OpenAI models to Cursor, with a proposed shutoff date of November 12, 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates the use of legal and contractual levers by frontier labs to enforce AI safety and usage policies in third-party integrations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "a5d403118b3cbc24801f4ee456b9852cce55a27889fc65593504ad68d5f88235",
+    "textChars": 2410,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:21:56.235Z",
+    "attempts": 1
+  }
+}

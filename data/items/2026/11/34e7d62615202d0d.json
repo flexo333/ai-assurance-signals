@@ -10,44 +10,56 @@
   "publishedAt": "2026-11-03T08:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:03.068Z",
   "status": "summarised",
-  "headline": "Cisco deploys OpenAI frontier models for cybersecurity defense",
-  "summary": "Cisco is utilizing OpenAI's models to correlate network telemetry signals, narrow vulnerability patching windows, and support security operations against automated threats. The deployment integrates AI into existing scanning workflows and security initiatives such as Daybreak and GPT-6 Astra. Cisco's leadership highlights enterprise data privacy controls, including zero data retention and verifiable isolation, as key factors enabling the deployment across mission-critical systems.",
-  "why_it_matters": "For organisations deploying frontier AI in critical security operations, balancing machine-speed threat response with strict enterprise data privacy and isolation controls remains a core governance requirement.",
+  "headline": "Cisco deploys OpenAI models to automate security threat detection and response",
+  "summary": "Cisco has integrated OpenAI's models into its security infrastructure to correlate network telemetry and accelerate vulnerability patching. The deployment aims to narrow the gap between exploit speed and remediation time by automating signal analysis across microservices and Kubernetes clusters. Cisco emphasises that this integration maintains data privacy through zero data retention and isolated customer data boundaries.",
+  "why_it_matters": "This deployment demonstrates how large-scale enterprises can integrate frontier AI into mission-critical security operations by establishing strict data privacy controls and embedding AI agents into existing scanning workflows.",
   "quotes": [
     {
-      "text": "OpenAI’s rigorous approach to enterprise data privacy—centered on zero data retention, strict customer data boundaries, and verifiable isolation—means Cisco could confidently deploy frontier intelligence across mission-critical systems without compromising customer priorities or sensitive telemetry.",
+      "text": "OpenAI’s rigorous approach to enterprise data privacy—centered on zero data retention, strict customer data boundaries, and verifiable isolation—means Cisco could confidently deploy frontier intelligence across mission-critical systems",
       "supports": "summary"
     },
     {
-      "text": "For Patel, that can help shift the advantage back to defenders.",
+      "text": "These capabilities can fit into your existing scanning workflows, so you don’t have to fundamentally change how your team works.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "As agents become more autonomous, security teams also need to distinguish malicious interference from an agent pursuing a legitimate goal in an unintended way.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "A vendor deployment case study describing enterprise security integration, but lacking detailed operational risk or assurance framework specifics.",
+    "significance": 4,
+    "significance_reason": "Represents a significant operational deployment of frontier AI in critical cybersecurity infrastructure, highlighting the necessary governance controls for data privacy and agent oversight.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "072b6d2abd70b3b3f63179161848de06d48359b5b9f8171d000e447bf817f83c",
-    "textChars": 3834,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b7d6b0d1ed1f1b031b399ea83e1ba64f7a6cb3140e1a40690bf3ea751c8f3f65",
+    "textChars": 3740,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:56:12.669Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:52:07.032Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

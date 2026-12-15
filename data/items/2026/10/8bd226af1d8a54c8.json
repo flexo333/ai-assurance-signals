@@ -10,44 +10,48 @@
   "publishedAt": "2026-10-08T00:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:34.887Z",
   "status": "summarised",
-  "headline": "Standards Australia welcomes AU$4m DFAT investment in regional standards",
-  "summary": "Standards Australia has welcomed an AU$4 million investment from the Department of Foreign Affairs and Trade under the Australia-Fiji Vuvale Union Treaty. The funding will support regional standards cooperation, with artificial intelligence identified as a potential priority focus alongside climate-resilient construction and digital transformation.",
-  "why_it_matters": "Collaborative standardisation initiatives shape regional technical capability and international standards for emerging technologies such as artificial intelligence.",
+  "headline": "Standards Australia welcomes DFAT funding including AI standards cooperation",
+  "summary": "Standards Australia has welcomed an AU$4 million investment from the Department of Foreign Affairs and Trade under the Vuvale Union Treaty to support standards capability in Fiji. The funding will help turn Fiji's standards policy plan into practical capability, with priority focuses including artificial intelligence, digital transformation, and climate-resilient construction. The initiative aims to strengthen regional trade resilience and support local enterprises through consensus-driven standards.",
+  "why_it_matters": "Organisations operating across Australia and the Pacific should factor emerging regional standards in artificial intelligence into their compliance and governance frameworks as technical cooperation deepens.",
   "quotes": [
     {
       "text": "At the 2026 Fiji-Australia & Australia-Fiji Business Councils Joint Forum in Suva, Australian High Commissioner to Fiji Peter Roberts OAM announced AU$4 million in funding from the Department of Foreign Affairs and Trade (DFAT) under the Australia-Fiji Vuvale Union Treaty.",
       "supports": "summary"
     },
     {
-      "text": "Rather than imposing rules created by either nation, this collaborative approach ensures our shared Pacific perspective shapes international standards, we define the competitive conditions for all international market contributors by consensus, and Fiji and Australia support the region’s active involvement in the global standards that govern our shared economic future.",
+      "text": "The investment is intended to turn Fiji’s standards policy plan into practical capability by funding advisory support models to co-develop Fiji's National Standardisation Framework.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Direct Australian government funding for regional standards cooperation including AI, though practical AI standards output is still at a scoping stage.",
+    "significance_reason": "Involves official Australian government funding and Standards Australia activity that includes AI among regional standardisation priorities, though specific AI technical frameworks are yet to be developed.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
     "sourceSha256": "6978515286fc5e7511d5d2d6a235229f70b658b46d680c55f6f79f573d667db6",
     "textChars": 2960,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:21:50.857Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T15:04:09.889Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

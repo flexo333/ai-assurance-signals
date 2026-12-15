@@ -10,43 +10,51 @@
   "publishedAt": "2026-10-02T00:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:02.681Z",
   "status": "summarised",
-  "headline": "Anthropic Launches $100M Claude Frontier Academy for Enterprise AI Talent",
-  "summary": "Anthropic has launched the Claude Frontier Academy with a $100 million commitment to train 10,000 Frontier Deployed Engineers by the end of 2027. The residency program combines in-person training with a 12-week supported deployment of a real use case inside the engineer's organization. Initial cohorts include engineers from major global enterprises and financial institutions such as the Commonwealth Bank of Australia and Morgan Stanley.",
-  "why_it_matters": "Organisations scaling enterprise AI deployments can leverage structured residency programs and accredited engineering credentials to address the critical talent shortage in safe and effective AI implementation.",
+  "headline": "Anthropic launches $100M training program for enterprise AI engineers",
+  "summary": "Anthropic has launched the Claude Frontier Academy, a $100 million initiative designed to train 10,000 'Frontier Deployed Engineers' by the end of 2027. The program uses a residency model where engineers work on real-world enterprise deployment scenarios, including security reviews and production handovers. Participants are nominated by their organisations, which include major financial institutions like Commonwealth Bank of Australia and Morgan Stanley.",
+  "why_it_matters": "By formalising a standardised training pathway for enterprise AI deployment that includes security and production-readiness, this initiative provides a potential benchmark for the technical assurance and operational governance of AI systems within large organisations.",
   "quotes": [
     {
-      "text": "Backed by a $100 million commitment, Anthropic aims to train 10,000 Frontier Deployed Engineers (FDEs) by the end of 2027.",
+      "text": "They work through a simulated enterprise deployment, from the right use case through security review to handover, and finish with a graded practical on a new scenario.",
       "supports": "summary"
     },
     {
-      "text": "Those who pass earn the Claude Resident Engineer badge and move into the 12-week residency, where they lead a real Claude use case at their own organization, supported by Anthropic engineers and learning from their cohort as they build.",
+      "text": "Claude Frontier Academy trains people the way our own engineers learn, and we want those who graduate to set the standard for how AI gets built inside a business.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "other",
     "is_financial_services": true,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL",
+      "AU"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
-    "au_relevance": 2,
+    "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "It introduces a major vendor-led training and deployment framework for enterprise AI engineers, involving Australian financial institutions, but primarily functions as a workforce development product rather than a regulatory or governance standard.",
+    "significance_reason": "While a corporate training program, its focus on standardising the 'security review' and 'production' lifecycle for AI in major financial institutions has implications for internal AI governance practices.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "ad4a4ed19f9547a41e6fb97eaa3b2aa0b0bdb46aa819651fa5d38f21e29e6187",
     "textChars": 4065,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:57:26.234Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:06:09.145Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

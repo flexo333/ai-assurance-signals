@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-06T19:57:04.000Z",
   "fetchedAt": "2026-11-28T02:13:38.923Z",
   "status": "summarised",
-  "headline": "Google DeepMind releases EmbeddingGemma 2 open multimodal embedder",
-  "summary": "Google DeepMind has launched EmbeddingGemma 2, an open, lightweight 740-million-parameter multimodal embedding model designed for on-device inference. Released under an Apache 2.0 license, the model natively maps text, code, images, audio, and video into a unified embedding space while supporting privacy-first local operations. It features optimizations such as Matryoshka Representation Learning for storage reduction and an 8K token context window.",
-  "why_it_matters": "The availability of efficient, privacy-preserving on-device multimodal models gives developers tools to deploy retrieval-augmented generation and search pipelines locally without transmitting sensitive data to external servers.",
+  "headline": "Google DeepMind releases EmbeddingGemma 2 for on-device multimodal embedding",
+  "summary": "Google DeepMind has released EmbeddingGemma 2, a lightweight, multimodal embedding model designed for on-device inference. The model supports text, code, images, audio, and video, and is released under an Apache 2.0 license. It is designed to facilitate privacy-first retrieval augmented generation (RAG) and local semantic search by processing data directly on consumer hardware.",
+  "why_it_matters": "By enabling local, offline processing of multimodal data, this model provides a technical pathway for organisations to implement RAG pipelines while maintaining data privacy and reducing reliance on cloud-based AI services.",
   "quotes": [
     {
-      "text": "Today, we’re launching EmbeddingGemma 2 , expanding beyond text to unify code, images, video, and audio in a shared embedding space.",
+      "text": "EmbeddingGemma 2 is the most capable model for on-device multimodal embeddings, natively mapping combinations of text, images, audio, and video into a unified embedding space.",
       "supports": "summary"
     },
     {
@@ -23,36 +23,36 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-10-06",
-      "what": "Publication of the EmbeddingGemma 2 launch article",
-      "quote": "Oct 06, 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "The release provides technical tooling for local privacy-first AI deployments, but represents a product launch rather than a binding governance or regulatory mandate.",
+    "significance_reason": "Provides a tool for privacy-preserving, on-device AI deployment, which is a key consideration for risk-aware AI implementation.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "38c7b700d426083c433573cac940f8d59bc1bc2f1bcd8fa8e9f685f91479bd17",
     "textChars": 5046,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:22:50.593Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:05:45.472Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

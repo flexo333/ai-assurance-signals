@@ -10,12 +10,12 @@
   "publishedAt": "2026-09-23T16:00:57.000Z",
   "fetchedAt": "2026-11-29T00:53:07.846Z",
   "status": "summarised",
-  "headline": "Google DeepMind updates Private AI Compute architecture with secure server-side memory",
-  "summary": "Google has introduced a persistent memory layer to its Private AI Compute platform, designed to enable cross-device AI memory while maintaining on-device privacy standards. The architecture uses hardware-enforced secure enclaves and user-held cryptographic keys to ensure that cloud-based data remains encrypted and inaccessible to the provider. The company is also publishing a tamper-proof public record of its server software and results from an independent cybersecurity audit to support transparency and verification.",
-  "why_it_matters": "This development demonstrates a technical approach to balancing the computational requirements of frontier AI with strict privacy-by-design principles, providing a model for organisations seeking to assure the security of personal data in cloud-based AI deployments.",
+  "headline": "Google DeepMind introduces secure server-side memory for Private AI Compute",
+  "summary": "Google has updated its Private AI Compute platform to include persistent, server-side memory that maintains on-device privacy standards. The architecture uses hardware-enforced secure enclaves and device-derived encryption keys to ensure that personal data remains encrypted and inaccessible to the provider. To support transparency, the company is publishing a tamper-proof public record of its server software and results from an independent cybersecurity audit.",
+  "why_it_matters": "This development demonstrates a technical approach to balancing the high compute requirements of frontier AI models with the privacy expectations of users, providing a model for organisations seeking to implement secure, persistent AI memory.",
   "quotes": [
     {
-      "text": "Today, we are sharing how we will bring private, server-side memory to our Private AI Compute platform. This breakthrough resolves a longstanding dilemma in modern AI: how to give an assistant long-term continuity across devices while upholding the strict privacy standards typically limited to on-device processing.",
+      "text": "Today, we are sharing how we will bring private, server-side memory to our Private AI Compute platform.",
       "supports": "summary"
     },
     {
@@ -33,6 +33,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -40,19 +43,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The announcement details a significant technical framework for privacy-preserving cloud AI, which is relevant for organisations evaluating the security and governance of AI-assisted personal computing.",
+    "significance_reason": "Represents a significant technical advancement in privacy-preserving AI architecture for cloud-based personal assistants.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "e43836fbe72158d4bd59bc2a580cd83e792bde5e83bc025683c1edea8709a6e4",
     "textChars": 4508,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:54.019Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:08:58.890Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "dcf4f931787bfb67",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/ai-judgement-leads-the-pay-premium-list-yet-upskilling-lags",
+  "title": "AI Judgement Leads the Pay Premium List, Yet Upskilling Lags",
+  "publishedAt": "2026-12-15T04:11:40.478Z",
+  "fetchedAt": "2026-12-15T14:51:39.253Z",
+  "status": "summarised",
+  "headline": "Australian Organisations Prioritise AI Governance Skills in Recruitment and Pay",
+  "summary": "New research from HiBob indicates that Australian organisations are offering salary premiums of at least 10% for employees with skills in AI safety, ethics, and governance. Despite this demand, the report highlights a significant gap in corporate investment, with few employers providing the necessary training or protected time for staff to develop these critical capabilities. Organisations are increasingly prioritising human oversight and critical judgement over pure technical proficiency.",
+  "why_it_matters": "The shift toward rewarding AI governance and oversight skills suggests that Australian organisations are formalising the human role in AI risk management, necessitating a move from ad-hoc training to systematic capability building.",
+  "quotes": [
+    {
+      "text": "AI safety, ethics and governance skills (32%)",
+      "supports": "summary"
+    },
+    {
+      "text": "The organisations that will see the greatest return on their AI investment won’t necessarily be those that acquire the most sophisticated technology or pay the highest salaries. They will be those that systematically build the human capabilities needed to translate technology into better business outcomes.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights a shift in labour market demand toward AI governance and oversight skills, reflecting an industry trend toward human-in-the-loop risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "146e0fa1283e513c7c55e924d541932ac35d01194baae33fc0b2d6dd6e8b7595",
+    "textChars": 3190,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:11:00.637Z",
+    "attempts": 1
+  }
+}

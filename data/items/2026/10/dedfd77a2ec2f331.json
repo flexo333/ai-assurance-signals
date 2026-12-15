@@ -9,42 +9,59 @@
   "title": "Expanding the Cyber Verification Program",
   "publishedAt": "2026-10-06T00:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:02.681Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
-  "classification": {
-    "item_kind": "safety-framework",
-    "is_financial_services": false,
-    "theme": "frontier-labs",
-    "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
-    ],
-    "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Establishes an influential industry precedent for tier-based access control and verification models for dual-use frontier AI capabilities.",
-    "is_consultation": false,
-    "closing_date": null
-  },
-  "grounding": [
+  "status": "summarised",
+  "headline": "Anthropic expands Cyber Verification Program for security professionals",
+  "summary": "Anthropic has launched an expanded Cyber Verification Program (CVP) that provides security professionals with tiered access to advanced AI models with reduced safety blocking classifiers. The program categorizes users into Defense, Red Team, and Specialized access tiers, each requiring specific verification and security controls. This initiative aims to balance the dual-use nature of AI by enabling defenders to identify vulnerabilities while maintaining safeguards against malicious exploitation.",
+  "why_it_matters": "This tiered access model provides a framework for organisations to balance the risks of dual-use AI capabilities with the operational necessity of using advanced models for critical security and vulnerability research.",
+  "quotes": [
     {
-      "found": true,
+      "text": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
       "supports": "summary"
     },
     {
-      "found": false,
-      "reason": "not-in-source",
+      "text": "The updated access tiers make specific model capabilities available to security professionals based on the scope of their cyber work. Each has different verification requirements and security controls.",
       "supports": "why_it_matters"
     }
   ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-18",
+      "what": "Update to plan availability and qualification criteria",
+      "quote": "Updated November 18, 2026, to reflect changes to plan availability for Red Team Access and Specialized Access, and to clarify who qualifies for Specialized Access."
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Establishes a structured, risk-based approach to providing access to high-capability AI models for cybersecurity, which is a critical governance challenge for dual-use technologies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "e3d3a45404158e56d8e32aad5ede2ae147ab242336a0953206ad5b0273d21275",
     "textChars": 9633,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:57:03.555Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T15:05:56.160Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

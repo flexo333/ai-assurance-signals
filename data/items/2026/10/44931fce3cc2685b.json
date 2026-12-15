@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-14T01:58:48.000Z",
   "fetchedAt": "2026-11-28T02:13:36.764Z",
   "status": "summarised",
-  "headline": "Launch of the AI Tester Accreditation Programme by IMDA and AIVF",
-  "summary": "The AI Verify Foundation and IMDA have launched a Global AI Assurance pilot and the AI Tester Accreditation Programme to codify emerging norms and best practices for technical testing of Generative AI applications. Announced at the AI Action Summit in Paris, the initiative establishes an accreditation scheme to define standards for effective AI testing. Additionally, the organisations introduced a Global AI Assurance Sandbox to connect companies deploying AI systems.",
-  "why_it_matters": "Organisations deploying generative AI can look to emerging international accreditation standards and testing norms to benchmark their technical assurance practices.",
+  "headline": "Singapore Launches AI Tester Accreditation Programme and Global Assurance Sandbox",
+  "summary": "The AI Verify Foundation and Singapore's IMDA have launched the AI Tester Accreditation Programme to standardise technical testing for Generative AI. Additionally, a Global AI Assurance Sandbox has been established to connect companies deploying AI systems with testing practices. These initiatives aim to codify emerging norms and best practices for AI assurance on a global scale.",
+  "why_it_matters": "The formalisation of AI testing accreditation provides a structured framework for organisations to verify the safety and reliability of their AI deployments, offering a potential benchmark for Australian firms seeking to align with international assurance standards.",
   "quotes": [
     {
       "text": "AIVF has officially launched the AI Tester Accreditation Programme (AI TAP) and announced the first batch of accredited AI testing",
       "supports": "summary"
     },
     {
-      "text": "The AI Verify Foundation and IMDA have launched a Global AI Assurance pilot. It is a global initiative to codify emerging norms and best practices around technical testing of Generative AI applications.",
+      "text": "It is a global initiative to codify emerging norms and best practices around technical testing of Generative AI applications.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,35 @@
   "classification": {
     "item_kind": "standard",
     "is_financial_services": false,
+    "jurisdictions": [
+      "SG",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Establishes a notable international accreditation standard and testing sandbox for generative AI assurance.",
+    "significance_reason": "Establishes a formal accreditation framework for AI testing, which is a critical component of maturing AI governance and assurance practices.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "db41958f66260496df4f7b1dd97bcfc8a9d5fb9dae3475fe12962130145a8487",
     "textChars": 1010,
     "textSource": "article",
     "extractMethod": "main-text",
-    "analysedAt": "2026-11-28T02:21:04.660Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:03:17.292Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

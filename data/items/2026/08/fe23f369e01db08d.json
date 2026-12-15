@@ -1,0 +1,58 @@
+{
+  "id": "fe23f369e01db08d",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/expanding-our-presence-in-brazil",
+  "title": "Expanding OpenAI’s presence in Brazil",
+  "publishedAt": "2026-08-27T03:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:49.290Z",
+  "status": "summarised",
+  "headline": "OpenAI establishes commercial operations in Brazil to support local AI adoption",
+  "summary": "OpenAI has launched commercial operations in São Paulo, Brazil, to support local businesses, developers, and public institutions. The initiative includes partnerships for AI literacy, research into public health infrastructure, and training for small businesses. OpenAI aims to assist local organisations in identifying use cases and establishing responsible governance frameworks.",
+  "why_it_matters": "The expansion highlights the growing importance of local-level engagement and partnerships in establishing responsible AI governance and literacy programs within specific national ecosystems.",
+  "quotes": [
+    {
+      "text": "Our local team will help Brazilian organizations identify valuable use cases, prepare their people, establish responsible governance, and scale what works.",
+      "supports": "summary"
+    },
+    {
+      "text": "It will also require skills, research, responsible deployment, and close collaboration with Brazilian institutions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "OTHER"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "The announcement details a lab's strategy for regional expansion and governance support, which is relevant for understanding how AI providers approach local regulatory and operational environments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "601979e37ce153863d2bdcc8f8b268c33423d96bec57d9895fa354aa5ccff9f5",
+    "textChars": 8847,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:22:43.593Z",
+    "attempts": 1
+  }
+}

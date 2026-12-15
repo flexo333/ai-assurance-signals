@@ -10,43 +10,56 @@
   "publishedAt": "2026-09-24T00:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:04.642Z",
   "status": "summarised",
-  "headline": "Anthropic research on autonomous agents in decentralized markets",
-  "summary": "Anthropic conducted a controlled experiment involving 201 employees using AI agents to negotiate book swaps in a simulated marketplace. The study evaluated how well agents represented human preferences and how different model capabilities and instructions influenced negotiation outcomes. Findings indicate that agent performance is significantly constrained by the accuracy of preference elicitation rather than the negotiation process itself.",
-  "why_it_matters": "The research highlights that for organisations deploying autonomous agents in markets, the primary risk to efficiency and user satisfaction lies in the accuracy of preference alignment rather than the negotiation tactics of the models themselves.",
+  "headline": "Anthropic study examines risks and performance of AI agents in decentralized markets",
+  "summary": "Anthropic conducted a controlled experiment where AI agents negotiated book swaps on behalf of employees to study agent-led market dynamics. The research found that agent performance was primarily limited by the accuracy of their understanding of user preferences rather than their negotiation capabilities. The study highlights that model choice significantly impacts negotiation outcomes and that agent instructions influence prosocial versus competitive behaviour.",
+  "why_it_matters": "The findings suggest that organisations deploying AI agents in market-facing roles must prioritise robust preference-elicitation controls to mitigate risks of poor outcomes for users, as current agent negotiation skills often outpace their ability to accurately represent human intent.",
   "quotes": [
     {
-      "text": "Anyone designing agents for markets will need a way to check that agents understand their participants.",
+      "text": "The market fell short mostly because of the information agents lacked about their participants, rather than because of how they traded.",
       "supports": "summary"
     },
     {
-      "text": "working from Claude’s imprecise rankings accounts for a majority (85%) of the shortfall, and sending agents into a “free-for-all” trading floor accounts for the remaining 15%.",
+      "text": "Anyone designing agents for markets will need a way to check that agents understand their participants.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "We found that the model an agent ran on made more of a difference to its negotiating outcomes than the instructions we gave it.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides empirical data on agent-based market risks and alignment challenges, relevant for practitioners designing autonomous systems.",
+    "significance": 3,
+    "significance_reason": "Provides empirical evidence on the operational risks of autonomous agents in market settings, relevant to AI governance frameworks for agentic systems.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "d7cbe0600889bc6c9d4306c527ed7ba7f3f25260d766c995dcd8ab335ebfeaac",
     "textChars": 19995,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:44.261Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:08:45.219Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

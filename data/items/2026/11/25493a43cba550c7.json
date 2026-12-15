@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-03T12:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:02.681Z",
   "status": "summarised",
-  "headline": "OpenAI details frontier model engineering use cases and safety collaborations",
-  "summary": "OpenAI shared advances in how its models assist with physical product engineering, including mechanical, electrical, and system design workflows. The company detailed internal testing using GPT-6 Astra to design a device and highlighted industry collaborations with Chip Ganassi Racing and Mazda to evaluate model outputs. OpenAI noted that manufacturing readiness still requires human review due to model gaps regarding production limits and assembly tolerances.",
-  "why_it_matters": "Organisations deploying AI for engineering and manufacturing workflows must implement rigorous human review and verification processes because frontier models do not consistently account for physical production limits, tolerances, or assembly details.",
+  "headline": "OpenAI reports on AI-assisted engineering workflows and safety collaboration",
+  "summary": "OpenAI is developing AI models to assist with mechanical and electrical engineering, including CAD design, simulation, and manufacturing preparation. The company is collaborating with industry partners like Mazda and Chip Ganassi Racing to test these capabilities in professional workflows. OpenAI acknowledges that current models struggle with production limits and assembly requirements, necessitating human review for safe and reliable implementation.",
+  "why_it_matters": "Organisations integrating AI into critical engineering and manufacturing workflows must implement rigorous human-in-the-loop review processes to mitigate risks arising from model limitations in production tolerances and assembly requirements.",
   "quotes": [
     {
       "text": "Getting the device ready for manufacturing still required several rounds of review and iteration. Astra did not consistently account for the manufacturer’s production limits, tolerances, or details required for assembly.",
@@ -25,28 +25,35 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "other",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides insights into frontier model capabilities and limitations in engineering tasks, but represents lab-level deployment and collaboration announcements rather than binding regulatory standards.",
+    "significance_reason": "The report highlights the operational limitations of AI in high-stakes engineering, emphasizing the necessity of human oversight for safety.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "3738bcd09a2098c05c7a0dd22695d64a5592e167f85049a6f5d64986a60c8ac3",
-    "textChars": 6168,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f62a4a05aa33b2141301d06c405ee0ff4b8cf4254f1e83bbedac7be0b2b432c4",
+    "textChars": 5970,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:56:07.968Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:52:00.577Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

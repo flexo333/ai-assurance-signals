@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-07T11:36:36.142Z",
   "fetchedAt": "2026-11-28T02:13:34.887Z",
   "status": "summarised",
-  "headline": "UK AISI introduces Bayesian adaptive stopping framework for LLM evaluations",
-  "summary": "The UK AI Security Institute has released optstop, a precision-based adaptive stopping framework designed to optimize LLM evaluation compute. The framework uses hierarchical Bayesian inference to dynamically stop testing when estimates are sufficiently precise, while incorporating safeguards for rare successes. According to the institute, the approach removes between 57% and 97% of planned trials across validation settings while maintaining equivalent overall conclusions.",
-  "why_it_matters": "Organisations conducting rigorous model evaluations can leverage precision-based adaptive frameworks to significantly reduce compute costs without compromising the reliability of their AI assurance processes.",
+  "headline": "UK AISI releases Bayesian framework to optimise LLM evaluation compute",
+  "summary": "The UK AI Security Institute has introduced 'optstop', a hierarchical Bayesian framework designed to make LLM evaluations more efficient. Instead of using fixed sampling budgets, the framework adaptively stops testing when performance estimates reach a required level of precision or stability. This approach allows organisations to allocate compute resources based on uncertainty rather than arbitrary repetition counts.",
+  "why_it_matters": "This framework provides a statistically rigorous method for organisations to reduce the computational cost of AI safety evaluations while maintaining the integrity of performance benchmarks.",
   "quotes": [
     {
       "text": "We introduce optstop, a precision-based adaptive stopping framework that treats evaluation as a sequential measurement problem: keep sampling where uncertainty remains high, and stop where estimates are precise or stable enough.",
@@ -27,26 +27,34 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "UK"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides a useful methodological tool for efficient LLM evaluation and assurance, though it is a technical research release rather than a mandatory standard.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a practical, resource-efficient methodology for AI safety testing that is applicable to any organisation conducting rigorous model evaluations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "cfeb9be7b26d58a29cf8969984cb8e86bd112fed1e5e93c17cbf5955f94abed9",
     "textChars": 1076,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:22:32.378Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:04:39.292Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

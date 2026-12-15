@@ -10,20 +10,16 @@
   "publishedAt": "2026-09-24T14:27:50.000Z",
   "fetchedAt": "2026-11-29T00:53:04.641Z",
   "status": "summarised",
-  "headline": "Insights on the UK Algorithmic Transparency Recording Standard",
-  "summary": "The UK government's Algorithmic Transparency Recording Standard (ATRS) establishes a standardised framework and public repository for public sector bodies to document and publish information regarding their use of algorithmic tools. Following its introduction in 2021, reporting via the ATRS became mandatory for central government departments and Arms-Length Bodies in 2025, with 125 records published by the end of 2025. International partnerships, including reviews by CEIMIA and a pilot by Estonia, are informing future updates to the standard as public sector bodies balance transparency with security.",
-  "why_it_matters": "Public sector adoption of mandatory algorithmic transparency standards demonstrates how governments can mandate documentation and public accountability to mitigate risks like bias and opacity in automated decision-making.",
+  "headline": "UK Algorithmic Transparency Recording Standard for Public Sector AI",
+  "summary": "The UK government has implemented the Algorithmic Transparency Recording Standard (ATRS) to mandate that central government departments and Arms-Length Bodies document and publish information about their algorithmic tools. The initiative aims to improve accountability and public trust by providing a structured template for explaining how and why these tools are used. As of late 2025, 125 records have been published, with the government currently reviewing recommendations for future updates to the standard.",
+  "why_it_matters": "The ATRS provides a practical model for public sector organisations to manage AI risks through proactive transparency, offering a potential framework for Australian agencies seeking to mitigate controversies and maintain public trust in automated decision-making.",
   "quotes": [
     {
-      "text": "The Algorithmic Transparency Recording Standard (ATRS) fits this description. It is a UK government initiative that establishes a standardised way for public sector organisations to publish information about how and why they use algorithmic tools.",
+      "text": "In 2025, reporting the use of algorithms via the ATRS became mandatory for central government departments and Arms-Length Bodies",
       "supports": "summary"
     },
     {
-      "text": "In 2025, reporting the use of algorithms via the ATRS became mandatory for central government departments and Arms-Length Bodies (a specific classification of public bodies in the UK).",
-      "supports": "summary"
-    },
-    {
-      "text": "Transparency is essential for governments adopting algorithmic tools to enhance productivity and growth.",
+      "text": "certain impacts could have been reduced by proactively sharing information about tools and by working with the public and civil society during testing, development and implementation to identify risks ahead of deployment.",
       "supports": "why_it_matters"
     }
   ],
@@ -31,27 +27,36 @@
   "classification": {
     "item_kind": "standard",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Highlights international developments in mandatory public sector algorithmic transparency standards, directly relevant to government AI governance practices.",
+    "significance_reason": "The ATRS is a leading international example of a mandatory public sector transparency framework for AI, providing a replicable model for governance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.1",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "4e7ccbd64fc6144771a8fbfe04fe3f1c8106c54df58f38b81271e63ba80ef8db",
     "textChars": 7288,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:07.808Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:08:06.624Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

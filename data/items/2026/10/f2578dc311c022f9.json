@@ -11,16 +11,16 @@
   "publishedAt": "2026-10-01T01:00:40.000Z",
   "fetchedAt": "2026-11-29T00:53:03.068Z",
   "status": "summarised",
-  "headline": "NAB deploys tamper-proof encrypted identity verification in QLD branches",
-  "summary": "NAB has become the first Australian bank to launch tamper-proof encrypted identity verification in selected Queensland branches, allowing customers to securely share information from their Queensland mobile driver licence. The system uses the ISO/IEC 18013-5 encryption standard for direct device-to-device secure data exchange without manual data entry. NAB plans to expand the capability to other states based on state-by-state technological readiness.",
-  "why_it_matters": "Financial institutions must implement robust identity verification controls to mitigate sophisticated fraud and scam threats targeting customer onboarding processes.",
+  "headline": "NAB implements encrypted digital identity verification in Queensland branches",
+  "summary": "NAB has introduced a new identity verification capability in selected Queensland branches that allows customers to share information from their digital driver licence directly with the bank. The system uses the ISO/IEC 18013-5 encryption standard to enable secure, automated data exchange without manual entry. This initiative is part of the bank's strategy to combat sophisticated fraud and identity theft.",
+  "why_it_matters": "The deployment demonstrates how financial institutions are adopting secure, verifiable digital credentials to mitigate the risks posed by AI-powered fraud and identity-based cyber threats.",
   "quotes": [
     {
-      "text": "As identity fraud and scams become increasingly sophisticated, NAB is providing customers with a simpler and more secure way to confirm their identity, becoming the first Australian bank to announce tamper-proof encrypted identity verification in branch.",
+      "text": "NAB is providing customers with a simpler and more secure way to confirm their identity, becoming the first Australian bank to announce tamper-proof encrypted identity verification in branch.",
       "supports": "summary"
     },
     {
-      "text": "NAB Head of Identity Management Si Phan said leading the adoption of secure digital identity solutions showed NAB’s commitment to making banking safer and more convenient in the face of increasingly sophisticated AI-powered threats and scams.",
+      "text": "adopting digital identity technology gives our customers an easier way to verify their identity and helps us protect them and the financial system from increasingly sophisticated threats.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,27 +28,33 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Represents a major Australian bank deploying advanced cryptographic identity verification to counter AI-enabled fraud and scams in production.",
+    "significance_reason": "Represents a concrete operational deployment of secure identity verification technology by a major Australian bank to address fraud risks.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "9722dfaecbeb299598f93b61af588d7de53e36f00b7fc76c80d3beac079fa6b4",
     "textChars": 3287,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:57:39.956Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:06:15.844Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

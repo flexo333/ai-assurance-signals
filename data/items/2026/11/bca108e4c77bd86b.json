@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-02T18:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:03.503Z",
   "status": "summarised",
-  "headline": "OpenAI increases rewards and adds bonuses in Security Bug Bounty program update",
-  "summary": "OpenAI is raising reward ranges across medium, high, and critical findings in its Security Bug Bounty program. The updates introduce new report quality multipliers, tiered loyalty bonuses, and priority campaign multipliers for independent security researchers. Additionally, the new reward structures will be applied retroactively to pending reports and recent awards.",
-  "why_it_matters": "Frontier AI labs are strengthening vulnerability management and external security validation to secure core infrastructure and models against sophisticated exploits.",
+  "headline": "OpenAI increases bug bounty rewards for security vulnerability reporting",
+  "summary": "OpenAI has significantly increased the financial rewards for its security bug bounty program to encourage independent researchers to identify vulnerabilities in its software. The updated program introduces quality multipliers for detailed reports, a tiered loyalty bonus system for consistent contributors, and dedicated bonus pools for new feature launches. These changes aim to strengthen the company's collaborative security model and improve the detection of weaknesses in core products like ChatGPT and the API Platform.",
+  "why_it_matters": "Expanding bug bounty programs represents a critical assurance control for AI developers to identify and remediate security vulnerabilities that internal testing may overlook, providing a model for other organisations to incentivise external security scrutiny.",
   "quotes": [
     {
       "text": "We’re raising rewards in OpenAI’s Security Bug Bounty program to further encourage independent researchers to pursue vulnerabilities in OpenAI software that our testing may have missed.",
       "supports": "summary"
     },
     {
-      "text": "Independent security researchers play an essential role in protecting technology across the industry.",
+      "text": "Independent security researchers play an essential role in protecting technology across the industry. At OpenAI, incentivizing responsible disclosure is a core part of our security model",
       "supports": "why_it_matters"
     }
   ],
@@ -27,26 +27,33 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Updates to a major frontier lab's bug bounty and security testing incentives, relevant to technical assurance practitioners.",
+    "significance_reason": "The update reflects an industry-standard approach to AI security assurance through incentivised external testing, relevant for organisations managing AI supply chain risks.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "dd7c9c39678d3a339cfa5687fc0db6c04752c6ba8bf549920e255702c63a4f1d",
-    "textChars": 3918,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c7cecc06cd06a59e3d533e1949ae310f51f05b47fcc7703a2234534489f6ee22",
+    "textChars": 3706,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:56:31.045Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:52:26.551Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

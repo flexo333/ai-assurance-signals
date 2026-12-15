@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-03T08:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:02.148Z",
   "status": "summarised",
-  "headline": "Heimstaden details internal AI deployment and human-in-the-loop controls",
-  "summary": "European real estate operator Heimstaden has integrated OpenAI platforms across its property letting, environmental risk assessment, and procurement workflows to automate tasks and empower staff. The company maintains human oversight by requiring employees to review and approve all AI-generated content and decisions. A central AI transformation office oversees tool adoption, data security rules, and use case sharing across the business.",
-  "why_it_matters": "Organisations deploying enterprise AI tools must establish clear human-in-the-loop accountability structures and data security rules to safely scale internal use while keeping staff responsible for final decisions.",
+  "headline": "Heimstaden implements AI-driven property management and environmental risk assessment",
+  "summary": "European real estate operator Heimstaden has integrated OpenAI models into its property management processes, including automated listing creation, pricing, and environmental risk assessment. The company established a central transformation office and a network of AI champions to oversee the deployment of these tools. Employees remain responsible for reviewing and approving all AI-generated content and decisions, operating within established data security rules.",
+  "why_it_matters": "The case study demonstrates how non-technical domain experts can use AI to build repeatable analytical capabilities while maintaining human oversight, highlighting the importance of clear governance frameworks and internal AI champions for safe operational scaling.",
   "quotes": [
     {
       "text": "Employees remain responsible for reviewing and approving decisions. But the work surrounding those decisions is changing.",
       "supports": "summary"
     },
     {
-      "text": "Employees use approved tools within rules for data security. They remain responsible for reviewing AI-generated content before sending it and for approving decisions.",
+      "text": "Our job is to scale what works while keeping data secure, responsibilities clear and people in control.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides a detailed corporate deployment case study showing internal AI adoption and human oversight controls, but lacks direct Australian regulatory or market relevance.",
+    "significance_reason": "Provides a practical example of internal AI governance, human-in-the-loop controls, and the use of AI by non-technical staff in a large-scale operational environment.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "24330ac3a0963874d033ff52883d57e6b59498a0e44ae5b3d929b98b20a2d24c",
-    "textChars": 8080,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "923e7d7f7a7b26d6e6dadea7490c5d889c7d523dddcdb0d814f2d7ef2103caa2",
+    "textChars": 7842,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:56:17.535Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:52:10.048Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

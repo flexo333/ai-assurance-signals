@@ -1,0 +1,60 @@
+{
+  "id": "5a0c2ad54d4abd62",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/over-hundred-companies-sign-eu-ai-pact-pledges-drive-trustworthy-and-safe-ai-development",
+  "title": "Over a hundred companies sign EU AI Pact pledges to drive trustworthy and safe AI development",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-15T14:51:38.991Z",
+  "status": "summarised",
+  "headline": "Over 100 companies sign EU AI Pact to prepare for AI Act compliance",
+  "summary": "The European Commission has announced the first signatories of the EU AI Pact, a voluntary initiative encouraging organisations to adopt AI Act principles before they become mandatory. Participating companies commit to developing AI governance strategies, mapping high-risk AI systems, and promoting AI literacy among staff. Many signatories have also pledged to implement additional measures such as human oversight, risk mitigation, and the labelling of AI-generated content.",
+  "why_it_matters": "The Pact provides a structured framework for organisations to begin operationalising AI Act requirements early, serving as a practical roadmap for risk management and governance readiness ahead of formal regulatory enforcement.",
+  "quotes": [
+    {
+      "text": "The Pact supports industry's voluntary commitments to start applying the principles of the AI Act ahead of its entry into application",
+      "supports": "summary"
+    },
+    {
+      "text": "AI governance strategy to foster the uptake of AI in the organisation and work towards future compliance with the AI Act.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The Pact establishes a clear set of voluntary compliance expectations that may influence global best practices for AI governance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "efc654c0b65e7acd78596b833906ce27d624a020e1b07a6b739335391f62726a",
+    "textChars": 1559,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:09:47.810Z",
+    "attempts": 1
+  }
+}

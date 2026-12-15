@@ -1,0 +1,59 @@
+{
+  "id": "32bf16a637119abc",
+  "sourceId": "ovic",
+  "sourceName": "Office of the Victorian Information Commissioner",
+  "authority": "official",
+  "jurisdiction": "AU-VIC",
+  "paywalled": false,
+  "url": "https://ovic.vic.gov.au/newsitem/association-of-information-access-commissioners-of-australia-and-new-zealand-communique-26-27-november-2026",
+  "title": "Association of Information Access Commissioners of Australia and New Zealand Communiqué – 26 & 27 November 2026",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-15T14:51:38.990Z",
+  "status": "summarised",
+  "headline": "Information Access Commissioners address AI challenges in government transparency",
+  "summary": "The Association of Information Access Commissioners (AIAC) of Australia and New Zealand discussed the impact of AI on information access and government transparency. Members are implementing measures to assist the public in using AI when engaging with their offices and are developing guidance for agencies. These initiatives aim to prevent AI-generated content from complicating or delaying the processing of information requests and external reviews.",
+  "why_it_matters": "As government agencies increasingly adopt AI, information access regulators are proactively developing frameworks to ensure that AI-generated material does not undermine transparency or the integrity of statutory review processes.",
+  "quotes": [
+    {
+      "text": "The opportunities and challenges surrounding the rapid growth of artificial intelligence (AI) was another key discussion and knowledge sharing point.",
+      "supports": "summary"
+    },
+    {
+      "text": "These measures are intended to ensure AI generated material does not complicate or unnecessarily delay the assessment of information requests made to agencies and the conduct of external review processes",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Reflects a coordinated regulatory approach across all Australian jurisdictions to manage the impact of AI on public sector transparency and information access obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "1529037bf824a99cd84630c8c0c09b28dcef1379d02602e5cf0bf66489a4725e",
+    "textChars": 2486,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:09:34.962Z",
+    "attempts": 1
+  }
+}

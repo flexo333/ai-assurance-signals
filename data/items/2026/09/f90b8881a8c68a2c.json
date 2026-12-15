@@ -11,15 +11,15 @@
   "fetchedAt": "2026-11-29T00:53:06.007Z",
   "status": "summarised",
   "headline": "Anthropic partners with Accenture to pilot embedded AI model evaluation",
-  "summary": "Anthropic has announced a partnership with Accenture to embed independent evaluators within its operations to assess frontier AI models. These evaluators will have employee-level access to training processes, decision-making frameworks, and staff to verify safety commitments and identify risks. The initiative aims to move beyond traditional external evaluation by providing deeper transparency into how models are built and deployed.",
-  "why_it_matters": "This model of embedded evaluation represents a significant shift in AI assurance, potentially setting a new standard for how organisations verify safety claims and operational governance for high-risk AI systems.",
+  "summary": "Anthropic has partnered with Accenture to pilot an 'embedded evaluation' model where independent evaluators work inside the AI company. This initiative aims to provide evaluators with employee-level access to model training, development decisions, and internal safety processes. The partnership is intended to increase the verifiability of Anthropic's safety commitments and identify potential blind spots in their development lifecycle.",
+  "why_it_matters": "This shift toward embedded, independent oversight represents a new model for AI assurance that may set future industry standards for how organisations verify the safety and governance of frontier AI systems.",
   "quotes": [
     {
       "text": "Unlike today’s external evaluators, embedded evaluators will work inside AI companies, with access comparable to an employee's.",
       "supports": "summary"
     },
     {
-      "text": "From this vantage point, embedded evaluators can assess how a company operates, verify that it is keeping its safety commitments, and identify blind spots.",
+      "text": "To be clear, independent embedded evaluators do not reduce our accountability, but help to make it more verifiable.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,35 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Introduces a novel 'embedded' assurance model for frontier AI that may influence future industry standards for independent oversight and verification.",
+    "significance_reason": "Introduces a novel 'embedded' model of independent AI evaluation that could influence future global standards for AI safety and accountability.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "41adc3a64ac6d20e9df354e2b46500975cb6a4a35005ce2b1f9fbd3239a27a74",
     "textChars": 2957,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:00:03.036Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:09:05.886Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

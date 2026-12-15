@@ -1,0 +1,59 @@
+{
+  "id": "ae2411035b53b513",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/anthropic-backs-robodebt-royal-commission-call-for-human-oversight-75d97280-5eaa-4b7e-b381-099331fcbc03",
+  "title": "Anthropic backs robodebt royal commission call for human oversight",
+  "publishedAt": "2026-12-14T21:29:22.000Z",
+  "fetchedAt": "2026-12-15T14:51:42.018Z",
+  "status": "summarised",
+  "headline": "Anthropic supports Robodebt Royal Commission recommendations on human oversight",
+  "summary": "The frontier AI lab Anthropic has endorsed recommendations from the Robodebt Royal Commission. These three-year-old recommendations are identified as essential principles for establishing the trust required to achieve AI efficiency gains.",
+  "why_it_matters": "The endorsement highlights that global AI developers are increasingly aligning their safety frameworks with local regulatory and oversight expectations regarding human-in-the-loop requirements.",
+  "quotes": [
+    {
+      "text": "The frontier lab has called out the three-year old recommendations as key principles for building the trust needed to drive AI efficiency gains.",
+      "supports": "summary"
+    },
+    {
+      "text": "The frontier lab has called out the three-year old recommendations as key principles for building the trust needed to drive AI efficiency gains.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Aligns international frontier AI safety policy with specific Australian public sector governance failures and recommendations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c3f21da5fa952271030a980f034145f1f601b24f99b68011407ff18cb963385c",
+    "textChars": 144,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-15T15:13:09.372Z",
+    "attempts": 2
+  }
+}

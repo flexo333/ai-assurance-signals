@@ -1,0 +1,61 @@
+{
+  "id": "07658956d3a44794",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/is-insurance-the-answer",
+  "title": "Is insurance the answer?",
+  "publishedAt": "2026-12-14T18:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:43.632Z",
+  "status": "summarised",
+  "headline": "Using insurance as a market-based mechanism for frontier AI governance",
+  "summary": "This commentary proposes using insurance as a mechanism to govern frontier AI development, positioning it as a middle ground between industry self-regulation and government-led licensing. Insurers would price the risk of internal AI deployments, incentivizing developers to implement robust safety practices to secure coverage. The model suggests that insurers could contract independent technical assessors to evaluate AI safety, creating a market-based incentive for assessor independence.",
+  "why_it_matters": "For Australian organisations and regulators, this proposal offers a potential framework for managing high-stakes AI risks by leveraging private sector underwriting incentives to drive safety standards and independent technical verification.",
+  "quotes": [
+    {
+      "text": "What we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance.",
+      "supports": "summary"
+    },
+    {
+      "text": "Rather than industry selecting technical assessment bodies on its own, assessors could be picked for industry by their insurer . An insurer has an incentive to pick the most technically credible and genuinely independent assessors",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Proposes a novel conceptual framework for AI governance that could influence future policy debates, though it is currently theoretical.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2172215103046086d045b9ef66caab7fb0171517626f1754666385960c40236a",
+    "textChars": 14540,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:14:32.823Z",
+    "attempts": 1
+  }
+}

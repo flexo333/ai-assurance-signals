@@ -10,43 +10,56 @@
   "publishedAt": "2026-10-07T11:36:36.142Z",
   "fetchedAt": "2026-11-28T02:13:34.887Z",
   "status": "summarised",
-  "headline": "UK AISI releases optstop open-source tool to reduce AI evaluation compute costs",
-  "summary": "The UK AI Security Institute (AISI) has released 'optstop', an open-source Python package designed to integrate with its Inspect evaluation framework and reduce unnecessary compute usage during AI model evaluations. The tool uses sequential measurement, stopping evaluation runs when estimates of a model's performance meet specified levels of precision or stabilisation without requiring a pre-calibrated task bank. In initial testing across benchmarks including MATH, GPQA Diamond, and WritingBench, optstop saved between 57% and 97% of planned evaluation trials without impacting score estimates.",
-  "why_it_matters": "Organisations and evaluators conducting expensive frontier AI model evaluations can adopt tools like optstop to significantly reduce compute costs and throughput bottlenecks while maintaining statistical rigour and confidence in safety and capability conclusions.",
+  "headline": "UK AISI releases optstop tool to improve AI evaluation efficiency",
+  "summary": "The UK AI Security Institute (AISI) has released an open-source Python package called optstop to reduce the compute resources required for AI model evaluations. The tool uses an adaptive, hierarchical Bayesian approach to stop evaluation runs once performance estimates reach a required level of precision or stabilisation. By automating these decisions, the tool aims to address evaluation bottlenecks while maintaining the statistical rigour of safety assessments.",
+  "why_it_matters": "This tool provides a practical method for organisations to manage the rising costs and compute demands of rigorous AI safety evaluations, enabling more efficient resource allocation without compromising the accuracy of risk assessments.",
   "quotes": [
     {
-      "text": "One such solution we have developed to help tackle the challenge of evaluation efficiency is optstop, an open source Python package that integrates with our Inspect evaluation framework.",
+      "text": "Broadly, optstop aims to reduce unnecessary compute use during evaluations by stopping runs when estimates of a model’s performance are precise enough.",
       "supports": "summary"
     },
     {
-      "text": "As pressure mounts on evaluators to keep pace with the rate of model releases and ensure that frontier performance is meaningfully captured by evaluations, we position optstop as a tool to not only boost the efficiency of evaluation throughput, but tie it directly and rigorously to confidence in our conclusions.",
+      "text": "Evaluators therefore need efficient methods that use resources selectively, without weakening the statistical basis of an evaluation’s result, and without compromising the ability of an evaluation to elicit models’ actual capabilities.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "During testing, we found that under every condition we set, optstop saved between 57% and 97% of planned runs in evaluations.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "frontier-labs",
-    "audiences": [
-      "risk-compliance",
-      "practitioners"
+    "jurisdictions": [
+      "UK",
+      "INTL"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Releases a practical open-source tool for efficient AI model evaluation and compute reduction, which is useful for technical evaluators but does not establish new regulatory or legal obligations.",
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a technical solution to a common barrier in AI assurance (compute costs), which is highly relevant for organisations conducting rigorous model testing.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "e664891022cca79d0175fd9a558498f0c4f15d39ba0a0e39e7dbe786a8f07ebf",
     "textChars": 8227,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:22:23.161Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:05:04.951Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-29T12:00:07.000Z",
   "fetchedAt": "2026-11-25T08:18:30.555Z",
   "status": "summarised",
-  "headline": "Mistral AI releases open-weight Mistral Large 4 model for sovereign AI applications",
-  "summary": "Mistral AI has released the weights for Mistral Large 4, a 1-trillion-parameter multimodal model designed for coding, cybersecurity, and reasoning. The model features built-in guardrails to distinguish between defensive and offensive cybersecurity tasks and is intended for self-hosted deployment to support data sovereignty. It includes specialized reasoning modes and has been evaluated for its ability to identify, reproduce, and patch vulnerabilities.",
-  "why_it_matters": "The release of open-weight models with built-in cybersecurity guardrails provides organisations with a mechanism to maintain data residency and operational control while leveraging frontier-level AI for defensive security and internal development.",
+  "headline": "Mistral AI releases Mistral Large 4 open-weight model for sovereign AI applications",
+  "summary": "Mistral AI has released the weights for Mistral Large 4, a 1-trillion-parameter multimodal model designed for coding, cybersecurity, and reasoning tasks. The model supports self-hosted deployment to enable sovereign AI and includes built-in guardrails to distinguish between defensive and malicious cybersecurity activities. It also features three reasoning modes to allow developers to balance performance and inference costs.",
+  "why_it_matters": "The release of high-performance open-weight models provides organisations with the ability to maintain data sovereignty and audit model architecture, which is critical for regulated sectors like financial services managing sensitive data and infrastructure.",
   "quotes": [
     {
       "text": "Trained from scratch on European infrastructure with clear lineage from inception to release, it gives organizations a trusted foundation for Sovereign AI",
@@ -29,6 +29,11 @@
   ],
   "dates_mentioned": [],
   "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -36,20 +41,26 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "The release of high-performance open-weight models significantly impacts the landscape for organisations seeking to balance AI capability with strict data sovereignty and security requirements.",
+    "significance": 2,
+    "significance_reason": "The release provides a significant open-weight option for organisations prioritising sovereign AI and self-hosted infrastructure, though it remains a product release rather than a regulatory change.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "promptVersion": 5,
     "sourceSha256": "6744be9d588fbcbee10c57187eca0d96da422a8a7046cf138718878b1aaceb97",
     "textChars": 20001,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:38:23.096Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:54:32.228Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

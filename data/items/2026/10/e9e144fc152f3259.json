@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-14T00:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:30.605Z",
   "status": "summarised",
-  "headline": "Anthropic opens Singapore office and signs AI safety MOU with government",
-  "summary": "Anthropic has opened a new office in Singapore and signed a Memorandum of Understanding with the Ministry of Digital Development and Information. The partnership covers AI safety, security, model evaluation, research on AI adoption, and responsible deployment across public and private sectors. The agreement builds on previous collaborations with Singapore agencies on evaluation sandboxes, red-teaming, and technical exchanges.",
-  "why_it_matters": "The MOU provides a formal framework for technical exchanges on AI safety, model evaluation, and testing standards, impacting how organisations deploy frontier AI models in regulated sectors.",
+  "headline": "Anthropic signs AI safety and security MOU with Singapore government",
+  "summary": "Anthropic has opened a new office in Singapore and signed a Memorandum of Understanding (MOU) with the Ministry of Digital Development and Information. The agreement focuses on cooperation in AI safety, security, model evaluation, and research into responsible AI adoption. The partnership builds on previous collaborations, including participation in Singapore's Generative AI Evaluation Sandbox and multi-language red-teaming projects.",
+  "why_it_matters": "The MOU formalises a framework for technical exchanges on model evaluation and incident response, providing a model for how frontier AI labs can collaborate with national regulators to align safety standards with local operational requirements.",
   "quotes": [
     {
       "text": "It sets out areas of cooperation in AI safety, security, and model evaluation; research on AI adoption and its impact; and responsible adoption across the public and private sectors.",
@@ -27,27 +27,36 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": true,
-    "theme": "international",
+    "jurisdictions": [
+      "SG"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Establishes formal bilateral commitments between a frontier lab and a key regional government regarding safety standards and model evaluation.",
+    "significance_reason": "The MOU establishes a formalised pathway for frontier AI labs to engage with national safety and assurance institutions on model evaluation and testing standards.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "f6b12d4e4d8b704fec1cd7d60f95c7381908c7e3a43ded9a1857071fa128868c",
     "textChars": 5698,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:21:09.460Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:03:23.334Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

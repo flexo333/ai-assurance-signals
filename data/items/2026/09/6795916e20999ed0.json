@@ -9,11 +9,33 @@
   "title": "Establishing the shared foundations for collective AI security",
   "publishedAt": "2026-09-24T14:19:02.000Z",
   "fetchedAt": "2026-11-29T00:53:04.641Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "OECD report outlines shared international foundations for collective AI security",
+  "summary": "The OECD report identifies three priority areas for AI security: defending against scalable prompt-injection attacks, securing agentic AI systems, and mitigating model poisoning risks. It emphasises that because AI technologies are cross-border and cross-sectoral, no single institution can address these security challenges alone. The report calls for international collaboration to develop shared benchmarks, standardised evaluation methods, and improved information-sharing channels.",
+  "why_it_matters": "For Australian organisations, this framework underscores the need to move beyond traditional cybersecurity by adopting specific AI-resilient design and testing practices, particularly as AI agents are integrated into high-stakes sectors like finance.",
+  "quotes": [
+    {
+      "text": "AI technologies are by nature cross-border and cross-sectoral, meaning that no single country, company, or institution can adequately address the security challenges they create alone.",
+      "supports": "summary"
+    },
+    {
+      "text": "As agentic AI systems move into higher-stakes domains, coordination on security baselines and implementation practices will become increasingly important.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-03-02",
+      "what": "Banco Santander and Mastercard announced a live, end-to-end payment executed by an AI agent.",
+      "quote": "On 2 March 2026, Banco Santander and Mastercard announced what they described as Europe’s first live, end-to-end payment executed by an AI agent within a regulated banking framework."
+    }
+  ],
   "classification": {
     "item_kind": "other",
-    "is_financial_services": false,
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -22,33 +44,25 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides a high-level international framework for AI security priorities that will likely influence future national regulatory and industry standards in Australia.",
+    "significance_reason": "Provides a foundational international framework for AI security that informs how regulators and organisations should approach risk management for agentic and frontier AI.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "3.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    },
-    {
-      "found": true,
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "0ce386c0b4cb02d7afabc819e28e0d2400ba32438e28adf5fc17dbfdc27399b2",
     "textChars": 14139,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:33.030Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T15:08:36.716Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

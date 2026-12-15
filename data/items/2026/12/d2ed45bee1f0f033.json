@@ -1,0 +1,58 @@
+{
+  "id": "d2ed45bee1f0f033",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-whistleblower-tool-ai-act",
+  "title": "Commission launches whistleblower tool for AI Act",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-15T14:51:38.990Z",
+  "status": "summarised",
+  "headline": "European Commission launches whistleblower tool for AI Act enforcement",
+  "summary": "The European Commission has introduced a secure, confidential reporting channel for individuals to report suspected breaches of the EU AI Act. Managed by the EU AI Office, the tool allows for the submission of information in any official EU language to help identify potential violations. The system uses certified encryption to protect whistleblower anonymity while enabling secure follow-up on reported concerns.",
+  "why_it_matters": "This mechanism establishes a formal pathway for external oversight and enforcement of AI regulatory compliance, signalling the importance of robust internal governance and monitoring for organisations operating under the EU AI Act.",
+  "quotes": [
+    {
+      "text": "The tool will provide a secure and confidential channel for individuals to report suspected breaches of the AI Act directly to the EU AI Office",
+      "supports": "summary"
+    },
+    {
+      "text": "By reporting information about violations, whistleblowers can support the AI Office in detecting them early on, therefore contributing to the safe and transparent development of AI technologies.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The launch of a dedicated whistleblower tool marks a critical step in the operationalisation and enforcement phase of the world's first comprehensive AI legislation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "fcb14a40c8b0cd225b2ac3a11a52532b8f8469f4ca32651e96212aff28a3ca87",
+    "textChars": 1393,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:09:37.368Z",
+    "attempts": 1
+  }
+}

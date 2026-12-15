@@ -1,0 +1,58 @@
+{
+  "id": "74aaa79a126a694b",
+  "sourceId": "nab",
+  "sourceName": "NAB (News)",
+  "authority": "industry",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://nab.com.au/news/technology-ai/five--ways-to-protect-your-money-and-information",
+  "title": "Five ways to protect your money and information online",
+  "publishedAt": "2026-12-15T04:33:10.000Z",
+  "fetchedAt": "2026-12-15T14:51:38.993Z",
+  "status": "summarised",
+  "headline": "NAB reports on DDoS incident and provides customer cyber security guidance",
+  "summary": "NAB experienced a Distributed Denial of Service (DDoS) attack on 9 December that temporarily disrupted access to its internet banking and app services. The bank confirmed that the attack was designed to disrupt service access rather than steal data, and there is no evidence of customer account or data compromise. NAB continues to maintain security controls and collaborate with regulators to protect the financial system.",
+  "why_it_matters": "Financial institutions must maintain robust operational resilience and incident response frameworks to manage the impact of cyber attacks on critical service availability.",
+  "quotes": [
+    {
+      "text": "On 9 December, NAB experienced a Distributed Denial of Service (DDoS) attack that temporarily disrupted access to the NAB Internet Banking and app services.",
+      "supports": "summary"
+    },
+    {
+      "text": "NAB has a range of security controls to protect its systems and customer information and accounts, which are reviewed regularly as threats evolve.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The item details a significant operational incident (DDoS) at a major Australian bank and outlines the institution's ongoing security and resilience posture.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "77998aa21eb3f9fb9fccd80a22a7f0540cb2ee494a8cf1b6eda66aea45c750ee",
+    "textChars": 5046,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:10:56.157Z",
+    "attempts": 1
+  }
+}

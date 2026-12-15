@@ -50,7 +50,8 @@
     "significance_reason": "Internal executive restructuring at a major Australian bank that elevates the profile of AI within technology leadership, though it does not establish new regulatory or compliance obligations.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -61,5 +62,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-29T00:58:35.343Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-15T15:07:38.477Z"
   }
 }

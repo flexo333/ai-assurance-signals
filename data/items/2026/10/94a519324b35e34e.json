@@ -10,44 +10,61 @@
   "publishedAt": "2026-10-01T00:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:03.068Z",
   "status": "summarised",
-  "headline": "NSW AI Operational Policy released for public sector governance",
-  "summary": "Digital NSW has published the NSW AI Operational Policy to establish mandatory requirements for AI governance, assurance, and acceptable use by public servants. The resource outlines how government agencies must manage and assure artificial intelligence systems.",
-  "why_it_matters": "Public sector agencies and suppliers operating in New South Wales must align with these mandatory requirements for AI governance and assurance.",
+  "headline": "NSW Government releases AI Operational Policy for public sector",
+  "summary": "The NSW AI Operational Policy establishes mandatory requirements for the governance and assurance of artificial intelligence within the NSW public sector. It further defines the acceptable use of AI technologies by public servants. The policy aims to ensure that AI deployment across government agencies is managed responsibly.",
+  "why_it_matters": "This policy provides a formalised framework for NSW public sector agencies to manage AI risks and assurance, setting a clear compliance standard for government AI adoption.",
   "quotes": [
     {
       "text": "The NSW AI Operational Policy sets out requirements for the governance and assurance of AI, and the acceptable use of AI by public servants.",
       "supports": "summary"
     },
     {
-      "text": "The NSW AI Operational Policy sets out requirements for the governance and assurance of AI, and the acceptable use of AI by public servants.",
+      "text": "The NSW AI Operational Policy sets out requirements for the governance and assurance of AI",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-01",
+      "what": "File last updated",
+      "quote": "File last updated on: 01 October 2026."
+    },
+    {
+      "date": "2026-09-01",
+      "what": "Publication Date",
+      "quote": "Publication Date: 01 September 2026"
+    }
+  ],
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Sets official operational policy and governance requirements for AI use across the New South Wales public sector.",
+    "significance": 4,
+    "significance_reason": "Establishes mandatory AI governance and assurance requirements for the NSW public sector.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a65ee32acfe905cc85dee8b4a907feec07b64880ab4c0908e7937f2a6951bb92",
     "textChars": 509,
     "textSource": "article",
     "extractMethod": "main-text",
-    "analysedAt": "2026-11-29T00:57:44.315Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:06:24.251Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

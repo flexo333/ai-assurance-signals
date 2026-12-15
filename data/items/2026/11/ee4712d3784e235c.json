@@ -11,16 +11,16 @@
   "publishedAt": "2026-11-02T07:37:33.000Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
-  "headline": "Westpac reports 95 percent AI tool adoption amid bank transformation",
-  "summary": "Westpac announced its full year result for FY26, reporting that 95 per cent of its employees are using artificial intelligence tools. CEO Anthony Miller stated that trust and literacy are critical, noting the bank is investing in the foundations required to scale AI responsibly while focusing on employee education. The update was provided alongside broader technology transformation milestones under the UNITE program.",
-  "why_it_matters": "High internal deployment of AI across a major Australian bank highlights the urgent need for robust risk management foundations, AI literacy, and trust frameworks to govern widespread adoption safely.",
+  "headline": "Westpac reports 95 per cent employee adoption of AI tools",
+  "summary": "Westpac reported that 95 per cent of its employees are currently using AI tools as part of the bank's broader technology transformation. The bank stated it is investing in the necessary foundations to scale these AI capabilities responsibly. This initiative is accompanied by a focus on improving AI literacy and education among its workforce.",
+  "why_it_matters": "For Australian financial institutions, scaling AI to near-universal internal adoption requires a robust governance framework that prioritises trust and literacy to manage operational and conduct risks.",
   "quotes": [
     {
       "text": "Artificial intelligence is also becoming a bigger part of how the bank operates, with 95 per cent of employees using AI tools.",
       "supports": "summary"
     },
     {
-      "text": "“We know trust and literacy are critical. We’re investing in the foundations required to scale AI responsibly, while continuing focus on education for our people.”",
+      "text": "We know trust and literacy are critical. We’re investing in the foundations required to scale AI responsibly, while continuing focus on education for our people.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,19 +39,24 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Reports high enterprise-wide AI adoption and general commitments to responsible scaling and literacy in a major Australian bank, but lacks detailed operational risk controls or governance architectures.",
+    "significance_reason": "The report highlights high-scale internal AI adoption within a major Australian bank, signalling a shift toward operational reliance on AI tools.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ffa00cea35d69384a281c6e337cb86d54d06ab1f6fe87c1108e93a64c4271baf",
     "textChars": 3992,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:34:47.004Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:52:30.345Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "c3d57bb15614846d",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+  "title": "We might be easier to clone than we think",
+  "publishedAt": "2026-12-14T18:07:49.000Z",
+  "fetchedAt": "2026-12-15T14:51:44.456Z",
+  "status": "summarised",
+  "headline": "Emergence of AI clones for market research and decision-making",
+  "summary": "Startups are creating AI 'clones' of individuals by using interview data to simulate human preferences and decision-making. These digital twins are being marketed to pharmaceutical companies for market research, with developers claiming high accuracy in replicating human responses. While currently focused on commercial research, the long-term goal is to develop systems that can negotiate or make decisions on behalf of individuals.",
+  "why_it_matters": "The development of AI clones that accurately mirror individual judgment raises significant governance challenges regarding the alignment of AI systems with personal values and the potential for these models to be used for large-scale manipulation.",
+  "quotes": [
+    {
+      "text": "Brox says its clone answers are 87% accurate in matching how the real people respond to the same questions.",
+      "supports": "summary"
+    },
+    {
+      "text": "Until we get better at aligning AI with the values we share across society, aligning it with our individual ones might have to wait.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights emerging risks in AI-driven behavioral simulation and the potential for individual-level alignment challenges.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6c083f75f2140f28dd35dc110841457a517adcb881a272fe1a3a8a93fbf60490",
+    "textChars": 5135,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:14:23.502Z",
+    "attempts": 1
+  }
+}

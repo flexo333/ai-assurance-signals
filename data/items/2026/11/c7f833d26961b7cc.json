@@ -10,11 +10,27 @@
   "title": "10 takeaways on turning AI ambition into impact",
   "publishedAt": "2026-11-01T00:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Commonwealth Bank outlines AI operational and governance strategies",
+  "summary": "Commonwealth Bank's 'Accelerate AI' conference highlighted the need for organisations to move beyond experimentation to re-engineering business models for productivity. The bank detailed its internal governance approach, which includes registering all AI agents, implementing runtime guardrails, and maintaining a central AI control plane. Executives emphasised that scaling AI requires new organisational structures, workforce upskilling, and robust cyber resilience planning.",
+  "why_it_matters": "The bank's focus on a centralised AI control plane and mandatory agent registration provides a practical model for Australian financial institutions seeking to manage operational and security risks during large-scale AI deployment.",
+  "quotes": [
+    {
+      "text": "CommBank starts by registering every AI agent and AI use case, giving the bank “an incredibly clear line of sight” across its AI capabilities.",
+      "supports": "summary"
+    },
+    {
+      "text": "Agents are evaluated before deployment and while operating, with runtime guardrails and other checks feeding information back into a central AI control plane.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "deployment",
+    "item_kind": "other",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -22,30 +38,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Provides substantive operational insights from Australia's largest bank and major corporate leaders on scaling AI, governance controls, and agentic workflows.",
+    "significance": 4,
+    "significance_reason": "Provides a detailed operational and governance framework for AI deployment within a major Australian financial institution.",
     "is_consultation": false,
-    "closing_date": null
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "a0239f64035be6bed4abd658b609452be1252e2aeb043a4593a77d5fc7168e3d",
-    "textChars": 12373,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7c425c592d2c029a57fa0e03caadfabf27b4416097dd7129d863ace25935036c",
+    "textChars": 12419,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:34:57.466Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T14:53:14.822Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

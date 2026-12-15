@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-29T12:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
-  "headline": "UK-Australia Forum Agrees to Cooperate on Financial Sector AI Risks",
-  "summary": "The UK-Australia Joint Financial Regulatory Forum brought together officials from both nations, including representatives from ASIC, APRA, RBA, and HM Treasury, to discuss regulatory priorities. The participants agreed to continue bilateral and international cooperation on the operational resilience implications of Artificial Intelligence. They also committed to exploring further cooperation regarding the role of AI in delivering financial advice while balancing consumer protection.",
-  "why_it_matters": "Australian financial institutions and regulators are actively aligning with international counterparts on AI governance, third-party operational resilience, and the deployment of AI in financial advice.",
+  "headline": "UK and Australia to Cooperate on AI in Financial Services and Operational Resilience",
+  "summary": "The UK and Australia held the second Joint Financial Regulatory Forum to discuss shared priorities in financial services regulation. The parties agreed to collaborate on the operational resilience implications of AI and to explore cooperation regarding the use of AI in providing financial advice. This engagement aims to balance innovation with consumer protection and financial stability.",
+  "why_it_matters": "Australian financial institutions should prepare for potential regulatory alignment on AI-driven financial advice and operational resilience standards as Australian and UK regulators increase bilateral information-sharing on these topics.",
   "quotes": [
     {
       "text": "The UK and Australia agreed to continue cooperation bilaterally and through the G20 and Financial Stability Board on the operational resilience implications of AI.",
@@ -26,13 +26,17 @@
   "dates_mentioned": [
     {
       "date": "2026-10-27",
-      "what": "The second UK-Australia Joint Financial Regulatory Forum took place",
+      "what": "Date the second UK–Australia Joint Financial Regulatory Forum took place",
       "quote": "The second UK–Australia Joint Financial Regulatory Forum took place on 27 October 2026."
     }
   ],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "UK"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -41,19 +45,24 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "High-level bilateral agreement between Australian and UK financial regulators to coordinate on AI operational resilience and financial advice governance.",
+    "significance_reason": "Signals formal bilateral regulatory cooperation between Australia and the UK on AI in financial advice and operational resilience, which may influence future APRA and ASIC policy.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a12d178c1075e9195447827b0c9292536a16fd903cbd30177cc14af56f7432e1",
     "textChars": 5453,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:35:33.975Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:54:35.181Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

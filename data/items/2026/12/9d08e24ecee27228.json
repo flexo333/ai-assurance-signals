@@ -1,0 +1,60 @@
+{
+  "id": "9d08e24ecee27228",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/googles-free-gemini-agent-arrives-in-australia-with-morning-briefs-and-phone-calls-while-shopping-stays-in-the-us-for-now",
+  "title": "Google's free Gemini agent arrives in Australia with morning briefs and phone calls, while shopping stays in the US for now",
+  "publishedAt": "2026-12-15T00:05:09.196Z",
+  "fetchedAt": "2026-12-15T14:51:41.770Z",
+  "status": "summarised",
+  "headline": "Google launches free Gemini agent in Australia with integrated task management",
+  "summary": "Google has released a new, free Gemini agent in Australia that integrates with personal Google Workspace accounts to provide proactive assistance, such as morning briefs and task management. The agent operates across multiple platforms and uses hardware-isolated virtual machines for security. Users can manage privacy settings and choose which applications the agent connects to, though some features like automated shopping remain restricted to the US.",
+  "why_it_matters": "The availability of a free, capable AI agent on personal accounts creates significant 'shadow AI' risks for Australian organisations, necessitating clear internal policies regarding the use of such tools for work-related tasks.",
+  "quotes": [
+    {
+      "text": "Google is rolling out the new Gemini agent in Australia from today, free for eligible users aged 18 and over, across Android, iOS, the web, macOS and Windows.",
+      "supports": "summary"
+    },
+    {
+      "text": "The practical risk for IT teams is shadow AI. A free, capable agent on a personal account is exactly what a busy employee will point at forwarded work emails over the summer break.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The deployment of a widely accessible, agentic AI tool in the Australian market introduces immediate operational and privacy risks for organisations, particularly regarding shadow AI and data handling.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "5c8dda1f92c28132e65a2ec8b399dc965c6f42d379b87b9dcb247d19663fd639",
+    "textChars": 17450,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:11:39.276Z",
+    "attempts": 1
+  }
+}

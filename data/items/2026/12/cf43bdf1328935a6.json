@@ -1,0 +1,60 @@
+{
+  "id": "cf43bdf1328935a6",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+  "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+  "publishedAt": "2026-12-14T00:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:46.149Z",
+  "status": "summarised",
+  "headline": "Ollive AI uses OpenAI Decisions API for automated AI agent compliance monitoring",
+  "summary": "Ollive AI has developed an 'insurance layer for AI liability' that uses OpenAI's Decisions API to monitor AI agent conversations against regulatory requirements and contractual terms. The system evaluates agent actions in real-time, such as verifying identity before disclosing sensitive information, and provides automated flagging of potential compliance breaches. Developers can use the system alongside tools like Codex to test agent performance and validate fixes before deployment.",
+  "why_it_matters": "This deployment demonstrates a practical approach to AI assurance by using automated, formally verified rule-checking to detect and mitigate operational risks like privacy breaches in customer-facing AI agents.",
+  "quotes": [
+    {
+      "text": "Ollive employs its formally verified CARE ⁠ (opens in a new window) spec using OpenAI's Decisions API ⁠ to check what happened in a session against those requirements.",
+      "supports": "summary"
+    },
+    {
+      "text": "The company can check an agent’s conversation against the rules of its industry, the terms it agreed to with a particular customer, and the limits it set for the agent itself.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a concrete example of an automated AI compliance and liability monitoring framework for high-risk customer service applications.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "649e0110f73e8ce33b74d3e1378f43e31d170b9fcbcda67893ca44d8356a0594",
+    "textChars": 3333,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:20:00.618Z",
+    "attempts": 1
+  }
+}

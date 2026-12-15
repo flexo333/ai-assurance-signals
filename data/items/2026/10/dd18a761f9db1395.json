@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-07T13:56:26.604Z",
   "fetchedAt": "2026-11-28T02:13:34.887Z",
   "status": "summarised",
-  "headline": "Transect open-source tool for long-horizon LLM agent evaluation",
-  "summary": "The UK AI Safety Institute has released Transect, an open-source package designed to maintain observability during open-ended, long-horizon frontier AI evaluations. Built on Inspect Scout, the tool helps evaluators classify agent behaviour, align events on a common timeline, and verify interpretations against underlying transcripts. The approach addresses the narrowing observability envelope caused by complex multi-agent networks and lengthy evaluation transcripts.",
-  "why_it_matters": "Organisations conducting advanced AI evaluations can adopt this tool to enhance the reproducibility, transparency and auditability of complex multi-agent safety assessments.",
+  "headline": "UK AISI releases Transect tool for auditing long-horizon LLM agent evaluations",
+  "summary": "The UK AI Security Institute has released Transect, an open-source tool designed to improve the observability and auditability of complex, long-horizon AI agent evaluations. The software integrates with Inspect Scout to align events, sub-agent activity, and behavioural labels on a unified timeline. This allows evaluators to trace model behaviours back to specific transcript turns and export data for cross-run analysis.",
+  "why_it_matters": "As AI evaluations become more complex and agentic, tools like Transect are essential for maintaining the reproducibility and transparency required for rigorous AI safety and risk assessment.",
   "quotes": [
     {
       "text": "Transect is an open source package built on Inspect Scout to help evaluators understand how a long agent run unfolded, identify behaviour worth investigating, and check interpretations against the transcript.",
@@ -26,33 +26,40 @@
   "dates_mentioned": [
     {
       "date": "2026-10-07",
-      "what": "Publication of the research blog post and paper regarding Transect.",
+      "what": "Publication date",
       "quote": "Oct 7, 2026"
     }
   ],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "frontier-labs",
-    "audiences": [
-      "risk-compliance",
-      "practitioners"
+    "jurisdictions": [
+      "UK"
     ],
-    "au_relevance": 1,
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides a practical open-source assurance and evaluation methodology for complex multi-agent AI systems, though it is primarily a technical research release.",
+    "significance_reason": "Provides a practical, open-source methodology for addressing the growing challenge of auditing complex, multi-agent AI systems.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "db562cfa0568dc6d41b38e8790da93c4cd57dae89108529d806fb3ab50972213",
     "textChars": 2115,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:22:04.641Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:04:25.507Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

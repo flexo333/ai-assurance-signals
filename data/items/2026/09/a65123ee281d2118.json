@@ -10,12 +10,12 @@
   "publishedAt": "2026-09-24T14:20:03.000Z",
   "fetchedAt": "2026-11-29T00:53:04.641Z",
   "status": "summarised",
-  "headline": "OECD report clarifies conceptual foundations for agentic AI governance",
-  "summary": "The OECD has published a report defining the conceptual distinctions between AI agents and agentic AI to support consistent terminology for policy development. The report characterises agentic AI as a complex, socio-technical paradigm involving multiple coordinated agents operating with minimal human supervision. It emphasises that while adoption is accelerating, significant gaps remain in security, privacy, and system maturity.",
-  "why_it_matters": "Establishing precise definitions for agentic AI is a prerequisite for Australian organisations and regulators to design effective governance frameworks that account for increasing levels of system autonomy and complexity.",
+  "headline": "OECD report clarifies conceptual foundations of AI agents and agentic AI",
+  "summary": "The OECD has released a report defining the distinctions between AI agents and agentic AI to support consistent terminology. The report characterises AI agents as autonomous systems pursuing specific goals, while agentic AI involves coordinated multi-agent systems capable of complex, long-term tasks with minimal human oversight. It emphasises that agentic AI functions as a socio-technical paradigm requiring careful integration into institutional processes.",
+  "why_it_matters": "Establishing conceptual precision regarding agentic AI is essential for organisations and regulators to design effective governance, safety, and oversight mechanisms for increasingly autonomous systems.",
   "quotes": [
     {
-      "text": "In short, agentic AI is more complex, as it can co-ordinate multiple agents, perform task decomposition and delegation, and sustain operations over longer periods.",
+      "text": "By contrast, agentic AI generally refers to systems composed of multiple co-ordinated AI agents that can break down tasks, collaborate and pursue complex objectives autonomously over extended periods.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -35,19 +38,25 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides the foundational terminology and conceptual framework that will likely inform future international and domestic AI regulatory standards.",
+    "significance_reason": "Provides a foundational taxonomy for AI governance that is likely to influence international and domestic policy approaches to autonomous systems.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "c227f5a19293c90b5374009c24a013315f739bb056ac9cc9b73067901d117a47",
     "textChars": 5518,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:59:25.924Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:08:26.141Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

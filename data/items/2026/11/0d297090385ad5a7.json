@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-02T18:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:03.804Z",
   "status": "summarised",
-  "headline": "OpenAI announces security sprint and bug bounty updates",
-  "summary": "OpenAI is launching an internal security sprint partnering with Cathedral researchers to test and strengthen its systems. The company is also quadrupling rewards for critical findings in its Security Bug Bounty program and building on previous work using Codex for vulnerability patching. Additionally, OpenAI is committing $1 billion in subsidized access over six months for frontline defenders.",
-  "why_it_matters": "Organisations must increasingly adopt continuous AI-driven defensive loops and frontier cyber capabilities to harden systems against rapidly emerging threats.",
+  "headline": "OpenAI announces security sprint and expanded bug bounty program",
+  "summary": "OpenAI is launching an internal security sprint to test and strengthen its systems by partnering with external researchers to identify vulnerabilities. The company is also increasing rewards for its Security Bug Bounty program and committing $1 billion in subsidized access to its models for frontline defenders of essential services. This initiative builds on previous efforts where engineers used AI models to investigate and patch security weaknesses.",
+  "why_it_matters": "The initiative highlights a shift toward using frontier AI models to automate defensive security loops, setting a precedent for how organisations should proactively harden critical infrastructure against emerging cyber threats.",
   "quotes": [
     {
       "text": "We’re planning our next internal security sprint at OpenAI, bringing new researchers and security partners together with our own teams to use our models to test and strengthen our systems.",
@@ -27,26 +27,35 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Demonstrates frontier lab practices for security hardening and bug bounty incentives, but lacks direct binding regulatory or jurisdictional force for Australian entities.",
+    "significance": 3,
+    "significance_reason": "Demonstrates a shift in industry practice for AI-assisted cyber defence and vulnerability management.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "8f7626eb4f5fcf4d1bcbcbe3baf4ddd5f3d346a177cde393004a6ce937068ab0",
     "textChars": 2097,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:56:35.347Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:52:20.619Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

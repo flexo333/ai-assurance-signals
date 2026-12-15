@@ -1,0 +1,61 @@
+{
+  "id": "af4afe4e2f5bb651",
+  "sourceId": "afr-financial-services",
+  "sourceName": "Australian Financial Review (Banking & Finance)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": true,
+  "url": "https://afr.com/companies/financial-services/google-s-chilling-ai-prediction-points-to-fully-autonomous-hacks-20261215-p61ma4",
+  "title": "Google’s chilling AI prediction points to ‘fully autonomous’ hacks",
+  "publishedAt": "2026-12-15T05:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:38.993Z",
+  "status": "summarised",
+  "headline": "Google report warns of autonomous cyberattacks from AI models with limited guardrails",
+  "summary": "A report from Google highlights that the combination of powerful Chinese artificial intelligence models and a lack of safety guardrails is facilitating sophisticated cyberattacks. These developments suggest an environment where AI can be used to execute stealthy and complex malicious operations.",
+  "why_it_matters": "The emergence of highly capable, unconstrained AI models increases the cyber risk profile for Australian organisations, necessitating more robust threat modelling and defensive AI security controls.",
+  "quotes": [
+    {
+      "text": "The power of Chinese artificial intelligence models coupled with their lack of guardrails is creating the environment for attacks with “stealth and sophistication”.",
+      "supports": "summary"
+    },
+    {
+      "text": "The power of Chinese artificial intelligence models coupled with their lack of guardrails is creating the environment for attacks with “stealth and sophistication”.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "CN"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights emerging geopolitical cyber threats involving AI, relevant to Australian security and risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "6fc89d67688e7d85b0ad012f6ce9abb3f047b1dc20bd17d3d42af299044690c7",
+    "textChars": 164,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-15T15:10:49.996Z",
+    "attempts": 1
+  }
+}

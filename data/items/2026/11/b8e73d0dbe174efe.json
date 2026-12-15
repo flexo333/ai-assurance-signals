@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-03T20:02:43.510Z",
   "fetchedAt": "2026-11-28T02:13:27.704Z",
   "status": "summarised",
-  "headline": "Evaluating AI non-adoption risks and legal standards of care",
-  "summary": "As artificial intelligence becomes deeply embedded in professional workflows, legal conversations are shifting from the risks of using AI to the potential liabilities of choosing not to evaluate or adopt it. Courts evaluate professional conduct against evolving standards of reasonable care, comparing AI adoption to past technological shifts like electronic discovery or digital medical imaging. Organizations are advised to establish robust governance frameworks to thoughtfully evaluate AI tools, document their decisions regarding tool usage, and demonstrate sound professional judgment.",
-  "why_it_matters": "Organisations must establish structured governance frameworks to document their AI adoption or non-adoption decisions, as failing to evaluate available tools could eventually expose them to negligence claims if industry standards of reasonable care evolve.",
+  "headline": "Evolving Standards of Care and the Risk of Not Evaluating AI Tools",
+  "summary": "As AI becomes more integrated into professional workflows, legal standards for reasonable care may evolve to include the evaluation of AI tools. Organizations face potential liability if they fail to consider AI technologies that have become industry standards for identifying risks or critical information. Consequently, firms are encouraged to establish governance frameworks that document the thoughtful evaluation of AI tools rather than relying on automatic adoption.",
+  "why_it_matters": "Organisations must formalise AI evaluation processes and document their reasoning to demonstrate reasonable professional judgment, as these records may become critical evidence in future negligence litigation.",
   "quotes": [
     {
-      "text": "What happens when professionals choose not to evaluate AI?",
+      "text": "As those capabilities become more reliable and widely adopted, the decision not to evaluate an available AI tool may itself become relevant to assessing whether reasonable care was exercised.",
       "supports": "summary"
     },
     {
-      "text": "Organizations do not need to precisely predict where the law will end up, but they should begin building governance processes that allow them to thoughtfully evaluate AI, document their decisions and demonstrate that those decisions were grounded in reasonable professional judgment.",
+      "text": "For organizations, the practical challenge is establishing a guideline that helps professionals determine when AI is appropriate. That may mean creating a framework that allows professionals to evaluate available AI tools, understand their limitations, document their reasoning and exercise appropriate judgment.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,19 +38,24 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Highlights a critical evolving legal risk for directors and risk professionals concerning the standard of care and negligence associated with failing to evaluate or adopt AI.",
+    "significance_reason": "Highlights a shift in legal liability where failure to evaluate AI could be construed as negligence, necessitating formalised governance and documentation processes.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "fa4a62cf6e782b886241f247dd224a9461efd782341c7a443b85053a363e31ee",
     "textChars": 5544,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:18:42.128Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:51:57.343Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

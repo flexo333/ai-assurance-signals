@@ -10,16 +10,16 @@
   "publishedAt": "2026-09-30T15:03:07.000Z",
   "fetchedAt": "2026-11-29T00:53:06.587Z",
   "status": "summarised",
-  "headline": "Google DeepMind Introduces SynthID Bio for Watermarking AI-Generated Proteins",
-  "summary": "Google DeepMind has introduced SynthID Bio, a watermarking technology designed to embed imperceptible signatures into synthetic biological code and predicted 3D structures without impairing biological function. The technology aims to strengthen biosecurity by helping DNA synthesis providers screen orders and maintaining the integrity of public biological databases. The lab has published its methods paper, open-sourced the code and in vitro data, and released model weights to the research community.",
-  "why_it_matters": "Watermarking tools like SynthID Bio provide a technical verification layer that can assist DNA synthesis providers and database maintainers in tracking the provenance of AI-designed biological materials.",
+  "headline": "Google DeepMind introduces SynthID Bio for watermarking synthetic biological designs",
+  "summary": "Google DeepMind has released SynthID Bio, a watermarking technology designed to embed verifiable signatures into AI-generated protein sequences and 3D structures. The method aims to enhance biosecurity by allowing DNA synthesis providers to identify AI-designed sequences and ensure scientific integrity in public biological databases. Laboratory testing confirmed that the watermarked proteins retain their biological function and binding affinity.",
+  "why_it_matters": "This technology provides a technical mechanism for biosecurity screening, enabling synthesis providers to automate the verification of AI-generated biological designs and mitigate risks associated with engineered threats.",
   "quotes": [
     {
-      "text": "Today, we’re introducing SynthID Bio to bring watermarking technology to synthetic biology. SynthID Bio embeds an imperceptible signature directly into the biological code, ensuring the watermark is verifiable not just on a digital model but on the synthesized, physical protein itself – all while preserving its biological function in laboratory testing.",
+      "text": "SynthID Bio embeds an imperceptible signature directly into the biological code, ensuring the watermark is verifiable not just on a digital model but on the synthesized, physical protein itself",
       "supports": "summary"
     },
     {
-      "text": "By linking designs to the model developer, these watermarks empower developers to lead on safety and allow synthesis providers to streamline screening for customers who have used those models.",
+      "text": "For Twist, watermarking offers a promising new addition to the biosecurity toolbox that could strengthen screening, focus resources on sequences that warrant closer review and make biosecurity more efficient",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,35 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Introduces a technical biosecurity safeguard for synthetic biology, addressing provenance and screening challenges associated with frontier generative AI in life sciences.",
+    "significance_reason": "Represents a significant technical advancement in biosecurity and provenance tracking for generative AI in synthetic biology.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "4.2",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "52202e7f8f2d233c52ebb60db0239f6707a5dd6d334f19cae4170baa6867d782",
     "textChars": 9455,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:58:12.214Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:07:32.029Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

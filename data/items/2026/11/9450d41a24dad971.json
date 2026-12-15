@@ -10,33 +10,26 @@
   "publishedAt": "2026-11-02T02:11:00.000Z",
   "fetchedAt": "2026-11-25T23:33:57.356Z",
   "status": "summarised",
-  "headline": "Westpac uses AI to halve St.George data warehouse migration costs to $35m",
-  "summary": "Westpac leveraged AI to accelerate the migration of its legacy St.George data warehouse. This initiative reduced the project cost from a budgeted $70 million to approximately $35 million and completed the migration more than two years ahead of schedule. The project also developed a reusable AI data migration capability for future applications across the bank.",
-  "why_it_matters": "This case study demonstrates a concrete, quantifiable benefit of AI in a critical operational context for a major Australian financial institution, highlighting the need for robust governance and assurance frameworks for such deployments.",
+  "headline": "Westpac reports AI-accelerated data migration reduced project costs by $35 million",
+  "summary": "Westpac utilised AI tools to automate code conversion, testing, and documentation during the migration of its legacy St.George data warehouse. This approach reduced the project budget from $70 million to $35 million and accelerated delivery by over two years. The bank has developed a reusable AI-driven migration capability intended for application in future technology transformation projects.",
+  "why_it_matters": "This case study demonstrates how financial institutions can operationalise AI to achieve significant cost efficiencies and delivery speed in complex legacy system modernisations while establishing repeatable frameworks for future technical assurance.",
   "quotes": [
     {
-      "text": "Westpac says AI-accelerated migration of the legacy St.George data warehouse cut costs from a budgeted $70 million to around $35 million.",
+      "text": "The team used AI tools to speed up code conversion, testing and documentation. “This helped us complete the migration more than two years earlier at half the cost.",
       "supports": "summary"
     },
     {
-      "text": "The team used AI tools to speed up code conversion, testing and documentation.",
-      "supports": "summary"
-    },
-    {
-      "text": "The project produced a reusable AI data migration capability that Westpac expects to apply to other migrations for further benefits.",
+      "text": "Miller indicated that additional financial and delivery benefits would now flow because, through the St.George data warehouse migration, the bank had been able to produce a repeatable, “reusable AI data migration capability”.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-09-30",
-      "what": "Full year ended for statutory net profit report",
-      "quote": "Westpac reported a statutory net profit of $6.8 billion for the full year ended September 30 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -45,20 +38,21 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "A major Australian bank demonstrated significant, quantifiable cost savings and efficiency gains from an AI deployment in a core operational area, creating a reusable capability.",
+    "significance_reason": "Demonstrates a concrete, large-scale production deployment of AI in a critical banking infrastructure project with measurable financial and operational outcomes.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "1599a2269de214ffb3e07ea57b83e73974db05f82bbfbaf14d340c681b8b6851",
     "textChars": 3014,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:37:05.472Z",
+    "analysedAt": "2026-12-15T14:52:34.524Z",
     "attempts": 1,
-    "via": "seed-url"
+    "via": "recheck"
   }
 }

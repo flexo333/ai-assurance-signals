@@ -39,7 +39,8 @@
     "significance_reason": "General corporate earnings report noting high internal AI adoption and broad statements about responsible scaling foundations, but lacking granular operational deployment details.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": []
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -50,5 +51,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-27T02:34:54.399Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "irrelevant",
+    "at": "2026-12-15T14:52:37.096Z"
   }
 }

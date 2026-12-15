@@ -10,44 +10,58 @@
   "publishedAt": "2026-10-06T12:00:27.000Z",
   "fetchedAt": "2026-11-29T00:53:05.500Z",
   "status": "summarised",
-  "headline": "Mistral AI launches public preview of open-weight Mistral Large 4",
-  "summary": "Mistral AI has launched a public preview of Mistral Large 4 (ML4), a one trillion-parameter open-weight model trained on 3,800 NVIDIA Grace Blackwell GPUs in Europe. The model demonstrates high performance in coding, agentic workflows, and cybersecurity tasks. Mistral plans to release the model weights by the end of the month following ongoing red-teaming with cybersecurity leaders and state authorities.",
-  "why_it_matters": "The release provides organisations with a high-performance open-weight model that can be deployed locally or in private clouds to support security and compliance requirements under local policy.",
+  "headline": "Mistral AI Announces Mistral Large 4 with Focus on Sovereign and Secure Deployment",
+  "summary": "Mistral AI has launched a public preview of Mistral Large 4, a 1 trillion-parameter multimodal model designed for enterprise applications including cybersecurity, finance, and law. The company plans to release the model weights by the end of October 2026, following a red-teaming phase involving cybersecurity experts and state authorities. The model is designed to support sovereign AI deployments, allowing organisations to run advanced security operations on private cloud or on-premise infrastructure.",
+  "why_it_matters": "The availability of high-performance, open-weight models capable of sensitive cybersecurity and financial tasks enables Australian organisations to maintain greater control over their AI infrastructure and data sovereignty compared to relying solely on closed, provider-managed systems.",
   "quotes": [
     {
-      "text": "Today, we’re launching a public preview of Mistral Large 4. Unofficially ML4, very officially: le Chonk . ML4 pushes the frontier of open-weight performance.",
-      "supports": "summary"
+      "text": "ML4 pairs top-tier cyber performance with open weights and self-deployment, giving organizations both the capability and the autonomy to run advanced security work under their own policies.",
+      "supports": "why_it_matters"
     },
     {
       "text": "For organisations that need sovereign, auditable AI for security operations, it will be able to run on private cloud or on-premise.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "We will release the weights by the end of the month. Until then, we are red-teaming the model in real-world settings with cybersecurity leaders, vetted partners, and state authorities",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Introduction of a frontier-scale open-weight model with specific enterprise capabilities, security profiling, and sovereign deployment options.",
+    "significance_reason": "The release of a high-performance open-weight model with specific cybersecurity and financial capabilities provides a significant alternative for organisations seeking to avoid vendor lock-in and maintain data sovereignty.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "fe441062bfa9dc72e987cb44719f32a43875ae9699373515cda9c10961d97cb0",
     "textChars": 14151,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:56:54.202Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T15:05:51.594Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

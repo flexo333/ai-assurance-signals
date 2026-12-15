@@ -38,7 +38,13 @@
     "significance_reason": "Directly impacts national building standards, digital compliance workflows, and the integration of AI tools into regulatory frameworks across all Australian jurisdictions.",
     "is_consultation": false,
     "closing_date": null,
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "risks": [
+      "7.3"
+    ],
+    "jurisdictions": [
+      "AU"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -49,5 +55,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-11-28T02:20:14.056Z",
     "attempts": 2
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-15T15:01:55.154Z"
   }
 }

@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-15T12:00:00.000Z",
   "fetchedAt": "2026-11-28T02:13:30.605Z",
   "status": "summarised",
-  "headline": "Mistral AI releases Timestral time-series foundation model",
-  "summary": "Mistral AI has released Timestral, a family of four time-series foundation models ranging from 5M to 209M parameters. The models deliver probabilistic, multivariate forecasts and support past and future covariates while operating efficiently on standard CPUs without requiring a GPU. Mistral provides deployment options including on-prem, VPC, and air-gapped environments alongside fine-tuning capabilities via Mistral Forge.",
-  "why_it_matters": "Organisations can deploy these lightweight models locally or in air-gapped environments, enabling secure forecasting for sensitive operational and financial data without relying on cloud-based APIs.",
+  "headline": "Mistral AI releases Timestral time-series foundation model family",
+  "summary": "Mistral AI has released Timestral, a family of four time-series foundation models ranging from 5M to 209M parameters. The models are designed for probabilistic, multivariate forecasting and can be deployed on-premises or in air-gapped environments. They support fine-tuning on proprietary data via Mistral Forge to adapt to specific domain requirements.",
+  "why_it_matters": "The ability to deploy these models in air-gapped environments provides a critical assurance control for organisations managing sensitive operational or financial data that cannot be exposed to external cloud services.",
   "quotes": [
     {
-      "text": "Today, we’re releasing Timestral, our first family of time-series foundation models.",
+      "text": "Timestral, Mistral’s first family of time-series foundation models, delivers state-of-the-art probabilistic, multivariate forecasts with just 209M parameters",
       "supports": "summary"
     },
     {
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -34,19 +37,24 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Release of a new time-series foundation model architecture with local/air-gapped deployment capability, relevant to technical assurance and operational risk practitioners.",
+    "significance_reason": "The release provides a new tool for time-series forecasting with specific features for on-premise and air-gapped deployment, which is relevant for managing data privacy risks in critical infrastructure and finance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a1384a892316dccb2df0b1904d2ada9e84fb39d2f16117bc711b585678e7cd65",
     "textChars": 10899,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:20:27.976Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:02:21.914Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

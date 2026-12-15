@@ -1,0 +1,58 @@
+{
+  "id": "b9c461b97fc4e416",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/a-new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work-298481",
+  "title": "A new machine-resistant font confounds AI crawlers to help protect creative work",
+  "publishedAt": "2026-12-15T00:35:38.000Z",
+  "fetchedAt": "2026-12-15T14:51:40.856Z",
+  "status": "summarised",
+  "headline": "RMIT and TBWA launch Sans AI font to prevent unauthorised AI scraping of creative work",
+  "summary": "RMIT University and TBWA have released a browser extension called Sans AI that obscures text characters with hidden code to prevent AI scrapers from harvesting content. The tool allows writers to protect their work from being used to train large language models without consent. While it preserves visual readability for humans, the underlying data is scrambled to ensure AI models cannot interpret the text.",
+  "why_it_matters": "This tool highlights the growing tension between AI data ingestion and intellectual property rights, offering a technical workaround for creators while they lobby for stronger government copyright protections.",
+  "quotes": [
+    {
+      "text": "When an AI scraper attempts to copy or interpret the text, what they extract is effectively nonsense.",
+      "supports": "summary"
+    },
+    {
+      "text": "In the meantime, Sans AI offers a way for journalists and news organisations to say “no” to their content being scraped for AI summaries while industry and government work out the ethics and legal boundaries",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "It represents a technical response to AI data scraping concerns, though it is an intervention rather than a systemic regulatory solution.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "790b1e0d53c019db03967e48a454f43dd34543673f67656dda3c018915cf385e",
+    "textChars": 5234,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:11:32.828Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "8a7cdd78fd483859",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
+  "title": "A milestone in expanding access to AI",
+  "publishedAt": "2026-08-31T04:00:00.000Z",
+  "fetchedAt": "2026-12-15T14:51:47.454Z",
+  "status": "summarised",
+  "headline": "OpenAI expands ChatGPT advertising platform to new global markets",
+  "summary": "OpenAI has expanded its ChatGPT Ads platform to include self-service access for advertisers in India, Europe, the Middle East, and North Africa. The system uses conversation context and user preferences to deliver targeted advertisements, which are labeled separately from AI-generated responses. OpenAI states that advertisers do not have access to private user conversations and that users retain control over ad personalization settings.",
+  "why_it_matters": "Organisations integrating AI into customer-facing platforms must implement clear separation between AI outputs and advertising content to maintain user trust and prevent potential influence on AI decision-making.",
+  "quotes": [
+    {
+      "text": "Ads in ChatGPT are always clearly labeled and separate from ChatGPT’s answers. Advertising does not influence the answers ChatGPT provides.",
+      "supports": "summary"
+    },
+    {
+      "text": "Protecting the trust people place in ChatGPT remains our North Star.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The expansion of ad-supported AI models highlights evolving standards for data privacy and transparency in AI-driven user experiences.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "44a83bc6210465bdc9e4063144c861b9c8142840fffa730a7b583935661a207d",
+    "textChars": 4814,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:21:50.728Z",
+    "attempts": 1
+  }
+}

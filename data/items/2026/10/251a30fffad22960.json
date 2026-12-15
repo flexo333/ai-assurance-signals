@@ -12,8 +12,8 @@
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
   "headline": "ABA submission to Joint Select Committee on Artificial Intelligence",
-  "summary": "The Australian Banking Association (ABA) has provided a submission to the Joint Select Committee on Artificial Intelligence. The ABA advocates for a regulatory framework that balances risk management with the opportunity for businesses to innovate and deploy AI at scale. The submission emphasises the need to preserve Australia's capacity to use AI for national interest.",
-  "why_it_matters": "The ABA's position signals the banking industry's preference for a balanced regulatory approach that facilitates large-scale AI deployment while maintaining necessary risk oversight.",
+  "summary": "The Australian Banking Association (ABA) has provided input to the Joint Select Committee on Artificial Intelligence. The submission advocates for a policy and regulatory framework that balances risk management with the promotion of AI innovation and deployment. It emphasises the need for a framework that supports national interests while providing business certainty.",
+  "why_it_matters": "The ABA's position highlights the banking sector's push for a balanced regulatory environment that enables the scaling of AI technologies while maintaining necessary risk oversight.",
   "quotes": [
     {
       "text": "The Committee should recommend a policy and regulatory framework that manages risk and maximises opportunity, giving businesses the confidence to invest, innovate and deploy AI at scale",
@@ -28,7 +28,10 @@
   "classification": {
     "item_kind": "consultation",
     "is_financial_services": true,
-    "theme": "financial-services",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -36,19 +39,23 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Represents the peak industry body's formal policy stance on the development of Australia's national AI regulatory framework.",
+    "significance_reason": "Represents the official policy stance of the Australian banking industry peak body regarding the development of national AI regulation.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "c04b1df953b6c7aace19f3ec2beb66736d7d575487b7a0c61d8e70754d7b6437",
     "textChars": 1288,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:35:53.407Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:55:03.541Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

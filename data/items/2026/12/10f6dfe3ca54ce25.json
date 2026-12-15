@@ -1,0 +1,60 @@
+{
+  "id": "10f6dfe3ca54ce25",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/why-ai-generated-code-still-needs-a-strong-software-testing-foundation",
+  "title": "Why AI-Generated Code Still Needs a Strong Software Testing Foundation",
+  "publishedAt": "2026-12-14T20:13:22.123Z",
+  "fetchedAt": "2026-12-15T14:51:41.891Z",
+  "status": "summarised",
+  "headline": "Ensuring Quality and Security in AI-Assisted Software Development",
+  "summary": "This article outlines a framework for verifying AI-generated code, emphasising that automated unit tests are insufficient for ensuring software quality and security. It recommends deriving expected results independently of AI-generated code, selecting regression tests based on business risk, and employing diverse verification techniques like static analysis and fuzzing. The author stresses that release decisions for critical workflows must be based on explicit evidence rather than relying solely on automated pipeline results.",
+  "why_it_matters": "For Australian organisations, this guidance highlights that relying on AI-generated code and tests without independent verification and risk-based oversight creates significant operational and security risks, necessitating a formalised testing foundation to meet governance and quality standards.",
+  "quotes": [
+    {
+      "text": "In a preprint, Sabra, Schmitt and Tyler found no direct correlation between models’ unit-test pass rates and the overall quality and security of their generated code.",
+      "supports": "summary"
+    },
+    {
+      "text": "An unresolved failure in a critical business workflow needs an explicit release decision, even when the rest of the pipeline is green.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides practical guidance for managing operational risks associated with AI-assisted software engineering, relevant to internal governance of AI deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6d7eaca0875225a6b44baf6ba7d6f251e2cc417ba0f37750639da315e898fa7e",
+    "textChars": 6674,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:13:25.259Z",
+    "attempts": 1
+  }
+}

@@ -10,44 +10,50 @@
   "publishedAt": "2026-09-28T15:57:59.000Z",
   "fetchedAt": "2026-11-29T00:53:05.021Z",
   "status": "summarised",
-  "headline": "Mistral AI Opens Munich Hub to Advance Physics and Industrial AI in Germany",
-  "summary": "Mistral AI has opened a new hub in Munich to focus on Physics AI and Industrial AI for heavy industries such as automotive, energy, and aerospace. The hub will house specialised research teams and applied engineers, building on Mistral's acquisition of Emmi AI and partnerships with BMW, Siemens Energy, and the Technical University Munich. The company emphasises its open-weight architecture to support European AI sovereignty, auditability, and data security.",
-  "why_it_matters": "For risk and compliance professionals, open-weight architectures deployed on local infrastructure offer enhanced auditability and data sovereignty compared to closed cloud-based models.",
+  "headline": "Mistral AI opens Munich hub to advance industrial and physics-based AI in Germany",
+  "summary": "Mistral AI has established a new research and engineering hub in Munich to focus on Physics AI and industrial applications for the German manufacturing sector. The company aims to support European technological sovereignty by providing open-weight models that can be deployed on customer infrastructure. This initiative includes partnerships with BMW, Siemens Energy, and the Technical University Munich to develop digital twins and engineering simulations.",
+  "why_it_matters": "The focus on open-weight models and on-premises deployment provides a model for organisations seeking to maintain data sovereignty and auditability when integrating AI into critical industrial infrastructure.",
   "quotes": [
     {
-      "text": "Mistral’s model weights are fully accessible to the customer. Our models run on the customer’s own infrastructure, trained on their data, operated under European law, with full auditability and no data leaving the organization.",
+      "text": "Our models run on the customer’s own infrastructure, trained on their data, operated under European law, with full auditability and no data leaving the organization.",
       "supports": "summary"
     },
     {
-      "text": "Our models run on the customer’s own infrastructure, trained on their data, operated under European law, with full auditability and no data leaving the organization.",
+      "text": "What makes this stack genuinely sovereign is our open-weight architecture. Unlike closed AI systems where the model’s internal logic is hidden and runs on the vendor’s servers, Mistral’s model weights are fully accessible to the customer.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "deployment",
+    "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Announces a regional hub and industrial AI deployments with corporate partners, but introduces no new regulatory or legal compliance frameworks.",
+    "significance_reason": "The announcement highlights a specific industrial approach to AI sovereignty and auditability, which is relevant to global discussions on AI governance and deployment models.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "7fa716372d40e16df060641bf699b154633cf1a9b9fc62ddab7ccdfcc9bee110",
     "textChars": 5393,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T00:58:44.605Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:07:44.386Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

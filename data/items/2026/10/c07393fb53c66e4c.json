@@ -10,43 +10,51 @@
   "publishedAt": "2026-10-07T09:31:02.000Z",
   "fetchedAt": "2026-11-28T02:13:34.887Z",
   "status": "summarised",
-  "headline": "OECD explores intersection of quantum technologies and artificial intelligence",
-  "summary": "An OECD blog series explores the growing complementarity between artificial intelligence and quantum technologies, spanning computing, sensing, and communication. While fault-tolerant quantum computers and quantum machine learning remain long-term prospects facing significant bottlenecks, quantum-inspired techniques such as tensor-network compression are already being used to improve AI efficiency on classical hardware. Near-term hybrid quantum-classical systems and emerging quantum sensing and communication technologies also offer potential pathways for future AI applications.",
-  "why_it_matters": "Organisations deploying large neural networks should monitor quantum-inspired tensor-network compression techniques as a near-term method to reduce the memory and energy footprints of advanced AI models on classical infrastructure.",
+  "headline": "OECD analysis on the integration of quantum technologies and AI systems",
+  "summary": "This OECD report examines the bidirectional relationship between AI and quantum technologies, focusing on how quantum computing, sensing, and communication can enhance AI performance and energy efficiency. While large-scale quantum computing remains a long-term goal, the report highlights that quantum-inspired techniques, such as tensor-network compression, are already being used to improve AI model efficiency. It also explores the potential for hybrid quantum-classical systems to address complex optimisation and data-intensive tasks in sectors like finance and healthcare.",
+  "why_it_matters": "Organisations should monitor the development of quantum-inspired AI techniques and hybrid systems, as these technologies offer near-term pathways to improve the energy efficiency and deployment flexibility of large-scale AI models.",
   "quotes": [
     {
       "text": "In this third and final instalment, we turn to the reverse relationship: how quantum technologies – including computing, sensing and communication – could support the future evolution of AI systems.",
       "supports": "summary"
     },
     {
-      "text": "As neural networks such as LLMs become larger and more complex, deployment is constrained not only by fixed hardware limits such as memory and processing capacity but also by the computational and energy costs of training and running these systems.",
+      "text": "These techniques have significant practical implications for AI developers. As neural networks such as LLMs become larger and more complex, deployment is constrained not only by fixed hardware limits such as memory and processing capacity but also by the computational and energy costs of training and running these systems.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 1,
-    "significance_reason": "This is an exploratory international policy and technology commentary from the OECD examining future technical overlaps rather than immediate regulatory or governance mandates.",
+    "significance": 2,
+    "significance_reason": "Provides a high-level overview of emerging technical trends that may impact future AI infrastructure and operational efficiency, though it is not a regulatory or governance framework.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.6",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "f06ddc07b7ee509bfba0a42ac686df58a106b8786d907980de5f84f05080bfaa",
     "textChars": 11841,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:22:46.279Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T15:05:42.120Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

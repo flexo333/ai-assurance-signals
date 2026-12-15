@@ -1,0 +1,62 @@
+{
+  "id": "6edc4ba843480772",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/ai-trust-and-resilience-set-to-define-cybersecurity-in-australia-and-new-zealand-in-2027",
+  "title": "AI, trust, and resilience set to define cybersecurity in Australia and New Zealand in 2027",
+  "publishedAt": "2026-12-14T23:53:20.788Z",
+  "fetchedAt": "2026-12-15T14:51:41.576Z",
+  "status": "summarised",
+  "headline": "Boards to oversee AI agent governance as delegated authority in 2027",
+  "summary": "As AI moves into business operations and security, boards are expected to shift focus toward the governance of AI agents. This involves defining clear boundaries for what agents can do, the data they can access, and establishing who remains accountable for their actions. The approach treats AI deployment as a matter of delegated authority, similar to existing frameworks for human staff and financial approvals.",
+  "why_it_matters": "Organisations must establish clear governance boundaries for AI agents to ensure accountability, as delegating tasks to AI does not absolve human leadership of responsibility for outcomes.",
+  "quotes": [
+    {
+      "text": "In 2027, boards are expected to routinely oversee the governance of AI agents, including what those agents can do, what data they can access, and who remains accountable when something goes wrong.",
+      "supports": "summary"
+    },
+    {
+      "text": "Authority can be delegated to an agent; however, accountability stays with a person.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides strategic guidance for boards and risk professionals on governing AI agents as a form of delegated authority.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "78b431b9b9b31c47e23c3316f72e2d701adcf08388e309481382dd61909d5f7f",
+    "textChars": 7615,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:12:55.591Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "67a5426d880bbe62",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/communication-artificial-intelligence-europe",
+  "title": "Communication Artificial Intelligence for Europe",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-15T14:51:38.991Z",
+  "status": "summarised",
+  "headline": "European Commission Communication on Artificial Intelligence for Europe",
+  "summary": "The European Commission issued a formal communication addressed to the European Parliament, the European Council, the Council, the European Economic and Social Committee, and the Committee of the Regions regarding artificial intelligence. This document outlines the strategic approach for AI development and governance within the European Union.",
+  "why_it_matters": "This communication serves as a foundational policy document for the European Union's AI strategy, setting the direction for subsequent regulatory frameworks and governance initiatives that influence global AI standards.",
+  "quotes": [
+    {
+      "text": "Communication from the Commission to the European Parliament, the European Council, the Council, the European Economic and Social Committee and the Committee of the Regions on Artificial Intelligence for Europe.",
+      "supports": "summary"
+    },
+    {
+      "text": "Communication from the Commission to the European Parliament, the European Council, the Council, the European Economic and Social Committee and the Committee of the Regions on Artificial Intelligence for Europe.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "It represents the high-level policy framework from the European Commission that informs the EU's approach to AI regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "8d26c2b2dea29903d1402d2d340c5b86f7ff8538941ba76b679f7265df20eb39",
+    "textChars": 211,
+    "textSource": "article",
+    "extractMethod": "meta-description",
+    "analysedAt": "2026-12-15T15:09:55.532Z",
+    "attempts": 1
+  }
+}

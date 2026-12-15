@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-28T12:56:05.184Z",
   "fetchedAt": "2026-11-28T02:13:27.704Z",
   "status": "summarised",
-  "headline": "Pragmatic AI risk management for businesses adopting off-the-shelf tools",
-  "summary": "This article discusses practical AI risk management for the majority of businesses that license off-the-shelf AI products rather than building models. It highlights the challenges organisations face due to a lack of in-house AI expertise, an inability to vet black box systems, and a lack of negotiating leverage with vendors. The author addresses the guidance gap in major governance frameworks, which typically target developers and organisations with substantial control over model behaviour.",
-  "why_it_matters": "Organisations adopting third-party AI tools must navigate vendor-imposed commercial terms and limited bargaining power when implementing risk management frameworks.",
+  "headline": "Pragmatic AI risk management strategies for businesses licensing third-party AI",
+  "summary": "Most businesses are not developing their own AI models but are instead licensing off-the-shelf products from vendors. These organisations face significant challenges in managing AI risks due to a lack of in-house expertise, limited transparency into black-box tools, and minimal leverage to negotiate contractual protections. This article addresses the guidance gap for these businesses by focusing on actionable steps rather than theoretical frameworks.",
+  "why_it_matters": "Organisations that rely on third-party AI must move beyond aspirational principles to implement practical risk management, as they often lack the control and transparency required by standard AI governance frameworks.",
   "quotes": [
     {
       "text": "The reality is that 99% of businesses are not building their own AI models. They are mostly licensing off-the-shelf LLMs and other AI products at the mercy of commercial terms set by AI vendors.",
       "supports": "summary"
     },
     {
-      "text": "What realistic and pragmatic steps can an average business take to manage its AI risks?",
+      "text": "Many are limited in their ability to meaningfully address the AI risk management principles highlighted in the growing stack of governance frameworks, regulations and guidance materials.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
-    "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
+    "jurisdictions": [
+      "INTL"
     ],
-    "au_relevance": 1,
-    "significance": 1,
-    "significance_reason": "Provides general commentary on AI risk management challenges for non-developer businesses without introducing new legal or regulatory obligations.",
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides a practical perspective on the limitations of current AI governance frameworks for the majority of businesses that are AI adopters rather than developers.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "e243b511c4a699da30b0c558e41f113c6509f519f14431fcb841a5ec9bb15155",
     "textChars": 1882,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-28T02:19:23.411Z",
-    "attempts": 1
+    "analysedAt": "2026-12-15T14:54:53.515Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

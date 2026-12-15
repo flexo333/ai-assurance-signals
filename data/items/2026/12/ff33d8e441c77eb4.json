@@ -1,0 +1,60 @@
+{
+  "id": "ff33d8e441c77eb4",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs",
+  "title": "US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs",
+  "publishedAt": "2026-12-11T22:41:55.210Z",
+  "fetchedAt": "2026-12-15T14:51:45.433Z",
+  "status": "summarised",
+  "headline": "US House Subcommittee Examines AI-Driven Cybersecurity Risks and Mandatory Reporting",
+  "summary": "A U.S. House subcommittee hearing explored the national security implications of AI-driven cyberattacks on critical infrastructure. Witnesses and lawmakers discussed the limitations of current voluntary cybersecurity guidance and the potential for future legislation to mandate incident reporting for AI developers. The session highlighted concerns regarding the vulnerability of operational technology and the need for federal standards to address AI-related security threats.",
+  "why_it_matters": "The shift toward mandatory AI safety reporting and liability standards in the U.S. signals a potential global regulatory trend that Australian organisations should monitor to ensure their AI risk management frameworks remain aligned with emerging international compliance expectations.",
+  "quotes": [
+    {
+      "text": "He lamented there are currently no requirements on AI developers to report incidents upon learning its models are being exploited to launch attacks and called on the next Congress to pursue legislation that will \"close the gap,\" with respect to mandatory safety reporting.",
+      "supports": "summary"
+    },
+    {
+      "text": "A clear federal standard establishing a floor for liability for software products and services can help eliminate much of the confusion",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "The hearing highlights a significant shift in legislative appetite toward mandatory AI safety reporting and liability, which influences global standards for AI governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d91dd839173423f72ded6e97b545ca202ca7a3fd6bc27f56d84a8c80fe4d5812",
+    "textChars": 8774,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-15T15:20:05.519Z",
+    "attempts": 1
+  }
+}

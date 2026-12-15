@@ -11,9 +11,9 @@
   "publishedAt": "2026-11-01T00:00:00.000Z",
   "fetchedAt": "2026-11-27T02:27:42.650Z",
   "status": "summarised",
-  "headline": "Commonwealth Bank deploys multi-agent AI system for cyber defence",
-  "summary": "Commonwealth Bank has deployed a five-agent AI shield in its Security Operations Centre to assist human experts in identifying and responding to cyber threats. The system has reduced the time required to turn threat intelligence into action from four hours to five minutes while processing over 265 billion weekly signals. Human experts remain responsible for assessing evidence and deciding on actions.",
-  "why_it_matters": "Financial institutions deploying autonomous or multi-agent AI systems must ensure that human oversight and accountability remain embedded in operational risk management.",
+  "headline": "CommBank deploys multi-agent AI system to accelerate cyber threat response",
+  "summary": "Commonwealth Bank has implemented a system called Agentic Shield, which uses five specialised AI agents to assist human experts in its Security Operations Centre. The system automates parts of the investigation process, reducing the time required to convert threat intelligence into action from four hours to five minutes. Human cyber experts retain responsibility for evaluating evidence and determining the appropriate response to identified threats.",
+  "why_it_matters": "The deployment highlights that while AI agents can significantly increase the speed of cyber defence, human oversight and accountability remain essential for managing operational risk in financial services.",
   "quotes": [
     {
       "text": "CommBank is responding by using five specialised AI defender agents in its Security Operations Centre as part of a system called Agentic Shield, working alongside human cyber experts to identify and respond to threats.",
@@ -22,12 +22,19 @@
     {
       "text": "Just because you have an AI tool that's assisting you by no means removes accountability",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "At the end of the day, there are humans that need to be accountable for the outcome.",
+      "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,20 +42,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Detailed production deployment of multi-agent AI in a major Australian bank's security operations, highlighting operational risk controls and human accountability.",
+    "significance": 4,
+    "significance_reason": "Demonstrates a concrete, large-scale production deployment of agentic AI in a critical financial services security function, with clear operational metrics and governance considerations.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "df23552120e070c5943bd732d736127f31856560d39365cc2664cd380041b69d",
     "textChars": 5003,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-27T02:35:15.417Z",
-    "attempts": 2
+    "analysedAt": "2026-12-15T14:53:02.733Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }
