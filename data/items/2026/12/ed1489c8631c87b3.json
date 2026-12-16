@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-08T18:00:00.000Z",
   "fetchedAt": "2026-12-09T04:20:52.571Z",
   "status": "summarised",
-  "headline": "OpenAI details AI use in coordinating responses to critical software vulnerabilities",
-  "summary": "OpenAI describes using its Codex and Daybreak models to trace vulnerabilities across products, assess exposure, and test temporary protections prior to public patching. The initiative involves coordinating security researchers, software vendors, and agencies such as CISA to manage complex software flaws like NemesIIS. OpenAI has expanded model access for trusted researchers and security organizations to accelerate defensive patching.",
-  "why_it_matters": "Organisations must account for the accelerating discovery of legacy software vulnerabilities driven by AI tools, which compresses the window for defenders to assess exposure and apply patches.",
+  "headline": "OpenAI details AI-assisted vulnerability discovery and coordination",
+  "summary": "OpenAI describes using its models and Codex to trace vulnerabilities across products, assess exposure, and test temporary mitigations prior to vendor patching. The report highlights cases involving .NET and PHP software flaws discovered with AI assistance, pointing to an accelerating pace of vulnerability identification. OpenAI states it is expanding model access for trusted researchers and security organisations to support defensive patching.",
+  "why_it_matters": "As AI accelerates vulnerability discovery for both defenders and attackers, organisations face a narrowing window to identify risks and deploy patches across shared software dependencies.",
   "quotes": [
     {
       "text": "Together, we use Codex and our frontier models to trace vulnerabilities across products, determine where customers are exposed and test ways to protect them before a patch is ready.",
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,24 +39,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Illustrates frontier lab practices and collaborative security tooling for vulnerability response, but establishes no direct legal or regulatory requirements.",
+    "significance_reason": "Provides insight into how frontier AI models are used in cybersecurity vulnerability discovery and coordinated patching, though it describes operational processes rather than new binding standards.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
       "4.2",
-      "6.4"
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "b8f901177205df6ac1b86e4c4aed21dc6c452f61fb55ed5e2b99dab00a9a2354",
     "textChars": 5283,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:22:58.342Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:04:28.996Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

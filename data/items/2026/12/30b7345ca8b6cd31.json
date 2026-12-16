@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-07T20:44:00.000Z",
   "fetchedAt": "2026-12-08T06:35:56.680Z",
   "status": "summarised",
-  "headline": "Tyro Payments launches three-year data and AI uplift with Cognizant",
-  "summary": "Australian payments provider Tyro Payments has signed a three-year deal with Cognizant to build a centralized cloud-based data platform and AI-ready foundation. The initiative consolidates multiple data sources into single-view merchant profiles and governed data pipelines to prepare for future agentic AI capabilities, including churn prediction and assisted servicing tools.",
-  "why_it_matters": "Financial institutions implementing large-scale data and agentic AI programs must establish governed data pipelines and unified merchant profiles to support secure and reliable AI-driven operations.",
+  "headline": "Tyro Payments initiates three-year data and AI platform development",
+  "summary": "Tyro Payments has partnered with Cognizant to consolidate its data sources into a single cloud-based platform. This initiative aims to establish an AI-ready foundation featuring governed data pipelines and unified merchant profiles. The project will support the future deployment of agentic AI tools for churn prediction, recommendation engines, and staff-assisted servicing.",
+  "why_it_matters": "For Australian financial institutions, this project highlights the critical role of data governance and infrastructure consolidation as a prerequisite for the safe and effective implementation of agentic AI in production environments.",
   "quotes": [
     {
       "text": "The solution is expected to consolidate Tyro's multiple data sources into one centralised system, creating an AI-ready foundation of single-view merchant profiles and governed data pipelines.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -34,21 +37,24 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 2,
-    "significance_reason": "A significant commercial AI infrastructure deployment by an Australian regulated payments provider, focusing on data governance and future agentic AI capabilities.",
+    "significance": 3,
+    "significance_reason": "Represents a significant operational AI and data infrastructure investment by an ASX-listed financial services provider, focusing on governance and agentic AI readiness.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
+    "risks": [
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "9a5365cefeb247015bff6c24cd86d6aa0b767dff96c34b3a2d3ac4e93e4ad044",
     "textChars": 1748,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:39:15.505Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:05:57.266Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,67 @@
+{
+  "id": "d4716a1a093a1cae",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-reviews/best-hcm-software-australia-2027",
+  "title": "Best HCM Software Australia 2027",
+  "publishedAt": "2026-12-16T00:43:19.402Z",
+  "fetchedAt": "2026-12-16T09:01:30.502Z",
+  "status": "summarised",
+  "headline": "AI and HCM Platforms in Australia for 2027: Governance and Pay",
+  "summary": "Australian employers face tightening regulatory expectations around AI use in human resources, including privacy policy disclosures for automated decision-making. A review of nine human capital management (HCM) platforms sold to Australian employers examines vendor capabilities in pay, workforce planning, talent management, and AI governance. Platforms increasingly incorporate agentic AI systems and automated tools for tasks such as performance evaluation, recruitment screening, and compensation analysis.",
+  "why_it_matters": "Organisations deploying AI within HR must document computer programs that significantly affect individuals, such as AI tools ranking performance or steering pay, to meet Australian privacy requirements.",
+  "quotes": [
+    {
+      "text": "From 10 December 2026, an Australian employer's privacy policy must also describe any computer program used in a decision whose effect on a person is significant, and the regulator's own example is an AI tool that ranks staff performance or steers promotions and pay.",
+      "supports": "summary"
+    },
+    {
+      "text": "Human capital management software now shapes decisions an employer may have to explain.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Requirement for Australian employers' privacy policies to describe computer programs used in significant decisions.",
+      "quote": "From 10 December 2026, an Australian employer's privacy policy must also describe any computer program used in a decision whose effect on a person is significant, and the regulator's own example is an AI tool that ranks staff performance or steers promotions and pay."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Outlines regulatory obligations for Australian employers deploying AI tools in HR and performance management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "9fc11898f42688af2ec4f9eb858144f8ac9a558d69e1497fceb33e1e7dd01844",
+    "textChars": 20001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:12:03.913Z",
+    "attempts": 1
+  }
+}

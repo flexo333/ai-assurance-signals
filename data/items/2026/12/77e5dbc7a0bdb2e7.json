@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-04T03:43:51.834Z",
   "fetchedAt": "2026-12-05T02:07:45.912Z",
   "status": "summarised",
-  "headline": "AWS introduces AI agent governance, security and sovereignty tools at re:Invent 2026",
-  "summary": "AWS announced a suite of new tools at re:Invent 2026 designed to transition AI agents from pilot phases to production environments. Key releases include AWS Greenlight for enforcing business rules, Amazon Bedrock Gateway for cost and access control, and on-premises deployment options for frontier models like Claude. The company also highlighted security advancements, including Zero Operator Access and automated threat detection, in response to rising attacks on AI infrastructure.",
-  "why_it_matters": "These tools provide critical technical controls for Australian organisations to address regulatory requirements under the Privacy Act and APRA standards by enabling more auditable, explainable, and sovereign AI deployments.",
+  "headline": "AWS re:Invent 2026: New tools for AI agent governance, security and data sovereignty",
+  "summary": "AWS announced several new features at re:Invent 2026 aimed at moving AI agents from pilot to production, including tools for cost control, security, and rule enforcement. Key releases include AWS Greenlight for mathematical guardrails, Zero Operator Access for hardware-level data isolation, and the ability to run Anthropic's Claude models on-premises. These developments address critical barriers to enterprise adoption such as trust, security, and data sovereignty.",
+  "why_it_matters": "For Australian regulated entities, these tools provide technical mechanisms to support compliance with the Privacy Act's automated decision-making requirements and APRA's CPS 230 and CPS 234 standards by enabling more auditable and explainable AI systems.",
   "quotes": [
     {
       "text": "AWS Greenlight, also in preview, turns plain-language business rules into mathematically enforced guardrails that agents can't see or change.",
@@ -27,6 +27,11 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "NZ",
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,24 +40,25 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "The release of specific guardrail, sovereignty, and auditability tools directly addresses the compliance needs of highly regulated Australian sectors like banking and government.",
+    "significance_reason": "The announcement provides specific technical controls for AI governance that directly address Australian regulatory requirements for privacy and operational risk management in financial services.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.5",
+      "5.2",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "d81d1de76d5a9339e5c417f322a90dc261aca1bec934e7445f175fa15d2cf2f6",
     "textChars": 11230,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:10:54.444Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:09:25.902Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

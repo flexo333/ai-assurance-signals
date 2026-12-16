@@ -1,0 +1,60 @@
+{
+  "id": "fc253f0ff91fd37f",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/regulating-through-platform-design-a-normative-assessment-of-the-dsas-article-28-and-the-age-assurance-turn",
+  "title": "Regulating through platform design: A normative assessment of the DSA's Article 28 and the age-assurance turn",
+  "publishedAt": "2026-12-09T15:34:04.788Z",
+  "fetchedAt": "2026-12-16T09:01:34.214Z",
+  "status": "summarised",
+  "headline": "Normative assessment of EU Digital Services Act Article 28 and age assurance",
+  "summary": "Article 28 of the EU Digital Services Act acts as a design requirement rather than a content obligation, obliging platforms accessible to minors to protect privacy and safety while banning profiling-based advertising. A recent normative assessment examines the statute, European Commission guidelines, the age-verification infrastructure blueprint, and initial enforcement practices regarding platform algorithms.",
+  "why_it_matters": "Organisations operating online platforms must ensure their algorithmic architecture and age-assurance mechanisms comply with EU design requirements that target structural platform features rather than individual content items.",
+  "quotes": [
+    {
+      "text": "Article 28 obliges providers of online platforms accessible to minors to take proportionate measures to protect minors' privacy, safety and security, bars profiling-based advertising to users known with reasonable certainty to be minors, and empowers the European Commission to issue guidelines on how the provision should be applied.",
+      "supports": "summary"
+    },
+    {
+      "text": "The argument proceeds in four steps. The first examines the statutory foundation, scrutinizing Article 28(1-4) of the DSA alongside its systemic-risk counterparts in Articles 34 and 35.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a normative and legal assessment of EU Digital Services Act platform architecture regulations and age assurance, relevant to compliance strategies for platforms operating in or interacting with the EU market.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "e663210d3164a6f4875bd25cd4b36be572b4a22985d3b2e9525935110a861c32",
+    "textChars": 2012,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:14:06.816Z",
+    "attempts": 1
+  }
+}

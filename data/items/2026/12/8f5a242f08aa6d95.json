@@ -1,0 +1,66 @@
+{
+  "id": "8f5a242f08aa6d95",
+  "sourceId": "apra",
+  "sourceName": "Australian Prudential Regulation Authority",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://apra.gov.au/news-and-publications/apra-data-highlights-changing-trends-superannuation-expenditure",
+  "title": "APRA data highlights changing trends in superannuation expenditure",
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:30.077Z",
+  "status": "summarised",
+  "headline": "APRA highlights rising IT, risk and AI compliance costs in superannuation data",
+  "summary": "The Australian Prudential Regulation Authority published its annual superannuation expenditure data for 2025-26, showing total expenditure excluding advice rose 8.0 per cent to $13.1 billion. Administration and operating expenditure grew to $6.9 billion, driven by increases in IT services and risk and compliance spending. APRA noted these investments respond to growing cyber threats, technological change, and evolving AI risks.",
+  "why_it_matters": "Australian superannuation trustees face explicit regulatory expectations from APRA to invest in capabilities that manage emerging AI risks safely and effectively.",
+  "quotes": [
+    {
+      "text": "Administration and other operating expenditure grew more moderately, increasing 2.7 per cent to $6.9 billion. Key contributing factors were growth in IT services, and risk and compliance, against a backdrop of growing cyber and scam threats, technological change and heightened expectations around operational resilience.",
+      "supports": "summary"
+    },
+    {
+      "text": "“APRA expects trustees to make the investments required to manage members’ savings safely and effectively, particularly as threats from cyber-attacks, scams, technology disruption and emerging AI risks continue to evolve.”",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-06-30",
+      "what": "End of the superannuation system expenditure reporting year",
+      "quote": "The data shows fund expenditure continued to increase alongside growth in the superannuation system in the year to 30 June 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides official prudential regulator expectations regarding superannuation fund investments in risk management, IT, and AI governance capabilities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "226767b528682d201090a2513a26535c67a9e91dc32e5c939f9bd10912bb7743",
+    "textChars": 4911,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:12:14.178Z",
+    "attempts": 1
+  }
+}

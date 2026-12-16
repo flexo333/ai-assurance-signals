@@ -10,13 +10,17 @@
   "publishedAt": "2026-09-03T07:34:52.000Z",
   "fetchedAt": "2026-11-29T00:53:08.502Z",
   "status": "summarised",
-  "headline": "OECD analysis on supervisory approaches for AI in the financial sector",
-  "summary": "The OECD report examines how financial regulators can oversee AI innovation while maintaining market stability and consumer protection. It highlights that effective oversight relies on adapting existing risk-management frameworks rather than creating new, rigid regulations. The analysis also explores the UK Financial Conduct Authority's AI Live Testing programme as a model for collaborative, evidence-based supervisory engagement.",
-  "why_it_matters": "Financial institutions should prepare for a shift toward more dynamic, engagement-based supervision where regulators expect firms to demonstrate robust, evidence-based testing and governance for AI systems in production.",
+  "headline": "OECD Analysis on Supervisory Approaches for AI in Financial Services",
+  "summary": "The OECD report examines how financial regulators can oversee AI innovation by adapting existing supervisory practices rather than creating new, rigid regulations. It highlights the challenges of monitoring advanced models, such as agentic AI, and emphasizes the need for closer engagement between supervisors and industry. The report points to the UK Financial Conduct Authority's AI Live Testing programme as a model for fostering mutual understanding and building evidence-based oversight.",
+  "why_it_matters": "Financial institutions should prepare for a shift toward more dynamic, collaborative supervisory engagements where regulators focus on reviewing a firm's internal testing, governance, and risk-management frameworks rather than providing formal AI approvals.",
   "quotes": [
     {
       "text": "The OECD report Supervision of Artificial Intelligence in Finance offers a timely analysis of supervisory approaches and practices that support policy objectives while promoting safe and responsible AI adoption in finance",
       "supports": "summary"
+    },
+    {
+      "text": "The aim of AI Live Testing is to help firms design, deploy and monitor safe and responsible AI, not to provide regulatory approval, audit or sign-off.",
+      "supports": "why_it_matters"
     },
     {
       "text": "Rather than imposing rigid, overly prescriptive requirements that could hinder AI adoption, providing interpretative guidance and practical clarifications on applying existing risk-management and governance frameworks in AI contexts may be preferable",
@@ -27,6 +31,10 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL",
+      "UK"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,19 +43,25 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides a framework for how financial regulators are likely to approach AI oversight, emphasising existing risk-management adaptation over new regulation.",
+    "significance_reason": "Provides a framework for how financial regulators globally are shifting toward dynamic, evidence-based supervision of AI, which informs best practices for Australian financial institutions.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "1903c5bd7a5de32154d3b8421b3b3393cec4200df6f8bef1af89734ea5fb4256",
     "textChars": 11490,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:01:58.444Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:02:53.257Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

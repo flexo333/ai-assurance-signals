@@ -11,36 +11,40 @@
   "fetchedAt": "2026-12-07T01:31:44.947Z",
   "status": "summarised",
   "headline": "Google and Mozilla deprecate cryptographic standard following NSA AI threat warning",
-  "summary": "Google and Mozilla are phasing out a widely used cryptographic standard based on elliptic-curve cryptography. This decision follows a warning from the US National Security Agency regarding unspecified AI-driven discoveries that pose a significant threat to current encryption methods.",
-  "why_it_matters": "The warning highlights that rapid advancements in AI capabilities may render existing security standards obsolete, necessitating urgent review of cryptographic infrastructure by Australian organisations.",
+  "summary": "Google and Mozilla are phasing out a widely used cryptographic standard based on elliptic-curve cryptography. This decision follows a warning from the US National Security Agency regarding AI-driven discoveries that pose a significant threat to current encryption methods.",
+  "why_it_matters": "The move highlights the emerging risk that AI capabilities may undermine foundational cybersecurity standards, necessitating urgent review of cryptographic infrastructure by Australian organisations.",
   "quotes": [
     {
       "text": "Google and Mozilla said on Friday they were in the process of ditching a widely used cryptographic standard following an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a “significant threat” to encryption.",
       "supports": "summary"
     },
     {
-      "text": "unspecified AI-driven discoveries posed a “significant threat” to encryption.",
+      "text": "the US National Security Agency that unspecified AI-driven discoveries posed a “significant threat” to encryption.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-12-06",
-      "what": "Date of announcement",
-      "quote": "6 December 2026"
+      "what": "Google and Mozilla announced the process of ditching the cryptographic standard.",
+      "quote": "Posted on 6 December 2026"
     }
   ],
   "classification": {
-    "item_kind": "other",
+    "item_kind": "incident",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "The potential obsolescence of widely used cryptographic standards due to AI advancements has systemic implications for data security and risk management.",
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The deprecation of a global cryptographic standard due to AI-driven threats has systemic implications for digital security and data protection governance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -51,12 +55,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "0ab87e898ba29c360da8b3c34504f1a9189869d04afe83ca7b635d5c587686db",
     "textChars": 707,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:33:32.665Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:07:44.800Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

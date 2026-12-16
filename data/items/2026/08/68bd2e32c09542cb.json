@@ -1,0 +1,62 @@
+{
+  "id": "68bd2e32c09542cb",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-intelligence-age",
+  "title": "Introducing Intelligence Age",
+  "publishedAt": "2026-08-20T07:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:39.996Z",
+  "status": "summarised",
+  "headline": "OpenAI Launches Strategic Futures Blog to Address Concentration of Power Risks",
+  "summary": "OpenAI has launched a new blog called Intelligence Age for its Strategic Futures team, which aims to explore how free society can preserve individual rights and agency amid the emergence of transformative AI. The team focuses on long-term structural challenges regarding the concentration of power, state capacity, and the balance between central control and individual autonomy. The initiative will involve research at the intersection of public policy, economics, law, history, and machine learning.",
+  "why_it_matters": "Organisations assuring and governing AI must grapple with structural risks where autonomous systems and automated state revenue reduce reliance on human cooperation, threatening long-run individual autonomy and institutional balance of power.",
+  "quotes": [
+    {
+      "text": "It is our pleasure to launch Intelligence Age, the blog of OpenAI’s new Strategic Futures team. We are a small team with the collective goal of answering one overarching question: how should free society be restructured to preserve individual rights and agency while accommodating the emergence of transformative AI?",
+      "supports": "summary"
+    },
+    {
+      "text": "Avoiding this outcome is fundamental to the preservation of human freedom. No amount of scientific discovery or technological progress or economic growth is worth the sacrifice of long-run individual autonomy this outcome would entail.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "It articulates a frontier lab's long-term research agenda on power concentration and institutional governance, providing insight into industry risk thinking rather than establishing concrete regulatory or technical standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "a6b0c6cd88d225bb92468e7fd5fa6fc92e7e8e57e911472f66544a570f04101e",
+    "textChars": 9968,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:15:06.979Z",
+    "attempts": 2
+  }
+}

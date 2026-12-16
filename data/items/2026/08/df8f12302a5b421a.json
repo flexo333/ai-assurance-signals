@@ -1,0 +1,71 @@
+{
+  "id": "df8f12302a5b421a",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/offering-zero-data-retention-for-frontier-models",
+  "title": "Offering Zero Data Retention for frontier models",
+  "publishedAt": "2026-08-19T19:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:40.297Z",
+  "status": "summarised",
+  "headline": "OpenAI introduces Private Safety Processing for zero data retention",
+  "summary": "OpenAI is previewing Private Safety Processing to enable zero data retention for capable frontier models while identifying multi-interaction risks. The system uses automated protections across related interactions without giving OpenAI personnel access to underlying content. Customers retain control over data storage and encryption keys, receiving narrow safety signals when risks are flagged.",
+  "why_it_matters": "Organisations handling sensitive financial, health, or proprietary records can maintain strict data privacy commitments and meet regulatory obligations while utilising advanced frontier AI models.",
+  "quotes": [
+    {
+      "text": "Zero Data Retention gives eligible API customers a clear promise: OpenAI does not retain their prompts or model responses after a request is processed.",
+      "supports": "summary"
+    },
+    {
+      "text": "Protecting that information is essential to meeting regulatory obligations, maintaining customer trust, and preserving their competitive advantage.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Today, we’re previewing Private Safety Processing, which is designed to identify patterns across related interactions without giving OpenAI personnel access to the underlying content.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-22",
+      "what": "Update on rolling out Private Safety Processing to API customers",
+      "quote": "Update on September 22, 2026: We are rolling out Private Safety Processing to API customers, with access expanding in phases."
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces technical privacy and safety processing options for enterprise API users, supporting data governance compliance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "b15c6d5b4b7c0ddc8989b467de2f2170e085bc13e58831d6aef9af8b7a664e2a",
+    "textChars": 5556,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:15:20.690Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "b372e3a2f08a4a7f",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/rare-disease-research-grants",
+  "title": "AI for Science rare disease research grants",
+  "publishedAt": "2026-07-20T00:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:39.559Z",
+  "status": "summarised",
+  "headline": "Anthropic launches AI for Science rare disease research grant program",
+  "summary": "Anthropic has introduced a thematic grant program for its AI for Science initiative, providing API credits for researchers and biotechs focused on rare genetic diseases. The program supports projects in basic science and clinical development, aiming to leverage AI for tasks like mechanistic discovery, regulatory documentation, and biomarker identification. Grantees are encouraged to collaborate with existing partners like the Monarch Initiative to improve data interoperability and scientific discovery.",
+  "why_it_matters": "The program highlights the role of AI in accelerating complex, data-constrained scientific workflows while explicitly acknowledging the need for rigorous evaluation and honest accounting of model limitations in high-stakes medical research.",
+  "quotes": [
+    {
+      "text": "Today, we are sharing a focused call for applications centered specifically on rare genetic diseases. Accepted applicants will receive up to $50,000 in Claude credits over six months",
+      "supports": "summary"
+    },
+    {
+      "text": "We also want to be honest about AI’s limitations in this space. Although Claude may help shorten therapeutic development timelines and curate biological data more efficiently than human teams alone, it cannot help in areas where the data is too paltry or too poorly organized for agents to reach.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-02",
+      "what": "Application deadline",
+      "quote": "We will be accepting applications through August 2, 2026 at 11:59 PM PST."
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The program provides a framework for applying AI to high-stakes scientific research, including specific guidance on model evaluation and regulatory documentation.",
+    "is_consultation": false,
+    "closing_date": "2026-08-02",
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": "We will be accepting applications through August 2, 2026 at 11:59 PM PST."
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "367666b9dace44f7fc8607525605cd62d892325bbc87a032eca6fbecf4bb0c35",
+    "textChars": 10131,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:15:38.775Z",
+    "attempts": 1
+  }
+}

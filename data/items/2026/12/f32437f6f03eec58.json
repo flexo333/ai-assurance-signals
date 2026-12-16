@@ -1,0 +1,58 @@
+{
+  "id": "f32437f6f03eec58",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+  "title": "Lyria 4: Evolving music generation into co-production",
+  "publishedAt": "2026-12-15T18:01:30.000Z",
+  "fetchedAt": "2026-12-16T09:01:33.157Z",
+  "status": "summarised",
+  "headline": "Google DeepMind introduces Lyria 4 with SynthID watermarking and safeguards",
+  "summary": "Google DeepMind has announced Lyria 4, a new music generation model featuring structured song planning, audio reference inputs, and precise section and stem editing. The model includes safety measures such as prompt filters, artist name protections, and an imperceptible SynthID audio watermark for transparency. It is rolling out across Google Flow Music, the Gemini API, Google AI Studio, the Gemini app, and YouTube.",
+  "why_it_matters": "Organisations deploying generative audio tools must implement robust provenance mechanisms like audio watermarking and clear usage policies to manage intellectual property and transparency risks.",
+  "quotes": [
+    {
+      "text": "Every generated or edited track carries an imperceptible SynthID audio watermark to support transparency, which anyone can check using audio verification in the Gemini app or at our SynthID detection portal , and we continue to support interoperable provenance standards across the ecosystem.",
+      "supports": "summary"
+    },
+    {
+      "text": "Additionally, we employ filters to check outputs against existing content and users must adhere to the Terms of Service and Gen AI prohibited use policies, which prohibit violating others' intellectual property and privacy rights.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces technical and policy safeguards for a major frontier music model, including watermarking and copyright filters.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1509abe352735d9764089ec41545178ae5e404a06f51a9cc9bbf6b1755a0fe3a",
+    "textChars": 7825,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:12:38.834Z",
+    "attempts": 1
+  }
+}

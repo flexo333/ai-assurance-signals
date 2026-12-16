@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-04T20:49:16.000Z",
   "fetchedAt": "2026-12-05T02:07:44.085Z",
   "status": "summarised",
-  "headline": "Federal agencies must accelerate patching and scanning after AI breach",
-  "summary": "Federal agencies are required to scan systems more frequently and patch vulnerabilities within hours following the OpenAI Medicare breach. The updated cybersecurity rules respond to growing use of AI-enabled offensive security tools by nation states, which increases exploitation risks and shortens response times.",
-  "why_it_matters": "Organisations must tighten their vulnerability management and incident response windows as the deployment of AI-enabled offensive tooling by threat actors accelerates the speed of attacks.",
+  "headline": "Federal agencies mandated to accelerate security patching following AI-linked breach",
+  "summary": "The Australian government has updated its cybersecurity manual to require federal agencies to scan systems more frequently and patch vulnerabilities within hours. This policy shift follows a security breach involving OpenAI and Medicare. The update addresses the increasing use of AI-enabled offensive security tools by nation-state actors.",
+  "why_it_matters": "The mandate for rapid patching highlights a critical shift in government expectations for operational resilience and vulnerability management in the face of AI-accelerated cyber threats.",
   "quotes": [
     {
       "text": "Federal agencies will be required to scan their systems more often and patch vulnerabilities within hours under the first update to the government’s cybersecurity manual since the OpenAI Medicare breach.",
@@ -27,30 +27,34 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "Mandates faster vulnerability scanning and patching for federal agencies in direct response to an AI-related security breach, reflecting a significant tightening of government cybersecurity standards.",
+    "significance_reason": "Direct government mandate for federal agencies to adopt accelerated vulnerability management in response to AI-enabled threats.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2"
+      "2.2",
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "e740960714d866b9431554346b781c55b87f6ae3e23036ce722dbfac084058b3",
     "textChars": 674,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:08:36.462Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:08:05.322Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

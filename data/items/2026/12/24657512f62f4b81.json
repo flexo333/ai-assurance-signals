@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-07T10:31:47.942Z",
   "fetchedAt": "2026-12-08T06:35:58.019Z",
   "status": "summarised",
-  "headline": "DoorDash confirms attackers used AI tools in customer data breach",
-  "summary": "Delivery giant DoorDash disclosed that unauthorised actors used AI tools to access user information, including names, email addresses, phone numbers, and delivery addresses in Australia, the US, Canada, and New Zealand. The company stated it discovered the breach in November, shut down the access, and patched affected systems. DoorDash reported that no full bank account details, payment card information, or passwords were compromised.",
-  "why_it_matters": "Organisations must recognise that the rise of AI-assisted cyber attacks changes the economics of threat execution, requiring defenders to adopt continuous exposure management and automated vulnerability patching before threat actors exploit gaps at machine speed.",
+  "headline": "DoorDash reports customer data breach involving AI-assisted unauthorised access",
+  "summary": "DoorDash has disclosed that unauthorised actors used AI tools to access user information, including names, email addresses, phone numbers, and delivery addresses. The breach affected customers across Australia, New Zealand, the US, and Canada between 22 October and 25 November 2026. The company stated it has patched the affected systems and is investigating the incident.",
+  "why_it_matters": "The use of AI in cyberattacks highlights the need for organisations to move beyond static security measures and adopt continuous exposure management to defend against automated, machine-speed threats.",
   "quotes": [
     {
-      "text": "In November, we discovered that unauthorised actors used AI tools to gain access to information about our users. We shut down the unauthorised access, launched an investigation, and quickly patched the affected systems",
+      "text": "In November, we discovered that unauthorised actors used AI tools to gain access to information about our users. We shut down the unauthorised access, launched an investigation, and quickly patched the affected systems,",
       "supports": "summary"
     },
     {
-      "text": "DoorDash's line that AI is changing how attacks happen is right. I'd just like the companies holding our data to show us how they're changing too, with more detail and fewer statements that end with \"stay vigilant\".",
+      "text": "TrendAI Field CISO ANZ, Andrew Philp , told Cyber Daily the DoorDash disclosure \"is another sign that AI has changed the economics of attack.\" He argued organisations need continuous exposure management, with defenders using AI to find and close their own gaps before attackers do.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,36 @@
   "classification": {
     "item_kind": "incident",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ",
+      "US"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Highlights an operational cyber security incident where threat actors explicitly used AI tools to breach customer data across multiple jurisdictions including Australia, illustrating evolving AI-driven threat vectors.",
+    "significance_reason": "The incident highlights the emerging operational risk of AI-assisted cyberattacks targeting consumer data, impacting Australian users.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
       "2.2",
-      "4.3"
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "78a4af17271e145505c10e2e51eaf56a0fecb5d8475c3a0408ca6fe2f57e95cc",
     "textChars": 14250,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:40:03.941Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:06:29.921Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

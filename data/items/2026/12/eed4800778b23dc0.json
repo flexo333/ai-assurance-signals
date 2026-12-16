@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-08T16:26:53.000Z",
   "fetchedAt": "2026-12-09T04:20:51.585Z",
   "status": "summarised",
-  "headline": "Accountability and Regulation Risks of AI Investment Advice in Canada",
-  "summary": "General-purpose AI chatbots can generate stock and investment recommendations without assessing a user's financial circumstances or carrying the legal obligations of human advisers. Canadian securities regulators require firms using AI to inform clients of risks and maintain accountability for regulated services. However, consumers turning to unvetted AI tools face gaps in legal recourse, dispute resolution limits, and risks from unauthorized AI trading agents.",
-  "why_it_matters": "Financial institutions and advisory firms deploying AI must ensure strict compliance with suitability obligations and clear accountability frameworks, as unvetted AI tools lack regulatory protections.",
+  "headline": "Liability and regulation gaps in AI-generated financial advice",
+  "summary": "General-purpose AI chatbots can generate investment recommendations without conducting mandatory suitability assessments required of registered financial advisers. Unlike regulated entities where firms remain accountable for advice and disclosures, retail users relying directly on AI face significant gaps in legal protection and dispute resolution. Financial institutions and major banks are also blocking or limiting personal AI agents on their platforms due to security and unauthorized transaction risks.",
+  "why_it_matters": "Organisations deploying AI in financial services must ensure clear accountability, strict suitability controls, and transparent risk disclosures to align with regulatory expectations.",
   "quotes": [
     {
       "text": "AI tools can promise personalized recommendations, but they don’t necessarily come with the same regulatory obligations or investor protections as professional advice.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "CA"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides valuable comparative analysis on financial sector AI regulation and accountability risks, though focused on the Canadian market.",
+    "significance_reason": "Provides valuable comparative commentary on regulatory gaps, accountability, and banking restrictions surrounding AI-driven financial advice in Canada.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "3.1",
-      "5.1",
-      "5.2"
+      "4.3",
+      "5.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "ecf7c264ca566932b4448a635dfeccd3d582ecd6800d4f93208bb259d9582faf",
     "textChars": 7737,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:23:11.877Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:04:33.015Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

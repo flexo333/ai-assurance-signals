@@ -12,44 +12,52 @@
   "status": "headline-only",
   "reason": "grounding-failed",
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Highlights coordination efforts and technical metric proposals among leading frontier labs to slow and govern runaway model scaling.",
+    "significance_reason": "Represents a significant shift in frontier lab strategy toward shared, measurable safety thresholds, which may influence future global AI governance standards.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "6.4",
-      "6.5",
-      "7.1"
+      "7.2",
+      "7.3"
     ]
   },
   "grounding": [
     {
-      "found": true,
+      "found": false,
+      "reason": "not-in-source",
       "supports": "summary"
     },
     {
-      "found": false,
-      "reason": "not-in-source",
+      "found": true,
       "supports": "why_it_matters"
+    },
+    {
+      "found": true,
+      "supports": "summary"
     }
   ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "8dc73d9b4ade1e096ce80eee63933daa0e112146839f19fc392ca2c72ed67294",
-    "textChars": 14135,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7054f3fab1c603582a74df3de70bb1c14ef504bda03bb3c3430dfb58b70bdcc9",
+    "textChars": 14109,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:39:51.555Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:06:20.922Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

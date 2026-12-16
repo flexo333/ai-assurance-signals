@@ -10,23 +10,32 @@
   "publishedAt": "2026-12-04T04:59:57.137Z",
   "fetchedAt": "2026-12-05T02:07:45.510Z",
   "status": "summarised",
-  "headline": "NSA and Tech Giants Warn AI Accelerates Cryptographic Risks",
-  "summary": "The US National Security Agency and major technology companies have issued urgent warnings that frontier AI models are accelerating the analysis of current cryptography. Experts suggest organisations must plan for post-AI cryptography alongside post-quantum standards. Australian bodies, including the Australian Signals Directorate and AISA, emphasise the urgency of transitioning to quantum-resistant cryptography.",
-  "why_it_matters": "Australian organisations must accelerate cryptographic asset inventories and transition plans in line with ASD milestones to address AI-driven cryptanalytic threats to sensitive systems.",
+  "headline": "NSA and Tech Giants Urge Accelerated Post-Quantum Cryptography Migration Due to AI Risks",
+  "summary": "The US National Security Agency has issued an urgent advisory for network operators to accelerate the transition to post-quantum cryptography following disclosures from frontier AI labs. Industry experts and the NSA warn that AI models are accelerating the analysis of current cryptographic systems, shortening the timeline for potential vulnerabilities. Major technology companies have joined the call to migrate to NIST-approved post-quantum standards to mitigate risks from AI-assisted cryptanalysis.",
+  "why_it_matters": "Australian organisations must prioritise cryptographic agility and inventory management to meet the Australian Signals Directorate's 2030 transition deadline, as AI-driven advancements in cryptanalysis necessitate faster migration cycles than previously anticipated.",
   "quotes": [
     {
-      "text": "The US National Security Agency (NSA) has told the owners, operators and vendors of America's most sensitive networks to \"immediately accelerate the transition to post-quantum cryptography (PQC).\"",
+      "text": "The immediate concern is classical. Frontier AI models are accelerating the analysis of the cryptographic systems we use today, and that changes the risk.",
       "supports": "summary"
     },
     {
-      "text": "The Australian Information Security Association (AISA) made the same point today, calling on boards and executives to prioritise transition planning in line with ASD's end-of-2026 deadline.",
+      "text": "Organisations need crypto-agility so they can change algorithms, keys and certificates quickly if the security landscape changes again.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "The NSA announcement points to a meaningful weakening in at least some of the cryptography we rely on today, and that is different from anything we've seen disclosed before",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "UK"
+    ],
     "theme": "regulator-guidance",
     "audiences": [
       "boards",
@@ -35,24 +44,25 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "Directly impacts security and compliance timelines for Australian government and critical infrastructure organisations under ASD directives.",
+    "significance_reason": "The guidance directly impacts the implementation of critical security infrastructure and aligns with Australian Signals Directorate mandates for cryptographic transition.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.4",
+      "6.5",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a5a032d4ede2564a066320901d4a336e57fb89e672285a9caf833bc6e1e438bb",
     "textChars": 19997,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:10:24.870Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:09:12.457Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

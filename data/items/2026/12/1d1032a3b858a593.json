@@ -11,29 +11,32 @@
   "publishedAt": "2026-12-04T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:45.912Z",
   "status": "summarised",
-  "headline": "APRA and ASIC discuss frontier AI and cyber resilience with superannuation CEOs",
-  "summary": "APRA and ASIC held joint roundtables with superannuation CEOs in October 2026 to discuss geopolitical risk, cyber threats, and frontier AI. The regulators and industry leaders examined the need for continuous monitoring of AI use and the governance of third-party technology integrations. Participants emphasised that trustees must move beyond simple policy existence to verify how AI outputs are checked against business rules and member obligations.",
-  "why_it_matters": "For Australian superannuation trustees, the regulators' focus signals an expectation for active oversight of AI-driven operational risks and third-party dependencies, requiring trustees to possess the internal technical capability to effectively challenge outsourced AI processes.",
+  "headline": "APRA and ASIC Discuss Frontier AI and Cyber Risks with Super CEOs",
+  "summary": "APRA and ASIC hosted joint roundtables with superannuation CEOs covering geopolitical preparedness, cyber risk, frontier artificial intelligence, and proposed changes to Prudential Standard SPS 530. Discussions highlighted how AI accelerates cyber threats while offering new monitoring tools, and stressed the need for trustees to govern practical AI use, output verification, and third-party integrations. Participants also addressed systemic vendor concentration and supported greater cross-industry collaboration on technology resilience.",
+  "why_it_matters": "Australian superannuation trustees must move beyond static AI policies to actively oversee operational AI deployment, verify outputs against member obligations, and manage complex third-party technology dependencies.",
   "quotes": [
     {
-      "text": "Trustees discussed moving beyond whether an AI policy exists to understanding how AI is used in practice, how outputs are checked against business rules and member obligations, and how third-party integrations are governed.",
+      "text": "The discussion emphasised that strong cyber fundamentals remain essential, but periodic reviews may not suffice in a rapidly changing environment. More continuous approaches to threat monitoring, control testing and the assessment of technology providers were viewed as increasingly important.",
       "supports": "summary"
     },
     {
-      "text": "the central issue is whether trustees have the information, expertise and evidence required to oversee outsourced activities effectively.",
+      "text": "Trustees discussed moving beyond whether an AI policy exists to understanding how AI is used in practice, how outputs are checked against business rules and member obligations, and how third-party integrations are governed.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-10-28",
-      "what": "Second Superannuation CEO Roundtable",
-      "quote": "APRA and ASIC recently hosted two joint Superannuation CEO Roundtables on 22 and 28 October 2026"
+      "what": "Superannuation CEO Roundtable",
+      "quote": "APRA and ASIC recently hosted two joint Superannuation CEO Roundtables on 22 and 28 October 2026, attended by superannuation chief executive officers representing a broad cross-section of the industry (see Appendix I for attendees)."
     }
   ],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -42,24 +45,24 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "The joint engagement by APRA and ASIC indicates a heightened regulatory focus on AI governance and third-party risk management within the Australian superannuation sector.",
+    "significance_reason": "Joint regulatory focus from APRA and ASIC on frontier AI, operational resilience, and third-party risk management for Australian superannuation funds.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.5",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "27c98f37eae26f17531782ee1c4914ecf9db63d40064b37f0524b30b21dc0b6c",
     "textChars": 9150,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:11:18.667Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:09:42.213Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

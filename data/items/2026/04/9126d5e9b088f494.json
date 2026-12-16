@@ -11,9 +11,9 @@
   "publishedAt": "2026-04-01T00:00:00.000Z",
   "fetchedAt": "2026-11-25T23:33:58.121Z",
   "status": "summarised",
-  "headline": "Westpac deploys AI co-pilots to 35,000 staff in wide experiment",
-  "summary": "Westpac has provided all 35,000 employees with access to Microsoft Copilot to encourage experimentation and lift productivity. CEO Anthony Miller emphasised that while banking license standards remain high, the tool challenges staff to rethink traditional workflows. The rollout serves as a workplace-wide experiment to drive consistent service and faster outcomes for customers.",
-  "why_it_matters": "For Australian financial institutions, broad internal AI deployments require balancing high regulatory standards with cultural shifts toward experimentation and openness.",
+  "headline": "Westpac deploys Microsoft Copilot to 35,000 employees",
+  "summary": "Westpac has provided Microsoft Copilot access to its entire workforce of 35,000 employees. CEO Anthony Miller describes the rollout as a workplace experiment intended to improve productivity and service consistency. The bank emphasises that the deployment must align with the high standards required by its banking licence.",
+  "why_it_matters": "For regulated financial institutions, large-scale AI deployments require balancing broad staff experimentation with the strict operational and safety standards mandated by a banking licence.",
   "quotes": [
     {
       "text": "Westpac has given all 35,000 employees access to Microsoft Copilot, a move CEO Anthony Miller frames as a bet on people rather than software.",
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,21 +38,24 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "A major Australian retail bank deploying a productivity AI tool to its entire 35,000-person workforce, highlighting governance considerations in a regulated institution.",
+    "significance": 2,
+    "significance_reason": "Represents a major enterprise-wide deployment of generative AI within a systemically important Australian financial institution.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "d7d91292175ffa8bf798c74905b08f9852922a2db5fdf775c8d4b0f18108ee10",
     "textChars": 2097,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:37:11.803Z",
+    "analysedAt": "2026-12-16T09:03:25.628Z",
     "attempts": 1,
-    "via": "seed-url"
+    "via": "recheck"
   }
 }

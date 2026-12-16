@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-04T13:24:07.823Z",
   "fetchedAt": "2026-12-05T02:07:42.389Z",
   "status": "summarised",
-  "headline": "AI and post-quantum cryptography warnings raise Canadian compliance questions",
-  "summary": "Major technology companies recently called for an accelerated transition to post-quantum cryptography following U.S. government disclosures that AI advances had produced cryptographic discoveries. While not an immediate emergency, Canadian authorities and privacy experts note that this development impacts expectations around reasonable cybersecurity safeguards under emerging federal privacy legislation such as Bill C-36. Organisations are advised to inventory vulnerable cryptography, assess suppliers, and establish documented migration plans.",
-  "why_it_matters": "As AI advances accelerate technological threats, Canadian organisations must review whether their security measures and compliance frameworks keep pace with evolving cryptographic vulnerabilities to avoid substantial financial penalties.",
+  "headline": "AI-driven cryptographic threats and the evolution of reasonable security standards",
+  "summary": "Major technology companies have called for an accelerated transition to post-quantum cryptography following U.S. government disclosures regarding AI-driven mathematical discoveries. While these advances do not present an immediate threat, they highlight the need for organizations to begin long-term planning for quantum-resistant systems. Canadian authorities are urging a risk-based transition, prompting questions about whether existing privacy laws and certification programs are sufficient to address these evolving technological risks.",
+  "why_it_matters": "As AI-accelerated threats evolve, organisations must reassess whether their current security measures meet the legal standard of 'reasonable' protection, particularly as regulators may increasingly view failure to prepare for long-term cryptographic risks as a compliance deficiency.",
   "quotes": [
     {
-      "text": "New warnings about AI and encryption raise a difficult question for Canadian businesses: what does reasonable cybersecurity require as threats evolve, and is Bill C-36 ready?",
+      "text": "The announcement followed a U.S. government disclosure that advances in AI had produced mathematical discoveries affecting some cryptographic systems.",
       "supports": "summary"
     },
     {
-      "text": "A new threat warning doesn't necessarily require immediate deployment of new security measures, but it may change what reasonable preparation demands.",
+      "text": "The demands of reasonable security change with what we know, what precautions are available, and how long they take to implement.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,19 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "CA",
+      "US",
+      "INTL"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance"
     ],
-    "au_relevance": 0,
-    "significance": 2,
-    "significance_reason": "Discusses general legal and security implications of AI-accelerated cryptographic threats for privacy compliance, without establishing new direct binding regulation.",
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights the intersection of AI-accelerated security threats and the legal interpretation of 'reasonable' cybersecurity safeguards, which is a critical governance consideration.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +49,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "09569ecac31650a720f920ac623cc19ebe51efc467c593d1afeffee7dd210efe",
     "textChars": 14366,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:09:34.641Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:08:44.486Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

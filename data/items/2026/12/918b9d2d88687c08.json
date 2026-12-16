@@ -9,47 +9,54 @@
   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
   "publishedAt": "2026-12-07T18:28:21.000Z",
   "fetchedAt": "2026-12-08T06:35:58.200Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "AI-driven cryptographic breakthroughs highlight communication and trust challenges",
+  "summary": "Anthropic and OpenAI recently reported findings regarding potential weaknesses in cryptographic systems, prompting cybersecurity warnings from US government agencies including the NSA. While the companies stated these mathematical vulnerabilities are not an immediate threat, they have accelerated their transition timelines to stronger encryption standards. The incident highlighted significant difficulties in public communication and coordination between AI labs, government bodies, and the cybersecurity industry.",
+  "why_it_matters": "The incident demonstrates that AI-driven discoveries in critical infrastructure security require transparent, coordinated communication strategies to prevent public panic and ensure that organisations can distinguish between theoretical risks and immediate operational threats.",
+  "quotes": [
+    {
+      "text": "The companies, as well as Cloudflare, nonetheless announced they’d move up their target dates for switching to stronger encryption from a few years from now to as soon as early 2027.",
+      "supports": "summary"
+    },
+    {
+      "text": "But our ability to distinguish the genuinely alarming ones from the benign ones seems to be getting worse.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "incident",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Highlights critical vulnerabilities in communication and trust during AI-driven technical security incidents affecting core infrastructure.",
+    "significance_reason": "The event highlights systemic risks in critical infrastructure and the challenges of managing public and industry trust during AI-driven security disclosures.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
       "3.1",
       "6.5"
-    ]
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "too-long",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "acf9644f2e3de543961efd0ed19b44c64f70571fab0aac070ed14efa9b8932e2",
-    "textChars": 4622,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "59c229de9dc06320a6639e8b9aa4d299f09e09f1b8a0b58f1009839d211bd19d",
+    "textChars": 4625,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:39:18.047Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:06:02.028Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

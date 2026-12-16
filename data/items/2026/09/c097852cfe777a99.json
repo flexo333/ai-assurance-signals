@@ -11,11 +11,11 @@
   "fetchedAt": "2026-11-29T00:53:07.600Z",
   "status": "summarised",
   "headline": "Proposed Digital Duty of Care Model for Australian Online Safety",
-  "summary": "The Australian Government is considering a new systems-based regulatory model that mandates a duty of care for online services to proactively manage user safety risks. This proposal aims to address harms from service design features, including algorithms, recommender systems, and AI-enabled technologies like deepfakes. The framework would require services to implement risk assessments, mitigation strategies, and transparency reporting, shifting the focus from reactive content removal to preventative risk management.",
-  "why_it_matters": "Organisations will need to integrate AI risk management and safety-by-design principles into their operations to meet new due diligence obligations, moving beyond existing content-based compliance frameworks.",
+  "summary": "The Australian government is proposing a new systems-based regulatory model for online safety, shifting from reactive content removal to a proactive duty of care. This framework requires service providers to manage risks associated with service design, including algorithms, recommender systems, and AI-enabled technologies like deepfakes. The proposal includes due diligence obligations, transparency reporting for high-risk services, and enhanced enforcement powers for the eSafety Commissioner.",
+  "why_it_matters": "Organisations operating in Australia will need to integrate AI risk management and safety-by-design principles into their core operations to comply with the proposed duty of care and avoid potential regulatory enforcement.",
   "quotes": [
     {
-      "text": "The Review further found that a duty of care would provide a more effective mechanism to address a growing range of harms not explicitly captured under the Act. This includes address risks associated with service design features such as algorithms and recommender systems that can amplify harmful content, as well as AI‑enabled technologies, including those used to create deepfakes.",
+      "text": "The Review concluded that this approach is the only way to achieve meaningful and sustained improvements in online safety, and recommended Australia adopt an overarching duty of care, supported by due diligence obligations, requiring services to prevent foreseeable harms arising from their products and services.",
       "supports": "summary"
     },
     {
@@ -33,6 +33,9 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -40,20 +43,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 4,
-    "significance_reason": "Represents a major shift in Australian regulatory philosophy towards a systems-based duty of care for digital services, directly impacting AI governance and risk management requirements.",
+    "significance": 5,
+    "significance_reason": "This represents a major shift in Australian regulatory philosophy toward a systems-based duty of care for digital services, directly impacting how AI-enabled features must be governed.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "1.2",
+      "3.1",
+      "4.1"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "68df0d1fb3651fc73e919ad8c7aaeaa14b22b8a52a9b638320cb8a5f6efc8979",
     "textChars": 8319,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:01:07.408Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:02:25.663Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

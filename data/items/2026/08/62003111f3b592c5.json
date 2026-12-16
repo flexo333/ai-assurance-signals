@@ -1,0 +1,60 @@
+{
+  "id": "62003111f3b592c5",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-influence-campaign-russia",
+  "title": "Disrupting a new covert influence campaign from Russia",
+  "publishedAt": "2026-08-25T00:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:39.558Z",
+  "status": "summarised",
+  "headline": "OpenAI disrupts covert influence campaign from Russia using ChatGPT",
+  "summary": "OpenAI banned a cluster of ChatGPT accounts originating in Russia that were used to generate social media comments and promotional material for a fake expert community. The elaborate covert campaign, named the International Burke Institute, promoted pro-Russian narratives and a sovereignty index while attempting to mask its origin. Although the campaign achieved limited audience reach, it demonstrated how threat actors use AI as a supporting tool to manufacture authority and obscure the sources of misinformation.",
+  "why_it_matters": "Organisations assuring AI deployment must recognise that threat actors leverage generative AI models as supporting tools within broader campaigns to manufacture false authority and obscure malicious origins.",
+  "quotes": [
+    {
+      "text": "We recently banned a cluster of ChatGPT accounts originating in Russia that were being used to promote the International Burke Institute (IBI), a self-described “expert community” based in Israel.",
+      "supports": "summary"
+    },
+    {
+      "text": "This illustrates how influence actors can use AI as a supporting tool within a broader effort to manufacture authority, obscure the source of favored narratives, and establish assets that could be scaled over time.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US",
+      "EU"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Details a sophisticated, multi-platform covert influence operation leveraging AI to manufacture fake institutional authority and spread geopolitical disinformation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "f44e3585e00f637628150b691e032fbb62545e867f7a5db150b80de5d7dec39a",
+    "textChars": 10190,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:14:48.658Z",
+    "attempts": 1
+  }
+}

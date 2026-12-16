@@ -1,0 +1,63 @@
+{
+  "id": "415659335ad1c859",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/what-australias-2027-ai-standards-must-fix",
+  "title": "What Australia's 2027 AI standards must fix",
+  "publishedAt": "2026-12-16T03:59:51.999Z",
+  "fetchedAt": "2026-12-16T09:01:28.616Z",
+  "status": "summarised",
+  "headline": "Opinion: Three priorities for Australia's 2027 AI standards",
+  "summary": "An industry security expert argues that Australia's anticipated 2027 AI standards must address three critical areas: establishing accountability and registration for every AI agent, extending security obligations down the AI supply chain, and mandating out-of-band verification for identity checks. The piece warns that recent regional cyberattacks highlight major vulnerabilities in how organisations manage agent privileges, vendor data access, and social engineering.",
+  "why_it_matters": "Organisations should immediately inventory their AI agents, audit top suppliers, and tighten service desk verification processes ahead of formal 2027 regulatory requirements.",
+  "quotes": [
+    {
+      "text": "Australia is expected to legislate AI standards in 2027, and there are three key elements it needs to address.",
+      "supports": "summary"
+    },
+    {
+      "text": "None of this needs to wait for 2027, though. Organisations can inventory their agents, call their top ten suppliers, and tighten their service desk processes before Christmas.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "SG",
+      "JP"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides expert commentary on upcoming Australian AI legislation and practical risk management steps for agentic AI and supply chains.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "d6f45f3e63e13eb45f384096444c15c944e459d3116967e48ede2f32ca315e44",
+    "textChars": 3924,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:11:06.939Z",
+    "attempts": 2
+  }
+}

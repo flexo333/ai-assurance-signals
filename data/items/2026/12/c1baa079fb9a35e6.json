@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-08T23:04:04.000Z",
   "fetchedAt": "2026-12-09T04:20:56.144Z",
   "status": "summarised",
-  "headline": "ARC Linkage funding for study on AI's impact on Australian music industries",
-  "summary": "The ARC Centre of Excellence for Automated Decision-Making and Society has secured Australian Government funding to examine how AI affects music creation and valuation. The research project will collaborate with industry and government partners to identify necessary reforms for a sustainable Australian music ecosystem.",
-  "why_it_matters": "Organisations examining AI deployment in creative sectors can look to this Australian-led research partnership for insights into policy reforms and industry-specific governance.",
+  "headline": "ARC Linkage project examines AI impact on Australian music industries",
+  "summary": "The ARC Centre of Excellence for Automated Decision-Making and Society has secured Australian Government funding to examine how AI is transforming the music industry. The research project will investigate the creation, valuation, and support of music in the age of AI. It will also identify necessary reforms in collaboration with seven industry and government partners.",
+  "why_it_matters": "This initiative directly informs Australian policy and legal reforms regarding AI and creative works through a collaborative partnership between researchers, government bodies, and industry groups like APRA AMCOS.",
   "quotes": [
     {
       "text": "The project will investigate how AI is changing the ways music is made, valued and supported, and identify reforms to help ensure a fair and sustainable future for Australia’s music ecosystem.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "risk-compliance",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "A national research initiative examining AI impacts and policy reforms in the Australian creative sector, involving key industry partners and government bodies.",
+    "significance_reason": "Provides academic and policy research relevant to the Australian creative sector and AI law reforms, though it is not a binding regulation or standard.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "7a221b90e91d3814ddf39e1a224fa6f70e59ad10bac1bd962dc59992a7d52a17",
     "textChars": 935,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:22:30.049Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:04:04.732Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,16 +10,16 @@
   "publishedAt": "2026-08-31T00:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:09.804Z",
   "status": "summarised",
-  "headline": "Australian Government releases Exposure Draft legislation for privacy law reform",
-  "summary": "The Australian Government has released an Exposure Draft of the Privacy Amendment (Personal Data Protection) Bill 2026 for public consultation. The proposed reforms aim to modernise the Privacy Act 1988 to address risks from emerging technologies, including artificial intelligence and wearable devices. The government is seeking feedback on the practical operation of these measures to inform final legislative changes.",
-  "why_it_matters": "Organisations must prepare for potential updates to the Privacy Act that specifically target risks associated with AI, which will necessitate adjustments to data governance and AI compliance frameworks.",
+  "headline": "Australian Government releases Exposure Draft legislation for Privacy Act reform",
+  "summary": "The Australian Government has released an Exposure Draft of the Privacy Amendment (Personal Data Protection) Bill 2026 for public consultation. The proposed reforms aim to modernise the Privacy Act 1988 to address risks associated with new technologies, including artificial intelligence. The department intends to use AI tools to assist in the analysis of submissions received during the consultation process.",
+  "why_it_matters": "Organisations must prepare for potential changes to the Privacy Act that specifically address AI-related risks, while also noting that the government is adopting AI tools for regulatory consultation analysis.",
   "quotes": [
     {
       "text": "The reforms will bolster privacy protections for Australians and help tackle emerging risks from new technologies, including artificial intelligence and wearable devices such as smart glasses.",
       "supports": "summary"
     },
     {
-      "text": "We are seeking feedback on how the measures in the Bill might operate in practice.",
+      "text": "We may use your personal information to consult with you, including to contact you if we have questions about your feedback, or would like to gain further information to: analyse submissions, including using AI tools, received through the consultation process",
       "supports": "why_it_matters"
     }
   ],
@@ -33,6 +33,9 @@
   "classification": {
     "item_kind": "consultation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -41,19 +44,24 @@
     ],
     "au_relevance": 3,
     "significance": 5,
-    "significance_reason": "This is a major legislative reform process directly impacting the national privacy framework governing AI and data handling.",
+    "significance_reason": "This is a major legislative reform process to update Australia's primary privacy framework to address AI and other emerging technologies.",
     "is_consultation": true,
     "closing_date": "2026-09-18",
+    "risks": [
+      "2.1",
+      "6.5"
+    ],
     "closing_date_quote": "Please ensure submissions are uploaded by Friday 18 September 2026."
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
-    "sourceSha256": "6a5e05f652a32069dbefd80a70ccfdf1627d20ed54b14812fcb8a84e90dd5d1a",
-    "textChars": 6738,
+    "promptVersion": 5,
+    "sourceSha256": "06a8444c78ddb7e2e3a2bd9b3084dd81061307277af70f3754885990d72925cc",
+    "textChars": 6225,
     "textSource": "article",
-    "extractMethod": "citizen-space-v2.4",
-    "analysedAt": "2026-11-29T01:02:32.168Z",
-    "attempts": 1
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:03:16.080Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

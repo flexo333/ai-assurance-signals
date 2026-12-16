@@ -10,29 +10,32 @@
   "publishedAt": "2026-12-08T09:57:15.000Z",
   "fetchedAt": "2026-12-09T04:20:53.365Z",
   "status": "summarised",
-  "headline": "Banks and startups join federal AI accelerator program",
-  "summary": "Twelve Australian artificial intelligence startups have been selected for a federally funded accelerator program intended to encourage major Australian banks to adopt homegrown technology. The initial cohort features ASX-listed SCX.ai and the AI governance startup Aigentsphere, co-founded by former Optus executive Kelly Bayer Rosmarin.",
-  "why_it_matters": "Australian financial institutions and risk professionals should monitor how federally backed accelerator programs drive the adoption of local AI governance and technology startups in highly regulated sectors.",
+  "headline": "Australian banks join federally funded AI accelerator program",
+  "summary": "Twelve Australian AI startups have been selected for a federally funded accelerator program aimed at integrating local AI technology into major banks. The program, known as the Buy Australian AI Partnership, includes participants such as AI governance startup Aigentsphere.",
+  "why_it_matters": "The participation of major banks in a government-backed accelerator signals a shift toward formalising the adoption and integration of local AI governance solutions within the Australian financial sector.",
   "quotes": [
     {
       "text": "Twelve Australian AI startups will take part in a federally funded accelerator program designed to get some of Australia’s biggest banks to dip their toes into homegrown technology.",
       "supports": "summary"
     },
     {
-      "text": "The first intake of companies in the Buy Australian AI Partnership accelerator, announced on Tuesday, includes ASX-listed SCX.ai and Aigentsphere, the AI governance startup co-founded by former Optus boss Kelly Bayer Rosmarin.",
+      "text": "The first intake of companies in the Buy Australian AI Partnership accelerator, announced on Tuesday, includes ASX-listed SCX.ai and Aigentsphere, the AI governance startup",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-12-08",
-      "what": "Announcement of the accelerator program intake",
-      "quote": "8 December 2026"
+      "what": "Announcement of the first intake of companies",
+      "quote": "Posted on 8 December 2026"
     }
   ],
   "classification": {
     "item_kind": "business",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -41,7 +44,7 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Highlights a federal accelerator connecting Australian banks with local AI and governance startups, though operational deployment details remain limited.",
+    "significance_reason": "The program facilitates the entry of local AI governance vendors into the banking sector, though it remains an early-stage accelerator initiative.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -50,13 +53,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "d0c2be66ae4871c8cec2a39032a08d8283cb8ed3e0d0fe5e80eb2b91f251432a",
     "textChars": 678,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:23:53.269Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:05:01.970Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

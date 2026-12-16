@@ -11,9 +11,9 @@
   "publishedAt": "2026-12-06T18:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:42.491Z",
   "status": "summarised",
-  "headline": "Australian banks prepare war plan against AI-amplified solvency rumours",
-  "summary": "The Australian Bankers' Association has developed a war plan to protect lenders from malicious social media campaigns amplified by AI. This initiative aims to defend against false rumours regarding bank solvency.",
-  "why_it_matters": "Australian financial institutions must account for adversarial AI tactics like automated disinformation campaigns when designing operational resilience and incident response frameworks.",
+  "headline": "ABA develops response plan for AI-amplified bank run risks",
+  "summary": "The Australian Banking Association (ABA) has created a contingency plan to defend lenders against malicious social media campaigns. These campaigns, amplified by AI, aim to spread false rumours regarding the solvency of banks.",
+  "why_it_matters": "This initiative highlights the growing operational risk posed by AI-driven disinformation to financial stability, requiring banks to integrate specific defensive strategies into their crisis management frameworks.",
   "quotes": [
     {
       "text": "The ABA has developed a war plan to protect lenders from a malicious social media campaign, amplified by AI, spreading false rumours about bank solvency.",
@@ -28,31 +28,35 @@
   "classification": {
     "item_kind": "other",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Reflects coordinated industry-level defensive planning by Australian banks against AI-driven disinformation risks.",
+    "significance_reason": "Represents a proactive industry-wide response to systemic financial risks posed by AI-enabled disinformation.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "3.1",
-      "4.1"
+      "4.1",
+      "4.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "63b5196a5d6133101d0f94dbf9f0aac7a7ca5b02a7b44006553095dfe27f039f",
     "textChars": 153,
     "textSource": "standfirst",
     "extractMethod": "standfirst",
-    "analysedAt": "2026-12-07T01:33:26.465Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:07:39.956Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

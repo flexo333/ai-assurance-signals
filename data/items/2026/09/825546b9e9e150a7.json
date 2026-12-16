@@ -10,9 +10,9 @@
   "publishedAt": "2026-09-08T14:00:15.000Z",
   "fetchedAt": "2026-11-29T00:53:11.923Z",
   "status": "summarised",
-  "headline": "Google DeepMind releases AlphaGenome Atlas for genomic variant impact prediction",
-  "summary": "Google DeepMind has launched AlphaGenome Atlas, a platform providing predictions for the molecular effects of 9 billion single-nucleotide variants in the human genome. The tool includes the AlphaGenome Variant Impact (AVI) score to help researchers rank genetic variants and interpret their biological functions. The resource is available for academic research via a web portal and API, with commercial access planned for Google Cloud.",
-  "why_it_matters": "The explicit disclaimer that the model is not validated or approved for clinical use highlights the critical importance of distinguishing between research-grade AI tools and those intended for regulated medical decision-making.",
+  "headline": "Google DeepMind Releases AlphaGenome Atlas for Genomic Variant Prediction",
+  "summary": "Google DeepMind has launched AlphaGenome Atlas, a platform providing predictions for the molecular impact of 9 billion single-nucleotide variants in the human genome. The resource includes the AlphaGenome Variant Impact (AVI) score, designed to help researchers rank genetic variants and interpret their biological effects. The tool is intended for academic research and aims to accelerate the understanding of rare diseases and complex genetic traits.",
+  "why_it_matters": "The explicit disclaimer that the model is not validated or approved for clinical use highlights the critical importance of distinguishing between research-grade AI predictions and regulated medical diagnostic tools in healthcare AI governance.",
   "quotes": [
     {
       "text": "Today, we are introducing AlphaGenome Atlas: a platform ( detailed in our paper ) containing predictions for the effects of 9 billion single-nucleotide variants — every single-letter change possible — in the human genome.",
@@ -23,29 +23,43 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-08",
+      "what": "Publication date of the AlphaGenome Atlas announcement",
+      "quote": "September 8, 2026 Science"
+    }
+  ],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "This is a significant scientific research tool release, but it is not a regulatory or governance development for general AI practice.",
+    "significance_reason": "The release provides a significant research tool for genomics, though it is explicitly restricted from clinical use, limiting its immediate regulatory impact on medical practice.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "5b676ce0b61bb541e297bd2a5d7b1c91aeaa71206e64ecbb7aab3440cc35e262",
     "textChars": 13142,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:01:16.423Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:02:34.895Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

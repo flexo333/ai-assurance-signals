@@ -11,9 +11,9 @@
   "publishedAt": "2026-09-14T00:07:39.000Z",
   "fetchedAt": "2026-11-29T00:53:06.587Z",
   "status": "summarised",
-  "headline": "NAB reports on AI adoption trends and internal governance approach in Australia",
-  "summary": "NAB Economics research indicates that AI adoption is increasingly visible in Australian economic data, particularly through software investment and labour market shifts. The report highlights that AI impact is expected to be gradual and uneven across different sectors. NAB notes it is focusing on workforce training and internal governance structures, including the appointment of a Chief AI Officer, to manage the deployment of agentic AI.",
-  "why_it_matters": "The report highlights the operational necessity for financial institutions to balance AI-driven productivity gains with robust governance frameworks and workforce upskilling to maintain customer trust.",
+  "headline": "NAB reports on AI adoption trends and governance in the Australian economy",
+  "summary": "NAB Economics research indicates that AI adoption is increasingly visible in Australian economic data, particularly through software investment and labour market shifts. The report highlights that AI impact is expected to be gradual and uneven across different sectors, with finance and professional services leading in adoption. NAB emphasises the need for workforce training and robust governance to manage the transition and maintain customer trust.",
+  "why_it_matters": "For Australian organisations, the report underscores that managing AI-driven operational change requires a dual focus on building internal AI literacy and maintaining strong governance frameworks to ensure safe deployment.",
   "quotes": [
     {
       "text": "The AI in Australia report (PDF, 750KB) finds adoption is already visible, with software investment accounting for about 10% of total private sector business investment.",
@@ -22,16 +22,15 @@
     {
       "text": "This is exciting, supporting our focus on using AI to deliver faster, simpler and more personalised banking experiences for our customers, while maintaining strong governance and the trust they place in us.",
       "supports": "why_it_matters"
-    },
-    {
-      "text": "We’ve recently appointed a Chief AI Officer and we’re building a dedicated AI science team to accelerate how we apply these technologies.",
-      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "deployment",
+    "item_kind": "other",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -39,20 +38,25 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Provides insight into how a major Australian financial institution is structuring its internal AI governance and workforce strategy in response to broader economic trends.",
+    "significance": 2,
+    "significance_reason": "Provides industry-level data on AI adoption and highlights the governance approach of a major Australian financial institution.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "adf263785fedc1b5e5a1f58af0668794fc373b1253ce43ae99cdc25325094b06",
     "textChars": 4647,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:00:30.536Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:02:02.728Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

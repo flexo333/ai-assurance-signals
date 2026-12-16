@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-04T02:24:38.929Z",
   "fetchedAt": "2026-12-05T02:07:46.011Z",
   "status": "summarised",
-  "headline": "Quality control requirements for AI-generated 3D product models in retail",
-  "summary": "Retailers using AI to generate 3D product models from single photographs must implement rigorous verification processes before publication. The process involves comparing generated assets against source images and inspecting models from multiple angles to identify structural or material inaccuracies. Organisations are advised to treat AI-generated models as reviewable assets rather than definitive sources of product truth.",
-  "why_it_matters": "Retailers must implement human-in-the-loop verification for AI-generated product content to prevent misleading consumers, as AI models may hallucinate structural details or misrepresent product features.",
+  "headline": "Quality-control checks for AI-generated 3D product models",
+  "summary": "Retailers experimenting with AI-generated 3D product models from tools like Tripo must verify generated assets against physical items, CAD data, or confirmed photographs before publication. The article outlines practical checks across multiple viewing angles, focusing on structural details, hidden geometries, and colour accuracy. Generated models should be treated as reviewable digital assets rather than automatic sources of product truth.",
+  "why_it_matters": "Organisations deploying generative AI for e-commerce asset creation must establish robust human review workflows to prevent misleading representations from reaching consumers.",
   "quotes": [
     {
       "text": "Before publishing the result, inspect the model from multiple angles and verify every purchase-relevant detail against confirmed product photographs, measurements, CAD data, or the physical item.",
@@ -25,32 +25,35 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "other",
+    "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "Provides practical guidance on operational risk management for AI-generated content in retail, relevant to consumer protection standards.",
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "Offers practical guidance on quality-control and verification for AI-generated assets in retail, but represents general commentary rather than a new regulatory or legal development.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "3.1",
-      "7.3"
+      "3.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "44a16dc446f5b2bb78324e171ccba2a9e7d7444151286131d47ece7a32323ef4",
     "textChars": 6032,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:11:00.323Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:09:28.423Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

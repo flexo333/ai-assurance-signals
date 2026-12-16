@@ -1,0 +1,57 @@
+{
+  "id": "33eae878317d27dc",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-admin-plugin",
+  "title": "Introducing the Admin plugin for ChatGPT Work and Codex",
+  "publishedAt": "2026-08-25T00:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:37.782Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces administrative tooling and access controls for workspace management in enterprise deployments, but represents a product launch rather than a binding regulatory or governance standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "d13e26d0d50a00b66bb726bb0d8148975b65ce25fe4bda48b72a7bbcce4a1eaf",
+    "textChars": 4792,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:14:52.868Z",
+    "attempts": 2
+  }
+}

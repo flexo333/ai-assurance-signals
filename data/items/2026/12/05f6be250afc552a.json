@@ -10,31 +10,34 @@
   "publishedAt": "2026-12-06T06:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:42.573Z",
   "status": "summarised",
-  "headline": "Meta reports 1.5 million account closures under Australian under-16 social media ban",
-  "summary": "Meta has closed over 1.5 million Facebook and Instagram accounts in compliance with Australia's under-16 social media ban. This figure represents a doubling of account closures since August.",
-  "why_it_matters": "The enforcement of age-based access restrictions via automated systems highlights the operational role of AI in ensuring compliance with Australian digital safety legislation.",
+  "headline": "Meta uses AI to enforce Australian under-16 social media ban",
+  "summary": "Meta has closed over 1.5 million Facebook and Instagram accounts in Australia to comply with the national under-16 social media ban. The company reported that the number of account closures has doubled since August.",
+  "why_it_matters": "This deployment demonstrates the use of automated AI systems by major platforms to enforce legislative age-gating requirements in the Australian market.",
   "quotes": [
     {
       "text": "Social media giant says it has closed over 1.5 million Facebook and Instagram accounts under Australia’s under-16 ban",
       "supports": "summary"
     },
     {
-      "text": "doubling closures since August",
+      "text": "Social media giant says it has closed over 1.5 million Facebook and Instagram accounts under Australia’s under-16 ban",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "enforcement",
+    "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "policy-legislation",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Demonstrates the scale of automated enforcement actions taken by a major platform to comply with new Australian federal legislation.",
+    "significance_reason": "Highlights the operational application of AI for large-scale regulatory compliance with new Australian legislation.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "3dae86ca8694578bc7b6c9f8f22ce3d5f90609a0a31f4f2a0640f3b317070928",
     "textChars": 150,
-    "textSource": "feed",
-    "extractMethod": null,
-    "analysedAt": "2026-12-07T01:33:37.997Z",
-    "attempts": 2
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-16T09:07:48.310Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

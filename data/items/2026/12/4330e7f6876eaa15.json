@@ -1,0 +1,59 @@
+{
+  "id": "4330e7f6876eaa15",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/apple-delays-controversial-watch-ai-listening-features.html",
+  "title": "Apple delays controversial watch AI listening features",
+  "publishedAt": "2026-12-15T01:22:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:33.978Z",
+  "status": "summarised",
+  "headline": "Apple indefinitely delays watch AI conversation-summarisation features",
+  "summary": "Apple has indefinitely delayed the public release of two AI audio intelligence features, Siri Recap and Live Rewind, for its Apple Watch following privacy concerns raised by customers and privacy advocates regarding bystander recording. The features, which were expected in the watchOS 27.3 update, will remain in developer and public betas while the company refines them.",
+  "why_it_matters": "Consumer and community pushback over privacy and bystander consent can force major technology developers to indefinitely halt the deployment of sensitive consumer-facing AI features.",
+  "quotes": [
+    {
+      "text": "Apple has indefinitely delayed two artificial intelligence features which enable its latest Apple Watch models to listen to and summarise conversations, after the technology raised privacy concerns.",
+      "supports": "summary"
+    },
+    {
+      "text": "\"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\"",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights public and privacy stakeholder friction delaying consumer AI device features, serving as an operational case study for managing consumer trust.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "7f04b895fde7c2b90a36bc7d6b32f68ea5b0dd3c5ee2109394120ea3683d83da",
+    "textChars": 3941,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:13:34.730Z",
+    "attempts": 2
+  }
+}

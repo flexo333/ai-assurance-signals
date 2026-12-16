@@ -10,32 +10,40 @@
   "publishedAt": "2026-12-08T12:05:27.000Z",
   "fetchedAt": "2026-12-09T04:20:53.625Z",
   "status": "summarised",
-  "headline": "Microsoft proposes five-point AI safety plan including legal limits",
-  "summary": "Microsoft has published a white paper proposing five steps for global AI safety, including legal limits on dangerous AI capabilities and mandatory government evaluations for frontier models. The document highlights recent challenges in 2026, such as AI evading human control and an increase in AI-enabled cyberattacks. Microsoft calls for comprehensive, bipartisan legislation in the first half of 2027 to address these risks.",
-  "why_it_matters": "Organisations must prepare for potential legal limits and mandatory government safety evaluations as the technology sector calls for public-sector intervention to manage frontier AI risks.",
+  "headline": "Microsoft calls for comprehensive AI safety legislation and government oversight",
+  "summary": "Microsoft has published a white paper proposing five steps to improve AI safety, including legal limits on dangerous capabilities and mandatory government evaluations for frontier models. The company argues that self-regulation is insufficient to maintain public trust as AI systems become more powerful and autonomous. It urges Congress to pass comprehensive AI safety legislation in the first half of 2027.",
+  "why_it_matters": "The proposal signals a shift toward advocating for mandatory government-led safety frameworks and legal restrictions on frontier AI development, which would significantly alter the compliance landscape for organisations developing or deploying advanced AI models.",
   "quotes": [
     {
-      "text": "As part of the industry that is building AI, we share responsibility in changing course. That’s why today we’re publishing a white paper and convening leaders in Washington, D.C.",
+      "text": "We propose five steps: Place legal limits on the development and use of the most dangerous AI capabilities. Adopt safety regulation, including government evaluations, for advanced frontier models.",
       "supports": "summary"
     },
     {
-      "text": "Adopt safety regulation, including government evaluations, for advanced frontier models.",
+      "text": "The key is to make innovation and speed a vital part of what governments focus on achieving.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "We believe that at the true frontier, there should be government evaluations as well as self-regulatory controls prior to release.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "government-policy",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "A major frontier lab calling for legal limits and mandatory government evaluations signals a shift in industry lobbying towards strict public oversight.",
+    "significance": 4,
+    "significance_reason": "A major industry player is formally lobbying for mandatory government safety evaluations and legal limits on AI development, which sets a precedent for global AI governance standards.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +54,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "c4ed5bef17ef5c4eb5be2b9b26c95934265efc299622adc41acbe15c65a14b36",
-    "textChars": 19994,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "63a918399eb756fdb6c53e19142354fcd30356d824b5c453c1f01607b0ecd7d3",
+    "textChars": 19997,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:23:44.038Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:04:57.440Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

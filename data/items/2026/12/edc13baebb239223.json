@@ -1,0 +1,60 @@
+{
+  "id": "edc13baebb239223",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/ato-can-seek-your-ai-tax-chat-logs.html",
+  "title": "ATO can seek your AI tax chat logs",
+  "publishedAt": "2026-12-15T02:18:30.000Z",
+  "fetchedAt": "2026-12-16T09:01:33.900Z",
+  "status": "summarised",
+  "headline": "ATO confirms information-gathering powers extend to AI tax chat logs",
+  "summary": "The Australian Taxation Office has confirmed that its existing information-gathering powers allow it to request AI chat logs when investigating tax returns if interactions are deemed relevant to a taxpayer's position. The clarification coincides with a draft fact sheet recommending taxpayers retain records of AI inputs, verifications, and overrides when relying on AI-generated information. Meanwhile, the ATO has also launched a public beta for an AI Smart Search tool on its website.",
+  "why_it_matters": "Organisations and individuals relying on AI to prepare tax returns must retain detailed records of prompts, outputs, and verifications because the ATO can request AI chat logs during compliance investigations.",
+  "quotes": [
+    {
+      "text": "The ATO has confirmed that its existing information-gathering powers extend to interactions with AI tools, meaning it can request chat logs as part of an investigation into the accuracy or legitimacy of a tax return.",
+      "supports": "summary"
+    },
+    {
+      "text": "The ATO Commissioner recently released a draft fact sheet for public comment on the use of artificial intelligence in the management of tax affairs. It recommends that taxpayers retain records of their AI use, particularly when relying on AI-generated information to prepare their returns.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The ATO has formally clarified that its investigative powers extend to AI chat logs and issued draft guidance on record-keeping, directly impacting compliance obligations for taxpayers and advisers using AI.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "ab58b1b8fe95ffdfee7a38999e96e0bb19a0091db5255f0e2c193dac88012663",
+    "textChars": 4982,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:13:30.417Z",
+    "attempts": 1
+  }
+}

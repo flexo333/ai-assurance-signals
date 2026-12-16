@@ -10,48 +10,52 @@
   "publishedAt": "2026-12-07T15:26:39.425Z",
   "fetchedAt": "2026-12-08T06:35:56.877Z",
   "status": "summarised",
-  "headline": "Public policy approaches to address AI-fueled cyberattacks and ransomware",
-  "summary": "An IAPP opinion piece discusses recent UK proposed legislation prohibiting ransomware payments and mandating cyber incident reporting. It also explores broader public policy ideas to counter AI-fueled cyber threats, such as tax credits for AI-enhanced cyber defense tools, liability safe harbors, reporting harmonization, and government-driven public key infrastructure.",
-  "why_it_matters": "Organisations facing AI-driven cyberattacks must monitor emerging public policy proposals like payment bans, liability safe harbors, and reporting obligations that impact incident response and risk management strategies.",
+  "headline": "UK Proposes Ransomware Payment Bans and Reporting Mandates for Critical Infrastructure",
+  "summary": "The UK government has proposed legislation to prohibit public sector bodies and critical infrastructure operators from making ransomware payments. The bill also introduces mandatory reporting requirements for medium and large organisations to disclose ransomware incidents within 72 hours and payments within 24 hours. The policy aims to reduce the attractiveness of UK entities as targets for cyberattacks.",
+  "why_it_matters": "Organisations must prepare for evolving regulatory landscapes that may restrict their ability to respond to AI-fueled cyber extortion, necessitating a shift toward proactive investment in cyber resilience and defensive AI tools.",
   "quotes": [
     {
       "text": "On 3 Dec., the U.K. government proposed legislation that would prohibit public sector bodies and operators of critical national infrastructure, such as hospitals, schools, power companies and railway operators, from making ransomware payments.",
       "supports": "summary"
     },
     {
-      "text": "All industry verticals are currently slammed with the sharp increase in AI-fueled cyber threats.",
+      "text": "All industry verticals are currently slammed with the sharp increase in AI-fueled cyber threats. And it only seems to be getting worse.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "legislation",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "UK",
+      "US"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "An expert commentary exploring high-level public policy concepts and international legislative trends concerning AI-fueled cyberattacks and ransomware payments.",
+    "significance": 3,
+    "significance_reason": "The proposal represents a significant shift in how governments may regulate corporate responses to cyber extortion, with potential implications for global cybersecurity policy.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "4.2",
-      "4.3",
-      "6.5"
+      "4.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "f406f5546349bfa9e48a28dd5a99a375f7a1df11768e62106e1d8fcfaa4f81e1",
     "textChars": 5014,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:39:41.936Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:06:11.607Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

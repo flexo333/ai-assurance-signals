@@ -1,0 +1,61 @@
+{
+  "id": "8c08bf7094723345",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them-299176",
+  "title": "AI agents can now do our Christmas shopping. But can we trust them?",
+  "publishedAt": "2026-12-15T17:11:44.000Z",
+  "fetchedAt": "2026-12-16T09:01:32.254Z",
+  "status": "summarised",
+  "headline": "Security and trust concerns regarding the rise of agentic commerce",
+  "summary": "The rise of agentic commerce, where AI tools perform transactions on behalf of consumers, faces significant hurdles due to consumer distrust and security risks. Recent large-scale data breaches at major Australian and New Zealand retailers have heightened concerns about the safety of personal information used by these systems. While AI agents offer efficiency in research and price comparison, low consumer trust and unresolved questions regarding liability for fraudulent purchases remain key barriers to adoption.",
+  "why_it_matters": "Organisations deploying agentic AI must address significant consumer privacy concerns and security vulnerabilities, as data breaches and the potential for unauthorised AI-driven transactions threaten to undermine the adoption of these systems in the Australian market.",
+  "quotes": [
+    {
+      "text": "As AI agents gain access to personal information and payment services, criminals could potentially exploit their authority to make purchases without shoppers’ knowledge.",
+      "supports": "summary"
+    },
+    {
+      "text": "But until we can be more confident in the security of these systems, there are good reasons to keep the final purchasing decision in our own hands.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights the intersection of consumer trust, data security, and the emerging regulatory challenges of agentic AI in the retail sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "05f6e4571f6a0db9ef6ca85a60a4143d2751103e33e5b0b6608a2c84b2d1e7c2",
+    "textChars": 5612,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:13:13.704Z",
+    "attempts": 1
+  }
+}

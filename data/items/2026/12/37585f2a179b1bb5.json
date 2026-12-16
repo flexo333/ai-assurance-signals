@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-06T19:11:32.000Z",
   "fetchedAt": "2026-12-07T01:31:42.907Z",
   "status": "summarised",
-  "headline": "Indie game studio faces backlash over undisclosed AI use in development",
-  "summary": "Australian indie studio House House faced severe public backlash and negative reviews after disclosing that AI chatbots were used to help solve coding issues in their game Big Walk. While large studios often weather similar controversies, smaller developers face higher risks regarding transparency, fanbase expectations, and community trust. Meanwhile, various platforms and festivals are enforcing mandatory AI-use disclosures and restrictions.",
-  "why_it_matters": "Organisations deploying generative AI must navigate stakeholder expectations around transparency and community values, as lack of disclosure can trigger severe reputational damage and commercial rejection.",
+  "headline": "Indie game studio faces backlash over AI use and disclosure practices",
+  "summary": "Australian indie studio House House faced significant public criticism after disclosing the use of generative AI in its game Big Walk. While the studio stated that AI was used for less than 0.1% of the code to solve difficult issues, critics focused on the lack of initial transparency and the perceived violation of indie gaming values. The incident highlights the growing tension between AI adoption and community expectations regarding authorship and disclosure.",
+  "why_it_matters": "Organisations must recognise that transparency and community alignment are critical components of AI governance, as failure to disclose AI use can lead to reputational damage and loss of consumer trust, particularly in sectors that value human-centric production.",
   "quotes": [
     {
-      "text": "Early in November, Australian indie studio House House revealed it had used AI when developing its most recent title, Big Walk, released in August. Backlash from the game’s fanbase was swift, with many questioning why the disclosure took as long as it did, and renouncing the game.",
+      "text": "In a statement on their website , the Big Walk team says AI chatbots were used to solve particularly difficult coding issues. They claim “well under 0.1%” of the code for Big Walk could be attributed to generative AI use.",
       "supports": "summary"
     },
     {
-      "text": "The difference is that a large studio can handle some bad press; an indie studio can’t. House House are a team of four who have released just three games in the past ten years. Each release is crucial for survival.",
+      "text": "The lack of initial transparency certainly is a factor. But perhaps even more important is the game’s identity as an “indie” title, and the values that entails.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,33 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Highlights reputational and transparency risks for Australian creators adopting AI, though it reports on industry commentary rather than establishing new regulation.",
+    "significance_reason": "The item highlights the reputational and governance risks associated with AI disclosure and community expectations, which are relevant for organisations managing AI-related public trust.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "3.1",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c84b11c6558262b861eca973f2657bfc09e03853ad9c107dac10b31b9916e253",
     "textChars": 5297,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:33:13.162Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:07:30.718Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

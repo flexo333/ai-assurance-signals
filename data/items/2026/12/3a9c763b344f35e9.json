@@ -1,0 +1,59 @@
+{
+  "id": "3a9c763b344f35e9",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/chanticleer/blackrock-s-larry-fink-has-a-plan-to-save-ai-from-itself-20261216-p61moj",
+  "title": "BlackRock’s Larry Fink has a plan to save AI from itself",
+  "publishedAt": "2026-12-15T18:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:31.442Z",
+  "status": "summarised",
+  "headline": "BlackRock CEO Larry Fink on AI regulation and benefit distribution",
+  "summary": "BlackRock CEO Larry Fink suggests that existing regulatory models are sufficient for managing artificial intelligence. He emphasises the need to ensure that the economic benefits of AI are distributed more broadly as associated risks continue to emerge.",
+  "why_it_matters": "The perspective of major institutional investors like BlackRock on AI governance frameworks signals potential shifts in how large-scale capital allocators may influence corporate AI risk management and social responsibility expectations.",
+  "quotes": [
+    {
+      "text": "The billionaire says we already have models to regulate artificial intelligence.",
+      "supports": "summary"
+    },
+    {
+      "text": "But as risks emerge, we must ensure the benefits are more broadly shared.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Reflects the evolving stance of global financial leadership on AI governance and equitable distribution of AI-driven economic gains.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9cf8690e306b8217d529e80d678c799b77fb208faf252d121041f60ca16de78e",
+    "textChars": 154,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-16T09:12:52.804Z",
+    "attempts": 1
+  }
+}

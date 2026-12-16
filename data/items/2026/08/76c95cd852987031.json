@@ -1,0 +1,61 @@
+{
+  "id": "76c95cd852987031",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/loveholidays",
+  "title": "How loveholidays is making everyone a builder with Codex",
+  "publishedAt": "2026-08-26T00:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:36.796Z",
+  "status": "summarised",
+  "headline": "loveholidays expands AI-assisted software development and self-service",
+  "summary": "Online travel agent loveholidays reports that non-technical teams are increasingly contributing directly to codebases using AI tooling, with AI-assisted code changes rising from 7% to 79% in a year. The company codified best practices and validations into automated workflows to guide employees through data platform and infrastructure changes. This shift has increased deployments by 73% while engineering headcount remained flat, and reduced cloud storage and data processing costs.",
+  "why_it_matters": "Organisations adopting AI-assisted software engineering must codify internal best practices, validations, and guardrails to maintain operational safety and compliance when non-engineers self-serve infrastructure and code changes.",
+  "quotes": [
+    {
+      "text": "Engineering teams encode their best practices, instructions, and validations into workflows that Codex can guide other users through.",
+      "supports": "summary"
+    },
+    {
+      "text": "“We codify all the best practices. We codify validations, and continuously improve them as reality changes,” says Lerko.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "UK",
+      "EU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A detailed corporate case study on scaling AI-assisted software development and non-engineer coding via encoded guardrails, useful for internal practitioners but lacking direct regulatory or governance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "ec55e01cecdfca01d42b25ce8a08d10c51f826c0a4e8c176a7f7ab030f1ad310",
+    "textChars": 7288,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:14:29.893Z",
+    "attempts": 1
+  }
+}

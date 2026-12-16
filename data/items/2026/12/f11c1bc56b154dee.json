@@ -1,0 +1,59 @@
+{
+  "id": "f11c1bc56b154dee",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/data-rules-in-play-as-ai-hacking-wave-hits-nsw-agencies",
+  "title": "Data rules in play as AI hacking wave hits NSW agencies",
+  "publishedAt": "2026-12-16T08:19:06.000Z",
+  "fetchedAt": "2026-12-16T09:01:29.555Z",
+  "status": "summarised",
+  "headline": "Federal data rules under review following AI-fuelled cyber-attacks",
+  "summary": "The federal government has indicated it may tighten data collection and storage regulations after AI-fuelled cyber-attacks affected multiple Australian organisations. Finance minister Katy Gallagher stated that data practices are being examined as NSW government agencies become the latest targets.",
+  "why_it_matters": "Organisations operating in Australia may face tighter federal data collection and storage compliance obligations as authorities respond to AI-driven security breaches.",
+  "quotes": [
+    {
+      "text": "The federal government has signalled it could tighten the rules on how personal information is collected and stored following a global wave of AI-fuelled cyber-attacks that have swept up dozens of Australian organisations.",
+      "supports": "summary"
+    },
+    {
+      "text": "Finance minister Katy Gallagher on Wednesday opened the door to changes to data rules, as NSW government agencies joined the growing list of organisations caught up in the breaches.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Indicates potential federal regulatory tightening on data handling in response to AI-enabled security incidents affecting Australian public sector agencies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "8a26a3017f7174cfdedf29543f7e39a1e18c4f4964b74850a87019685b24e659",
+    "textChars": 660,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:10:34.288Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "8a0ee7b8cdb72479",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/trump-rejects-global-ai-rules-at-g20-as-china-europe-urge-cooperation",
+  "title": "Trump rejects global AI rules at G20 as China, Europe urge cooperation",
+  "publishedAt": "2026-12-15T23:49:53.000Z",
+  "fetchedAt": "2026-12-16T09:01:31.817Z",
+  "status": "summarised",
+  "headline": "Trump rejects global AI regulation at G20 summit",
+  "summary": "US President Donald Trump rejected international regulation of artificial intelligence during the G20 summit. This stance revealed sharp divisions with European and Chinese leaders who pushed for global safeguards to manage the technology and its risks. Mr Trump indicated he would discuss potential AI safeguards bilaterally with Chinese President Xi Jinping.",
+  "why_it_matters": "The rejection of multilateral AI rulemaking by a major superpower complicates international consensus-building and highlights the ongoing fragmentation of global AI governance frameworks.",
+  "quotes": [
+    {
+      "text": "US President Donald Trump has rejected global regulation of artificial intelligence at the G20 summit, exposing divisions with China and European leaders who called for international safeguards against the rapidly advancing technology and its potentially dangerous consequences.",
+      "supports": "summary"
+    },
+    {
+      "text": "US President Donald Trump has rejected global regulation of artificial intelligence at the G20 summit, exposing divisions with China and European leaders who called for international safeguards against the rapidly advancing technology and its potentially dangerous consequences.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US",
+      "CN"
+    ],
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Signals political friction at the G20 regarding international AI rules, though it reports high-level diplomatic positions rather than concrete regulatory text.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7a4142e4cefdbf8849f6921016252aad454b35e486dd462068be6ce67ca81b7b",
+    "textChars": 697,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:12:15.940Z",
+    "attempts": 1
+  }
+}

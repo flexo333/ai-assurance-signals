@@ -1,0 +1,61 @@
+{
+  "id": "4e15380ee7ce05b5",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "title": "The judgement bubble",
+  "publishedAt": "2026-12-15T18:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:32.717Z",
+  "status": "summarised",
+  "headline": "The role of human judgement in a post-AGI world",
+  "summary": "This essay explores the economic and practical limits of delegating human decision-making to superintelligent AI. The authors argue that because communication between an AI advisor and a human user is not cost-free, there remains a 'judgement bubble' where human discretion is more efficient than following AI instructions. This space preserves the necessity for human expertise and agency even as AI capabilities advance.",
+  "why_it_matters": "Understanding the limits of AI delegation is critical for organisations defining the boundaries of human-in-the-loop oversight and ensuring accountability in roles where human judgement remains an operational necessity.",
+  "quotes": [
+    {
+      "text": "At some radius around you, the frictions of being spoon-fed “advice” exceed its marginal improvement over what you would have done anyway.",
+      "supports": "summary"
+    },
+    {
+      "text": "The judgement bubble means we continue to serve our community by striving for excellence. Human expertise retains its specialness and remains a motivation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a conceptual framework for human-AI interaction and the limits of automation, relevant to governance strategies regarding human-in-the-loop requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "09e30b45eec04e0d1150070f8dd23ac7276d753d79f17268542a29a74248b30c",
+    "textChars": 15122,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:12:43.866Z",
+    "attempts": 1
+  }
+}

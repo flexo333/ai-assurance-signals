@@ -10,16 +10,16 @@
   "publishedAt": "2026-09-10T10:42:55.000Z",
   "fetchedAt": "2026-11-29T00:53:08.502Z",
   "status": "summarised",
-  "headline": "Mistral and Cloudera partner to support sovereign AI deployment in regulated industries",
-  "summary": "Mistral AI and Cloudera have partnered to enable enterprises to deploy AI models within private, public, or air-gapped environments. The collaboration focuses on allowing organisations to train models on proprietary data while maintaining ownership and control over their data and intelligence. This approach aims to support mission-critical processes in sectors like financial services by keeping operations within customer-defined boundaries.",
-  "why_it_matters": "For Australian organisations in regulated sectors, this partnership highlights a growing focus on sovereign AI architectures that allow for local data residency and governance of the model learning loop.",
+  "headline": "Mistral and Cloudera Partner to Enable Sovereign AI for Enterprise Data",
+  "summary": "Mistral AI and Cloudera have announced a partnership to integrate Mistral's models into Cloudera's hybrid data platform. The collaboration allows enterprises to deploy models in private, public, or air-gapped environments, enabling the training of custom models on proprietary data while maintaining data ownership and control. The initiative is designed to support regulated industries in deploying mission-critical AI while keeping intelligence and operations within customer-defined boundaries.",
+  "why_it_matters": "This partnership highlights a growing enterprise focus on sovereign AI, where organisations in regulated sectors seek to maintain control over their data, model training, and inference environments to meet governance and security requirements.",
   "quotes": [
     {
       "text": "The collaboration is designed to meet growing demand for sovereign AI: AI that keeps data, intelligence, compute, and operations under the customer's control.",
       "supports": "summary"
     },
     {
-      "text": "That’s the shift we’re building for: “from renting generic AI to owning intelligence that’s uniquely theirs.”",
+      "text": "With Mistral, our customers can turn that data into intelligence they own outright, tuned to their business and governed inside their own environment.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,19 +38,24 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "This is a vendor product partnership announcement that provides options for sovereign AI deployment but does not constitute a regulatory or policy change.",
+    "significance_reason": "The announcement represents a vendor product integration aimed at addressing enterprise data sovereignty and governance needs in regulated sectors.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "56a9c6935bd81cca44a016191d206cf68feef51aa8c9d8c8777e01eeeae86f87",
     "textChars": 2927,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:00:48.760Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:02:18.087Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

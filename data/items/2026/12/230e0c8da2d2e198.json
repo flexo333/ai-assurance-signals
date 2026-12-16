@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-04T09:30:01.000Z",
   "fetchedAt": "2026-12-05T02:07:45.293Z",
   "status": "summarised",
-  "headline": "GDS Responsible AI Advisory Panel meeting summaries published",
-  "summary": "The UK Department for Science, Innovation and Technology published meeting summaries for the Government Digital Service Responsible AI Advisory Panel. The panel brings together stakeholders from the public sector, industry, academia, and civil society to advise on the responsible use of AI. Summaries of meetings held throughout 2026 have been made publicly available as transparency data.",
-  "why_it_matters": "Organisations designing public sector or government AI deployments can review these published advisory panel summaries to align their governance and responsible AI practices with emerging official expectations.",
+  "headline": "UK Government Digital Service publishes Responsible AI Advisory Panel meeting summaries",
+  "summary": "The UK Government Digital Service (GDS) has published summaries of its Responsible AI Advisory Panel meetings held throughout 2026. The panel was established to gather perspectives from the public sector, industry, academia, and civil society regarding the responsible deployment of AI. These documents provide transparency into the advisory process guiding GDS on AI governance.",
+  "why_it_matters": "The publication of these summaries offers insight into the collaborative governance frameworks and stakeholder considerations being used to shape responsible AI adoption within public sector digital services.",
   "quotes": [
     {
       "text": "The GDS Responsible AI Advisory Panel was established by the Government Digital Service (GDS) under the Department for Science, Innovation and Technology (DSIT) to bring together views from across the public sector, industry, academia and civil society on the responsible use of AI.",
@@ -23,40 +23,21 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-12-01",
-      "what": "Advisory panel meeting summary published",
-      "quote": "GDS Responsible AI Advisory Panel summary: 1 December 2026"
-    },
-    {
-      "date": "2026-09-14",
-      "what": "Advisory panel meeting summary published",
-      "quote": "GDS Responsible AI Advisory Panel summary: 14 September 2026"
-    },
-    {
-      "date": "2026-06-03",
-      "what": "Advisory panel meeting summary published",
-      "quote": "GDS Responsible AI Advisory Panel summary: 3 June 2026"
-    },
-    {
-      "date": "2026-03-02",
-      "what": "Advisory panel meeting summary published",
-      "quote": "GDS Responsible AI Advisory Panel summary: 2 March 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
     "theme": "public-sector",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides transparency data on government advisory deliberations for responsible AI, offering useful context for public sector AI governance.",
+    "significance_reason": "Provides transparency into public sector AI advisory processes, serving as a reference for similar governance structures in other jurisdictions.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -65,13 +46,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "22c4dd45c813dce2f4c4ad5c694e1d972031b7e56ee03bd7ae723a921a102dbf",
     "textChars": 1160,
     "textSource": "article",
     "extractMethod": "main-text",
-    "analysedAt": "2026-12-05T02:10:02.035Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:08:57.619Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

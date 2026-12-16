@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-07T20:47:00.000Z",
   "fetchedAt": "2026-12-08T06:35:56.877Z",
   "status": "summarised",
-  "headline": "Zurich Australia deploys contact centre AI copilot with human-in-the-loop controls",
-  "summary": "Zurich Financial Services Australia has deployed an AI copilot in its Genesys contact centre environment for an initial team, reducing average handling time by up to 19 percent and improving post-call summary quality. The firm enforces a human-in-the-loop policy requiring agents to review and check generated summaries, while also utilizing cloud monitoring tools for operational observability and troubleshooting.",
-  "why_it_matters": "Financial services firms deploying customer-facing AI agents must implement operational oversight and human-in-the-loop verification policies to ensure accuracy and manage cognitive load.",
+  "headline": "Zurich Financial Services Australia deploys AI copilot in contact centre",
+  "summary": "Zurich Financial Services Australia has implemented an AI copilot within its Genesys contact centre to assist agents with call handling and documentation. The deployment has resulted in a 19 percent reduction in average handling time for the initial team. The organisation maintains a human-in-the-loop policy requiring agents to review AI-generated post-call summaries for accuracy.",
+  "why_it_matters": "The implementation demonstrates a practical application of human-in-the-loop controls to mitigate risks associated with AI-generated documentation in a regulated financial services environment.",
   "quotes": [
     {
-      "text": "Zurich Financial Services Australia has deployed an AI copilot in its Genesys contact centre environment, cutting average handling time by up to 19 percent in its first team.",
+      "text": "We noticed over the first team a 19 percent reduction in average handling time, which obviously frees up the agents to do more meaningful tasks.",
       "supports": "summary"
     },
     {
-      "text": "Rather than relying on agents writing it down whilst they're on the phone, it's going to give a nice summary at the end, and it's consistent, [but] with the Zurich human-in-the–loop policy, we also advise agents that you have to check it.",
+      "text": "with the Zurich human-in-the–loop policy, we also advise agents that you have to check it.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,34 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Demonstrates a concrete production deployment of generative AI in a regulated Australian financial institution, highlighting specific operational metrics and human-in-the-loop governance controls.",
+    "significance": 2,
+    "significance_reason": "This is a concrete deployment of AI in a regulated financial services contact centre, highlighting operational risk management through human-in-the-loop policies.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.1",
       "5.2",
-      "7.3"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a3ef6a2da63f8096dd38896cfa3def5df299f16d62e36116b2078dad078579f1",
     "textChars": 2653,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:39:08.661Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:05:55.144Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

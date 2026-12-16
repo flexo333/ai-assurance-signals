@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-07T01:25:46.000Z",
   "fetchedAt": "2026-12-07T01:31:41.783Z",
   "status": "summarised",
-  "headline": "Banks rethink human-in-the-loop oversight amid machine-speed AI cyber threats",
-  "summary": "Banks are reconsidering how to balance automated security responses with human accountability. The shift is driven by cyber threats moving at machine speed, where traditional human oversight can introduce dangerous delays.",
-  "why_it_matters": "Financial institutions must evaluate how to maintain effective governance and accountability over automated systems without compromising operational speed during cyber incidents.",
+  "headline": "Banks reassess human-in-the-loop oversight amid machine-speed cyber threats",
+  "summary": "Australian banks are re-evaluating their AI governance frameworks to address the tension between automated security responses and human accountability. The shift is driven by the need to manage cyber threats that operate at machine speed while maintaining necessary oversight. This development highlights the operational challenge of balancing rapid AI-driven defence with the risk of dangerous delays caused by human intervention.",
+  "why_it_matters": "Financial institutions must determine how to maintain effective human oversight of AI security systems without compromising the speed required to mitigate modern cyber threats.",
   "quotes": [
     {
       "text": "Banks are rethinking how to balance automated responses with human accountability when oversight can mean dangerous delays.",
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "Highlights an emerging operational governance challenge for banks regarding automated response speeds versus human accountability, though based on brief commentary.",
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights a critical operational and governance tension for Australian financial institutions managing AI-driven cyber security.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "5.2",
-      "7.3"
+      "5.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "9ff989027723c7410870624546e28b54a0a32c7ecd9745fee36a7b80b99626b7",
     "textChars": 164,
     "textSource": "standfirst",
     "extractMethod": "standfirst",
-    "analysedAt": "2026-12-07T01:32:26.595Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:06:59.438Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

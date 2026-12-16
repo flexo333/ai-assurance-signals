@@ -1,0 +1,62 @@
+{
+  "id": "3279e9f525fa612a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/video-interview-extreme-networks-apac-cto-justin-hurst-on-a-week-of-breaches-ai-agents-that-run-the-network-and-the-three-things-cios-must-get-right-in-2027",
+  "title": "Video interview: Extreme Networks APAC CTO Justin Hurst on a week of breaches, AI agents that run the network, and the three things CIOs must get right in 2027",
+  "publishedAt": "2026-12-16T02:54:11.716Z",
+  "fetchedAt": "2026-12-16T09:01:29.220Z",
+  "status": "summarised",
+  "headline": "Extreme Networks APAC CTO on AI agents, network segmentation and CIO priorities",
+  "summary": "Extreme Networks APAC CTO Justin Hurst discusses the intersection of network security and AI deployment, highlighting how agentic AI tools are being integrated into network management platforms. He notes that autonomous network agents require rigorous guardrails, audit traces, and clear separation of permissions. Hurst also outlines key priorities for CIOs heading into 2027, emphasising basic security hygiene, data readiness, and employee education.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must establish robust governance frameworks, including separation of permissions, audit traces, and clear operational guardrails, to prevent systemic security failures.",
+  "quotes": [
+    {
+      "text": "Operator was first slated for Q4 2026 and now arrives in the first half of 2027, according to SiliconANGLE. It comes with 268 tools, each configurable to auto-authorise, ask first, or never be used, plus four baseline rules: do no harm to the network, never expose a credential, never act outside its role, and never act in another tenant.",
+      "supports": "summary"
+    },
+    {
+      "text": "Every task gets a full audit trace. And the governance lives in Extreme Exchange, so the system running the agent doesn't also control its own permissions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "JP"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides industry commentary and vendor insights on AI agent governance and network security priorities for 2027, relevant to Australian practitioners.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "0f6820a1346546866bdb46546dccd4505f8c9e27991bf69e0c5c8c7d9dc3a34f",
+    "textChars": 19997,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:11:25.407Z",
+    "attempts": 2
+  }
+}

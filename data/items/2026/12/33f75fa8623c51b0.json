@@ -1,0 +1,59 @@
+{
+  "id": "33f75fa8623c51b0",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "publishedAt": "2026-12-15T09:55:26.000Z",
+  "fetchedAt": "2026-12-16T09:01:37.501Z",
+  "status": "summarised",
+  "headline": "Google DeepMind releases Gemini Decision 2 for automated compliance and rubric scoring",
+  "summary": "Google DeepMind has released Gemini Decision 2, a decision-focused AI model designed to perform classification, rubric scoring, and multi-step reasoning tasks across text, image, audio, and video inputs. Unlike generative models, this system returns probability scores for specific questions in a single step, aiming to replace custom classifiers in production workflows. It is currently available for enterprise use via the Gemini Decisions API.",
+  "why_it_matters": "The model's ability to perform automated compliance checks and rubric scoring on large document sets offers organisations a scalable method for auditing and monitoring AI-driven operational processes.",
+  "quotes": [
+    {
+      "text": "Better reasoning lets you run dozens of compliance and rubric checks over contracts, PDFs, and multi-turn agent histories with up to 256K tokens in a single request.",
+      "supports": "summary"
+    },
+    {
+      "text": "Operations teams score customer calls directly from audio recordings. They get quality checks, compliance flags, and call routing in one step, without running a separate speech-to-text system first.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release provides new tooling for automated compliance and operational monitoring, though it is a product launch rather than a regulatory or policy development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e3c1a9778f6995067e6de29275d8aa76b397ff0c9a41c696af1120064658aacc",
+    "textChars": 7378,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:13:21.742Z",
+    "attempts": 1
+  }
+}

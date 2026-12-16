@@ -1,0 +1,57 @@
+{
+  "id": "51cfe3db04ed0bd3",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+  "title": "The full stack behind abundant intelligence",
+  "publishedAt": "2026-08-25T07:05:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:38.062Z",
+  "status": "summarised",
+  "headline": "OpenAI details custom inference chip Jalapeño and infrastructure stack",
+  "summary": "OpenAI shared initial performance results for its custom inference chip, Jalapeño, highlighting gains in throughput, latency, and energy efficiency. The company also outlined its hardware and cloud portfolio strategy across multiple partners, alongside infrastructure approaches including independent audits for data centre commitments.",
+  "why_it_matters": "Organisations scaling AI deployments must navigate complex infrastructure strategies, balancing hardware partnerships with integrated custom silicon to manage performance and operating economics.",
+  "quotes": [
+    {
+      "text": "Today, we shared the first measured performance results from Jalapeño, OpenAI’s first custom inference chip.",
+      "supports": "summary"
+    },
+    {
+      "text": "By developing the model, serving software, chip, memory, and network together, we can improve throughput, latency, energy efficiency, and cost as one system.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides insight into frontier lab hardware and compute strategies, though primarily commercial and technical rather than regulatory or assurance-focused.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "12f6cc097da4bc1303b4f4002b46cb20caccf3d41206f077fecfe77617ec99cc",
+    "textChars": 5139,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:14:34.554Z",
+    "attempts": 2
+  }
+}

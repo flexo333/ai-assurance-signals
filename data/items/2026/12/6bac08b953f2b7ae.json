@@ -1,0 +1,56 @@
+{
+  "id": "6bac08b953f2b7ae",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/ndia-told-to-fund-stroke-survivor-s-chatgpt-plan.html",
+  "title": "NDIA told to fund stroke survivor's ChatGPT plan",
+  "publishedAt": "2026-12-14T23:28:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:34.321Z",
+  "status": "summarised",
+  "headline": "Tribunal rules ChatGPT is a necessary support under NDIS",
+  "summary": "Australia's National Disability Insurance Agency has been ordered by the Administrative Review Tribunal to fund a monthly ChatGPT Pro subscription for a stroke survivor. The tribunal found that the artificial intelligence platform acts as an effective compensatory support for the man's acquired brain injury and communication disabilities. However, the tribunal limited funding to the $154.99 per month tier rather than a more expensive $300 option.",
+  "why_it_matters": "This tribunal decision establishes an important precedent for whether artificial intelligence subscriptions can be classified as reasonable and necessary supports under the National Disability Insurance Scheme.",
+  "quotes": [
+    {
+      "text": "Australia's National Disability Insurance Agency (NDIA) has been told to reverse its decision not to fund a stroke survivor's subscription to artificial intelligence platform ChatGPT, after a tribunal found the technology is \"a reasonable and necessary support\" for the man.",
+      "supports": "summary"
+    },
+    {
+      "text": "Vanston described his tribunal case as \"a landmark\" for the use of AI tools by Australians living with disabilities.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "It is a notable administrative tribunal decision addressing whether AI tool subscriptions qualify for government disability funding, highlighting emerging legal and policy questions around AI as assistive technology.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "3ae4427f05c7b2b9576950dee4aba85bdc05ed6a25d0eec5949a5fb0376b1ff4",
+    "textChars": 7702,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:14:02.840Z",
+    "attempts": 1
+  }
+}

@@ -11,16 +11,16 @@
   "publishedAt": "2026-12-04T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:45.912Z",
   "status": "summarised",
-  "headline": "ASIC warns of AI-enabled investment scam platform LomixOne",
-  "summary": "ASIC has issued a warning against LomixOne, a suspected investment scam platform that uses deceptive tactics to solicit funds from consumers. The regulator notes that the platform employs methods similar to those described in its 'Journey of an AI investment scam' guidance, including the use of fake news articles, videos, and reviews to create a veneer of legitimacy. ASIC has taken action to remove the associated website and added the entity to its Investor Alert List.",
-  "why_it_matters": "Financial institutions must be aware that scammers are increasingly using AI-generated content to legitimise fraudulent platforms, necessitating enhanced customer education and robust fraud detection controls.",
+  "headline": "ASIC warns of AI-enabled investment scams using fake media to legitimise platforms",
+  "summary": "ASIC has issued a warning regarding LomixOne, a suspected investment scam that uses fake news articles, celebrity endorsements, and reviews to deceive consumers. The regulator notes that these tactics align with the 'Journey of an AI investment scam', where AI is used to generate deceptive content to legitimise fraudulent platforms. ASIC has taken action to remove the associated website and added the entity to its Investor Alert List.",
+  "why_it_matters": "Financial institutions and their customers face increasing risks from AI-generated misinformation campaigns designed to mimic legitimate investment opportunities, necessitating enhanced vigilance and consumer education.",
   "quotes": [
     {
-      "text": "ASIC has described the Journey of an AI investment scam on Moneysmart that includes similar features to this consumer warning.",
+      "text": "ASIC has described the Journey of an AI investment scam on Moneysmart that includes similar features to this consumer warning. For example, there may be fake positive news articles, fake videos and fake positive reviews",
       "supports": "summary"
     },
     {
-      "text": "For example, there may be fake positive news articles, fake videos and fake positive reviews when you search online for ‘LomixOne’. This material is purposely designed to legitimise the platform.",
+      "text": "This material is purposely designed to legitimise the platform.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,29 +28,33 @@
   "classification": {
     "item_kind": "enforcement",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Highlights the active use of AI in financial scams and the regulator's ongoing enforcement response to protect consumers.",
+    "significance_reason": "Highlights the operationalisation of AI in financial scams and the regulator's active response to mitigate these risks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "3.1",
       "4.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "a405a3af1c5dc8fddd32cf8934c1610ebaa6747ba6ec6bffc086c9f922ff7251",
     "textChars": 2793,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:11:40.661Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:10:07.431Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

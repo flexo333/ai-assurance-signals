@@ -1,0 +1,66 @@
+{
+  "id": "a61a07a902bb3ccb",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-software/github-copilot-fusion-shows-smarter-ai-can-beat-bigger-ai-at-a-fraction-of-the-cost",
+  "title": "GitHub Copilot Fusion shows smarter AI can beat bigger AI at a fraction of the cost",
+  "publishedAt": "2026-12-16T01:01:32.399Z",
+  "fetchedAt": "2026-12-16T09:01:29.678Z",
+  "status": "summarised",
+  "headline": "GitHub Copilot Fusion benchmarks model orchestration for coding",
+  "summary": "GitHub and Microsoft's AI for Good Lab released research on Copilot Fusion, a system that orchestrates multiple AI models to handle software engineering tasks based on complexity. Benchmarking data suggested the approach achieved higher success rates while reducing costs and estimated energy consumption compared to using a single frontier model. GitHub cautions that administrators should maintain change controls and testing because the system does not automatically reverse edits from rejected drafts.",
+  "why_it_matters": "Chief Information Officers evaluating AI-assisted software engineering tools must look beyond raw model capability to assess end-to-end task costs, energy footprints, and the need for robust human change controls.",
+  "quotes": [
+    {
+      "text": "In a new analysis published on 15 December, GitHub and Microsoft's AI for Good Lab found that Copilot Fusion Max was 58% cheaper and used an estimated 41% less electricity per attempt than Claude Code running Claude Opus 5.5 at maximum effort",
+      "supports": "summary"
+    },
+    {
+      "text": "Keep your own tests and change controls: GitHub cautions that Fusion doesn't automatically reverse edits made by a subsequently rejected draft.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-31",
+      "what": "End of paid plans receiving a 30% model-cost discount for Copilot Fusion",
+      "quote": "with paid plans receiving a 30% model-cost discount through 31 December 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides benchmark data and architectural insights on model orchestration and energy consumption for AI-assisted software engineering, but represents vendor-backed research and tooling rather than mandatory standards or regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "ad4e5e10498b7b4d973c3511ae1e84b5057088f2b2513dc73d243b71141dd422",
+    "textChars": 4458,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:11:43.892Z",
+    "attempts": 1
+  }
+}

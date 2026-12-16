@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-04T14:51:25.000Z",
   "fetchedAt": "2026-12-05T02:07:46.111Z",
   "status": "summarised",
-  "headline": "Frontier Model Forum Establishes Technical Committee for Accord Commitments",
-  "summary": "The Frontier Model Forum has established a Technical Committee involving major AI labs to advance best practices and standards for implementing voluntary commitments on frontier safety. Working groups will address robust internal controls, internal assurance, external assessments, and independent board oversight. Additionally, an independent committee of each signatory’s board will meet by January 31, 2027 to review progress.",
-  "why_it_matters": "The initiative establishes cross-industry standards and practical guidance for operationalizing rigorous internal and external AI safety controls, providing clear benchmarks for organisations managing frontier risks.",
+  "headline": "Frontier Model Forum Forms Committee to Operationalise White House AI Commitments",
+  "summary": "The Frontier Model Forum has established a technical committee to develop standards and best practices for the White House Accord on Super Intelligence and Joint Commitment on Frontier Responsibilities. The committee will focus on four key areas: internal controls, internal assurance, external assessments, and independent board oversight. Working groups will define common terminology and practical guidance to help signatories implement these commitments across their organisations.",
+  "why_it_matters": "This initiative aims to standardise how major AI labs implement safety and accountability controls, providing a potential benchmark for organisations globally to structure their own AI risk management and governance frameworks.",
   "quotes": [
     {
-      "text": "The Frontier Model Forum (FMF) is pleased to announce it has established a Committee to convene the signatories of the White House Accord on Super Intelligence and Joint Commitment on Frontier Responsibilities.",
+      "text": "The Committee’s working groups will turn each one into practical guidance, meeting regularly for technical discussions and proposing common definitions, practices, and standards that signatories can use to operationalize their accord commitments.",
       "supports": "summary"
     },
     {
@@ -26,39 +26,44 @@
   "dates_mentioned": [
     {
       "date": "2027-01-31",
-      "what": "An independent committee of each signatory’s board will meet to review progress in implementing the Accord’s commitments and oversee work addressing frontier risks.",
+      "what": "Deadline for independent board committees to meet to review progress",
       "quote": "As one foundational step, an independent committee of each signatory’s board will meet by January 31, 2027 to review progress in implementing the Accord’s commitments and oversee work addressing frontier risks."
     }
   ],
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Major frontier labs are collaborating via a technical committee to operationalise voluntary safety commitments, creating baseline industry standards for internal controls and external assessments.",
+    "significance": 4,
+    "significance_reason": "Establishes industry-wide technical standards for high-stakes AI governance and board-level oversight, likely to influence global best practice.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "4.2",
-      "6.4",
-      "7.3"
+      "6.5",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "9538e5e65cbd6937d249c66db99bc948dcbf6b9789e6a00bc84731ccf36292ff",
-    "textChars": 3944,
-    "textSource": "feed",
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "303bd64e06b9a93b0a0fd658590cb47d921067f152873f704a3adc644c5f74f9",
+    "textChars": 3796,
+    "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:09:20.150Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:08:35.022Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -9,47 +9,59 @@
   "title": "Appian's product keynote in Sydney: AI is the light bulb, process is the grid, and the demos showed the wiring",
   "publishedAt": "2026-12-04T05:11:14.094Z",
   "fetchedAt": "2026-12-05T02:07:45.070Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Appian showcases agentic workflow orchestration and document processing in Sydney",
+  "summary": "Appian's recent product keynote in Sydney highlighted the integration of AI agents into enterprise business processes, emphasising the need for orchestration to manage risk and accountability. The company demonstrated tools for intelligent document processing and agentic workflows, including feedback loops for model refinement and security controls for data fabric access. These solutions aim to address enterprise bottlenecks by combining deterministic rules with generative AI.",
+  "why_it_matters": "For Australian organisations, the shift toward agentic workflows necessitates robust governance frameworks that ensure AI agents operate within defined business controls, audit logs, and security regimes like SOC 2.",
+  "quotes": [
+    {
+      "text": "Critical work involves process, trusted business context, controls, approvals, exceptions and accountability.",
+      "supports": "summary"
+    },
+    {
+      "text": "every Appian app inherits these securities by default. They're not bolted in; they're built in.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-21",
+      "what": "Gartner 2026 Critical Capabilities report ranking",
+      "quote": "Appian's case got a lift on 21 September when Gartner's 2026 Critical Capabilities report ranked it first"
+    }
+  ],
   "classification": {
     "item_kind": "deployment",
-    "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Provides concrete operational examples and architectural patterns for governing enterprise AI agents and automated workflows in regulated environments.",
+    "significance": 2,
+    "significance_reason": "The item details specific operational deployments in Australian financial and insurance contexts, highlighting the integration of AI agents into regulated workflows.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "3.1",
-      "7.3"
-    ]
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "9a2833c29625d0892fe5641266f7d0bbe75e37461cc3fcc12870bd671cb4f023",
     "textChars": 12158,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:10:14.812Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:09:09.693Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

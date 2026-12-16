@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-04T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:48.009Z",
   "status": "summarised",
-  "headline": "Sierra implements role-based access control using AI-assisted engineering",
-  "summary": "Sierra developed an internal AI platform called Pinecone to automate employee tasks and accelerate software development. The engineering team used OpenAI's Codex to refactor the platform, specifically implementing role-based access control across 80 permissions. The process involved using AI agents to generate code, create pull requests, and perform automated testing and verification.",
-  "why_it_matters": "This case study demonstrates the operational use of AI agents for complex software refactoring and security control implementation, highlighting the need for robust verification frameworks when delegating critical infrastructure changes to AI.",
+  "headline": "Sierra uses AI agents to automate platform development and access control",
+  "summary": "Sierra developed an internal AI platform called Pinecone to automate employee tasks and accelerate software development. By leveraging OpenAI's Codex, the engineering team completed a major platform-wide role-based access control overhaul in two days. The process involved using AI agents to generate code, manage pull requests, and perform automated verification of system changes.",
+  "why_it_matters": "This case study demonstrates how AI-driven agentic workflows can significantly accelerate complex software engineering tasks, including the implementation of critical security controls like role-based access management, while highlighting the need for robust automated verification processes.",
   "quotes": [
     {
-      "text": "Allen says he completed the role-based access-control overhaul in two days. Pinecone and Codex helped him draw architecture diagrams and lay out the hundreds of steps.",
+      "text": "The two-day overhaul covered 80 permissions, major code changes, access-request and administration tools, testing, and rollout across Sierra.",
       "supports": "summary"
     },
     {
-      "text": "With Codex, I was able to output over a hundred pull requests and 50,000 lines of code and have it agentically verified with browser use all within just two days.",
+      "text": "Allen then asked the Codex orchestrator to verify each pull request using browser tools in Sierra’s development environment. It returned a report with a testing matrix showing the scenarios it had checked.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,16 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides an operational example of AI-assisted software engineering and security control implementation, though it is a vendor-led customer success story.",
+    "significance_reason": "Illustrates an operational deployment of AI agents for security-critical engineering tasks, though it is a vendor-led customer story.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "97630733ea74c8bc2c05ee32edfef97a764100ceea42d1dfb90dbf2343af771a",
     "textChars": 4419,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:12:01.226Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:10:16.792Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,32 +10,35 @@
   "publishedAt": "2026-12-05T00:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:51.522Z",
   "status": "summarised",
-  "headline": "Anthropic and OpenAI disclose AI-discovered cryptographic weaknesses",
-  "summary": "Researchers at Anthropic and OpenAI discovered mathematical weaknesses in current internet cryptography while testing unreleased AI models. Both labs reported the findings to the US government and are accelerating their own migration to post-quantum cryptography to the first half of 2027. The companies have restricted access to their findings and enhanced safeguards on their models to prevent misuse.",
-  "why_it_matters": "Organisations must accelerate their transition to post-quantum cryptography as frontier AI models demonstrate the capability to uncover fundamental mathematical vulnerabilities in standard security protocols.",
+  "headline": "Anthropic and OpenAI report cryptographic vulnerabilities discovered by AI models",
+  "summary": "Researchers at Anthropic and OpenAI identified pre-existing mathematical weaknesses in internet cryptography while testing unreleased AI models. The companies have reported these findings to the US government and are accelerating the migration of their own systems to post-quantum cryptography. They have also implemented stricter security controls around their models to prevent the development of new cryptographic attacks.",
+  "why_it_matters": "This incident highlights the dual-use risk of AI models in identifying critical infrastructure vulnerabilities, necessitating that organisations strengthen their internal AI security and model access controls.",
   "quotes": [
     {
       "text": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet.",
       "supports": "summary"
     },
     {
-      "text": "Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
+      "text": "Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "incident",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 4,
-    "significance_reason": "Demonstrates frontier AI models discovering critical cryptographic vulnerabilities, prompting major labs to accelerate post-quantum migration and tighten model security controls.",
+    "significance_reason": "Demonstrates a significant dual-use risk where AI models identify systemic vulnerabilities in global digital infrastructure, requiring enhanced security governance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +49,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a4f977da1fc20838aae5faf2e2c10641d28213eae63d8aef802d8a1eb3bbbfd3",
     "textChars": 2056,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:18:40.794Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:07:57.754Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

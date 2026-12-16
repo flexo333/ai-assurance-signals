@@ -1,0 +1,57 @@
+{
+  "id": "12443d6bcec18ed3",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-industry-news/supply-chain/proxima-says-energy-cost-supplier-partnerships-and-ai-need-to-be-managed-as-one-connected-set-of-pressures",
+  "title": "Proxima says energy, cost, supplier partnerships and AI need to be managed as one connected set of pressures",
+  "publishedAt": "2026-12-16T01:19:32.002Z",
+  "fetchedAt": "2026-12-16T09:01:29.776Z",
+  "status": "summarised",
+  "headline": "Proxima report highlights fully loaded costs and contracts for AI",
+  "summary": "A procurement outlook report by consultancy Proxima warns that business AI spend is rising across multiple areas including licenses, cloud consumption, data, integration, and governance. It advises procurement teams to move from measuring cost per token to measuring cost per outcome to track whether value is growing faster than spend. The report also recommends avoiding multi-year fixed price contracts for AI to retain portability and benefit from falling unit costs.",
+  "why_it_matters": "Organisations adopting AI must account for the fully loaded costs of governance, integration, and data alongside licenses, structuring contracts to maintain exit rights and capture efficiency gains.",
+  "quotes": [
+    {
+      "text": "The report also warns that AI spend is rising across licenses, cloud consumption, data, integration and governance, and that many businesses don’t add it up. It recommends that procurement teams measure cost per outcome, not cost per token.",
+      "supports": "summary"
+    },
+    {
+      "text": "Contracts should give buyers portability, credible exit rights and a share of those efficiency gains.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides procurement and cost-control guidance for AI adoption from a consultancy report, but does not alter legal or regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "f17896b59cab98d65c0888b7546bee21ec4052ada8ffcfa6fab0db567d576e5c",
+    "textChars": 4716,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:11:39.088Z",
+    "attempts": 1
+  }
+}

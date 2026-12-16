@@ -1,0 +1,60 @@
+{
+  "id": "26b2c057b0d2af42",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/communication-building-trust-human-centric-artificial-intelligence",
+  "title": "Communication: Building Trust in Human Centric Artificial Intelligence",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-16T09:01:28.177Z",
+  "status": "summarised",
+  "headline": "EU Communication on Building Trust in Human Centric AI",
+  "summary": "The European Commission issued a communication to the European Parliament, the Council, the European Economic and Social Committee, and the Committee of the Regions regarding building trust in human-centric artificial intelligence. This foundational policy document outlines the European approach to trustworthy AI principles and governance. It provides a formal communication on establishing a framework for trustworthy AI across member states.",
+  "why_it_matters": "It establishes the early strategic policy direction for human-centric AI governance in Europe that heavily influenced subsequent global standards and the EU AI Act. Organisations deploying AI into the European market must align with these foundational trustworthiness principles.",
+  "quotes": [
+    {
+      "text": "Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions - Building Trust in Human Centric Artificial Intelligence (COM(2019)168)",
+      "supports": "summary"
+    },
+    {
+      "text": "Building Trust in Human Centric Artificial Intelligence",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "This communication is a foundational milestone in EU AI governance policy that laid the groundwork for the EU AI Act and international trustworthy AI frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "f0647ac874b69790f1891701f50099c05aa73cbb414556a4945a01c0aa03fc93",
+    "textChars": 223,
+    "textSource": "article",
+    "extractMethod": "meta-description",
+    "analysedAt": "2026-12-16T09:10:32.069Z",
+    "attempts": 1
+  }
+}

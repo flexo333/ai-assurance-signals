@@ -1,0 +1,59 @@
+{
+  "id": "662e0a2dec6b2225",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/hard-questions",
+  "title": "Inviting hard questions",
+  "publishedAt": "2026-07-09T00:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:39.559Z",
+  "status": "summarised",
+  "headline": "Anthropic launches initiative to solicit and address public questions on AI risks",
+  "summary": "Anthropic has launched a new initiative to solicit public feedback on the societal impacts and risks of AI. The company intends to publicly track and report on the actions it takes to address these concerns as part of its mission as a Public Benefit Corporation. This follows previous large-scale surveys and research efforts conducted by the company to understand public sentiment regarding AI.",
+  "why_it_matters": "This initiative represents a move toward greater transparency in how frontier AI labs engage with societal concerns and report on their progress in mitigating risks.",
+  "quotes": [
+    {
+      "text": "As part of our new initiative on hard questions , we’re taking further steps to understand people’s views and questions on a variety of AI-related topics, and transparently chart our progress toward our public benefit goals.",
+      "supports": "summary"
+    },
+    {
+      "text": "In return, we’ll publicly track and report the specific actions we’re taking to address those questions—and we’ll be clear about the ways in which we might fall short of our stated goals.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Reflects an evolving industry standard for transparency and public engagement by frontier AI labs.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "38108f8d2424ac6f9d3d1c7afebca44a056dd7fd55be3d2fa6dbb8518b94412e",
+    "textChars": 3367,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:15:40.959Z",
+    "attempts": 1
+  }
+}

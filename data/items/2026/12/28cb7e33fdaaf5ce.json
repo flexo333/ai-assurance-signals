@@ -10,20 +10,16 @@
   "publishedAt": "2026-12-09T00:55:13.720Z",
   "fetchedAt": "2026-12-09T04:20:50.885Z",
   "status": "summarised",
-  "headline": "Guidewire updates platform with AI governance and claims intake agents",
-  "summary": "Guidewire has launched Concierge, a family of voice and chat AI agents designed to handle auto and homeowners claims intake and first notice of loss (FNOL). The latest release, Revelstoke, also introduces new testing, monitoring, and governance controls within its Agent Studio to help insurers maintain oversight of AI agents. Additionally, ProNavigator integration brings plain-language internal assistants for billing, policy, and claims teams.",
-  "why_it_matters": "Insurers scaling AI agents out of experimentation must implement robust testing, monitoring, and governance capabilities to meet evolving regulatory requirements and maintain operational oversight.",
+  "headline": "Guidewire updates Agent Studio with testing, monitoring, and governance capabilities",
+  "summary": "Guidewire has launched Concierge, a suite of AI agents for handling auto and homeowners claims intake by voice or chat. The company's latest Revelstoke release also introduces ProNavigator integrations and updates Agent Studio with new testing, monitoring, and governance capabilities. These features are designed to help insurers maintain oversight, evaluate performance, and meet evolving AI governance requirements as agents move into day-to-day operations.",
+  "why_it_matters": "Insurance organisations deploying autonomous agents into core operations require built-in testing, monitoring, and governance capabilities to satisfy internal oversight and regulatory requirements.",
   "quotes": [
-    {
-      "text": "Guidewire (NYSE: GWRE) today launched Concierge, a family of AI agents that let policyholders file auto and homeowners claims by voice or chat in 35 languages.",
-      "supports": "summary"
-    },
     {
       "text": "Revelstoke adds new testing, monitoring, and governance capabilities to Agent Studio, helping teams maintain oversight of those agents in one place.",
       "supports": "summary"
     },
     {
-      "text": "Teams can evaluate and improve each agent’s performance, measure the business value it delivers, and generate the documentation and reporting that insurers need to meet evolving AI governance requirements.",
+      "text": "Insurers need visibility into not only the decisions and actions of individual agents, but also their impact on operational efficiency, decision quality, risk, and business outcomes.",
       "supports": "why_it_matters"
     }
   ],
@@ -31,15 +27,18 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Vendor product release introducing built-in AI governance and agent monitoring tools for insurance operations, relevant to compliance teams but primarily commercial software.",
+    "significance_reason": "Vendor product launch introducing governance and monitoring features for insurance AI agents, without specific regulatory mandates or direct Australian legal developments.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -50,12 +49,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "3a4d448d59cab474643eb0d46202aefad127be423721d631beecbae97f3bbf03",
     "textChars": 6342,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:22:16.689Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:04:00.267Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

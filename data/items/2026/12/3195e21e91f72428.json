@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-07T00:00:00.000Z",
   "fetchedAt": "2026-12-08T06:35:58.700Z",
   "status": "summarised",
-  "headline": "Randomized Trial Evaluates Impact of AI Coding Agents on Social Science Research",
-  "summary": "Researchers conducted a randomized controlled trial giving quantitative social scientists free access to Claude Code to measure its effect on productivity. The study found that treated researchers started 14 percent more empirical research projects and increased their use of AI for data cleaning and robustness checks. However, they did not submit or post significantly more papers than the control group after six months, and their research quality scores showed no detectable difference.",
-  "why_it_matters": "Understanding how AI coding agents affect knowledge work productivity helps organizations evaluate the operational utility and workflow integration requirements of deploying agentic AI tools.",
+  "headline": "Randomised trial shows coding agents increase project starts but not paper output",
+  "summary": "A six-month randomised controlled trial of 400 quantitative social science researchers given access to Claude Code found they started 14% more empirical research projects and increased their use of AI for data cleaning and analysis. However, they did not submit or post significantly more papers than the control group, and an automated grader scored their research quality on par with controls. Early adopters, by contrast, produced higher-volume and higher-quality research, suggesting that fully realizing AI's potential requires broader workflow changes.",
+  "why_it_matters": "The findings indicate that simply providing AI coding tools to knowledge workers may only accelerate isolated tasks without improving overall output quality unless workflows are substantially reorganised.",
   "quotes": [
     {
-      "text": "In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity.",
+      "text": "Researchers who received Claude Code started 14% more empirical research projects than the control group but—unlike early adopters—hadn’t submitted or posted more papers after six months.",
       "supports": "summary"
     },
     {
-      "text": "This study also provides a rare evaluation of the impact of AI coding agents on productivity in knowledge work other than software engineering.",
+      "text": "realizing the full potential of these tools likely requires substantial changes in scientific workflow, rather than automating individual coding tasks.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,36 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US",
+      "CA"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides empirical evidence on agentic AI productivity and workflow integration in knowledge work, but does not alter direct regulatory or governance obligations.",
+    "significance": 3,
+    "significance_reason": "First controlled empirical evaluation of sustained coding agent use on professional knowledge work, providing rigorous data on productivity and workflow impacts.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
+    "risks": [
+      "6.2",
+      "6.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "701a39b6158fd529ad4d9c426bb56353aba28db46fed8cd684bd570f571b8b63",
     "textChars": 19998,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:40:55.294Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:07:01.623Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

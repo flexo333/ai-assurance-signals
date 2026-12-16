@@ -1,0 +1,61 @@
+{
+  "id": "e4e10d2574f00115",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "publishedAt": "2026-12-15T00:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:33.978Z",
+  "status": "summarised",
+  "headline": "Policy principles for embedding independent evaluators in frontier AI",
+  "summary": "Anthropic has outlined seven policy principles for legally mandating independent verification organisations (IVOs) inside frontier AI companies. The framework proposes that IVOs assess catastrophic risks and safety practices, have broad access similar to internal safety staff, and provide evidence for government intervention. Anthropic urges policymakers to pass such laws in 2027.",
+  "why_it_matters": "Organisations building frontier AI models may face mandatory on-site independent evaluation laws, requiring structured access for external auditors to internal systems, models, and employee discussions.",
+  "quotes": [
+    {
+      "text": "We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.",
+      "supports": "summary"
+    },
+    {
+      "text": "For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen from inside the company.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Proposes a detailed regulatory model for independent oversight of frontier AI labs, influencing global AI governance debates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "a78dae3cabe45bcf43bd102102ea61d45207f5ad9190c2f76f616a6353e2cfe1",
+    "textChars": 18024,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:13:43.932Z",
+    "attempts": 2
+  }
+}

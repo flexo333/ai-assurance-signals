@@ -1,0 +1,63 @@
+{
+  "id": "fcc49ff2cc2826ce",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/hardware-and-storage/everpure-s-2027-predictions-ai-gets-a-price-tag-a-power-meter-and-a-stopwatch",
+  "title": "Everpure’s 2027 predictions: AI gets a price tag, a power meter, and a stopwatch",
+  "publishedAt": "2026-12-16T00:52:07.988Z",
+  "fetchedAt": "2026-12-16T09:01:31.160Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Industry executive predictions outlining operational, financial, and infrastructural trends for enterprise AI scaling.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.6",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    },
+    {
+      "found": true,
+      "supports": "summary"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "8210f37089f71c8458b344f13df4e86085495ae1f593d0bd6704a660499b1dff",
+    "textChars": 14503,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:11:53.126Z",
+    "attempts": 2
+  }
+}

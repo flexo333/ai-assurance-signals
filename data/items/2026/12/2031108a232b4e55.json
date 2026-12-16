@@ -1,0 +1,62 @@
+{
+  "id": "2031108a232b4e55",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/trump-and-xis-g20-dinner-signals-calm-but-us-china-tensions-arent-going-away-299267",
+  "title": "Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away",
+  "publishedAt": "2026-12-16T05:36:28.000Z",
+  "fetchedAt": "2026-12-16T09:01:28.500Z",
+  "status": "summarised",
+  "headline": "G20 leaders clash over AI guardrails and chip exports at Florida summit",
+  "summary": "During the annual G20 meeting in Florida, US President Donald Trump and Chinese President Xi Jinping discussed artificial intelligence chips and governance at a bilateral dinner. The summit resulted in the Doral Declaration, which favours private sector-led innovation over stronger regulatory guardrails for artificial intelligence, though not all G20 members endorsed the text. Meanwhile, China announced a joint research centre on emerging technology governance, highlighting ongoing global competition over AI standard-setting.",
+  "why_it_matters": "Geopolitical divisions over export controls, chip supplies, and regulatory frameworks highlight the complex global landscape that Australian organisations must navigate when deploying cross-border AI technologies.",
+  "quotes": [
+    {
+      "text": "Trump himself declared AI guardrails as “ maybe the most important topic ” of the dinner.",
+      "supports": "summary"
+    },
+    {
+      "text": "The potential competition over who will shape global AI governance was also underscored on Tuesday when Xi announced a joint research centre on emerging technology governance and invited G20 members to join.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "CN",
+      "INTL"
+    ],
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "High-level geopolitical negotiations and declarations at the G20 regarding AI guardrails and export controls shape the international regulatory and supply-chain environment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "76e6d7b3ea6be0d91450e27c71e3ba02ad3d3b3311bec654fcd06602930dceb3",
+    "textChars": 4775,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:11:02.192Z",
+    "attempts": 1
+  }
+}

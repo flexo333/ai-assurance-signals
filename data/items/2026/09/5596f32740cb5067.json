@@ -10,9 +10,9 @@
   "publishedAt": "2026-09-17T17:34:06.280Z",
   "fetchedAt": "2026-11-29T00:53:06.007Z",
   "status": "summarised",
-  "headline": "Moving from AI principles to demonstrable accountability in 2027",
-  "summary": "Privacy and governance leaders are shifting from high-level responsible AI principles to demonstrating operational proof of their frameworks. This requires evidence of how AI systems are governed, how data access is controlled, and how risk management processes are documented and maintained over time.",
-  "why_it_matters": "Organisations must transition from policy-based AI governance to evidence-based assurance to meet maturing regulatory expectations for defensible and repeatable AI processes.",
+  "headline": "AI accountability in practice: What privacy leaders need to show in 2027",
+  "summary": "Privacy and governance leaders are facing increased pressure to move from abstract AI principles to concrete proof. Enterprises must demonstrate how AI systems and agents are governed, how data access is controlled, and how risks are managed over time. A recorded industry session explores turning these evolving regulatory expectations into defensible and repeatable processes.",
+  "why_it_matters": "Organisations must establish demonstrable and auditable mechanisms for AI governance, data control, and risk documentation to meet maturing regulatory expectations.",
   "quotes": [
     {
       "text": "AI accountability is moving from principle to proof. As regulatory expectations mature and AI innovation expands across the enterprise, privacy and governance leaders are increasingly asked not just how their organizations approach responsible AI — but what they can actually demonstrate.",
@@ -27,26 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Highlights the shift toward operational evidence in AI governance, relevant to Australian organisations aligning with emerging global standards.",
+    "significance_reason": "Discusses strategic shifts toward operationalising AI accountability and documentation, though it is vendor-sponsored commentary rather than binding guidance.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "213d75eccfd1a1723686b6c1b153a32b1469ccaa6eb988d66a613e7eccc0ce9d",
     "textChars": 1256,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:00:07.442Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:01:45.100Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

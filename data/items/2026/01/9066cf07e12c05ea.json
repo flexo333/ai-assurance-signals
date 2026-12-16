@@ -11,45 +11,52 @@
   "publishedAt": "2026-01-07T00:00:00.000Z",
   "fetchedAt": "2026-11-25T23:33:58.854Z",
   "status": "summarised",
-  "headline": "NAB details software engineering AI tool trials and governance controls",
-  "summary": "National Australia Bank reports on internal trials of AI software development tools including Cursor.ai and Amazon Q Developer across more than 6,000 engineers. The bank highlights productivity gains in legacy code refactoring and prototyping alongside human oversight mechanisms. Leadership emphasises that operationalising these tools requires structured training, AI literacy programs, and maintained human accountability.",
-  "why_it_matters": "Financial institutions scaling developer tooling must maintain traceability and control by design while investing in internal training and literacy rather than deploying tools without supervision.",
+  "headline": "NAB scales AI-assisted software development and engineering workforce training",
+  "summary": "NAB has deployed AI coding tools, including Cursor.ai and Amazon Q Developer, to over 6,000 engineers to accelerate software development and legacy code modernisation. The bank reports significant productivity gains, such as reducing Java application upgrades from one week to 30 minutes and accelerating feature development. To support this, NAB is implementing an AI literacy program and tech academy to transition staff from content creators to curators.",
+  "why_it_matters": "NAB’s approach highlights the critical role of internal training and 'accountability by design' frameworks in maintaining control and traceability when integrating AI into regulated financial software development environments.",
   "quotes": [
     {
-      "text": "Cursor dramatically accelerates our workflow, without ceding control - what I really like about it is it forces you to clarify your intent",
-      "supports": "summary"
+      "text": "Everything it produces has traceability, so you're still owning everything that comes out as projects develop.",
+      "supports": "why_it_matters"
     },
     {
-      "text": "You really do need proper training – we know we can't just hand people AI tools and expect to get a great outcome",
-      "supports": "why_it_matters"
+      "text": "Today, NAB has over 6000 engineers and technologists using either Cursor or Q developer, and is continually monitoring and testing new tools as the technology and markets develop rapidly.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Provides concrete operational and risk-management insights from a major Australian bank scaling AI coding assistants across thousands of engineers.",
+    "significance": 4,
+    "significance_reason": "Demonstrates a large-scale, production-level integration of AI in a major Australian financial institution, focusing on operational risk management through traceability and workforce upskilling.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 3,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "f8b00d3c578d3e362c0f06ef8a0fa7ea80af6f271b2e892795990a9d47a1d372",
     "textChars": 5434,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T23:34:55.601Z",
+    "analysedAt": "2026-12-16T09:03:29.798Z",
     "attempts": 1,
-    "via": "seed-url"
+    "via": "recheck"
   }
 }

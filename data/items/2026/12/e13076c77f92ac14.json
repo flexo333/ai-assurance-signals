@@ -1,0 +1,61 @@
+{
+  "id": "e13076c77f92ac14",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/the-race-to-regulate-ai-is-suddenly-on-324cb5c6-7e76-4cc9-831d-3d0355a0f844",
+  "title": "The race to regulate AI is suddenly on",
+  "publishedAt": "2026-12-16T05:50:39.000Z",
+  "fetchedAt": "2026-12-16T09:01:28.661Z",
+  "status": "summarised",
+  "headline": "International AI guardrails and geopolitical race to regulate",
+  "summary": "Geopolitical leaders are reportedly warming to the idea of artificial intelligence guardrails. However, uncertainty remains regarding whether major powers can reach international agreement or move quickly enough.",
+  "why_it_matters": "Organisations must monitor evolving international policy dynamics and potential multilateral guardrails that may shape global compliance obligations for frontier AI deployment.",
+  "quotes": [
+    {
+      "text": "Even Donald Trump and Xi Jinping appear to be warming to AI guardrails.",
+      "supports": "summary"
+    },
+    {
+      "text": "The question is whether they can agree on them — or move fast enough.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US",
+      "CN"
+    ],
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "High-level journalistic commentary on international AI geopolitics, lacking specific regulatory text or actionable compliance mechanisms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "23e520544d954b1f41db4ee7f7c4dad0589efff2fe92432c08ea1322a9410e2c",
+    "textChars": 141,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-16T09:10:48.019Z",
+    "attempts": 1
+  }
+}

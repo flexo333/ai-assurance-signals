@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-06T20:47:29.000Z",
   "fetchedAt": "2026-12-07T01:31:43.546Z",
   "status": "summarised",
-  "headline": "US NSA weighs restrictions on AI-powered cryptography research",
-  "summary": "The US National Security Agency is considering sweeping restrictions on AI-powered cryptography research conducted by AI companies. The potential rules include requiring US government-issued security clearances for sensitive cryptography work and limiting capabilities to address concerns over AI finding encryption weaknesses.",
-  "why_it_matters": "Organisations conducting advanced AI research involving encryption or digital security must monitor emerging US security controls that could restrict sensitive technical work.",
+  "headline": "US NSA weighs restrictions on AI-powered cryptography work",
+  "summary": "The US National Security Agency is considering sweeping restrictions on AI-powered cryptography research conducted by artificial intelligence companies. The potential rules are being driven by mounting concerns over the capability of AI systems to identify vulnerabilities in encryption algorithms. Proposed measures include requiring US government-issued security clearances for sensitive cryptography work within the AI industry.",
+  "why_it_matters": "Restrictions on AI-powered cryptography research highlight growing national security interventions in foundational AI capabilities, which may impact global research collaboration and compliance obligations for organisations working on advanced cryptographic models.",
   "quotes": [
     {
       "text": "The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies, according to two people familiar with the matter, amid mounting concern over the ability of AI to find weaknesses in the encryption algorithms that underpin the digital economy.",
       "supports": "summary"
     },
     {
-      "text": "The potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of",
+      "text": "The potential rules include requiring US government-issued security clearances for sensitive cryptography work by people in the AI industry and steps to limit the ability of …",
       "supports": "why_it_matters"
     }
   ],
@@ -27,30 +27,35 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Potential US restrictions on cryptography and AI capabilities could set significant international precedents for dual-use AI controls.",
+    "significance_reason": "Potential restrictions by a major intelligence agency on AI cryptography research signal a shift toward tighter state control over dual-use AI capabilities.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2"
+      "6.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "6e470789d47366e7e2d10dd9585665e0f83ccc675d484a3e30d69fa8f2908d9b",
     "textChars": 684,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:32:54.306Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:07:19.440Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

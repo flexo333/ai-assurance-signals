@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-08T04:42:14.124Z",
   "fetchedAt": "2026-12-08T06:35:55.743Z",
   "status": "summarised",
-  "headline": "Bridging the gap between AI insights and enterprise execution",
-  "summary": "An opinion piece argues that while generative AI can rapidly generate business insights, many organisations fail to act on them due to disconnected systems, manual verification steps, and a lack of integrated workflows. To achieve reliable AI adoption, businesses must establish dependable data foundations, clear authority boundaries, reviewable evidence, and structured approvals. The author highlights research showing that many organisations continue to use AI at a surface level without changing underlying business processes.",
-  "why_it_matters": "Organisations deploying AI must engineer robust workflow governance, connected data context, and explicit authority boundaries rather than relying on faster models alone to drive business value.",
+  "headline": "Integrating AI insights into enterprise business processes and governance",
+  "summary": "This article argues that the value of enterprise AI is limited by disconnected business processes rather than the speed of analysis. It highlights that effective AI deployment requires robust data infrastructure, clear decision-making authority, and evidence-based workflows. Organisations must focus on connecting AI outputs to execution systems to ensure recommendations can be verified and acted upon efficiently.",
+  "why_it_matters": "For Australian organisations, successful AI adoption requires moving beyond surface-level implementation to engineering governance frameworks that ensure data integrity, clear permission boundaries, and auditable decision-making processes.",
   "quotes": [
     {
       "text": "The result is a growing gap between how quickly businesses can generate insights and how effectively they can act on them.",
       "supports": "summary"
     },
     {
-      "text": "This is the engineering work behind useful governance. It gives people a basis for trusting the workflow, intervening when necessary and recovering when something goes wrong.",
+      "text": "Those rules need to be enforced where the work happens. An agent should not gain broader permissions because it can describe a useful next step.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,23 +38,24 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides practical practitioner and governance commentary on operationalising enterprise AI workflows and aligning data infrastructure with AI outputs.",
+    "significance_reason": "Provides a practical framework for operationalising AI governance and addressing the 'last mile' problem in enterprise AI deployment.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "7.3",
-      "7.4"
+      "7.4",
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "0e965f1cca62b95107d26a173c7898fb2f678228e2fe3676f021981fdea16e61",
     "textChars": 9617,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:37:08.417Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:05:11.147Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

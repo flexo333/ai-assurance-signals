@@ -11,20 +11,16 @@
   "publishedAt": "2026-09-13T23:55:03.000Z",
   "fetchedAt": "2026-11-29T00:53:06.587Z",
   "status": "summarised",
-  "headline": "NAB research highlights AI adoption patterns and risk management in small businesses",
-  "summary": "NAB Economics research indicates that 42% of small and medium enterprises are currently using AI, with adoption highest in digitally-integrated sectors like property services. Business owners report using AI primarily for administrative tasks, document summarisation, and communication, while emphasising the necessity of human oversight. The findings highlight a two-speed adoption pattern and the importance of education to address confidence and capability gaps.",
-  "why_it_matters": "The case studies underscore that for small businesses, effective AI governance relies on maintaining human-in-the-loop processes and risk-aware prompt engineering to manage administrative and operational tasks.",
+  "headline": "NAB research on small business AI adoption and risk-aware usage",
+  "summary": "NAB Economics research indicates that 42% of small and medium enterprises are currently using AI, with adoption patterns varying significantly across sectors. Business owners report using AI primarily for administrative tasks, marketing, and document analysis to improve efficiency. The findings highlight the necessity of human oversight and risk-aware practices when integrating AI into business operations.",
+  "why_it_matters": "The research underscores that for small businesses, successful AI integration relies on human-in-the-loop verification and education to manage risks like document accuracy and insurance coverage gaps.",
   "quotes": [
     {
-      "text": "NAB Economics’ research on small and medium enterprises’ use of AI shows 42% are already using AI, and a further 14% planning to.",
+      "text": "For me, the most powerful opportunity coming out of NAB’s research is not simply adoption of tools, but education around appropriate use , risk-aware use that will make a difference for SMEs.",
       "supports": "summary"
     },
     {
       "text": "The tool works with you to do the job. You still know that human in the loop to read it, confirm it, understand it before you send it to another human to do the work.",
-      "supports": "why_it_matters"
-    },
-    {
-      "text": "For me, the most powerful opportunity coming out of NAB’s research is not simply adoption of tools, but education around appropriate use , risk-aware use that will make a difference for SMEs.",
       "supports": "why_it_matters"
     }
   ],
@@ -32,6 +28,9 @@
   "classification": {
     "item_kind": "other",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "risk-compliance",
@@ -39,19 +38,25 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides industry-level data on SME AI adoption and practical examples of risk-aware AI usage in Australian small business operations.",
+    "significance_reason": "Provides empirical data on AI adoption and risk management practices within the Australian small business sector, highlighting the role of human oversight.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "f8a2a28c23e3b0a94596dbcf0bb87ff1703aebad7089edd13462bcbc128499e1",
     "textChars": 7825,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:00:35.147Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:02:06.986Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

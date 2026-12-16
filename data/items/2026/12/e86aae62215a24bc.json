@@ -1,0 +1,60 @@
+{
+  "id": "e86aae62215a24bc",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "title": "Dynamic Weird Machine Programming",
+  "publishedAt": "2026-12-15T18:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:33.795Z",
+  "status": "summarised",
+  "headline": "OpenAI research on agentic exploit development and defensive implications",
+  "summary": "OpenAI researchers demonstrated that AI models can perform 'dynamic weird machine programming' to adapt exploits in real-time against live targets. By using GPT-6 Cyber to interpret memory states and source code during execution, the model successfully achieved code execution on NGINX servers where static exploits failed. The research highlights a shift where AI agents can autonomously navigate environmental variations that previously required manual exploit development.",
+  "why_it_matters": "Organisations must update their vulnerability management processes to test exploitability using AI-driven tools, as the gap between a theoretical vulnerability and a reliably exploitable attack is narrowing due to agentic capabilities.",
+  "quotes": [
+    {
+      "text": "Rather than relying entirely on a set grooming plan and exploit logic, we let GPT‑6 Cyber decide what to inspect, interpret the results, and choose the next action.",
+      "supports": "summary"
+    },
+    {
+      "text": "As models take on more of the porting work, defenders need to measure exploitability with those same capabilities.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates a significant advancement in offensive AI capabilities that necessitates a change in how security teams assess vulnerability risk and prioritisation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "15b22ad76febb9437beabd8a158e81834ff72ad260c33fbc30e9b0202f952f1e",
+    "textChars": 11334,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-16T09:12:48.620Z",
+    "attempts": 1
+  }
+}

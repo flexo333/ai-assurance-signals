@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-08T21:03:31.000Z",
   "fetchedAt": "2026-12-09T04:20:50.606Z",
   "status": "summarised",
-  "headline": "Microsoft urges federal AI laws amid cyber threats",
-  "summary": "Microsoft is urging the Albanese government to take a leading role in pushing for new laws regarding frontier AI models. This call comes as cyberattacks continue to grow in both number and sophistication.",
-  "why_it_matters": "Organisations operating in Australia must monitor potential federal legislative developments for AI models as technology companies advocate for increased government intervention and international legal standards.",
+  "headline": "Microsoft urges Australian government to back new laws on frontier AI models",
+  "summary": "Microsoft has urged the Albanese government to take a leading role in pushing for new laws governing AI models. The call comes as cyberattacks grow in both number and sophistication.",
+  "why_it_matters": "This highlights growing pressure from major technology providers for government intervention and binding legislative frameworks to address advanced AI risks.",
   "quotes": [
     {
       "text": "Microsoft urges the Albanese government to play a leading role in a global push for new laws on AI models, as cyberattacks grow in number and sophistication.",
@@ -27,30 +27,35 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Major tech vendor lobbying the Australian federal government for new laws on frontier AI models.",
+    "significance_reason": "Major technology provider directly lobbying the Australian federal government for new AI laws amid rising security threats.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "4.2",
+      "2.2",
       "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "c06a512dc2a672a7843559898ceff0b2eda69083c60fddcbb0af188127d7ab75",
     "textChars": 157,
-    "textSource": "feed",
-    "extractMethod": null,
-    "analysedAt": "2026-12-09T04:22:44.011Z",
-    "attempts": 1
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-16T09:04:14.663Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

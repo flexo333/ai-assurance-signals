@@ -10,54 +10,51 @@
   "publishedAt": "2026-12-07T08:41:33.000Z",
   "fetchedAt": "2026-12-08T06:35:59.819Z",
   "status": "summarised",
-  "headline": "Australia's AI copyright policy debate stalls amid pressures",
-  "summary": "Australia's policy approach to AI and copyright has stalled following three years of the Copyright and Artificial Intelligence Reference Group without resolution. The author argues that policymakers are overly accommodating to tech sector demands for exemptions, creating market uncertainty for creative works. Strengthening copyright and requiring licensed datasets is presented as essential to provide clean title, insurable outputs, and economic return.",
-  "why_it_matters": "Uncertainty surrounding copyright and training data leaves Australian creative industries exposed to legal risk and diminishes the commercial value of AI-generated work, requiring clearer protections for creators.",
+  "headline": "Copyright and AI policy challenges in Australia",
+  "summary": "The article argues that Australia's AI policy debate has stalled due to an over-reliance on accommodating tech sector demands for copyright exemptions. It contends that clear copyright frameworks, based on consent and licensing, are essential for the economic viability and insurability of AI-generated creative works. The author calls for the government to move away from considering opt-out schemes or creator funds and instead strengthen existing copyright protections.",
+  "why_it_matters": "For Australian organisations, the lack of a settled copyright framework for AI training data creates significant legal and investment uncertainty, complicating the ability to secure, insure, and commercialise AI-generated outputs.",
   "quotes": [
     {
-      "text": "Last week marks three years since the then Attorney-General, Mark Dreyfus, announced the Copyright and Artificial Intelligence Reference Group (CAIRG).",
+      "text": "The economics of generative AI all point in one direction. A work is only worth what you can prove you own. Financing, insurance and distribution all depend on knowing what went into a piece of content and who holds the rights.",
       "supports": "summary"
     },
     {
-      "text": "Financing, insurance and distribution all depend on knowing what went into a piece of content and who holds the rights.",
+      "text": "The same principles give an AI product clean title, insurable outputs and a return for investors. Strengthening copyright protects the people whose work feeds the system and makes AI worth backing.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-12-07",
-      "what": "Publication date of the commentary article",
-      "quote": "Posted on 7 December 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
-    "significance": 2,
-    "significance_reason": "Provides industry commentary on Australian AI copyright policy and the ongoing deliberations of the Copyright and Artificial Intelligence Reference Group.",
+    "significance": 3,
+    "significance_reason": "Highlights the ongoing policy impasse regarding AI and copyright in Australia, which directly impacts the legal risk profile for organisations using AI-generated content.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.3",
-      "6.5"
+      "6.5",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "658327de7722d795862b3ad760daf22e841ff482a273e8ff8300f7adc5d75aab",
     "textChars": 6998,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:40:06.041Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:06:34.007Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

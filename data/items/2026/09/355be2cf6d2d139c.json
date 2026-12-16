@@ -11,11 +11,11 @@
   "fetchedAt": "2026-11-29T00:53:12.903Z",
   "status": "summarised",
   "headline": "Google DeepMind releases Gemini 3.8 Flash and specialized cybersecurity variant",
-  "summary": "Google DeepMind has introduced Gemini 3.8 Flash, a model designed for agentic workflows and complex reasoning, alongside a specialized variant, Gemini 3.8 Flash Cyber. The cybersecurity variant is restricted to trusted defenders via the Fairwind Program and focuses on vulnerability detection and automated patching. Both models incorporate safety mitigations aligned with the lab's Frontier Safety Framework, including enhanced robustness against prompt injection.",
-  "why_it_matters": "The release of restricted, high-capability cybersecurity models through controlled access programs highlights a growing trend in managing dual-use AI risks while providing critical infrastructure operators with advanced defensive tools.",
+  "summary": "Google DeepMind has launched Gemini 3.8 Flash, a model designed for agentic workflows and software engineering, alongside a specialized variant, Gemini 3.8 Flash Cyber. The Cyber variant is restricted to trusted defenders via the Fairwind Program and focuses on vulnerability detection and automated patching. Both models incorporate safety mitigations against CBRN and cyber-offense risks, with the Cyber variant featuring more permissive controls for defensive use.",
+  "why_it_matters": "The release of specialized, high-performance cybersecurity models restricted to 'trusted defenders' highlights an emerging governance model where frontier AI capabilities are gated to manage dual-use risks while supporting critical infrastructure security.",
   "quotes": [
     {
-      "text": "3.8 Flash ships with safeguards against misuse in the domains of Chemical, Biological, Radiological, and Nuclear (CBRN) and cyber offense, while enabling beneficial use cases, as per our Frontier Safety Framework",
+      "text": "3.8 Flash ships with safeguards against misuse in the domains of Chemical, Biological, Radiological, and Nuclear (CBRN) and cyber offense, while enabling beneficial use cases, as per our Frontier Safety Framework .",
       "supports": "summary"
     },
     {
@@ -23,36 +23,39 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-09-02",
-      "what": "Release date of Gemini 3.8 models",
-      "quote": "Sep 02, 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "The release introduces new safety-governed access models for cybersecurity, which is a significant development for risk management in critical infrastructure.",
+    "significance": 2,
+    "significance_reason": "The release introduces new safety-gated models for cybersecurity, reflecting evolving industry practices for managing dual-use AI risks.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "d36ab1d902c701cd8c41a8937984ebda691fbced69b05266687673fc1257ed42",
     "textChars": 6544,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:02:10.665Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:03:02.237Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

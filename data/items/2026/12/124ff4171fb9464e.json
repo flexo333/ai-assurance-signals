@@ -10,49 +10,53 @@
   "publishedAt": "2026-12-07T01:27:36.960Z",
   "fetchedAt": "2026-12-07T01:31:41.888Z",
   "status": "summarised",
-  "headline": "AI Agents Expose Identity Security and Governance Gaps in ANZ",
-  "summary": "Research from SailPoint indicates that while 85% of organisations across Asia Pacific are deploying AI in production, security controls and governance practices are failing to keep pace. Non-human identities and fast-moving AI agents are creating significant visibility and access management challenges, with traditional periodic reviews proving inadequate. SailPoint recommends a three-stage approach covering discovery, governance via least privilege, and real-time protection.",
-  "why_it_matters": "Organisations deploying AI agents must extend their identity governance frameworks beyond human users to inventory, govern, and monitor non-human identities in real time.",
+  "headline": "SailPoint Report Highlights Security Gaps in Enterprise AI Agent Governance",
+  "summary": "A report by SailPoint indicates that while 85% of organisations in the Asia Pacific region are deploying AI in production, security controls are failing to keep pace with adoption. The research highlights that legacy identity tools are inadequate for managing non-human identities, such as AI agents, which now account for 22% of all non-human accounts. SailPoint recommends a three-stage approach of discovery, governance, and real-time protection to address these operational vulnerabilities.",
+  "why_it_matters": "Organisations must urgently extend their identity governance frameworks to include non-human identities and real-time monitoring to mitigate the risks posed by rapidly evolving AI agents.",
   "quotes": [
     {
-      "text": "Lam said one of the main findings in the research is that 85% of respondents across Asia Pacific are deploying AI in production, yet the security tools and practices needed to manage the associated risks are not keeping pace with adoption.",
+      "text": "85% of respondents across Asia Pacific are deploying AI in production, yet the security tools and practices needed to manage the associated risks are not keeping pace with adoption.",
       "supports": "summary"
     },
     {
-      "text": "Lam said the underlying principles of identity security remained unchanged, but organisations needed to extend their governance frameworks to cover non-human identities while introducing the ability to detect and respond to suspicious activity as it happens.",
+      "text": "We can’t take periodic reviews of agents’ access because they are moving so fast. We want to ensure that if a non-human or AI agent has the malicious intent to do something wrong, we want to be able to catch it in real time, not just every quarter!",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides empirical regional data on the gap between AI deployment speed and identity security controls, highlighting governance challenges for non-human agentic identities.",
+    "significance_reason": "Provides industry-specific data on the maturity gap in AI identity security, highlighting a critical operational risk for organisations deploying AI agents.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.5",
+      "7.3",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6a5558cfa27783a5a067c8ebf0027c289038ce7a1f9021af377bde315497cb65",
     "textChars": 5866,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:32:22.296Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:06:54.084Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,16 +10,16 @@
   "publishedAt": "2026-09-08T12:00:22.000Z",
   "fetchedAt": "2026-11-29T00:53:08.827Z",
   "status": "summarised",
-  "headline": "Mistral AI raises €3B to scale sovereign and open-weight AI infrastructure",
-  "summary": "Mistral AI has secured €3 billion in Series D funding to expand its frontier research and compute capacity. The company focuses on providing open-weight models and infrastructure designed to allow organizations to maintain control over data, workflows, and system auditability. This approach aims to address enterprise and government concerns regarding technology dependencies and data governance.",
-  "why_it_matters": "The emphasis on 'sovereign AI' highlights a growing market demand for AI deployment models that prioritize internal data control and system auditability, which are critical considerations for Australian organisations managing regulatory and operational risk.",
+  "headline": "Mistral AI raises €3B to advance sovereign and open-weight AI infrastructure",
+  "summary": "Mistral AI has secured €3 billion in Series D funding to scale its compute capacity and expand its international footprint. The company focuses on providing a full-stack AI approach that allows enterprises and governments to maintain control over infrastructure, data, and model deployment. This model aims to address concerns regarding vendor lock-in and data sovereignty for mission-critical AI applications.",
+  "why_it_matters": "The emphasis on sovereign AI and auditable production systems highlights a growing market demand for AI deployment models that prioritize organizational control and data privacy over reliance on external vendor roadmaps.",
   "quotes": [
     {
       "text": "That's what makes Mistral’s stack the sovereign AI layer, meaning retaining control across four dimensions: data that stays inside the organization's boundaries, models that are controllable and customizable, compute that is private and predictable, and systems in production that are fully controllable and auditable.",
       "supports": "summary"
     },
     {
-      "text": "Demand for that combination of performance with control, choice and independence is growing internationally, as enterprises and governments weigh the long-term technology dependencies, data governance requirements and deployment choices that come with any AI investment.",
+      "text": "This support reflects growing confidence that Mistral's approach can help organisations deploy state-of-the-art AI inside complex real-world environments while maintaining control over their data, infrastructure and knowledge.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,19 +38,24 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "While a business funding announcement, it highlights the strategic shift toward sovereign and auditable AI infrastructure which is a key governance theme for regulated sectors.",
+    "significance_reason": "While a business funding announcement, it signals a shift in market requirements toward sovereign and auditable AI infrastructure, which is a key consideration for risk and compliance professionals.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "085fa3210f1a48b3055302410606b599afcaac7e6a756b592a449d03f3a444a9",
     "textChars": 3468,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:01:20.897Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:02:39.951Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -11,42 +11,57 @@
   "fetchedAt": "2026-11-29T00:53:10.948Z",
   "status": "summarised",
   "headline": "Google DeepMind launches Fairwind Program for autonomous cyber vulnerability remediation",
-  "summary": "Google DeepMind has launched the Fairwind Program, providing government agencies and enterprise partners with access to Gemini 3.8 Flash Cyber and the CodeMender harness. This initiative enables organizations to autonomously identify, verify, and patch software vulnerabilities within their own secure cloud environments. Participating entities must adhere to strict operational standards, including restricted internal access and mandatory multi-factor authentication.",
-  "why_it_matters": "The program introduces a model for the responsible deployment of agentic AI in critical infrastructure, requiring organisations to implement specific governance controls to manage the risks of autonomous vulnerability remediation.",
+  "summary": "Google DeepMind has launched the Fairwind Program, providing government agencies and enterprise partners with access to advanced AI models for autonomous vulnerability detection and remediation. The program combines the Gemini 3.8 Flash Cyber model with the CodeMender harness to generate and validate security patches within secure cloud environments. Participating organizations must adhere to strict operational standards, including restricted access and mandatory multi-factor authentication.",
+  "why_it_matters": "The program introduces a controlled, restricted-access model for deploying agentic AI in critical infrastructure, highlighting the importance of operational security standards when automating vulnerability management.",
   "quotes": [
+    {
+      "text": "Today, we’re launching our Fairwind Program to bring the best of Google’s AI and cyber defense capabilities to a trusted group of Google Cloud customers, government agencies, and cybersecurity partners, to help them proactively solve cyber risks at scale.",
+      "supports": "summary"
+    },
     {
       "text": "To ensure these powerful AI capabilities are used responsibly, participating organizations agree to strict operational standards, including limiting access to employees within their internal cybersecurity, incident response, or penetration testing teams and deploying protections like multi-factor authentication.",
       "supports": "why_it_matters"
-    },
-    {
-      "text": "As a first step, the Fairwind Program will give defenders access to powerful and advanced Gemini models to help them autonomously find and fix vulnerabilities, protecting critical infrastructure, public services, and national security.",
-      "supports": "summary"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-09-02",
+      "what": "Launch of the Fairwind Program",
+      "quote": "Sep 02, 2026 | Today, we’re launching our Fairwind Program"
+    }
+  ],
   "classification": {
-    "item_kind": "safety-framework",
-    "is_financial_services": false,
+    "item_kind": "product",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "The program establishes a structured, gated access framework for high-risk autonomous cyber-defense capabilities, setting a precedent for how frontier labs manage dual-use AI technologies.",
+    "significance_reason": "The program represents a significant shift toward agentic AI in critical infrastructure security, establishing a precedent for how labs manage access to dual-use cyber capabilities.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "8a3980c951ebe180d7e87b656683be0bdcd668682d90f51f2d34ced912d3c3db",
     "textChars": 5043,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:02:04.580Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:02:57.721Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

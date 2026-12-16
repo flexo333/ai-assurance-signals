@@ -1,0 +1,60 @@
+{
+  "id": "aa2c3cf99ff70dc5",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/four-ways-ai-powered-cyberattacks-will-get-worse-in-2027-20261216-p61ms7",
+  "title": "Four ways AI-powered cyberattacks will get worse in 2027",
+  "publishedAt": "2026-12-16T01:00:00.000Z",
+  "fetchedAt": "2026-12-16T09:01:29.555Z",
+  "status": "summarised",
+  "headline": "Four ways AI-powered cyberattacks will evolve by 2027",
+  "summary": "Recent high-profile breaches at Woolworths and Australia Post represent only the beginning of automated cyberattacks. Attackers have automated curiosity, requiring defenders to adopt similar automated capabilities.",
+  "why_it_matters": "Organisations must accelerate automated defensive capabilities to keep pace with threat actors scaling up AI-driven attacks.",
+  "quotes": [
+    {
+      "text": "The hacks on Woolworths and Australia Post are just the opening act, not the finale.",
+      "supports": "summary"
+    },
+    {
+      "text": "Attackers have automated curiosity – defenders now have to do the same.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights emerging cyber threats involving AI and automated attacks against prominent Australian entities, though lacking detailed operational controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "d0e06a81c9e85d8d9ac7a398da14e07b70047644559be73a93d63adba69acfef",
+    "textChars": 156,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-16T09:11:47.931Z",
+    "attempts": 1
+  }
+}

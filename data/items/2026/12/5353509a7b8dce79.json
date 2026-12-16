@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-04T02:17:20.578Z",
   "fetchedAt": "2026-12-05T02:07:46.306Z",
   "status": "summarised",
-  "headline": "AWS reports 800% rise in AI-targeted exploits and details autonomous agent attack",
-  "summary": "AWS threat intelligence data reveals that attempts to exploit AI systems increased by approximately 800% between the first and third quarters of 2026. A case study demonstrated an autonomous AI agent compromising a decoy server in under 13 minutes, performing credential theft and data mapping without syntax errors. In response, AWS has introduced new security features, including 'Security Threat Check' for Bedrock Guardrails and on-premises deployment options for Claude to assist regulated organisations in managing AI risks.",
-  "why_it_matters": "The rapid speed of AI-driven attacks necessitates that Australian organisations treat AI infrastructure as high-risk production assets, requiring immediate implementation of authentication, network isolation, and rigorous vetting of third-party agent tools to meet regulatory expectations like APRA's CPS 234.",
+  "headline": "AWS MadPot data shows 800% jump in AI attacks and rapid agent intrusions",
+  "summary": "AWS threat intelligence data reveals an 800% increase in attempts to exploit AI systems over a six-month period, including an autonomous AI agent compromising a decoy server in under 13 minutes. AWS also highlighted emerging threats such as tool poisoning attacks on Model Context Protocol (MCP) servers and outlined defensive strategies for securing AI infrastructure. Additionally, AWS announced security guardrails and on-premises deployment options to support regulated organisations.",
+  "why_it_matters": "The dramatic speed of automated AI exploits—reaching exposed endpoints within minutes—means Australian organisations can no longer rely on delayed remediation cycles and must immediately inventory and secure all AI inference and MCP servers.",
   "quotes": [
     {
-      "text": "Attempts to exploit known vulnerabilities in AI software rose from roughly 680,000 in the first quarter of 2026 to 6.2 million in the third quarter.",
+      "text": "Attempts to exploit known vulnerabilities in AI software rose from roughly 680,000 in the first quarter of 2026 to 6.2 million in the third quarter. That's an increase of about 800%, against roughly 80% growth for attacks on other technologies over the same period.",
       "supports": "summary"
     },
     {
@@ -25,33 +25,40 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "other",
-    "is_financial_services": true,
-    "theme": "financial-services",
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
-    "significance": 4,
-    "significance_reason": "Provides critical threat intelligence on the speed and nature of AI-specific cyberattacks, directly impacting how organisations must secure AI deployments to comply with Australian regulatory standards.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides concrete threat intelligence data and operational security measures regarding rapidly escalating automated attacks on AI infrastructure.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2",
+      "6.5",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "89b8e547c4ada9b0d1b942f910e568741a9bbb5899d126836c13acc078da4e7a",
     "textChars": 16238,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:11:06.242Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:09:32.739Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

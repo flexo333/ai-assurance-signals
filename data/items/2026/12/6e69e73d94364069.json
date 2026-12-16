@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-04T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:45.912Z",
   "status": "summarised",
-  "headline": "Anthropic proposes multi-metric approach for pacing frontier AI development",
-  "summary": "Anthropic's Chief Science Officer argues that using pretraining loss alone to pace AI development is insufficient and potentially risky. The article suggests that while loss is a useful research tool, it fails to capture capability gains from reinforcement learning and could incentivize labs to shift toward riskier training methods. Anthropic recommends a combined approach using aggregate capability metrics, direct monitoring of evasion capabilities, and oversight of AI-assisted research.",
-  "why_it_matters": "For organisations governing AI, this analysis highlights that relying on a single metric like pretraining loss for safety thresholds may create perverse incentives, necessitating a more holistic, multi-layered assurance framework that includes independent evaluation and monitoring of agentic behaviors.",
+  "headline": "Measuring model capabilities and pretraining loss for frontier AI pacing",
+  "summary": "Anthropic's Chief Science Officer evaluates OpenAI's proposal to use pretraining loss as a common metric to pace frontier AI development. While pretraining loss is a useful research and forecasting tool, the article outlines three key drawbacks: loss misses reinforcement learning gains, it is vulnerable to gaming or Goodhart's law, and limiting pretraining alone would incentivize labs to dangerously shift focus to reinforcement learning. The author recommends a combined pacing regime incorporating aggregate capability indices, monitorability assessments, and independent embedded evaluators.",
+  "why_it_matters": "Organisations designing AI safety frameworks or governance regimes must avoid relying on a single metric like pretraining loss, as doing so can distort developer incentives and overlook critical capability gains from reinforcement learning.",
   "quotes": [
     {
-      "text": "A pacing regime will ultimately need to combine several measures and methods, to mitigate all these risks at the same time",
+      "text": "Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight. In this article, I’ll expand on the advantages and disadvantages of loss as a metric for helping us avoid it.",
       "supports": "summary"
     },
     {
-      "text": "If we bottleneck progress on pretraining loss alone (until our ability to understand and monitor AI behavior improves), then AI developers may shift their effort to RL or other directions instead, with potentially risky results.",
+      "text": "A pacing regime will ultimately need to combine several measures and methods, to mitigate all these risks at the same time (and having embedded evaluators with employee-like access to audit developers’ measures and commitments is one of the most critical things we can do).",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides critical industry-led perspective on the limitations of current AI safety metrics and proposes a more robust framework for governing frontier model development.",
+    "significance_reason": "Provides substantive technical and governance analysis on frontier AI pacing mechanisms and safety metrics from a leading AI lab.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "6.4",
       "6.5",
-      "7.2",
-      "7.4"
+      "7.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "15e00a26ed3cc0331edf67119ddbfdabffc3f9de2df1c3339e7924b7a007c096",
-    "textChars": 19998,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3c19061d99e3cba85611fa283778c1673294a56453f3d1a6205821811cea9644",
+    "textChars": 19996,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:11:57.707Z",
-    "attempts": 1
+    "analysedAt": "2026-12-16T09:09:52.164Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

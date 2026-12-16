@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-04T16:10:29.000Z",
   "fetchedAt": "2026-12-05T02:07:42.388Z",
   "status": "summarised",
-  "headline": "Managing AI risks under uncertainty: A policy guide",
-  "summary": "Traditional risk assessment methods struggle with emerging AI risks due to limited historical evidence, rapid capability evolution, and unpredictable real-world behaviour. A new guide proposes shifting from predicting probabilities to building resilience across model, individual, societal, and international layers. Policymakers can combine tools such as binding laws, soft law, experimental instruments, and economic incentives depending on the severity and reversibility of potential harms.",
-  "why_it_matters": "When prediction is difficult, resilience becomes an essential guardrail, requiring organisations and policymakers to adopt layered defences, continuous monitoring, and adaptive planning rather than waiting for conclusive data.",
+  "headline": "Managing AI risks under uncertainty: A framework for policymakers",
+  "summary": "This article proposes a shift in AI governance from traditional 'predict and optimise' methods to a resilience-based approach. It argues that because AI risks are often difficult to quantify, policymakers should focus on reducing vulnerabilities and building adaptive capacity across model, individual, social, and international layers. The framework suggests using a mix of regulatory tools, including binding laws, soft law, and experimental sandboxes, to manage risks where evidence is limited.",
+  "why_it_matters": "For Australian regulators and organisations, this framework provides a structured approach to governing AI in the face of rapid technological evolution and information asymmetry, emphasising that resilience and continuous monitoring are essential when traditional risk assessment fails.",
   "quotes": [
     {
-      "text": "how can governments manage AI risks when they cannot reliably predict their probability, timing and severity?",
+      "text": "proposes a shift in perspective: rather than focusing solely on predicting probabilities and impacts in order to optimise a policy response, policymakers could strengthen society’s resilience by reducing vulnerabilities, limiting the propagation of harms and preserving the capacity to adapt as knowledge evolves.",
       "supports": "summary"
     },
     {
@@ -25,17 +25,19 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "other",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Outlines a comprehensive international framework for governing AI risks under high uncertainty across multiple intervention layers.",
+    "significance_reason": "Provides a high-level strategic framework for AI governance under uncertainty, relevant for policy development and institutional risk management.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +48,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "1b8e81f9f88aff0c71b96c81f6ee430722b3e523ab68762f9b2f42b8615b7303",
-    "textChars": 12296,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f5db5391f70e8336819380d3c0f98ee6b107d55cef88b75e176ec2460a536e3b",
+    "textChars": 12253,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:09:05.090Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:08:25.987Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -11,33 +11,32 @@
   "publishedAt": "2026-09-01T00:00:00.000Z",
   "fetchedAt": "2026-11-29T00:53:09.804Z",
   "status": "summarised",
-  "headline": "APRA and ASIC host Superannuation CEO Roundtables on AI and operational resilience",
-  "summary": "APRA and ASIC held two joint roundtables in June 2026 with superannuation CEOs to discuss the intersection of frontier AI, cyber risk, and operational resilience. The discussions highlighted that AI is accelerating the scale of cyber threats, necessitating stronger governance and board oversight. Participants also addressed the systemic risks posed by dependencies on material service providers and the need for dynamic third-party assurance.",
-  "why_it_matters": "Financial institutions must prioritise board-level capability and robust third-party oversight to manage the systemic risks introduced by frontier and agentic AI in their operations.",
+  "headline": "APRA and ASIC discuss frontier AI and operational resilience with superannuation CEOs",
+  "summary": "APRA and ASIC held joint roundtables with superannuation CEOs in June 2026 to discuss the intersection of frontier AI, cyber risk, and operational resilience. Participants identified that AI is accelerating cyber threats, necessitating stronger governance and board-level capability. The discussions also addressed systemic vulnerabilities arising from reliance on third-party technology providers and the emerging risks associated with agentic AI.",
+  "why_it_matters": "Financial institutions must prioritise board-level AI capability and dynamic third-party oversight to manage the systemic risks posed by frontier and agentic AI, as highlighted by Australian regulators.",
   "quotes": [
     {
       "text": "The roundtables focused on frontier artificial intelligence (AI), cyber and operational resilience, and crisis preparedness, alongside discussion of broader emerging issues facing the sector.",
       "supports": "summary"
     },
     {
-      "text": "There was broad recognition that AI is accelerating the speed, scale and sophistication of existing cyber threats, reinforcing the importance of strong cyber fundamentals, effective governance and resilient operating models.",
-      "supports": "summary"
-    },
-    {
-      "text": "Participants considered the implications of increasing reliance on a relatively small number of providers and discussed the need for more dynamic approaches to third-party oversight and assurance.",
+      "text": "However, participants acknowledged that organisational maturity, including board engagement and director capability, varies across organisations. High-quality education and practical capability uplift were identified as challenges, but important enablers of effective board oversight.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-06-30",
-      "what": "Second roundtable date",
+      "what": "Second Superannuation CEO Roundtable",
       "quote": "APRA and ASIC recently hosted two joint Superannuation CEO Roundtables on 24 and 30 June 2026"
     }
   ],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -45,20 +44,26 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "The roundtables signal clear regulatory expectations from APRA and ASIC regarding board accountability and third-party risk management for AI in the superannuation sector.",
+    "significance": 4,
+    "significance_reason": "Direct engagement between major Australian financial regulators and industry CEOs on frontier and agentic AI governance signals heightened supervisory expectations for the sector.",
     "is_consultation": false,
     "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 3,
+    "promptVersion": 5,
     "sourceSha256": "5b343cb99ca3d26ae14918b5dc5bd14e1fdce44eb634e4dea127b4a2ca433803",
     "textChars": 6548,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-29T01:02:23.415Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:03:07.279Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

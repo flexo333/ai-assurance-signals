@@ -11,55 +11,57 @@
   "publishedAt": "2026-12-04T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:45.912Z",
   "status": "summarised",
-  "headline": "APRA and ASIC discuss frontier AI risks with superannuation CEOs",
-  "summary": "APRA and ASIC have released notes from two Superannuation CEO Roundtables held in October 2026. The sessions included discussions on cyber risk and frontier artificial intelligence among other industry priorities.",
-  "why_it_matters": "The inclusion of frontier AI as a specific agenda item alongside cyber risk signals that Australian financial regulators are prioritising the oversight of advanced AI adoption within the superannuation sector.",
+  "headline": "APRA and ASIC publish CEO roundtable notes on frontier AI and risk",
+  "summary": "APRA and ASIC released notes from Superannuation CEO Roundtables held in October 2026. Industry chief executive officers met to discuss key risks, including frontier artificial intelligence, cyber risk, geopolitical risk, and proposed changes to investment governance standards.",
+  "why_it_matters": "Australian superannuation fund boards and risk executives must factor regulatory supervisory focus on frontier artificial intelligence and operational resilience into their governance frameworks.",
   "quotes": [
     {
-      "text": "Attendees discussed geopolitical risk and crisis preparedness, cyber risk and frontier artificial intelligence (AI), third-party resilience",
+      "text": "The Australian Prudential Regulation Authority (APRA) and the Australian Securities and Investments Commission (ASIC) have published notes from two Superannuation CEO Roundtables, held on 22 and 28 October 2026.",
       "supports": "summary"
     },
     {
-      "text": "Attendees discussed geopolitical risk and crisis preparedness, cyber risk and frontier artificial intelligence (AI), third-party resilience",
+      "text": "Attendees discussed geopolitical risk and crisis preparedness, cyber risk and frontier artificial intelligence (AI), third-party resilience, and APRA’s proposed changes to Prudential Standard SPS 530 Investment Governance (SPS 530).",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-10-28",
-      "what": "Second Superannuation CEO Roundtable",
-      "quote": "held on 22 and 28 October 2026"
+      "what": "Superannuation CEO Roundtable",
+      "quote": "held on 22 and 28 October 2026."
     }
   ],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "Direct engagement between major financial regulators and industry CEOs on frontier AI indicates emerging supervisory expectations for the superannuation sector.",
+    "significance": 2,
+    "significance_reason": "Highlights Australian financial regulators' ongoing supervisory focus on frontier AI and risk management for superannuation funds.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "7.2",
-      "7.3"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "bb029a5046ae61f407c1e6664598c5a093c00fc288941198318eaacad8d87881",
     "textChars": 1391,
     "textSource": "article",
     "extractMethod": "main-text",
-    "analysedAt": "2026-12-05T02:11:26.659Z",
-    "attempts": 2
+    "analysedAt": "2026-12-16T09:09:46.208Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }
