@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-30T18:19:07.000Z",
   "fetchedAt": "2026-12-01T09:08:43.456Z",
   "status": "summarised",
-  "headline": "AI capabilities in mathematics and the transition to biological applications",
-  "summary": "Mathematicians and industry leaders are examining the implications of recent AI breakthroughs in mathematics, including using Anthropic's Claude to help address the Riemann hypothesis. While some speculate about rapid progress toward artificial general intelligence and impacts on encryption or medicine, industry figures and pharmaceutical executives caution that evaluation in medicine relies on real-world biological experiments rather than automated checking. Consequently, translating AI achievements from mathematics to drug development will require slow, careful work.",
-  "why_it_matters": "Organisations must distinguish between automated evaluation domains like mathematics and empirical domains like medicine, ensuring risk management accounts for the limits of training data and the necessity of physical trials.",
+  "headline": "AI capabilities in math and their limits in medicine",
+  "summary": "An Anthropic mathematician used the chatbot Claude to help crack the Riemann hypothesis, prompting widespread speculation about AI capabilities and encryption security. However, industry leaders and researchers caution that rapid progress in automated domains like mathematics does not easily translate to biology and medicine, where real-world clinical trials remain essential.",
+  "why_it_matters": "Organisations evaluating frontier AI claims must distinguish between domains with automated verification, such as mathematics, and empirical fields like medicine, where biological complexity and trial requirements limit speed gains.",
   "quotes": [
     {
       "text": "At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math.",
       "supports": "summary"
     },
     {
-      "text": "Checking that a math result is correct can be done relatively quickly with a computer; checking that a drug works in human bodies takes years (as well as actual human bodies).",
+      "text": "The trouble is that medicine is nothing like math. Checking that a math result is correct can be done relatively quickly with a computer; checking that a drug works in human bodies takes years (as well as actual human bodies).",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,22 +39,24 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Discusses frontier AI capabilities and industry speculation, but offers commentary and analysis rather than new regulatory or compliance mandates.",
+    "significance_reason": "Discusses high-level frontier AI capabilities and capability limitations in critical sectors, though it is primarily commentary.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "3.1",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "a8eae8be56836e7466b853963a08965e145e138b849e6c1065f5741dff191a9b",
-    "textChars": 5451,
+    "promptVersion": 5,
+    "sourceSha256": "9affe88ae4144d710e599d42441b74585f7aee084c4f02371099fdcc1c920714",
+    "textChars": 5496,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:12:39.289Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:07:48.040Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

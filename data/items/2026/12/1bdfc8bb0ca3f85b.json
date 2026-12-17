@@ -1,0 +1,61 @@
+{
+  "id": "1bdfc8bb0ca3f85b",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725",
+  "title": "Labelling AI-generated content is our best defence against disinformation. Here’s why",
+  "publishedAt": "2026-12-17T09:50:21.000Z",
+  "fetchedAt": "2026-12-17T23:06:51.341Z",
+  "status": "summarised",
+  "headline": "EU AI Act transparency rules and the role of labelling in mitigating disinformation",
+  "summary": "The EU AI Act introduces a risk-based framework that mandates transparency for AI-generated content, including deepfakes and chatbots. Article 50 requires providers to embed machine-readable markers and deployers to provide clear disclosures to users. These rules are supported by a Code of Practice that establishes benchmarks for marking and verification technologies.",
+  "why_it_matters": "For Australian organisations, the EU's focus on interoperable, provenance-based labelling and high-risk AI disclosures provides a critical reference point for developing local governance frameworks that aim to maintain public trust and human agency.",
+  "quotes": [
+    {
+      "text": "Article 50 of the EU AI Act adopts a two-tier approach: 1) it stipulates that providers of generative AI systems must mark and ensure detection right from the source",
+      "supports": "summary"
+    },
+    {
+      "text": "transparency rules guarantee a basic democratic right: the ability to know when we are looking at the real world and when we are looking at a machine’s reflection of it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The EU AI Act is a global benchmark for AI regulation, and its transparency requirements for high-risk AI and synthetic content are highly influential for international standards and Australian policy development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "df0d4931f313af58e3164bdc872d6f33729f04cc2d524cbbd4c6196a70c1eb94",
+    "textChars": 12931,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:17:51.522Z",
+    "attempts": 2
+  }
+}

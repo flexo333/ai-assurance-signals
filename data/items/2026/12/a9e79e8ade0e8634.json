@@ -1,0 +1,55 @@
+{
+  "id": "a9e79e8ade0e8634",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/perfectted",
+  "title": "PerfectTed is making AI everyone’s advantage",
+  "publishedAt": "2026-12-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:06:56.377Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "AU",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "A vendor customer case study detailing internal AI deployment and governance practices at a mid-sized beverage company.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": []
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ab84c9f9841ca9dd8c1ec840a48f11bdefa42fbc05f56b3946c935d843873fbf",
+    "textChars": 6105,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:19:15.056Z",
+    "attempts": 2
+  }
+}

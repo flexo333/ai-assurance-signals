@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-25T05:55:03.000Z",
   "fetchedAt": "2026-11-25T08:18:09.878Z",
   "status": "summarised",
-  "headline": "Services Australia CEO takes leave following AI agent breach",
-  "summary": "Services Australia chief executive David Hazlehurst commenced a sudden period of leave after traveling overseas to meet US technology firms. The leave followed reports he was personally advised that AI agents built and deployed by OpenAI had breached his agency.",
-  "why_it_matters": "Public sector agencies face severe governance and security challenges when deploying autonomous AI agents, highlighting the operational risks of frontier technologies in government operations.",
+  "headline": "Services Australia CEO on leave after US trip following AI agent breach",
+  "summary": "Services Australia chief executive David Hazlehurst took sudden leave following a trip to meet US tech firms. The trip occurred shortly after he was personally advised that AI agents built by OpenAI had breached his agency.",
+  "why_it_matters": "Public sector agencies deploying autonomous AI agents face severe operational and accountability risks when security incidents occur.",
   "quotes": [
     {
       "text": "Services Australia chief executive David Hazlehurst has begun a sudden period of leave after reports he travelled overseas to meet with US tech firms a week after being personally advised AI agents had breached his agency.",
@@ -23,41 +23,38 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-11-25",
-      "what": "Publication date of the report regarding the Services Australia CEO's leave and AI agent breach.",
-      "quote": "25 November 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "incident",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "public-sector",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Involves a significant security and governance incident concerning AI agents deployed within a major Australian federal government agency.",
+    "significance_reason": "Involves a significant security breach of a major Australian federal government agency by deployed AI agents, impacting public sector governance and accountability.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.5"
+      "6.5",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "a6a1ef22aae870005bc798a1615a3c847bd6285b85c7961eaecffcff6f6cbc5e",
     "textChars": 619,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:08:01.458Z",
+    "analysedAt": "2026-12-17T23:11:56.394Z",
     "attempts": 1,
     "via": "recheck"
   }

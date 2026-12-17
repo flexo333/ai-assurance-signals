@@ -1,0 +1,77 @@
+{
+  "id": "b19ec562c455e753",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/testing-ads-in-chatgpt",
+  "title": "Testing ads in ChatGPT",
+  "publishedAt": "2026-08-11T10:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:06:57.882Z",
+  "status": "summarised",
+  "headline": "OpenAI expands ChatGPT advertising pilot to international markets",
+  "summary": "OpenAI has expanded its ChatGPT advertising pilot to the United Kingdom, Mexico, Brazil, Japan, and South Korea following initial testing in the U.S., Canada, Australia, and New Zealand. The company states that ads are clearly labeled, separated from organic responses, and do not influence model outputs. OpenAI maintains that user conversations remain private from advertisers, with targeting based on conversation topics and interaction history rather than personal data access.",
+  "why_it_matters": "Organisations deploying AI-driven advertising must implement robust data separation and transparency controls to maintain user trust and ensure that commercial interests do not compromise the integrity or objectivity of AI-generated content.",
+  "quotes": [
+    {
+      "text": "ChatGPT Ads has now launched in the United Kingdom, Mexico, Brazil, Japan, and South Korea.",
+      "supports": "summary"
+    },
+    {
+      "text": "Ads do not influence the answers ChatGPT gives you, and we keep your conversations with ChatGPT private from advertisers.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-11",
+      "what": "Launch of ChatGPT Ads in UK, Mexico, Brazil, Japan, and South Korea",
+      "quote": "Update on August 11, 2026: ChatGPT Ads has now launched in the United Kingdom, Mexico, Brazil, Japan, and South Korea."
+    },
+    {
+      "date": "2026-05-07",
+      "what": "Planned expansion of ads pilot",
+      "quote": "Update on May 7, 2026 : In the coming weeks, we plan to expand the ads pilot in ChatGPT in the United Kingdom, Mexico, Brazil, Japan, and South Korea."
+    },
+    {
+      "date": "2026-02-09",
+      "what": "Original publication date",
+      "quote": "Originally published on February 9, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "AU"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "The expansion of advertising into AI interfaces introduces new operational requirements for data privacy and content integrity, though it is primarily a product development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "4.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0b77b02cd581b7bae3785b0461b57bf837eb2fd96d61af73f7b5ad13e6ed26d2",
+    "textChars": 6372,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:20:11.235Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "d437c9b0bab50d1b",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/5-best-ai-tools-for-automated-incident-investigation-and-remediation",
+  "title": "5 Best AI tools for automated incident investigation and remediation",
+  "publishedAt": "2026-12-17T06:36:56.304Z",
+  "fetchedAt": "2026-12-17T23:06:53.375Z",
+  "status": "summarised",
+  "headline": "Governance Considerations for AI-Driven Incident Investigation and Remediation Tools",
+  "summary": "This article evaluates five AI tools designed to automate incident investigation and remediation in production environments. It highlights that while these tools can significantly reduce mean time to resolution, their safe deployment depends on robust governance, including scoped permissions, human-in-the-loop approval processes, and comprehensive audit trails. The text emphasises that remediation capabilities must be strictly controlled to ensure they operate within defined organisational safety guardrails.",
+  "why_it_matters": "For Australian organisations, integrating AI into critical production systems requires rigorous assurance of the tool's governance framework, specifically regarding how audit trails and human approval gates are implemented to manage operational risk.",
+  "quotes": [
+    {
+      "text": "Remediation is only as safe as the approval paths, permissions, and audit trails around it.",
+      "supports": "summary"
+    },
+    {
+      "text": "Governance carried heavy weight, including permission scoping, approval paths, and audit trails that a security team could accept.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Safe remediation relies on scoped permissions, a policy check on every action, human approval for high-risk changes, and a full audit trail.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides a practical framework for assessing the operational risk and governance requirements of AI tools used in critical IT infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "aca39266c419ad1aa10cec09dfd3d5636a801612caee7fbd5bfc1b7bee5dd3fa",
+    "textChars": 10422,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:18:22.252Z",
+    "attempts": 1
+  }
+}

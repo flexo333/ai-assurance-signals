@@ -1,0 +1,61 @@
+{
+  "id": "dc033701397ac2ab",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress",
+  "title": "US House Democrats unveil AI Bill of Rights for 120th Congress",
+  "publishedAt": "2026-12-17T16:25:07.501Z",
+  "fetchedAt": "2026-12-17T23:06:49.622Z",
+  "status": "summarised",
+  "headline": "US House Democrats propose AI Bill of Rights and safety legislation",
+  "summary": "Incoming US House Democrats have unveiled a 10-point AI Bill of Rights aimed at establishing mandatory safety reviews, transparency requirements, and oversight for frontier AI models. The proposal seeks to address risks including deepfakes, surveillance pricing, and automated discrimination in consequential decisions. Additionally, Senate Democrats have introduced legislation to mandate federal monitors within AI companies and require evidence-based safety cases for defense AI deployments.",
+  "why_it_matters": "The proposed shift toward mandatory pre-release evaluations and independent audits for frontier models signals a potential global trend toward stricter, enforceable AI compliance regimes that organisations will need to integrate into their development lifecycles.",
+  "quotes": [
+    {
+      "text": "The federal government must ensure that Americans, our public safety, our critical infrastructure, and our national security are protected from dangerous uses of AI through a mandatory, time-bound review process — before frontier models are deployed",
+      "supports": "summary"
+    },
+    {
+      "text": "On frontier safety, that means testing for the most serious risks, requiring independent audits and technical assessment and building up the federal government's capacity to make pre-release evaluations mandatory for the most capable models",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The proposal outlines a significant shift toward mandatory, enforceable federal oversight for frontier AI models in the US, which often sets a benchmark for international regulatory standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3c2f5d500f83e1e68b95d85936d4487bf8afa82cc6e87eef41db9ce628b75231",
+    "textChars": 9328,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:17:20.021Z",
+    "attempts": 1
+  }
+}

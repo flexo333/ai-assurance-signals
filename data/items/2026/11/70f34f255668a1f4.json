@@ -11,15 +11,15 @@
   "fetchedAt": "2026-11-25T23:34:00.479Z",
   "status": "summarised",
   "headline": "Nine trials authenticated MCP server for enterprise AI news access",
-  "summary": "Australian media company Nine is piloting an authenticated Model Context Protocol server that allows licensed corporate subscribers to pull its journalism into their enterprise AI tools. The pilot covers mastheads including The Australian Financial Review, The Sydney Morning Herald, and The Age, ahead of a commercial rollout planned through 2027. The mechanism aims to protect intellectual property and maintain brand attribution while supplying verified context for corporate AI systems.",
-  "why_it_matters": "Australian organisations deploying enterprise AI tools must navigate licensed data access standards like MCP to ensure intellectual property compliance and dependable grounding data.",
+  "summary": "Australian media company Nine is piloting an authenticated Model Context Protocol server that allows licensed corporate subscribers to pull journalism from publications like The Australian Financial Review into enterprise AI tools. The pilot is being co-designed with business clients ahead of a planned commercial rollout in 2027. The approach aims to maintain brand attribution, intellectual property protection, and subscriber relationships while integrating news into AI workflows.",
+  "why_it_matters": "Australian organisations deploying enterprise AI tools must navigate licensed data access standards like MCP to ensure intellectual property compliance and reliable context grounding for business intelligence.",
   "quotes": [
     {
       "text": "Nine is piloting an authenticated Model Context Protocol (MCP) server letting licensed corporate subscribers pull its journalism into enterprise AI tools.",
       "supports": "summary"
     },
     {
-      "text": "This pilot is about deepening our relationship with our B2B subscribers, meeting them directly where they work and turning our trusted journalism into live business intelligence,",
+      "text": "Nine's version is authenticated, recognising licensed subscribers inside their own secure environments.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Represents an early Australian deployment of an emerging technical standard for enterprise AI data integration, impacting intellectual property and data governance.",
+    "significance_reason": "Represents a notable commercial and technical development in how Australian media content is securely licensed and ingested into enterprise AI environments via open protocols.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [],
@@ -43,12 +46,12 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "092352add1ddbdcd8ba6246e7537ed29dca3745f7f16b18d43b1afbd2b75d2c5",
     "textChars": 2849,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:51:16.902Z",
+    "analysedAt": "2026-12-17T23:11:19.933Z",
     "attempts": 1,
     "via": "recheck"
   }

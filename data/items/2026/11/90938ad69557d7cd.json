@@ -11,9 +11,9 @@
   "publishedAt": "2026-11-27T06:46:54.933Z",
   "fetchedAt": "2026-11-30T01:41:01.091Z",
   "status": "summarised",
-  "headline": "Aware Super warns members on AI voice bots and superannuation scams",
-  "summary": "Aware Super has published guidance warning members about the rise of AI-powered voice bots making unsolicited calls to encourage switching superannuation funds. The fund highlights that AI voice cloning and natural conversation capabilities make scams harder to detect. Members are advised to independently verify callers rather than trying to identify whether the voice is human or artificial.",
-  "why_it_matters": "Superannuation funds and financial institutions must account for the growing threat of AI-driven social engineering and voice cloning when designing authentication controls and educating members.",
+  "headline": "Aware Super warns of AI-powered voice scams targeting superannuation accounts",
+  "summary": "Aware Super has issued a warning regarding the use of AI-powered voice bots in financial scams. These bots can mimic natural conversation and use personal information to appear credible when contacting individuals about their superannuation. The fund advises members to independently verify the identity of any caller rather than attempting to distinguish between human and AI agents.",
+  "why_it_matters": "Financial institutions must account for the increased sophistication of AI-enabled social engineering when designing customer verification processes and communicating security protocols to members.",
   "quotes": [
     {
       "text": "AI-powered voice bots can now hold increasingly natural conversations, respond to questions and use personal information to make an approach feel credible.",
@@ -26,16 +26,18 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides practical consumer guidance from a major Australian superannuation fund regarding AI voice scam risks, though it introduces no new regulatory obligations.",
+    "significance_reason": "Highlights an operational security risk for financial institutions regarding AI-enabled fraud targeting their customer base.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +46,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "3ac34db3763f0bcb0c538e0f974bf18c8ece23fe7bdcd37e51ccbdbb536991eb",
     "textChars": 2469,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:42:43.690Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:10:15.640Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

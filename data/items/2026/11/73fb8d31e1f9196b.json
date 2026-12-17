@@ -10,51 +10,58 @@
   "publishedAt": "2026-11-25T01:09:08.392Z",
   "fetchedAt": "2026-11-25T03:10:53.944Z",
   "status": "summarised",
-  "headline": "Salesforce Contact Centre generally available in Australia and New Zealand",
-  "summary": "Salesforce has announced the general availability of its Contact Centre platform in Australia and New Zealand, integrating voice, digital channels, CRM data, and AI agents into a single system. The platform features Fin, an AI customer service agent, and provides IT and service leaders with tools to govern and monitor AI and human service interactions. Local availability includes built-in data residency and regulatory compliance features.",
-  "why_it_matters": "For Australian organisations deploying customer service AI, unified data platforms are promoted as essential for providing visibility and governance over autonomous agent handoffs and customer records.",
+  "headline": "Salesforce launches agentic AI contact centre in Australia and New Zealand",
+  "summary": "Salesforce has announced the general availability of its Salesforce Contact Centre platform in Australia and New Zealand, combining AI agents, human representatives, and CRM data on a single architecture. The system features autonomous AI agents designed to handle customer queries across voice and digital channels before escalating complex cases to human staff. Local firms such as Fisher & Paykel and Momentum Energy are exploring the platform to unify customer engagement channels and governance workflows.",
+  "why_it_matters": "Organisations deploying customer-facing AI agents must ensure unified data architectures and governance guardrails are in place to manage operational handoffs and maintain service quality.",
   "quotes": [
     {
       "text": "Salesforce, the world’s #1 CRM, today announced the general availability of Salesforce Contact Centre in Australia and New Zealand, a native contact centre that puts job-ready AI agents, human reps, voice, digital channels and CRM data on one platform, so service teams can move from AI pilots to measurable results.",
       "supports": "summary"
     },
     {
-      "text": "For IT and service leaders, that means one place to build, govern and improve both AI and human service, with full visibility of what each is doing.",
+      "text": "The huge advantage for us would be reusability. We could take the intelligence, workflows, and guardrails we’ve established and deploy them seamlessly across our platform. This would allow our teams to scale exceptional, human-centred service at global speed",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-11-24",
-      "what": "Salesforce Contact Centre general availability in Australia and New Zealand",
+      "what": "Salesforce Contact Centre generally available in Australia and New Zealand",
       "quote": "Salesforce Contact Centre is generally available in Australia and New Zealand from 24 November 2026."
     }
   ],
   "classification": {
     "item_kind": "product",
-    "is_financial_services": false,
-    "theme": "news-commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "A major vendor product launch introducing CRM-integrated AI agents into the Australian and New Zealand market, featuring native governance and data residency controls.",
+    "significance_reason": "General availability of a major commercial AI agent platform in ANZ, highlighting enterprise adoption trends and data governance approaches rather than creating new regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
+    "risks": [
+      "5.2",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "3c536f39d957cb38b2e23ea0bc5e45c467d76d74546fccd019b1caf7e11e4bd1",
     "textChars": 6431,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:08:28.289Z",
+    "analysedAt": "2026-12-17T23:12:15.072Z",
     "attempts": 1,
     "via": "recheck"
   }

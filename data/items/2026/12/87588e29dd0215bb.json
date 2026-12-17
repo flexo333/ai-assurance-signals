@@ -1,0 +1,60 @@
+{
+  "id": "87588e29dd0215bb",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/global-post-election-report",
+  "title": "Global post-election report",
+  "publishedAt": "2026-12-17T17:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:06:53.253Z",
+  "status": "summarised",
+  "headline": "OpenAI 2026 Global Post-Election Report on AI Safety and Integrity Measures",
+  "summary": "OpenAI's 2026 report details its efforts to secure elections by implementing system safeguards, policy enforcement, and partnerships with organizations like Democracy Works and The Associated Press. The company utilized model-based detection to identify and disrupt influence operations, cyber-probing, and the creation of deceptive content. OpenAI also introduced image-stylization safeguards to prevent the generation of photorealistic deepfakes and shared threat intelligence with industry peers and law enforcement.",
+  "why_it_matters": "The report demonstrates how frontier AI labs are operationalising election integrity through proactive model-based detection, provenance standards, and targeted cyber-defense partnerships, providing a model for how organisations can manage high-stakes AI risks during democratic processes.",
+  "quotes": [
+    {
+      "text": "OpenAI combats election interference by combining system safeguards with robust policy enforcement and human oversight to add friction to deter threat actors from using our models and to catch them if they try.",
+      "supports": "summary"
+    },
+    {
+      "text": "This highlights the value of vigilance across the board, as well as the value of our models as an open-source investigation tool.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a detailed case study on how a major AI lab manages systemic risks related to election integrity, influence operations, and cyber-security.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.1",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2e479c151e298cbd925afe90132a7008cc7f742b094f4d966792ddfbd26e272c",
+    "textChars": 18754,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:17:14.866Z",
+    "attempts": 1
+  }
+}

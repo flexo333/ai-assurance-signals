@@ -1,0 +1,65 @@
+{
+  "id": "673abbecdfedacb4",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-people-news/enterprise-staff/2027-business-and-technology-predictions",
+  "title": "2027 Business and Technology Predictions",
+  "publishedAt": "2026-12-17T06:56:13.123Z",
+  "fetchedAt": "2026-12-17T23:06:52.481Z",
+  "status": "summarised",
+  "headline": "2027 Outlook: AI Governance, Board Accountability and Operational Integration",
+  "summary": "Industry leaders predict that in 2027, Australian boards will shift from static compliance to continuous, intelligence-led oversight of AI systems. Organisations are expected to move beyond experimentation toward demonstrating measurable business outcomes and safe, responsible deployment. A key focus will be establishing robust operational 'harnesses'—including clear context, access controls, and human-in-the-loop protocols—to manage AI agents in production environments.",
+  "why_it_matters": "Australian boards and executives face increasing pressure to prove the effectiveness of their AI governance frameworks, necessitating a transition from periodic reporting to continuous, evidence-based oversight of AI-driven risks and value creation.",
+  "quotes": [
+    {
+      "text": "In 2027, Australian boards will face increasing scrutiny not simply over the governance frameworks they have in place, but over how effectively those frameworks operate in practice.",
+      "supports": "summary"
+    },
+    {
+      "text": "Governance will increasingly shift from periodic compliance reporting towards continuous, evidence-led oversight, becoming fundamental to protecting enterprise value, strengthening organisational resilience and maintaining investor trust.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "The harder part is giving agents the right context, access, authority, and controls to do useful work safely. They need to know what they can do, what they can’t do, and when to bring in a person.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides expert commentary on evolving board-level expectations and operational governance requirements for AI in the Australian market.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "74976402b5cff546892672be6d2ed06f04ef116857e8c1e7d48e10766081a1e4",
+    "textChars": 9895,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:18:12.531Z",
+    "attempts": 1
+  }
+}

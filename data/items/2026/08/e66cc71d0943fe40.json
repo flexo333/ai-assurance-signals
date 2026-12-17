@@ -1,0 +1,60 @@
+{
+  "id": "e66cc71d0943fe40",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities",
+  "title": "Responding to the next frontier of critical cyber capabilities",
+  "publishedAt": "2026-08-07T15:20:00.000Z",
+  "fetchedAt": "2026-12-17T23:07:02.975Z",
+  "status": "summarised",
+  "headline": "OpenAI identifies potential critical cyber capabilities in upcoming Astra model",
+  "summary": "OpenAI has announced that internal evaluations of its upcoming model, Astra, indicate it may possess critical cybersecurity capabilities. Under its Preparedness Framework, the company is now implementing enhanced security controls, including isolated testing environments and universal monitoring of agentic actions. OpenAI is pausing certain internal activities until these strengthened security requirements are met.",
+  "why_it_matters": "This development highlights the operational necessity for frontier AI labs to maintain rigorous, framework-based safety protocols to manage the risk of models being used for sophisticated cyberattacks.",
+  "quotes": [
+    {
+      "text": "our preliminary evaluations indicate strong enough performance that we cannot rule out Critical capability level at this time.",
+      "supports": "summary"
+    },
+    {
+      "text": "We are implementing stricter security controls for higher-capability models and associated activities, including isolated testing environments, restricted network and tool access, enhanced model weight protections and encryption, additional monitoring and detection capabilities, and sandboxed execution.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The identification of potential critical cyber capabilities in a frontier model necessitates heightened vigilance for global AI safety and security standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e7a80e4a80176b90919d360f6a3c3651b25eb44af55ffbd79d789e3eeb0dc538",
+    "textChars": 3802,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:21:01.394Z",
+    "attempts": 1
+  }
+}

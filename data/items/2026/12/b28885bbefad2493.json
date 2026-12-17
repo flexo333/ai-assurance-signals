@@ -1,0 +1,64 @@
+{
+  "id": "b28885bbefad2493",
+  "sourceId": "nist-ai",
+  "sourceName": "NIST (AI)",
+  "authority": "standards",
+  "jurisdiction": "US",
+  "paywalled": false,
+  "url": "https://nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+  "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:06:55.102Z",
+  "status": "summarised",
+  "headline": "NIST Launches Guardians of Forensic Evidence Project to Address Deepfake Detection",
+  "summary": "The National Institute of Standards and Technology (NIST) has initiated the 'Guardians of Forensic Evidence' project to develop best practices and an evaluation framework for identifying deepfakes in forensic settings. The project aims to assist law enforcement and forensic examiners in validating detection tools to ensure evidence remains reliable in court. NIST is currently gathering information from practitioners to understand existing operational challenges and will release a 'challenge kit' in 2027 to support examiner training.",
+  "why_it_matters": "As forensic examiners face increasing difficulty in distinguishing synthetic media from real evidence, the development of standardized evaluation frameworks is critical for maintaining the integrity of legal and investigative processes.",
+  "quotes": [
+    {
+      "text": "The project, called Guardians of Forensic Evidence , aims to assist law enforcement and forensic examiners so that their work can stand up in court.",
+      "supports": "summary"
+    },
+    {
+      "text": "The goal is to build forensic examiners’ trust in deepfake analytic tools, so they have confidence in their testimony in the courtroom.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Using our challenge kit can help examiners learn how to determine how well their own deepfake detection approach is working and then update that approach if necessary.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Establishes a foundational framework for forensic validation of synthetic media, which will likely influence global standards for evidence integrity.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b8e0540c2782cb599262148cdab635d88b5587dd560b81926c1b3a608f5b753e",
+    "textChars": 4441,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:17:38.000Z",
+    "attempts": 1
+  }
+}

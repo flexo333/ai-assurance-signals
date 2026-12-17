@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-05T04:34:55.765Z",
   "fetchedAt": "2026-12-01T09:08:48.221Z",
   "status": "summarised",
-  "headline": "Research highlights gap in Australian AI cyber autonomy and auditability",
-  "summary": "Global research from Illumio indicates that 80% of Australian organisations now delegate decisions and actions to AI that previously required human approval. However, only 55% can see and audit every action taken by these AI agents, revealing a gap between AI authority and organisational control.",
-  "why_it_matters": "Organisations deploying AI in high-stakes environments must ensure visibility and control keep pace with autonomy, using frameworks like Zero Trust and ASD guidance to restrict access and maintain monitoring.",
+  "headline": "Research highlights AI autonomy and visibility gaps in Australian organisations",
+  "summary": "Global research from Illumio indicates that 80 percent of Australian organisations have delegated decisions and actions to AI that previously required human approval. However, only 55 percent can see and audit every action taken by AI agents. The findings highlight emerging security risks as AI systems are granted extensive access to business applications, data, and infrastructure.",
+  "why_it_matters": "Australian organisations rushing to deploy autonomous AI agents must establish robust visibility, containment controls, and microsegmentation to prevent unauthorised actions and emerging insider risks.",
   "quotes": [
     {
       "text": "It finds that 80% of Australian organisations now delegate decisions and actions to AI that required human approval a year ago, yet only 55% can see and audit every action taken by AI agents.",
       "supports": "summary"
     },
     {
-      "text": "As AI is used more extensively in cybersecurity operations, Australian organisations must ensure this does not come at the expense of security and control. AI agents with excessive access or insufficient controls may take unintended or unauthorised actions",
+      "text": "“ As AI is used more extensively in cybersecurity operations, Australian organisations must ensure this does not come at the expense of security and control. AI agents with excessive access or insufficient controls may take unintended or unauthorised actions ,” said Christopher Horlyck, Head of Cyber Security Resilience, Australian Signals Directorate.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Highlights widespread Australian adoption of autonomous AI in cybersecurity alongside significant visibility and auditing gaps.",
+    "significance_reason": "Provides empirical survey data highlighting governance and auditing gaps in Australian organisational AI deployments, backed by commentary from the Australian Signals Directorate.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "ea752cd0a0e7b2e9384980dd447be728c84a33e503ade97712658a77f4c65a35",
     "textChars": 4844,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:14:47.987Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T23:15:41.647Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,66 @@
+{
+  "id": "abf59eb1ea265136",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/whats-a-good-ai-soc-tool-that-can-also-write-and-tune-detection-rules",
+  "title": "What's a Good AI SOC Tool That Can Also Write and Tune Detection Rules?",
+  "publishedAt": "2026-12-17T21:33:23.846Z",
+  "fetchedAt": "2026-12-17T23:06:49.622Z",
+  "status": "summarised",
+  "headline": "Evaluating AI-Driven Security Operations Tools for Detection Engineering",
+  "summary": "This article evaluates AI-powered Security Operations Center (SOC) tools that integrate alert triage with detection engineering. It highlights the operational risk of relying on static coverage metrics and advocates for measuring detection effectiveness through confirmed investigations rather than just rule inventory. The author provides a framework for assessing these tools, emphasizing the need for backtesting and version control in AI-generated detection rules.",
+  "why_it_matters": "For risk and compliance professionals, this guidance underscores that AI-driven security tools must be rigorously validated against internal data to ensure they provide genuine operational assurance rather than misleading coverage metrics.",
+  "quotes": [
+    {
+      "text": "When the platform that closes alerts also improves detections , that evidence can be used to tune the next proposed rule.",
+      "supports": "summary"
+    },
+    {
+      "text": "The distance between the first and third numbers is the honest measure of your exposure, and it's usually wider than the slide suggests.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-04-28",
+      "what": "Release of MITRE ATT&CK v19",
+      "quote": "ATT&CK v19 , released on April 28, 2026, split the Enterprise Defense Evasion tactic into Stealth and Defense Impairment, and listed 222 Enterprise techniques."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides a practical framework for assessing the operational reliability and assurance of AI-driven security tools, which is relevant for managing cyber-risk governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6a80893fdca8bb0f5fa61e2c95c62a47e001f1bbc247452ff5b2aba5a9c6d1d8",
+    "textChars": 8963,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:16:42.601Z",
+    "attempts": 1
+  }
+}

@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-30T10:00:00.000Z",
   "fetchedAt": "2026-12-01T09:08:44.199Z",
   "status": "summarised",
-  "headline": "Extracting Human Understanding from Complex Neural Networks",
-  "summary": "An excerpt from Grace Huckins' book 'The Prediction Revolution' explores whether humans can gain new scientific insights and understanding from deep neural networks. Researchers such as Google DeepMind's Been Kim are investigating pedagogical methods, such as testing chess grandmasters with AlphaZero concepts, to determine if humans can learn from AI systems even when the underlying mechanisms are obscure.",
-  "why_it_matters": "Understanding how advanced AI systems arrive at their solutions is critical for maintaining human agency, scientific rigor, and meaningful oversight as models become increasingly complex.",
+  "headline": "Can humans learn from complex deep neural networks?",
+  "summary": "An excerpt from Grace Huckins' forthcoming book explores the challenge of extracting scientific and technical insights from deep neural networks that may operate in ways alien to human reasoning. Researchers like Been Kim are investigating pedagogical approaches, such as targeting concepts within a human's zone of proximal development, to enable knowledge transfer from systems like AlphaZero without requiring full interpretability.",
+  "why_it_matters": "Understanding how humans can acquire knowledge from opaque AI systems is vital for maintaining human agency and scientific progress as complex models are deployed in expert domains.",
   "quotes": [
     {
       "text": "Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward.",
       "supports": "summary"
     },
     {
-      "text": "I want them to be an expert in something and have that satisfaction of understanding something so deeply and [knowing] they made the progress. I want them to keep that agency.",
+      "text": "Understanding what neural networks have learned, and ensuring that humans can take advantage of that understanding, was simply too important.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Discusses interpretability research and methods for human understanding of AI systems, but represents book excerpt commentary rather than binding standards or regulations.",
+    "significance_reason": "Discusses research directions in AI interpretability and human knowledge transfer, which informs long-term assurance practices without introducing immediate regulatory or legal obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "d47d253582301ed6f4cc8042a2bb6394bafadfa195f749d0d82644237b091242",
     "textChars": 8923,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:13:29.531Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:08:47.868Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

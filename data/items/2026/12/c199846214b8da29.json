@@ -1,0 +1,65 @@
+{
+  "id": "c199846214b8da29",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+  "title": "‘Strict liability’: The legal standard several states are using to try to rein in AI",
+  "publishedAt": "2026-12-17T01:56:11.000Z",
+  "fetchedAt": "2026-12-17T23:06:54.834Z",
+  "status": "summarised",
+  "headline": "US state attorneys general file lawsuit seeking strict liability for AI",
+  "summary": "Attorneys general from New Mexico, Rhode Island, Kentucky and New Hampshire filed a federal lawsuit against major U.S. and international AI companies alleging their models pose grave public risks. The lawsuit asks the court to halt the training and release of new high-risk models until they are proven safe and to hold developers strictly liable for resulting harms. The legal action draws on tort law principles of abnormally dangerous activities and strict product liability.",
+  "why_it_matters": "The application of strict liability and abnormally dangerous activity doctrines to AI model development would shift legal risk and financial accountability from society directly to AI developers.",
+  "quotes": [
+    {
+      "text": "The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire filed a federal lawsuit on Dec. 16, 2026, against the makers of advanced artificial intelligence models, claiming that the companies are not doing enough to protect the public from the risks their technologies pose.",
+      "supports": "summary"
+    },
+    {
+      "text": "A strict liability system would shift risk from society to the companies seeking vast revenues.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-16",
+      "what": "Attorneys general filed a federal lawsuit against advanced AI makers.",
+      "quote": "The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire filed a federal lawsuit on Dec. 16, 2026, against the makers of advanced artificial intelligence models"
+    }
+  ],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "A multi-state federal lawsuit attempting to apply strict liability and ultrahazardous activity doctrines to frontier AI developers marks a notable escalation in legal accountability mechanisms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c9440c20e989d1acfe15503f3a8d826a9e4c9d76ebd85f35ebcdb1251125e675",
+    "textChars": 6937,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:18:45.083Z",
+    "attempts": 1
+  }
+}

@@ -12,27 +12,29 @@
   "status": "headline-only",
   "reason": "grounding-failed",
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides practical technical controls for local AI deployments, though it is vendor documentation rather than binding regulation or policy.",
+    "significance_reason": "Provides a useful technical overview of security and sandboxing practices for local open-source AI deployment, though it is a product/tool feature overview rather than a binding standard.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "2.1"
+      "7.4"
     ]
   },
   "grounding": [
     {
-      "found": false,
-      "reason": "not-in-source",
+      "found": true,
       "supports": "summary"
     },
     {
@@ -43,12 +45,13 @@
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "6205fdf823d9339a2254f318f2129b26f0c0615a7c9acc049a1f10226cc5dfc0",
     "textChars": 6129,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:43:52.952Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T23:15:18.641Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

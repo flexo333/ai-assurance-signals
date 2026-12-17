@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-25T10:00:00.000Z",
   "fetchedAt": "2026-11-25T23:34:02.634Z",
   "status": "summarised",
-  "headline": "AI-driven public records requests strain US government transparency systems",
-  "summary": "Venture-backed startups and individuals using AI are dramatically increasing the volume, length, and scope of public records requests to US government agencies to build sales signals and data products. Resource-strapped local and federal offices are struggling to process the surge, leading some states to pass legislation allowing agencies to restrict or deny suspected AI-generated requests. Transparency advocates warn these restrictions risk undermining public accountability and access for journalists and researchers.",
-  "why_it_matters": "The surge in AI-driven public records harvesting illustrates how administrative burdens and automated data scraping can provoke legislative backlashes that risk eroding transparency and public sector accountability.",
+  "headline": "AI-driven public records requests strain US open government systems",
+  "summary": "Venture-backed startups and individuals using AI are dramatically increasing the volume and scope of public records requests to US government agencies. Local officials report that automated data-scraping and AI-drafted inquiries are overwhelming under-resourced administrative offices. In response, some state legislatures are passing or considering laws that allow agencies to deny suspected AI-generated requests or restrict commercial use.",
+  "why_it_matters": "As US states introduce new laws to restrict AI-driven data harvesting under open records acts, compliance and legal professionals must navigate a shifting patchwork of regulations that risk limiting legitimate public transparency.",
   "quotes": [
     {
       "text": "Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments.",
@@ -27,13 +27,17 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
-      "risk-compliance"
+      "risk-compliance",
+      "boards"
     ],
     "au_relevance": 0,
     "significance": 2,
-    "significance_reason": "Highlights a governance challenge regarding AI-driven data collection and administrative strain on public bodies, but does not introduce specific AI mandates for regulated organisations.",
+    "significance_reason": "Highlights operational and legal strains on public record governance caused by AI tools, though primarily focused on US state-level legislative responses.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -43,12 +47,12 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "9af1f0191c9fc622d270507fe619e82c1d637014e0318839052666218009751e",
     "textChars": 12633,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:22:13.139Z",
+    "analysedAt": "2026-12-17T23:11:38.020Z",
     "attempts": 1,
     "via": "recheck"
   }

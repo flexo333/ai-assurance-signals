@@ -10,49 +10,49 @@
   "publishedAt": "2026-11-26T19:15:14.000Z",
   "fetchedAt": "2026-11-27T02:27:35.392Z",
   "status": "summarised",
-  "headline": "Lessons on responsible AI development from an interactive dance project",
-  "summary": "Researchers in Aotearoa New Zealand built an AI dance partner in extended reality to study human-AI relationships and alternative development models. The project used movement data from specific dancers kept on local encrypted drives, contrasting with large-scale scraped data models. The authors argue that keeping skilled domain experts involved ensures accountability and prevents models from flattening cultural and individual diversity.",
-  "why_it_matters": "Demonstrating small-scale, community-accountable AI development provides a practical alternative to massive data scraping and centralized tech governance, relevant for organizations designing specialized systems.",
+  "headline": "Research into responsible AI development through human-in-the-loop dance collaboration",
+  "summary": "Researchers at the University of Auckland’s arc/sec Lab developed an AI dance partner to explore alternative, responsible AI development practices. By involving professional dancers in the training and testing process, the team maintained data sovereignty and ensured the system remained responsive to human input. The study highlights the risks of generic, large-scale models that lack human oversight and accountability.",
+  "why_it_matters": "The study demonstrates that integrating domain experts into the AI development lifecycle can improve system responsiveness and accountability, offering a practical model for organisations seeking to move beyond generic, large-scale AI deployments.",
   "quotes": [
     {
-      "text": "Over ten months, our team built an AI dance partner in “extended reality” (which blends the physical world with digital elements) as part of our laboratory’s research into the relationships between people and digital-physical environments",
+      "text": "The dancers whose movement trained the system also tested and judged it, shaping what it became.",
       "supports": "summary"
     },
     {
-      "text": "The size of the model may not be what matters most. A small country can build and reward AI specific to its users.",
+      "text": "When people with the knowledge to notice and judge are absent from how these models are built and used, accountability can spread so thinly that no one holds it.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "NZ"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
-      "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Offers conceptual and practical insights into alternative, community-grounded AI development and data sovereignty, though it is an academic commentary rather than a regulatory mandate.",
+    "significance_reason": "Provides a case study on human-centric AI design and data sovereignty, relevant to broader discussions on responsible AI governance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "1.3",
-      "2.1",
-      "6.5"
+      "6.5",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c9451d5b9c905fc2a17978a4e2824fa0ba9883c7b9d062542222a69d67293f13",
     "textChars": 6194,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:09:17.169Z",
+    "analysedAt": "2026-12-17T23:10:37.371Z",
     "attempts": 1,
     "via": "recheck"
   }

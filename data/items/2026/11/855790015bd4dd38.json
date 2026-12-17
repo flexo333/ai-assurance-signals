@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-25T18:00:00.000Z",
   "fetchedAt": "2026-11-25T23:33:59.560Z",
   "status": "summarised",
-  "headline": "Business and government lack clarity on AI job impacts",
-  "summary": "Four years into the AI boom, both the Australian government and corporate sector remain uncertain about the long-term implications of artificial intelligence and the potential scale of job losses. This persistent knowledge gap highlights ongoing challenges in workforce planning and strategic governance surrounding AI adoption.",
-  "why_it_matters": "Australian organisations face strategic and workforce risks as they govern AI deployments without clear forecasts of employment impacts.",
+  "headline": "AFR reports Australia lacks clarity on AI job impacts",
+  "summary": "Four years into the AI boom, both the Australian government and corporate sector remain uncertain about the long-term meaning of AI and the extent of future job losses. This commentary highlights a persistent gap in strategic foresight and workforce planning regarding automation.",
+  "why_it_matters": "Australian organisations must grapple with workforce planning and employment risks as government and corporate leaders struggle to quantify the labour market impacts of AI deployments.",
   "quotes": [
     {
       "text": "Four years into the AI boom, the government and corporate Australia still have no idea what AI means for the future and how many jobs will be lost.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,22 +38,23 @@
     ],
     "au_relevance": 3,
     "significance": 1,
-    "significance_reason": "A high-level media commentary highlighting general strategic uncertainty in Australia without detailing specific regulatory or operational requirements.",
+    "significance_reason": "High-level media commentary highlighting persistent uncertainty in Australian governance and corporate sectors regarding AI workforce impacts, without providing specific regulatory or operational guidance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.2"
+      "6.2",
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "2ea0248e3e3f7f7c1ef7abecee2c4e7f0c1a0da3e8b05d64b0c411da07c2367b",
     "textChars": 147,
     "textSource": "standfirst",
     "extractMethod": "standfirst",
-    "analysedAt": "2026-12-03T20:22:02.378Z",
+    "analysedAt": "2026-12-17T23:11:24.129Z",
     "attempts": 1,
     "via": "recheck"
   }

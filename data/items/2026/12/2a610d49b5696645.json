@@ -1,0 +1,61 @@
+{
+  "id": "2a610d49b5696645",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501",
+  "title": "Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027",
+  "publishedAt": "2026-12-17T06:36:50.000Z",
+  "fetchedAt": "2026-12-17T23:06:53.517Z",
+  "status": "summarised",
+  "headline": "Australian Government to discuss AI and cyber security at national cabinet meeting",
+  "summary": "Prime Minister Anthony Albanese has announced a national cabinet meeting to address the use of AI in recent cyber attacks on Australian businesses and institutions. The government is also preparing draft legislation on AI, which includes plans for guardrails, data centre regulation, and obligations for tech companies. These developments occur alongside ongoing investigations into cyber incidents reportedly involving the use of AI by criminal actors.",
+  "why_it_matters": "The government's focus on developing AI legislation and guardrails indicates an imminent shift in the regulatory landscape for Australian organisations, requiring them to prepare for new compliance obligations regarding AI safety and data security.",
+  "quotes": [
+    {
+      "text": "As we look ahead to 2027, AI is the biggest policy challenge immediately in view for the government. This is on two fronts: issues around cyber safety and dealing with hacking, and getting the government’s broader AI policy right, including guardrails.",
+      "supports": "summary"
+    },
+    {
+      "text": "That covers data centres, Australian access to frontier models, obligations on tech companies, copyright protection and more.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The announcement of imminent draft legislation and national cabinet-level focus on AI guardrails signals a major shift in Australian AI policy and regulatory oversight.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b277fd59412e55567c4f127a0e4d7db98b06aeacd74a6f801dc12664e0dccb58",
+    "textChars": 7080,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:18:26.186Z",
+    "attempts": 1
+  }
+}

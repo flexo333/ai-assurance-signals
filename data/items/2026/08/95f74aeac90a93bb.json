@@ -1,0 +1,60 @@
+{
+  "id": "95f74aeac90a93bb",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/model-ml",
+  "title": "Model ML completes finance work more efficiently with GPT-5.6 Sol",
+  "publishedAt": "2026-08-10T12:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:07:00.094Z",
+  "status": "summarised",
+  "headline": "Model ML evaluates GPT-5.6 Sol for automated financial workflows",
+  "summary": "Model ML has integrated OpenAI's GPT-5.6 Sol into its agentic platform for automating end-to-end financial workflows, including research, analysis, and the creation of editable PowerPoint and Excel documents. The company developed a proprietary benchmark, 'Composite,' to evaluate model performance across professional-readiness gates, accuracy, and efficiency. Results indicate that GPT-5.6 Sol improved the rate of producing review-ready PowerPoint decks compared to previous models.",
+  "why_it_matters": "Financial institutions deploying agentic AI for document generation must implement rigorous, task-specific evaluation frameworks to ensure outputs meet professional standards for accuracy, traceability, and auditability before human review.",
+  "quotes": [
+    {
+      "text": "Model ML evaluated GPT‑5.6 Sol alongside other leading models across a range of finance workflows. Its Composite evaluations follow an assignment from the initial finance brief through research and calculations to an editable deck or spreadsheet",
+      "supports": "summary"
+    },
+    {
+      "text": "A deck can look polished and still fail in review if its numbers are wrong or untraceable, its charts are flattened, or its slides have to be rebuilt before they can be shared.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates a concrete, production-scale deployment of agentic AI in financial services with a focus on auditability and professional-readiness benchmarks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0d6b64d8f71e589fef893c651917ec2573ec03d18b2be327973a2c2799c687b0",
+    "textChars": 8157,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:20:35.510Z",
+    "attempts": 1
+  }
+}

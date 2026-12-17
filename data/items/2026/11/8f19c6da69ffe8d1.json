@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-26T02:26:32.416Z",
   "fetchedAt": "2026-11-27T02:27:36.472Z",
   "status": "summarised",
-  "headline": "Avalara 2027 Outlook: Enterprise AI Trust, Controls and Compliance",
-  "summary": "Executives at Avalara predict that 2027 will be defined by a focus on enterprise AI trust, accountability, and rigorous financial controls. As organisations deploy agentic AI to manage complex tax, compliance, and cross-border workflows, auditors and finance leaders will demand traceable, explainable actions and robust oversight mechanisms. Open protocols and agent orchestration will become critical control systems for managing multi-agent interactions and mitigating compounding errors.",
-  "why_it_matters": "Organisations adopting agentic AI for financial and compliance workflows must integrate proactive governance, testing, and human oversight into their systems rather than treating AI compliance as an afterthought.",
+  "headline": "Avalara Executives Predict 2027 Will Focus on Enterprise AI Accountability and Controls",
+  "summary": "Avalara executives forecast that 2027 will be a pivotal year for enterprise AI, shifting focus from rapid deployment to establishing rigorous accountability, explainability, and auditability. The commentary highlights the necessity of integrating AI agents into existing financial control frameworks and risk management processes. It also emphasises the role of orchestration and open protocols in managing multi-agent systems to ensure safe and reliable business operations.",
+  "why_it_matters": "For Australian organisations, this highlights that as AI agents take on complex financial and compliance tasks, boards and risk professionals must move beyond pilot-stage governance to implement robust, auditable controls that ensure human oversight of critical decisions.",
   "quotes": [
     {
-      "text": "In 2027, enterprise AI will face a new standard of accountability",
+      "text": "In 2027, the conversation will shift from how quickly companies can deploy AI agents to whether they can demonstrate that those agents are operating correctly",
       "supports": "summary"
     },
     {
@@ -26,39 +26,42 @@
   "dates_mentioned": [
     {
       "date": "2027-01-01",
-      "what": "California Senate Bill 122 extends sales and use tax to certain prewritten software transactions, including software-as-a-service.",
+      "what": "California Senate Bill 122 extension of sales and use tax to certain prewritten software transactions",
       "quote": "Beginning January 1, 2027, the state will extend sales and use tax to certain prewritten software transactions, including software-as-a-service."
     }
   ],
   "classification": {
-    "item_kind": "prediction",
+    "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides executive predictions and industry commentary on enterprise AI governance, controls, and compliance trends for 2027 without introducing specific new regulatory obligations or mandates.",
+    "significance_reason": "Provides strategic insight into the evolution of AI governance and financial control frameworks for enterprise-scale AI adoption.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.2",
       "6.5",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a65883db7467984b9f48b40149ca8712d2fdfdb03a22630af90dafd1e27f67ea",
     "textChars": 12259,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:09:35.867Z",
+    "analysedAt": "2026-12-17T23:10:59.553Z",
     "attempts": 1,
     "via": "recheck"
   }

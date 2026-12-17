@@ -1,0 +1,57 @@
+{
+  "id": "b20abc6e59c2e271",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/chinese-companies-in-cat-and-mouse-game-with-us-for-ai-chips-631191",
+  "title": "Chinese companies in cat-and-mouse game with US for AI chips",
+  "publishedAt": "2026-12-17T20:54:00.000Z",
+  "fetchedAt": "2026-12-17T23:06:50.039Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "CN"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The tightening of export controls and remote access rules impacts global AI supply chains and compliance requirements for international firms.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7e6b80a7f38b966bd5f680c8247a705f2210a52417445d86e79bbc94bfe7591c",
+    "textChars": 6068,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:16:51.930Z",
+    "attempts": 2
+  }
+}

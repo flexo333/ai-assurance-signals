@@ -12,7 +12,7 @@
   "status": "summarised",
   "headline": "Deloitte banned from WA government work over AI-tarnished report",
   "summary": "A report by the big four firm about a contentious merger of three universities in the state was found to have mistakes.",
-  "why_it_matters": "The incident demonstrates the severe procurement and reputational consequences for professional services firms when AI-generated or AI-assisted consulting work contains errors.",
+  "why_it_matters": "The case highlights the operational and reputational risks Australian professional services firms and government agencies face when deploying generative or analytical AI tools in high-stakes public sector reporting.",
   "quotes": [
     {
       "text": "A report by the big four firm about a contentious merger of three universities in the state was found to have mistakes.",
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "incident",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,23 +38,24 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Highlights a major government vendor sanction resulting from flawed AI-assisted outputs, highlighting quality assurance and accountability risks.",
+    "significance_reason": "Direct government vendor ban resulting from AI-affected consulting outputs highlights serious accountability and quality assurance risks in public sector engagements.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "3.1",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "a38b6c975528fe18d1170dd237558d0ef697e0b3323f46d738a506e4b4eccfcd",
     "textChars": 119,
     "textSource": "standfirst",
     "extractMethod": "standfirst",
-    "analysedAt": "2026-12-03T20:22:19.598Z",
+    "analysedAt": "2026-12-17T23:11:47.350Z",
     "attempts": 2,
     "via": "recheck"
   }

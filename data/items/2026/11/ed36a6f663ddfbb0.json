@@ -11,11 +11,11 @@
   "fetchedAt": "2026-12-01T09:08:48.097Z",
   "status": "summarised",
   "headline": "OpenAI proposes capability thresholds and shared standards for superintelligence",
-  "summary": "OpenAI argues that humanity must retain control over the future of artificial intelligence by placing limits on the capability of superintelligence relative to humans. The lab proposes two principles for industry standards: evolving limits on model intelligence, and mandatory safeguards before crossing capability thresholds. OpenAI suggests using perplexity alongside other evaluations as a basis for these standards and calls for coordination among frontier labs to avoid competitive disadvantages for exercising caution.",
-  "why_it_matters": "Frontier AI labs must establish shared safety standards and monitorability criteria to prevent competitive disadvantages when pausing development for risk mitigation.",
+  "summary": "OpenAI has proposed two core principles for governing superintelligence: establishing evolving limits on AI capabilities relative to humans and requiring demonstrated safeguards before crossing specific capability thresholds. The lab advocates for shared industry standards to prevent competitive disadvantages for those exercising caution. It suggests using 'perplexity' as a metric for model IQ to help establish these shared capability-based standards.",
+  "why_it_matters": "The proposal highlights a shift toward industry-led safety standards based on measurable capability thresholds, which may influence future regulatory expectations for how organisations demonstrate AI safety and control.",
   "quotes": [
     {
-      "text": "First, there should be evolving limits on how smart superintelligence becomes relative to people.",
+      "text": "We propose two principles for shaping such standards: First, there should be evolving limits on how smart superintelligence becomes relative to people.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Outlines proposed industry-wide governance principles and capability thresholds for superintelligence from a major frontier lab.",
+    "significance_reason": "Proposes a framework for industry-wide safety standards and capability thresholds that could shape global AI governance norms.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "5.2",
       "6.4",
-      "6.5",
-      "7.3"
+      "7.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c9acd03c82008e4cf38705f564435f6eeba3133f3a9b30bc549a5721ca1c2a26",
     "textChars": 3744,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:14:24.838Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:09:42.406Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

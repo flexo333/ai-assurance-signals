@@ -1,0 +1,67 @@
+{
+  "id": "93068a376d059929",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/resources/article/does-your-ai-count-scoping-admt-before-californias-january-1-deadline",
+  "title": "California automated decision-making technology: Scope and compliance obligations",
+  "publishedAt": "2026-08-13T13:28:02.604Z",
+  "fetchedAt": "2026-12-17T23:06:54.834Z",
+  "status": "summarised",
+  "headline": "California Automated Decision-Making Technology Compliance Requirements",
+  "summary": "New California regulations for automated decision-making technology (ADMT) will take effect on 1 January 2027. The rules mandate specific compliance measures, including opt-out flows, pre-use notices, access-request handling, and documented risk assessments for systems making significant decisions in sectors such as employment, lending, and healthcare. Organisations must determine if their current tech stack falls under the scope of these requirements to ensure readiness.",
+  "why_it_matters": "Organisations operating in or serving the California market must proactively audit their AI systems to align with these new transparency and risk assessment obligations before the January deadline.",
+  "quotes": [
+    {
+      "text": "California's compliance on automated decision-making technology is going into effect 1 Jan. 2027. The rules apply whenever ADMT is used to make a \"significant decision\" about a consumer",
+      "supports": "summary"
+    },
+    {
+      "text": "require new opt-out flows, pre-use notice, access-request handling and documented risk assessments. This session breaks down exactly what counts as a \"significant decision,\" which systems in a typical tech stack are likely to be swept in and how to prepare now",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-01-01",
+      "what": "Compliance effective date",
+      "quote": "California's compliance on automated decision-making technology is going into effect 1 Jan. 2027."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The regulation introduces mandatory risk assessments and consumer rights for AI-driven decision-making, setting a significant compliance benchmark for US-based operations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f8e4e3e69c6b1ef41787441fdefcd1deb208eae3f1f62c4e6a5a309c8458b27f",
+    "textChars": 1547,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:19:41.087Z",
+    "attempts": 1
+  }
+}

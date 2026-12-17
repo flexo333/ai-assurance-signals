@@ -1,0 +1,62 @@
+{
+  "id": "46518fabfdd397d1",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/keeper-security-insight-report-reveals-global-ai-governance-gap-as-autonomous-agents-redefine-enterprise-risk",
+  "title": "Keeper Security Insight Report Reveals Global AI Governance Gap as Autonomous Agents Redefine Enterprise Risk",
+  "publishedAt": "2026-12-17T04:16:49.023Z",
+  "fetchedAt": "2026-12-17T23:06:53.899Z",
+  "status": "summarised",
+  "headline": "Keeper Security Survey Highlights Global Deficits in AI Agent Governance",
+  "summary": "A survey of cybersecurity professionals by Keeper Security reveals that between 55% and 80% of organisations in the US, UK, and Germany fail to consistently manage AI agents as privileged identities. The research highlights a widespread lack of visibility and monitoring for non-human identities, with many enterprises deploying autonomous agents with broad permissions and little oversight. The report underscores the need for zero-trust architectures and least-privilege policies to secure machine-speed workflows.",
+  "why_it_matters": "Organisations deploying autonomous AI agents with broad privileges without zero-trust boundaries and continuous monitoring face a severely expanded corporate attack surface.",
+  "quotes": [
+    {
+      "text": "more than half (55%) of organisations in the United States and up to 80% of organisations internationally are failing to consistently manage Artificial Intelligence (AI) agents as privileged identities.",
+      "supports": "summary"
+    },
+    {
+      "text": "When you allow an agent to modify source code or query a production database without strict controls, you are handing over the keys to the kingdom without any supervision.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "UK",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor report highlighting enterprise cybersecurity and identity risks associated with autonomous AI agents.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1e551c2682f4322e0480f7cf4a953b2d945cc1c51f5687b3cc292cb90cf49783",
+    "textChars": 6699,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:18:35.636Z",
+    "attempts": 1
+  }
+}

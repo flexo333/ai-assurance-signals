@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-30T16:40:30.000Z",
   "fetchedAt": "2026-12-01T09:08:43.317Z",
   "status": "summarised",
-  "headline": "Rumours emerge of frontier AI labs breaking encryption mathematics",
-  "summary": "Unverified rumors suggest that frontier AI labs Anthropic and OpenAI have achieved a mathematical breakthrough that could make factoring large numbers easier and threaten standard RSA encryption. The speculation has drawn widespread attention and prompted warnings regarding data security, though experts note that much web traffic has already transitioned to post-quantum cryptography. Frontier labs have not confirmed the rumors, while researchers and cryptographers await further official statements.",
-  "why_it_matters": "If confirmed, breakthroughs in AI-driven cryptanalysis could undermine foundational digital security protocols and critical infrastructure, forcing organizations to accelerate the adoption of post-quantum cryptographic defenses.",
+  "headline": "Rumours emerge of frontier AI lab breakthrough threatening encryption",
+  "summary": "Rumours suggest that frontier AI labs have achieved a mathematical breakthrough that makes factoring large numbers significantly easier, potentially threatening RSA encryption and data security. While formal confirmation is lacking, the speculation has sparked intense concern and debate within the computer science and cryptography communities. Researchers note that some systems and web traffic have already migrated to post-quantum cryptography, providing a degree of resilience.",
+  "why_it_matters": "Organisations must recognise that rapid advancements in AI capabilities for cryptanalysis could undermine foundational data security, highlighting the urgency of transitioning legacy systems to post-quantum cryptography.",
   "quotes": [
     {
       "text": "A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought.",
@@ -26,39 +26,43 @@
   "dates_mentioned": [
     {
       "date": "2026-11-30",
-      "what": "Publication date of the report",
+      "what": "Publication date of the MIT Technology Review article reporting on the encryption rumours.",
       "quote": "November 30, 2026"
     }
   ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Highlights potential frontier AI capabilities in cryptanalysis that could impact global encryption standards and cybersecurity risk management.",
+    "significance_reason": "Speculation regarding AI capabilities breaking foundational encryption poses a major theoretical risk to global digital security, though concrete proof is currently absent.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2",
-      "7.3"
+      "6.4",
+      "7.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "95f8e1cd02b543c55785bc13a15e5795e483effc18af417810c199c2b092ddc4",
     "textChars": 7766,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:12:48.367Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:08:06.733Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-24T11:04:27.000Z",
   "fetchedAt": "2026-11-25T03:10:59.305Z",
   "status": "summarised",
-  "headline": "Joint committee report urges mandatory AI model sharing and regulatory scrutiny",
-  "summary": "A bipartisan parliamentary joint committee has tabled a report with 46 recommendations following a three-month inquiry into artificial intelligence. The proposals include regulatory scrutiny for frontier AI firms operating in Australia and mandatory sharing of new models with safety and security agencies. The report serves as a blueprint for the federal government as it finalises Australia's first legislated standards for AI companies.",
-  "why_it_matters": "Australian organisations and frontier AI developers should prepare for upcoming legislated standards and mandatory model-sharing requirements directed by national safety and security agencies.",
+  "headline": "Parliamentary committee recommends mandatory AI model sharing and scrutiny in AU",
+  "summary": "A bipartisan Australian joint committee has tabled a report with 46 recommendations targeting frontier artificial intelligence firms. The plan proposes increased regulatory scrutiny and the mandatory sharing of new AI models with safety and security agencies as the government finalises its first legislated standards for AI firms.",
+  "why_it_matters": "Organisations operating frontier AI models in Australia must prepare for incoming statutory oversight and mandatory model-sharing obligations under forthcoming federal legislation.",
   "quotes": [
     {
       "text": "Frontier artificial intelligence firms operating in Australia face a wave of regulatory scrutiny and mandatory sharing of new models with safety and security agencies under a plan from a joint committee that probed the tech for the last three months.",
       "supports": "summary"
     },
     {
-      "text": "The bipartisan committee’s highly anticipated report, tabled on Tuesday with 46 recommendations, arrives as a blueprint for the Albanese government as it finalises Australia’s first legislated standards for AI firms",
+      "text": "The bipartisan committee’s highly anticipated report, tabled on Tuesday with 46 recommendations, arrives as a blueprint for the Albanese government as it finalises Australia’s first legislated standards for AI firms …",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -35,23 +38,24 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "A parliamentary joint committee report with 46 recommendations directly shapes upcoming federal legislation and mandatory standards for AI firms operating in Australia.",
+    "significance_reason": "Direct parliamentary recommendations for mandatory model sharing and legislated AI standards in Australia signal major impending compliance obligations for frontier AI developers.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "6.5",
-      "7.2"
+      "7.2",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "85b151c6262608131d9138b422292abdc0d0ff3ff8502c2c6414722e2d4258b5",
     "textChars": 681,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:21:07.432Z",
+    "analysedAt": "2026-12-17T23:13:33.054Z",
     "attempts": 1,
     "via": "recheck"
   }

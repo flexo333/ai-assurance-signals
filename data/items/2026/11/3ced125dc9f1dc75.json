@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-09T00:38:01.818Z",
   "fetchedAt": "2026-11-30T01:41:01.391Z",
   "status": "summarised",
-  "headline": "Google Cloud unveils new security and governance controls for autonomous AI agents",
-  "summary": "Google Cloud has announced new security capabilities designed to help organisations safely adopt autonomous AI agents. The updates include CodeMender for autonomous code patching with human oversight, along with strengthened identity controls to eliminate static keys for AI agents.",
-  "why_it_matters": "Organisations deploying autonomous AI agents must establish rigorous human-in-the-loop controls and secure identity management to prevent rapid vulnerability introduction and unauthorised access.",
+  "headline": "Google Cloud launches autonomous code patching and identity controls for AI agents",
+  "summary": "Google Cloud has announced new security features for autonomous AI agents, including an autonomous code-security agent called CodeMender that features vulnerability verification and human-in-the-loop controls. It also introduced credential management updates, such as Auth Manager and Agent Identity JWT support, to eliminate static keys for AI agents across multi-cloud environments.",
+  "why_it_matters": "Organisations adopting autonomous AI agents must implement robust guardrails and credential management, such as human-in-the-loop oversight and dynamic authentication, to mitigate accelerating software vulnerabilities and security risks.",
   "quotes": [
     {
-      "text": "Google Cloud has announced new security capabilities to help organisations adopt autonomous AI agents safely, as the speed of software development and cyber attacks continues to accelerate.",
+      "text": "CodeMender, Google Cloud’s autonomous code-security agent (in preview), now adds vulnerability verification and exploit simulation in an isolated OS-level or virtual machine sandbox, with human-in-the-loop controls.",
       "supports": "summary"
     },
     {
-      "text": "While autonomous agents dramatically speed up software delivery, rapid and ungoverned adoption of these systems into traditional workflows can lead to critical security incidents.",
+      "text": "Our early evaluation of CodeMender shows the potential to reduce vulnerability discovery time by over 95%, while keeping expert validation and remediation under human oversight",
       "supports": "why_it_matters"
     }
   ],
@@ -27,15 +27,18 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
+      "practitioners",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Introduces technical security and governance controls for autonomous AI agents, though it is vendor product tooling rather than binding regulation.",
+    "significance_reason": "Announces vendor security tooling and controls for autonomous AI agents, relevant for technical assurance but representing product feature updates rather than regulatory mandates.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +49,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "93b069d5dbd5f82afaa8b9e72dd67d0b05bfca36e791f5b1eff72aa3cabd020b",
     "textChars": 3614,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:42:57.461Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T23:14:27.999Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

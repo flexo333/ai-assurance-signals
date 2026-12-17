@@ -1,0 +1,66 @@
+{
+  "id": "d4dcd15f57dc21a9",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/privacy-policies-must-now-reveal-decisions-made-by-software-is-your-tech-team-ready",
+  "title": "Privacy policies must now reveal decisions made by software. Is your tech team ready?",
+  "publishedAt": "2026-12-17T06:47:11.648Z",
+  "fetchedAt": "2026-12-17T23:06:52.715Z",
+  "status": "summarised",
+  "headline": "New Australian Privacy Act rules for automated decision-making take effect",
+  "summary": "Australian Privacy Principle 1.7, which took effect on 10 December 2026, requires businesses to disclose in their privacy policies when software makes decisions that significantly affect individuals. The rule applies broadly to computer programs, including legacy systems, spreadsheets, and AI, whenever personal information is used. Organisations must be prepared to explain specific decisions, as the OAIC has the power to issue infringement notices for non-compliance.",
+  "why_it_matters": "Organisations must ensure their technical systems can log and explain individual automated decisions, as simple policy disclosures are insufficient to meet the practical requirements of responding to customer challenges or regulatory inquiries.",
+  "quotes": [
+    {
+      "text": "The rule, Australian Privacy Principle 1.7, took effect on 10 December 2026.",
+      "supports": "summary"
+    },
+    {
+      "text": "If your systems never recorded why a decision went the way it did, no amount of policy wording will rebuild that later.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-10",
+      "what": "Effective date of Australian Privacy Principle 1.7",
+      "quote": "The rule, Australian Privacy Principle 1.7, took effect on 10 December 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The introduction of APP 1.7 creates a new, enforceable legal obligation for all Australian businesses to disclose and potentially justify automated decision-making processes, carrying direct financial penalties.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "561a563ea68b302e889dbf6a582d2021ec85e50c2387d64361de6fb9e9384d5b",
+    "textChars": 5918,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:18:18.772Z",
+    "attempts": 1
+  }
+}

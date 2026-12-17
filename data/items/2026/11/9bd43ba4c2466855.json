@@ -9,47 +9,52 @@
   "title": "The components of agent memory",
   "publishedAt": "2026-11-06T00:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:51.522Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Anthropic research examines components of autonomous agent memory",
+  "summary": "Anthropic discusses technical approaches to giving AI agents effective long-term memory across sessions, drawing analogies to human hippocampal memory consolidation. The research explores agent self-reflection, called dreaming, where models use idle time to reorganize context, correct mistakes, and build structured wikis. Evaluations on benchmarks like CL-Bench and Pokémon Red demonstrate how models judge salience and maintain memory stores.",
+  "why_it_matters": "Organisations deploying autonomous AI agents need robust memory architectures and validation loops to prevent agents from relying on unverified or drifting information.",
+  "quotes": [
+    {
+      "text": "By “agent memory,” we mean knowledge that Claude gains from experience—including interactions with users and tasks it’s been assigned—and that it retains between sessions, saved as context it can read later.",
+      "supports": "summary"
+    },
+    {
+      "text": "Since Claude writes to memory based on what it judges to be salient in-session, a note that’s wrong from the start or that drifts as the environment changes can be read, and trusted, by Claude in a later session.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Provides substantive technical insights into AI agent memory persistence, error correction, and reliability risks, which are critical for operational assurance.",
+    "significance": 2,
+    "significance_reason": "Technical research into agent memory architecture and reliability controls, providing useful engineering insights for AI practitioners without altering immediate regulatory compliance obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "7.3",
       "7.4"
-    ]
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "8b92a0b28c507bb7e221bf184700c32b278152f19b6eaa67ca3a75cb41aac670",
     "textChars": 19999,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:18:59.414Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T23:15:09.707Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

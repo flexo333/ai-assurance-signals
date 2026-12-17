@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-30T02:39:36.617Z",
   "fetchedAt": "2026-12-01T09:08:44.720Z",
   "status": "summarised",
-  "headline": "AI adoption and developer burnout in Australian digital transformations",
-  "summary": "Recent research reveals that developer burnout remains stubbornly high despite the rapid adoption of AI-assisted development tools in Australia. Structural barriers such as fragmented legacy systems, complex integrations, and governance demands mean developers spend more time reviewing and correcting AI outputs rather than eliminating effort. Without proper guardrails and operating model reforms, accelerating output with AI can inadvertently increase technical debt and operational risk.",
-  "why_it_matters": "Organisations must recognise that deploying AI coding tools without structural reform and architectural guardrails increases cognitive load and operational risk rather than solving productivity challenges.",
+  "headline": "Addressing developer burnout in AI-assisted enterprise software development",
+  "summary": "Software developer burnout remains high despite the adoption of AI-assisted coding tools, as these tools often struggle to integrate with fragmented legacy systems. The resulting need for manual review and validation of AI-generated code, combined with pressure to meet regulatory and delivery demands, increases cognitive load rather than reducing it. Effective AI adoption requires structural reform and governed platforms rather than simply layering tools onto existing, disconnected workflows.",
+  "why_it_matters": "For Australian organisations, particularly in regulated sectors like financial services, failing to align AI-assisted development with robust governance and architectural standards risks increasing operational debt and exacerbating critical talent retention issues.",
   "quotes": [
     {
-      "text": "Recent research from OutSystems found that Australian organisations are rapidly adopting AI-assisted development, yet many still face significant barriers around fragmented legacy systems, integration complexity and governance.",
+      "text": "Without embedded guardrails, standardised patterns and visibility across the application lifecycle, AI can increase cognitive load.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Discusses operational risks, technical debt, and governance challenges of deploying AI in Australian regulated sectors, though it is an opinion piece rather than binding regulation.",
+    "significance_reason": "Highlights the operational and governance risks of integrating AI into legacy environments, specifically referencing Australian regulatory frameworks like APRA CPS 230 and 234.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.1",
       "6.2",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "3ad2daeae5c44eaf080856e762cc7a0424c3660d0fc9c34a9bc2144f8b4775cf",
     "textChars": 7046,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:14:02.474Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:09:12.375Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

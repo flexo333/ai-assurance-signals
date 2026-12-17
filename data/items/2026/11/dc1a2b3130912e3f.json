@@ -11,8 +11,8 @@
   "fetchedAt": "2026-11-25T08:18:08.194Z",
   "status": "summarised",
   "headline": "Tech giants face audits and disclosure under AI safety blueprint",
-  "summary": "An AI committee has proposed broad changes to copyright laws and made sweeping recommendations for world-leading safety regulations. These measures include audits and disclosure requirements for major technology companies.",
-  "why_it_matters": "Organisations operating in Australia must monitor these proposed world-leading safety regulations and copyright changes as they signal significant new compliance and governance obligations for major technology deployers.",
+  "summary": "An AI committee has proposed broad changes to copyright laws alongside sweeping recommendations for world-leading safety regulations. These measures include requirements for tech giants to undergo audits and disclosures.",
+  "why_it_matters": "Proposed Australian AI safety regulations and copyright changes will introduce mandatory audits and disclosure obligations for major technology providers.",
   "quotes": [
     {
       "text": "The AI committee has proposed broad changes to copyright laws and made sweeping recommendations for what would be world-leading safety regulations.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "Proposes major safety regulations and copyright law changes with direct implications for AI governance and compliance in Australia.",
+    "significance_reason": "Proposes world-leading safety regulations and audits for tech companies operating in Australia.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "5e0c49cb72bc4b5c9da52926a27226f35ba136b8dd905e74d6dde224a889ad5a",
     "textChars": 147,
     "textSource": "standfirst",
     "extractMethod": "standfirst",
-    "analysedAt": "2026-12-07T01:31:58.999Z",
-    "attempts": 2,
+    "analysedAt": "2026-12-17T23:12:51.308Z",
+    "attempts": 1,
     "via": "recheck"
   }
 }

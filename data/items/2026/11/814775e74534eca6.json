@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-30T19:09:09.000Z",
   "fetchedAt": "2026-12-01T09:08:41.635Z",
   "status": "summarised",
-  "headline": "Economic and inflationary impacts of Australia's data centre boom",
-  "summary": "Recent data reveals a massive surge in Australian business investment driven by a construction boom in data centres, which are primarily fueled by AI infrastructure demands. The Reserve Bank of Australia has highlighted that this rapid spending risks exacerbating domestic inflationary pressures. Critics note that while data centres require massive capital, they generate limited ongoing employment and rely heavily on imported equipment.",
-  "why_it_matters": "The macroeconomic friction caused by data centre expansion highlights how infrastructure demands for AI can trigger regulatory scrutiny and potential government intervention regarding project approvals to manage national inflation.",
+  "headline": "Economic impacts of Australia's data centre boom and inflation",
+  "summary": "Australian business investment has surged due to a massive construction boom in data centres, prompting discussion on whether infrastructure growth contributes to domestic inflation. A Reserve Bank of Australia paper notes that data centre investment has grown roughly tenfold over three years, with billions more forecast. While construction supports GDP, critics and economic reports highlight that most equipment is imported and operational job creation is minimal.",
+  "why_it_matters": "The rapid expansion of AI-enabling data infrastructure intersects directly with macroeconomic policy, placing infrastructure approvals under scrutiny from governments and central banks managing domestic inflation.",
   "quotes": [
     {
       "text": "And with a sudden construction boom in data centres, the RBA has suggested the investment may risk further domestic price pressures .",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides macroeconomic and policy context on Australia's data centre infrastructure growth, which underpins local AI deployment, but lacks direct AI governance standards.",
+    "significance_reason": "Discusses macroeconomic and infrastructure policy issues surrounding Australia's data centre build-out, but does not alter direct AI compliance or assurance obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "17576aacd5d325df0756d760ee34cce83d3dd8fb425d4c8bb5ed53d3973099f0",
     "textChars": 5786,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:12:29.795Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:07:39.077Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

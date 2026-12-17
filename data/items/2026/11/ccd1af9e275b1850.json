@@ -14,6 +14,9 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -21,11 +24,11 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Demonstrates advanced frontier model capabilities in hardware design and autonomous engineering workflows, relevant to technical risk management.",
+    "significance_reason": "Shows capability advancements in frontier engineering tasks, though it describes lab research rather than a direct regulatory or governance change.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "7.3"
+      "4.2"
     ]
   },
   "grounding": [
@@ -37,16 +40,21 @@
       "found": false,
       "reason": "not-in-source",
       "supports": "why_it_matters"
+    },
+    {
+      "found": true,
+      "supports": "summary"
     }
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "2158c1c74b6e21ed301304cf64cce0019143e300ef3d9c676cacf9070b411f5f",
     "textChars": 10846,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:18:45.403Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T23:14:32.871Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

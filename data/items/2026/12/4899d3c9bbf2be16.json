@@ -1,0 +1,58 @@
+{
+  "id": "4899d3c9bbf2be16",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/one-on-one-germany-s-bfdi-commissioner-unpacks-the-state-of-eu-digital-policy",
+  "title": "One-on-one: Germany's BfDI commissioner unpacks the state of evolving EU digital policy",
+  "publishedAt": "2026-12-17T01:15:51.335Z",
+  "fetchedAt": "2026-12-17T23:06:54.075Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ],
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides regulatory commentary and insights from a major European data protection authority on the intersection of the EU AI Act and GDPR, offering perspective relevant to global compliance standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5ec06147d54da92879a3e9bbeb6c6959c598a54bdc962fb29e131a72c1b56c6d",
+    "textChars": 9540,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:18:49.928Z",
+    "attempts": 2
+  }
+}

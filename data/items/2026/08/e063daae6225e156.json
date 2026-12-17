@@ -1,0 +1,60 @@
+{
+  "id": "e063daae6225e156",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/how-enterprises-put-ai-to-work",
+  "title": "From assistance to execution: How enterprises put AI to work",
+  "publishedAt": "2026-08-12T06:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:06:58.376Z",
+  "status": "summarised",
+  "headline": "OpenAI report on enterprise AI adoption and agentic workflows",
+  "summary": "OpenAI has published two studies examining the shift in enterprise AI from simple assistance to agentic execution. The research highlights that leading firms are increasingly connecting AI agents to company data, tools, and repeatable workflows. The findings emphasise the necessity of establishing clear permissions, governance, and human review processes to scale these capabilities effectively.",
+  "why_it_matters": "Organisations must implement robust governance, permissions, and human-in-the-loop review mechanisms to safely transition from using AI for basic tasks to delegating substantive, multi-step work to autonomous agents.",
+  "quotes": [
+    {
+      "text": "Together, the studies point to a practical enterprise agenda: connect agents to the context and tools needed to complete valuable work; establish clear permissions, review, and governance; and help employees turn effective individual workflows into shared ways of working.",
+      "supports": "summary"
+    },
+    {
+      "text": "By connecting agents to company context and tools, with clear permissions, governance and human review, firms can move from assistance to execution.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides industry-level insights into the operational shift toward agentic AI, highlighting the governance requirements for scaling such deployments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e09352e5b3d59712f951f7be4fe0356e6b530c42ec80e97c4a2d1060eeb4a630",
+    "textChars": 7154,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:19:45.692Z",
+    "attempts": 1
+  }
+}

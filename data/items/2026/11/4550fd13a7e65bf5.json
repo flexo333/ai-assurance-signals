@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-26T06:15:40.000Z",
   "fetchedAt": "2026-11-27T02:27:36.965Z",
   "status": "summarised",
-  "headline": "Looming AI legislation has a trust and transparency problem",
-  "summary": "Australia faces widespread concern regarding the social licence of global AI companies and supporting data centres. Government efforts to lead the conversation and articulate community benefits have faced challenges despite parliamentary mechanisms.",
-  "why_it_matters": "Organisations must navigate mounting community trust and transparency pressures as looming Australian AI legislation and parliamentary inquiries grapple with public concerns.",
+  "headline": "Australian AI legislation faces challenges regarding trust and transparency",
+  "summary": "There is a perceived social licence problem regarding global AI companies and their supporting data centres in Australia. The federal government has faced difficulties in leading the public conversation and articulating the benefits of AI-driven disruption to the community.",
+  "why_it_matters": "The lack of clear government leadership and public trust in AI deployment highlights the critical need for robust transparency and governance frameworks to address community concerns.",
   "quotes": [
     {
       "text": "There seems almost universal agreement in Australia that the global AI companies and the data centres that support them have a social licence problem.",
@@ -23,17 +23,14 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-11-26",
-      "what": "Publication date of the commentary article",
-      "quote": "26 November 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -41,23 +38,22 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Highlights ongoing Australian policy and social licence debates surrounding looming AI legislation and government leadership.",
+    "significance_reason": "Highlights the political and social context surrounding the development of Australian AI regulation.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.5",
-      "7.4"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "e8db90c24d6e33c09bee43f5ad30cb68a404da088baec1bc5d8a92234df426c6",
     "textChars": 653,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:09:25.972Z",
+    "analysedAt": "2026-12-17T23:10:50.030Z",
     "attempts": 1,
     "via": "recheck"
   }

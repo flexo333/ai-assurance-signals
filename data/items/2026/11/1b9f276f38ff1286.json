@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-27T21:58:15.000Z",
   "fetchedAt": "2026-11-28T02:13:21.708Z",
   "status": "summarised",
-  "headline": "Albanese walks back end-of-year AI legislation draft plans",
-  "summary": "Prime Minister Anthony Albanese has walked back government plans to release draft AI legislation before the end of the year. Further stakeholder consultations will be held, and no final decision has been made on whether to introduce a single AI bill or amend multiple separate portfolio Acts.",
-  "why_it_matters": "Australian organisations must navigate ongoing uncertainty regarding federal AI regulatory timelines and structure as the government undertakes further consultations across portfolios.",
+  "headline": "Australian government delays release of draft AI legislation",
+  "summary": "The Australian government has delayed its planned release of draft AI legislation, with Prime Minister Anthony Albanese confirming that no final decision has been made on the regulatory approach. The government is now shifting toward further stakeholder consultations, including with the creative sector, and is considering whether to introduce a single AI bill or multiple pieces of legislation across various portfolios. The timeline for introducing AI-related laws remains uncertain as the government works to balance economic opportunities with risk mitigation.",
+  "why_it_matters": "Organisations operating in Australia face continued regulatory uncertainty regarding the final structure and timing of AI-specific legal obligations, necessitating a flexible approach to compliance and risk management.",
   "quotes": [
     {
       "text": "In fact, Anthony Albanese has walked back government plans to release draft legislation by the end of the year. He earmarked plans for a further round of consultations.",
       "supports": "summary"
     },
     {
-      "text": "In the meantime, now that the joint committee has delivered its AI report , the government will conduct more stakeholder consultations – including with the creative sector, which has been pushing back hard on any move to weaken copyright protections.",
+      "text": "We want to make sure that we can secure the opportunities and advantages that will come from AI for productivity growth, for enhancement of jobs and our economy, but mitigate the risks which are there as well.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Delays and structural uncertainty regarding federal AI legislation directly impact regulatory compliance planning for Australian organisations.",
+    "significance_reason": "The delay in federal AI legislation impacts the regulatory landscape for all Australian organisations planning AI adoption and compliance frameworks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,14 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "9f95f9bb52af1f0ec4e13c80398195d07b63777cff3aa75334a225f81a7b31cd",
     "textChars": 3683,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:41:21.057Z",
-    "attempts": 2,
+    "analysedAt": "2026-12-17T23:10:10.265Z",
+    "attempts": 1,
     "via": "recheck"
   }
 }

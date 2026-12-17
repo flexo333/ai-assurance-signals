@@ -1,0 +1,58 @@
+{
+  "id": "4b35d8080a1a916f",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/government-and-business-must-work-together-to-fight-ai-hacks-20261218-p61n7k",
+  "title": "Government and business must work together to fight AI hacks",
+  "publishedAt": "2026-12-17T18:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:06:49.476Z",
+  "status": "summarised",
+  "headline": "Government and business must work together to fight AI hacks",
+  "summary": "The article argues for increased collaboration between government and business to address cybersecurity threats related to AI. It suggests that companies should be better integrated into existing Australian cybersecurity frameworks rather than focusing on new regulation.",
+  "why_it_matters": "The emphasis on integrating AI security into existing frameworks suggests a preference for voluntary or collaborative industry standards over new, bespoke AI-specific regulatory mandates in Australia.",
+  "quotes": [
+    {
+      "text": "We must consider how companies can be better connected to Australia’s existing cybersecurity arrangements.",
+      "supports": "summary"
+    },
+    {
+      "text": "This requires more collaboration, not regulation.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights a policy perspective on the preferred approach to AI security governance in Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3149e6542112372a266a0df60ef5d4516c6648d8c368eee3541137506283c654",
+    "textChars": 156,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-17T23:17:09.575Z",
+    "attempts": 1
+  }
+}

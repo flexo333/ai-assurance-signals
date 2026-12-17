@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-29T20:36:00.000Z",
   "fetchedAt": "2026-11-30T01:41:01.576Z",
   "status": "summarised",
-  "headline": "Australian Retirement Trust pilots AI for contact centre quality assurance",
-  "summary": "Australian Retirement Trust has launched an AI quality assurance pilot in its contact centre to analyse all member calls rather than a small sample. The superannuation fund temporarily paused the proof-of-concept to address findings after discovering more data than expected. General manager of member services Helen Crossan stated that automation should be limited to routine requests, leaving complex or stressful calls to human staff.",
-  "why_it_matters": "Financial institutions deploying AI for operational quality assurance must prepare for increased visibility into internal processes and operational risks, necessitating cautious scaling and robust governance controls.",
+  "headline": "Australian Retirement Trust pilots AI for call quality assurance",
+  "summary": "Australian Retirement Trust has initiated a pilot program using AI to perform quality assurance across all contact centre calls, moving beyond traditional manual sampling. The fund temporarily paused the proof-of-concept to address findings identified by the system. Management intends to limit AI automation to routine member requests, while maintaining human agents for complex or stressful interactions.",
+  "why_it_matters": "The pause in the pilot demonstrates the importance of operational readiness and governance when scaling AI monitoring tools that surface significantly more data than traditional manual quality assurance processes.",
   "quotes": [
     {
-      "text": "Australian Retirement Trust has started a pilot of AI quality assurance in its contact centre operations, intended to analyse all calls rather than just a sample.",
+      "text": "Instead of being able to sample and review only a small number of calls, the technology is intended to analyse all calls and interactions between members and contact centre agents.",
       "supports": "summary"
     },
     {
-      "text": "Crossan said the fund has had to temporarily pause the proof-of-concept to address some of its findings.",
+      "text": "We knew this was going to be an intended consequence because we're looking at so much more, [and] we're finding so much more, so we just need to slow down.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,33 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 2,
-    "significance_reason": "Provides practical operational insights into a major Australian superannuation fund deploying AI quality assurance, highlighting the need to pause and govern unexpected findings.",
+    "significance": 3,
+    "significance_reason": "The deployment represents a significant operational shift in quality assurance for a major Australian superannuation fund, highlighting the governance challenges of scaling AI-driven monitoring.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "7.3",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "1e1f4c8215155af37633ed8a96985f623edbde1a047bd4774321cb4822a19e72",
     "textChars": 3421,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:42:11.593Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T23:09:51.214Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "29857c5022a2dbdc",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/we-cant-send-chatgpt-to-jail-so-who-do-we-hold-accountable-e1d97c0b-56c4-4dda-86b8-1a904e12c31a",
+  "title": "We can’t send ChatGPT to jail, so who do we hold accountable?",
+  "publishedAt": "2026-12-17T04:25:50.000Z",
+  "fetchedAt": "2026-12-17T23:06:54.134Z",
+  "status": "summarised",
+  "headline": "Proposed accountability rules for frontier AI training in Australia",
+  "summary": "An Australian news commentary piece argues that companies training frontier AI models domestically should be required to appoint a local representative with the authority to halt training runs or other work. The proposal addresses legal and operational accountability challenges when deploying advanced artificial intelligence systems.",
+  "why_it_matters": "Organisations developing frontier AI models in Australia may face mandatory local accountability requirements and operational oversight obligations.",
+  "quotes": [
+    {
+      "text": "Any company training frontier AI models in Australia should be required to appoint someone here with the authority to halt a training run or other work.",
+      "supports": "summary"
+    },
+    {
+      "text": "Any company training frontier AI models in Australia should be required to appoint someone here with the authority to halt a training run or other work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights regulatory and accountability debates regarding frontier AI development within Australia, though it is an opinion piece rather than binding policy.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "aa6fbf446eacd11f2fa28ca83e01508962130fc81038bb656d77ed94a655b1a8",
+    "textChars": 152,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-17T23:18:30.919Z",
+    "attempts": 1
+  }
+}

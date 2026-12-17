@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-24T17:04:14.000Z",
   "fetchedAt": "2026-11-25T03:10:56.101Z",
   "status": "summarised",
-  "headline": "Indigenous ways of knowing and the value of lived experience in the age of AI",
-  "summary": "As artificial intelligence advances and takes on tasks like mathematical discovery, universities face questions about the value of human contributions to knowledge production. Drawing on Indigenous ways of knowing and relational perspectives, commentators argue that universities should reconsider the importance of human lived experience, community engagement, and relational context rather than relying solely on technological output.",
-  "why_it_matters": "Universities and research institutions governing the integration of AI into teaching and assessment must look beyond restrictive regulations and recognize human lived experience and relational knowledge to maintain meaningful educational standards.",
+  "headline": "AI and Higher Education: Valuing Lived Experience and Indigenous Knowledge",
+  "summary": "As generative artificial intelligence advances into areas like mathematical problem-solving, universities face questions about human contributions to knowledge production. The article suggests that responding merely through regulation overlooks an opportunity to value human lived experience. Drawing on Indigenous knowledge traditions, it highlights that knowledge is relational, collective, and experiential rather than just information produced by technology.",
+  "why_it_matters": "Universities facing AI disruption in teaching and research should look to relational and experiential knowledge frameworks to reaffirm the value of human experience over purely automated output.",
   "quotes": [
     {
       "text": "As AI technologies advance, they can perform tasks once considered the exclusive domain of humans.",
       "supports": "summary"
     },
     {
-      "text": "Fundamentally, universities should reconsider the value they assign to human lived experience as a source of knowledge.",
+      "text": "Rather than evaluating learning primarily through written work, universities could place greater emphasis upon experiential learning and community engagement.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,30 +27,31 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "CA"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
-      "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
     "significance": 1,
-    "significance_reason": "Offers philosophical and cultural commentary on AI in higher education without introducing concrete regulatory, legal, or institutional compliance requirements.",
+    "significance_reason": "An analytical opinion piece exploring the philosophical and educational implications of AI for knowledge production and university frameworks.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "6.3"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "a320032bc6dd4ff4d8e2600dd15ce9a1efa443ab268e9e0c7513d19eac1a13a5",
     "textChars": 7184,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:36:34.444Z",
+    "analysedAt": "2026-12-17T23:13:19.301Z",
     "attempts": 1,
     "via": "recheck"
   }

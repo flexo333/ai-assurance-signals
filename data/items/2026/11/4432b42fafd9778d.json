@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-18T20:15:20.859Z",
   "fetchedAt": "2026-12-02T15:50:38.190Z",
   "status": "summarised",
-  "headline": "Privacy risks of using generative AI in dispute resolution",
-  "summary": "Legal and business teams risk exposing sensitive commercial data, regulatory non-compliance, and waiver of privilege by feeding confidential case files into commercial AI platforms during settlement and mediation. Privacy professionals must extend data governance to the dispute resolution table by establishing preliminary protocols, targeted contract terms, and pre-mediation audits.",
-  "why_it_matters": "Organisations must extend enterprise data governance and vendor vetting to legal and mediation contexts to prevent accidental exposure of trade secrets and loss of legal privilege when using commercial AI tools.",
+  "headline": "Privacy and governance risks of generative AI in mediation and settlement contexts",
+  "summary": "Legal and business teams are increasingly using commercial AI platforms during dispute resolution to summarize case files and calculate risk matrices. Transmitting unredacted records or confidential proposals to unvetted large language models creates significant privacy vulnerabilities, regulatory noncompliance risks, and potential waiver of attorney-client privilege. Privacy professionals must extend data governance to the dispute resolution table through protocols, contract terms, and pre-mediation audits.",
+  "why_it_matters": "Organisations must extend enterprise data governance to external negotiations to prevent the exposure of confidential commercial assets and accidental waiver of legal privilege when using unvetted AI tools.",
   "quotes": [
     {
       "text": "When legal and business teams transmit unredacted records or confidential settlement proposals to unvetted large language models, they risk exposing sensitive commercial data to third-party retention, regulatory noncompliance and the accidental waiver of attorney-client privilege.",
@@ -27,30 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Highlights an operational blind spot in data governance and legal privilege regarding ad-hoc AI use in dispute resolution.",
+    "significance_reason": "Highlights an operational blind spot and governance risk regarding unvetted AI use in confidential legal negotiations, offering practical risk mitigation strategies.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1"
+      "2.1",
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ff775addac0cb5cf14653cf7291c2cf61a98c7a9c05316e3ad5b63d581c311d4",
     "textChars": 2142,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:55:55.576Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:14:05.037Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

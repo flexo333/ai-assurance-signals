@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-06T00:11:32.769Z",
   "fetchedAt": "2026-11-30T01:41:02.436Z",
   "status": "summarised",
-  "headline": "OneAdvanced Launches IQ Platform Across Australia and New Zealand",
-  "summary": "OneAdvanced has launched its IQ intelligent system of work in Australia and New Zealand to embed governed AI into operations. The platform integrates ISO 42001 standards and responsible AI policies alongside workflows to address regulatory and compliance challenges in sectors like local government, education, and aged care.",
-  "why_it_matters": "Integrating ISO 42001 and policy guardrails directly into business software helps regulated Australian organisations manage compliance and operational risks when deploying AI.",
+  "headline": "OneAdvanced Launches IQ Platform with ISO 42001 Integration in ANZ",
+  "summary": "OneAdvanced has launched its IQ intelligent system of work in Australia and New Zealand, aiming to unify workflows, data, and people with embedded AI governance. The platform integrates ISO 42001 responsible AI policies with enterprise software workflows to support regulated and mission-critical sectors. It is designed to address productivity bottlenecks and compliance risks associated with unguided standalone AI tools.",
+  "why_it_matters": "Organisations in regulated Australian sectors can use platforms that integrate ISO 42001 compliance standards directly into workflows to mitigate the operational and compliance risks of unguided AI tools.",
   "quotes": [
     {
-      "text": "OneAdvanced , a leading provider of sector-focused business software, has today announced the launch of IQ in Australia and New Zealand (ANZ).",
+      "text": "As one of the first business platforms in Australia to integrate ISO 42001, with responsible AI policies alongside software workflows, IQ connects people, processes and corporate guardrails.",
       "supports": "summary"
     },
     {
-      "text": "As one of the first business platforms in Australia to integrate ISO 42001, with responsible AI policies alongside software workflows, IQ connects people, processes and corporate guardrails.",
+      "text": "IQ applies sector-specific context, corporate policies and deterministic rules, ensuring every output aligns strictly with an organisation's governance standards",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,37 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Vendor product launch introducing ISO 42001 integration for enterprise software in Australia and New Zealand.",
+    "significance_reason": "Vendor product launch introducing ISO 42001 integration for enterprise AI governance in Australia and New Zealand, but lacks independent operational assurance data.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "6.5",
+      "7.3",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "56114e50fec0dbc3c178c6708dc25c2de64412948e7a37a4e68e38623be93259",
     "textChars": 5414,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:43:29.906Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T23:14:46.586Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,65 @@
+{
+  "id": "8c8cbb147bb8a9ac",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/where-vietnams-data-security-law-fits-alongside-privacy-cybersecurity-and-ai-rules",
+  "title": "Where Vietnam's Data Security Law fits alongside privacy, cybersecurity and AI rules",
+  "publishedAt": "2026-12-17T15:02:43.171Z",
+  "fetchedAt": "2026-12-17T23:06:49.837Z",
+  "status": "summarised",
+  "headline": "Vietnam enacts Data Security Law to address regulatory gaps in AI and data governance",
+  "summary": "Vietnam has passed the Data Security Law to establish a framework for securing personal and non-personal data throughout its lifecycle. The legislation aims to address regulatory gaps in governing AI and algorithms, as well as emerging cybersecurity threats. Operational requirements, including data classification criteria and audit procedures, remain subject to forthcoming implementing regulations.",
+  "why_it_matters": "The law's extraterritorial reach and undefined jurisdictional thresholds create significant compliance uncertainty for foreign entities processing data with ties to Vietnam, necessitating close monitoring of future implementing guidance.",
+  "quotes": [
+    {
+      "text": "However, regulatory gaps extend beyond incident response to emerging challenges such as governing AI and algorithms from a data security perspective",
+      "supports": "summary"
+    },
+    {
+      "text": "The key threshold phrase \"data under Vietnam's jurisdiction\" is left undefined. The omission may be intended to preserve flexibility to cover offshore processing with different ties to Vietnam.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-20",
+      "what": "The Data Security Law was passed by Vietnam's National Assembly.",
+      "quote": "Passed by Vietnam's National Assembly on 20 Nov. 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "OTHER"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The law introduces new regulatory requirements for AI and algorithmic governance in a major regional economy, with potential extraterritorial implications for foreign businesses.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6a7d5e30cb73c4d71d92f2e0cba527b734551686e4276c49a00379ae725fa08f",
+    "textChars": 1926,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:17:28.339Z",
+    "attempts": 1
+  }
+}

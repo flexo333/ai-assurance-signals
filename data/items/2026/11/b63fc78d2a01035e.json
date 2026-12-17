@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-29T22:08:07.346Z",
   "fetchedAt": "2026-11-30T01:41:01.091Z",
   "status": "summarised",
-  "headline": "AI shopping assistants risk corporate network security",
-  "summary": "AI shopping assistants used for Black Friday deals can be manipulated by scammers on malicious websites, potentially handing over credit card details. When run on personal BYOD devices with broad permissions, compromised shopping agents can act as a bridge for attackers to access work networks and corporate data. Users are advised to limit agent permissions, require explicit purchase approval, and keep personal shopping assistants off work devices.",
-  "why_it_matters": "Organisations must account for personal AI agents running on BYOD devices as a vector for bypassing corporate security controls and accessing sensitive enterprise systems.",
+  "headline": "Risks of AI shopping assistants accessing corporate networks via BYOD devices",
+  "summary": "AI shopping assistants may be manipulated by scammers to interact with malicious websites, potentially leading to the theft of payment details. When these agents are installed on personal devices used for work, they may gain broad system permissions that expose corporate data. This creates a security bridge that could allow attackers to bypass authentication and access sensitive internal files.",
+  "why_it_matters": "Organisations must update BYOD and AI usage policies to prevent personal AI agents from accessing corporate environments and sensitive business data.",
   "quotes": [
     {
-      "text": "While they aren't malevolent, they are still prone to making errors. Humans can be savvy when it comes to spotting phishing emails, bogus deals and suspicious websites, but agents don't have the same level of intuition and could still be manipulated by scammers.",
+      "text": "If a malicious site hijacks a personal shopping agent, that agent could easily become a bridge for attackers to access your work life.",
       "supports": "summary"
     },
     {
-      "text": "If a malicious site hijacks a personal shopping agent, that agent could easily become a bridge for attackers to access your work life.",
+      "text": "And keep personal shopping assistants off your work devices entirely.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,18 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 1,
-    "significance_reason": "An expert opinion piece highlighting operational security risks of consumer AI agents on BYOD devices, without new regulatory or binding governance mandates.",
+    "significance": 2,
+    "significance_reason": "Highlights operational security risks for organisations regarding AI agent permissions on BYOD devices.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +48,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "96da6fec3636149b9effddfd46b4632e156a806b140bfd6eca52a346c4974a88",
-    "textChars": 2343,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "03a2c5e2915cdf7130406f12e474424d9e7085ef67b4d29623b414a1371c98e6",
+    "textChars": 2516,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:42:07.089Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:09:46.484Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

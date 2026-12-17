@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-29T19:32:10.000Z",
   "fetchedAt": "2026-11-30T01:41:06.951Z",
   "status": "summarised",
-  "headline": "Australia's Copyright Act and AI model training tension",
-  "summary": "Australia's copyright framework is becoming a prominent policy battleground regarding artificial intelligence model training. Unlike the US fair use doctrine, Australia relies on a closed system of specific fair dealing exceptions, meaning scraping copyrighted material for training generative AI without an explicit license generally infringes local law.",
-  "why_it_matters": "Organisations training generative AI models in Australia must navigate strict legal risks under the Copyright Act 1968, as data ingestion without explicit licenses generally constitutes infringement.",
+  "headline": "Australian copyright law challenges for AI model training",
+  "summary": "Australia's copyright framework is currently a central policy issue regarding the training of generative AI models. Unlike the US fair use doctrine, the Australian Copyright Act 1968 operates on a closed system of fair dealing exceptions. Consequently, scraping copyrighted material for AI training without a license is generally considered an infringement under current local law.",
+  "why_it_matters": "Organisations developing or deploying AI in Australia must navigate a restrictive copyright environment where unlicensed data ingestion for model training poses significant legal infringement risks.",
   "quotes": [
     {
-      "text": "Unlike jurisdictions such as the US, which relies on an open-ended fair use doctrine, Australia’s Copyright Act 1968 (Cth) is built upon a closed system of specific fair dealing exceptions.",
+      "text": "Because ingestion and scraping of copyrighted material for generative AI model training do not fall within established statutory categories, using protected content without an explicit license generally constitutes an infringement under local law.",
       "supports": "summary"
     },
     {
-      "text": "Because ingestion and scraping of copyrighted material for generative AI model training do not fall within established statutory categories, using protected content without an explicit license generally constitutes an infringement under local law.",
+      "text": "Australia’s copyright landscape has become a critical policy battlefield at the intersection of artificial intelligence innovation, regulatory oversight, and economic governance.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Highlights a major domestic legal risk and policy tension regarding generative AI model training under Australian copyright law.",
+    "significance_reason": "Highlights a fundamental legal constraint for AI development in Australia that differs from major international jurisdictions.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "2de4cf885c01829fe95811dcc7143d14b937de0baa50cb125f5ec97582a57405",
     "textChars": 836,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:42:20.776Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:09:56.035Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

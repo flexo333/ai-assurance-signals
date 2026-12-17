@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-24T19:10:04.000Z",
   "fetchedAt": "2026-11-25T03:10:55.918Z",
   "status": "summarised",
-  "headline": "US school pushback against Google search AI raises questions for Australia",
-  "summary": "Major US school districts are considering moving away from Google search engines because Google integrated AI tools that cannot be disabled without blocking search entirely. In Australia, state and federal education ministers recently agreed to restrict generative AI in school assessments, but current guidance does not address students encountering AI through embedded search engines. Experts argue that educational software and search tools need clearer standards to ensure technology supports rather than bypasses student critical thinking.",
-  "why_it_matters": "Australian educational authorities and policymakers must address gaps in AI guidance regarding embedded search tools to ensure tech company design choices do not undermine classroom learning and critical thinking standards.",
+  "headline": "US school pushback against embedded AI in Google Search prompts Australian debate",
+  "summary": "Major US school districts are considering moving away from Google search engines because Google's integrated AI overview tools cannot be switched off without banning search entirely. In Australia, education ministers have restricted generative AI use in assessments, but current guidance lacks specific standards for search-integrated AI tools. The article highlights concerns that embedded AI tools bypass critical thinking and digital literacy skills among students.",
+  "why_it_matters": "Australian educational authorities face a governance gap regarding tech companies integrating un-disableable AI features into standard classroom search tools, prompting calls for specific national standards to protect student learning.",
   "quotes": [
     {
       "text": "Three major school districts in the United States are contemplating moving away from Google search engines , so students are not forced to use artificial intelligence (AI) in their daily school work.",
@@ -27,6 +27,11 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "UK"
+    ],
     "theme": "public-sector",
     "audiences": [
       "boards",
@@ -35,24 +40,23 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Highlights a governance gap in educational AI policy and digital literacy standards across Australian school systems.",
+    "significance_reason": "Discusses educational policy gaps and digital literacy risks regarding integrated AI in Australian schools, but is an opinion commentary rather than a direct regulatory mandate.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "5.2",
-      "6.5",
-      "7.4"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "58091a3d27f09abc0135e43bbbb094a8ac65ae8189910a8e8c11976fb70b5108",
     "textChars": 5230,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:36:12.559Z",
+    "analysedAt": "2026-12-17T23:13:12.639Z",
     "attempts": 1,
     "via": "recheck"
   }

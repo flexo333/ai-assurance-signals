@@ -40,10 +40,13 @@
     "closing_date": null,
     "risks": [
       "4.3",
-      "5.2",
+      "6.5",
       "7.3"
     ],
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "jurisdictions": [
+      "INTL"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -54,5 +57,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-12-06T01:19:08.351Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-17T23:15:00.582Z"
   }
 }

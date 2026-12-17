@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-25T16:18:39.000Z",
   "fetchedAt": "2026-11-25T23:34:00.277Z",
   "status": "summarised",
-  "headline": "Assessing AI in higher education and protecting human judgement",
-  "summary": "An analysis of AI in higher education argues that business schools must rethink teaching and assessment to certify human judgement rather than AI-assisted knowledge retrieval. Reporting on ESCP Business School's AI in Higher Education Summit, the author outlines an ABC framework examining institutional governance, capability building, and teaching reform. The piece highlights that while institutions are establishing governance and building technical capability on paper, curriculum reform and teaching methods lag behind.",
-  "why_it_matters": "Organisations and educational institutions must ensure that AI governance frameworks and assessments actively test human reasoning and critical judgement rather than simply relying on AI-generated outputs.",
+  "headline": "Business education and AI: rethinking assessment and human judgement",
+  "summary": "An academic commentary explores how the availability of cheap AI knowledge challenges the value and certification of business degrees. Discussing insights from an AI in Higher Education summit and the ABC Framework (Accountability, Boldness, Creativity), the author argues that higher education is slower to adapt teaching methods than it is to build technical capabilities or administrative rules. To protect student critical thinking and prevent overreliance on AI, business schools must redesign assessments around human judgement, live demonstrations, and justified recommendations.",
+  "why_it_matters": "Higher education institutions and corporate training programs must reform their assessment and governance methods to ensure that qualifications certify genuine human reasoning and critical judgement rather than AI-generated outputs.",
   "quotes": [
     {
       "text": "A degree is only worth what it can certify that the student, not the machine, has reasoned through, and that depends on judgement, the point where critical thinking has to lead to a decision.",
@@ -26,13 +26,17 @@
   "dates_mentioned": [
     {
       "date": "2026-03-17",
-      "what": "ESCP's first AI in Higher Education Summit in Paris",
+      "what": "ESCPS first AI in Higher Education Summit",
       "quote": "We organised ESCP’s first AI in Higher Education Summit at our Paris campus on March 17-18 2026"
     }
   ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -41,24 +45,24 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides valuable commentary on educational governance and assessing human judgement in the age of AI, though it does not impose formal regulatory or legal obligations.",
+    "significance_reason": "Provides valuable commentary on educational governance and the assurance of human judgement in AI-assisted environments, though it does not introduce new binding regulation.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "5.1",
       "5.2",
-      "6.5",
-      "7.4"
+      "6.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "bdf5019a033304426ac6c5d360e8018593cfad5a362d76c6f67b40506df95f22",
     "textChars": 8364,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:22:07.799Z",
+    "analysedAt": "2026-12-17T23:11:29.089Z",
     "attempts": 1,
     "via": "recheck"
   }

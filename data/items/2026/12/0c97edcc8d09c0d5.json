@@ -1,0 +1,62 @@
+{
+  "id": "0c97edcc8d09c0d5",
+  "sourceId": "eu-ai-office",
+  "sourceName": "European Commission (AI Office / AI Act)",
+  "authority": "official",
+  "jurisdiction": "EU",
+  "paywalled": false,
+  "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+  "title": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-17T23:06:48.998Z",
+  "status": "summarised",
+  "headline": "EU AI Scientific Panel issues opinion on R&D automation and recursive self-improvement",
+  "summary": "The European Commission's Scientific Panel of Independent Experts has released an opinion on the risks associated with automating AI research and development and the potential for recursive self-improvement (RSI). The panel warns that RSI could accelerate capability growth, potentially leading to a loss of human control over powerful AI systems. It recommends pursuing global agreements to limit R&D automation and developing tools to constrain capability growth until safety can be guaranteed.",
+  "why_it_matters": "The panel's focus on the risks of autonomous R&D and RSI highlights a critical emerging area for long-term AI safety governance and the potential need for future regulatory constraints on frontier model development.",
+  "quotes": [
+    {
+      "text": "AI R&D automation and RSI are likely to increase the risk of loss of control over powerful AI systems, by enabling those systems to influence their successor systems and reducing human oversight.",
+      "supports": "summary"
+    },
+    {
+      "text": "the Scientific Board emphasise the importance of working towards a global agreement on limiting AI R&D automation and preventing RSI, as well as developing the tools to limit, if necessary, frontier AI capability growth",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides expert scientific assessment on high-consequence risks related to frontier AI development and potential future governance requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "df60c6511b70e4a258263f7eed981b2d694482e53ed85770fa896d0dd7582e46",
+    "textChars": 2346,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:16:28.911Z",
+    "attempts": 1
+  }
+}

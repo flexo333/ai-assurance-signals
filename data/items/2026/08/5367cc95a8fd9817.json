@@ -1,0 +1,60 @@
+{
+  "id": "5367cc95a8fd9817",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/building-an-ai-native-finance-function",
+  "title": "What building an AI-native finance function taught me",
+  "publishedAt": "2026-08-10T17:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:06:59.277Z",
+  "status": "summarised",
+  "headline": "OpenAI CFO outlines framework for AI-native finance function and governance",
+  "summary": "OpenAI's finance team is transitioning to an 'AI-native' model, aiming for a zero-day financial close and continuous forecasting. The approach involves bottom-up experimentation through hackathons combined with top-down strategic oversight. The framework emphasises maintaining human accountability, ensuring outputs are grounded in reliable sources, and implementing rigorous governance controls over data access and model usage.",
+  "why_it_matters": "For Australian finance and risk professionals, this highlights the necessity of integrating clear accountability, data governance, and performance scorecards when deploying AI in critical financial operations to ensure reliability and regulatory compliance.",
+  "quotes": [
+    {
+      "text": "CFOs should work with IT and governance teams to define which data an AI system can access, which actions it can take, when approval is required, and when an issue should be escalated.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "The ambition behind a zero-day close is to connect approved spending plans, general-ledger actuals, purchase orders, accruals, and transaction details in a continuously reconciled view.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a practical, operational blueprint for AI governance in a finance function, relevant for regulated entities managing financial data and reporting.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9ebfb50bfa4082af3fd472d2cacad9e177de6038292f88a6f0135d9ded7dab45",
+    "textChars": 11726,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:20:17.595Z",
+    "attempts": 1
+  }
+}

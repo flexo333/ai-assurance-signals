@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-25T01:46:09.000Z",
   "fetchedAt": "2026-11-25T03:10:55.543Z",
   "status": "summarised",
-  "headline": "Nvidia board governance and key person risk following Jensen Huang's return",
-  "summary": "Nvidia's board reversed its decision to remove chief executive Jensen Huang after a government intervention, raising questions about board independence and key person risk. The board brought Huang back before completing investigations into corporate conduct and national security concerns, highlighting weaknesses in corporate governance. This follows previous governance friction at other major technology companies such as OpenAI.",
-  "why_it_matters": "Corporate governance failures and key person risks at foundational artificial intelligence hardware providers have direct implications for institutional investors and superannuation funds protecting long-term savings globally, including in Australia.",
+  "headline": "Nvidia board U-turn on Jensen Huang exposes AI corporate governance limits",
+  "summary": "Nvidia’s board unanimously rehired CEO Jensen Huang days after forcing him out over a conduct scandal, following external pressure from the US government. The reversal highlights systemic weaknesses in board independence, key person risk, and succession planning at foundational AI hardware companies. The board took back the CEO before ongoing investigations into national security concerns and espionage allegations were completed.",
+  "why_it_matters": "For Australian company directors and institutional investors holding AI sector assets through superannuation funds, weak board independence and unmanaged key person risk threaten long-term corporate accountability and governance standards.",
   "quotes": [
     {
-      "text": "Earlier this month, Huang resigned as president, chief executive officer and a member of Nvidia’s board, in the wake of a bombshell scandal involving affairs and alleged corporate espionage.",
+      "text": "Nvidia’s U-turn shows how fragile independence can be. A committee of independent directors is still investigating claims that Huang was targeted by China’s top spy agency.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Highlights critical governance, board independence, and key person risks at a systemic AI hardware provider, affecting institutional investors globally.",
+    "significance_reason": "Highlights critical vulnerabilities in AI corporate governance, board independence, and key person dependency at the core of the global AI supply chain.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +47,12 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "8526e10c949dcd6136fb24c37aa970b16d8593be6260975e310ea039b7f2315d",
     "textChars": 5604,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:08:23.555Z",
+    "analysedAt": "2026-12-17T23:12:10.455Z",
     "attempts": 1,
     "via": "recheck"
   }

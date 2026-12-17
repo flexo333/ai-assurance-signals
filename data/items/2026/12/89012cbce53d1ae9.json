@@ -1,0 +1,60 @@
+{
+  "id": "89012cbce53d1ae9",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/latest-breaches--nsw-police--legal-aid--tafe--origin-energy.html",
+  "title": "Latest breaches: NSW Police, Legal Aid, TAFE, Origin Energy",
+  "publishedAt": "2026-12-17T00:56:30.000Z",
+  "fetchedAt": "2026-12-17T23:06:54.615Z",
+  "status": "summarised",
+  "headline": "AI lowers technical barrier for cyberattacks, say experts",
+  "summary": "Recent high-profile data breaches and cyber incidents targeting New South Wales government agencies and energy providers have highlighted how AI enables unsophisticated actors to execute social engineering attacks at scale. Police and cybersecurity experts noted that while underlying vulnerabilities are long-standing, AI tools remove time and skill barriers, allowing rapid and automated exploitation. Industry specialists debate whether AI is the core driver or simply a force multiplier for threat actors.",
+  "why_it_matters": "Australian organisations must adapt their incident response and defense strategies to account for threat actors using AI to accelerate and scale social engineering and vulnerability exploitation.",
+  "quotes": [
+    {
+      "text": "What that means is that you have unsophisticated, non-technical people using AI… [enabling] these particular attacks that are occurring at speed.",
+      "supports": "summary"
+    },
+    {
+      "text": "The techniques themselves are old – exploiting known vulnerabilities – while AI tools have removed the time and skill barriers that used to limit how many attacks could happen.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides direct commentary from law enforcement and cybersecurity academics on the operational impact of AI-enabled cyberattacks against Australian entities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8df8ccf0c0f9624b0983b20611d28a83181582b8c20adb39896d35c995c03cae",
+    "textChars": 7119,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:18:58.790Z",
+    "attempts": 1
+  }
+}

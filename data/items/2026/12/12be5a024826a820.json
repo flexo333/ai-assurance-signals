@@ -1,0 +1,64 @@
+{
+  "id": "12be5a024826a820",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/mistral-5",
+  "title": "Mistral 5. Nano and Flash",
+  "publishedAt": "2026-12-17T12:00:06.000Z",
+  "fetchedAt": "2026-12-17T23:06:52.121Z",
+  "status": "summarised",
+  "headline": "Mistral AI releases Mistral 5 Nano and Flash open-weight models",
+  "summary": "Mistral AI has released the Mistral 5 family of open-weight models, branded as NemoChonks, developed in partnership with NVIDIA. The models are designed for high efficiency in knowledge work, coding, and scientific tasks, with specific capabilities for sovereign AI deployment in private datacenters. The release includes safety features such as high refusal rates for malicious cyber requests and a restricted access program for offensive security tools.",
+  "why_it_matters": "The availability of high-performance, open-weight models capable of running on local infrastructure provides organisations with a pathway to implement sovereign AI for sensitive data and intellectual property while maintaining control over their security and operational environment.",
+  "quotes": [
+    {
+      "text": "Nano also performs exceptionally well in agentic cyber defense and vulnerability patching tests while exhibiting the industry’s highest refusal rates for malicious tasks.",
+      "supports": "summary"
+    },
+    {
+      "text": "As cyber-capable models become essential to business operations, we believe every organization needs frontier defense it can rely on. With Mistral 5, defenders can run frontier-class cyber defense entirely on their own infrastructure",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "We will support legitimate offensive security work, such as red teaming and penetration testing, for vetted partners that will be able to request access to the models through our Cyber Program requiring a Know Your Customer (KYC) process.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release provides new options for sovereign AI and local model deployment, which is relevant for organisations managing sensitive data, though it is a product announcement rather than a regulatory change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ea414d21db6a9c70ea22804fb8b03ad59e98231b648ad7d3fe481ea1aa7b5d1f",
+    "textChars": 12916,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:17:33.154Z",
+    "attempts": 1
+  }
+}

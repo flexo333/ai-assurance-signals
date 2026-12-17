@@ -11,8 +11,8 @@
   "fetchedAt": "2026-11-25T03:10:54.382Z",
   "status": "summarised",
   "headline": "Nintex Releases K2 5.10 with Local AI and Governance Controls",
-  "summary": "Nintex has announced the release of Nintex Automation K2 5.10, featuring expanded SharePoint integration, enhanced data querying, and locally hosted AI capabilities via K2 Intelligence. The platform aims to help organisations automate complex workflows while maintaining data sovereignty, security, and process governance. It supports on-premises, hybrid, and cloud infrastructures particularly suited for regulated sectors.",
-  "why_it_matters": "Local AI deployment options allow regulated Australian organisations to integrate artificial intelligence into operational workflows while retaining strict control over sensitive data and infrastructure.",
+  "summary": "Nintex has announced the release of Nintex Automation K2 5.10, featuring expanded enterprise orchestration, SharePoint integration, and locally hosted AI capabilities carried over from K2 5.9.1. The platform aims to help organisations in regulated sectors automate complex workflows while maintaining data sovereignty and infrastructure control. It also includes new assessment tools, SmartObject enhancements, and security infrastructure updates.",
+  "why_it_matters": "Locally hosted AI capabilities allow regulated organisations to integrate artificial intelligence into operational workflows while retaining strict control over sensitive data and infrastructure.",
   "quotes": [
     {
       "text": "The latest release also carries forward K2 Intelligence, introduced in K2 5.9.1, which brings locally hosted AI capabilities into K2 workflows, forms, and applications.",
@@ -27,15 +27,17 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Product release update introducing local AI deployment features for governance-sensitive environments, without direct regulatory or legal obligation changes.",
+    "significance_reason": "Vendor product update introducing local AI orchestration and governance features for on-premises environments.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +47,12 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "142a4484fc466e4998935a792a683e0b00c31d414ecbca3fdddc3fa9764e3758",
     "textChars": 4613,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:18:22.209Z",
+    "analysedAt": "2026-12-17T23:12:39.730Z",
     "attempts": 1,
     "via": "recheck"
   }

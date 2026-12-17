@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-24T23:15:10.689Z",
   "fetchedAt": "2026-11-25T03:10:54.482Z",
   "status": "summarised",
-  "headline": "Cloudera Launches Digital Sovereignty Solution for Data and AI Lifecycle",
-  "summary": "Cloudera has announced Cloudera for Digital Sovereignty, a new solution and partner ecosystem designed to provide organisations with jurisdictional, operational, and technical control over data, cloud, and AI lifecycles. The offering integrates open data architecture with Mistral open-weight models to support governed data and private AI deployments across sovereign clouds, private data centres, and air-gapped environments. It aims to help address regulatory hurdles such as privacy and data sovereignty requirements that impede AI scaling.",
-  "why_it_matters": "For Australian organisations, particularly in regulated sectors like financial services and government, managing AI sovereignty involves maintaining consistent governance, control, and auditability across hybrid and multi-cloud environments.",
+  "headline": "Cloudera Launches Digital Sovereignty Solution for Data and AI",
+  "summary": "Cloudera has launched Cloudera for Digital Sovereignty, a solution and partner ecosystem designed to provide organisations with jurisdictional, operational, and technical control across their data and AI lifecycles. The offering integrates open-weight models and data architectures to support compliance readiness for regulations such as the EU AI Act and DORA across sovereign clouds, private data centres, and air-gapped environments. According to Cloudera executives, the solution addresses regulatory barriers by maintaining zero-trust access controls, data lineage, and consistent governance without requiring proprietary lock-in.",
+  "why_it_matters": "For Australian organisations in regulated sectors such as financial services and government, managing AI sovereignty requires maintaining architectural control, auditability, and consistent governance across hybrid environments as AI moves into core operations.",
   "quotes": [
     {
-      "text": "Cloudera , the only company bringing AI to data anywhere, today announced Cloudera for Digital Sovereignty, a comprehensive solution and partner ecosystem designed to give organisations jurisdictional, operational, and technical control across their data, cloud, and AI lifecycle.",
+      "text": "Cloudera for Digital Sovereignty will address this challenge by enabling organisations to: Maintain verifiable sovereign control across data and AI with zero-trust access controls, policies, lineage, and governance that remain consistent across sovereign cloud and private infrastructure.",
       "supports": "summary"
     },
     {
-      "text": "“For Australian organisations, sovereignty is no longer limited to where data is stored. As AI moves into core operations, the question is increasingly about control: what is interacting with their data, where models and agents are running, who has access to them and which jurisdiction applies,” Vini Cardoso, Field Chief Technology Officer at Cloudera Australia and New Zealand, adds.",
+      "text": "For Australian organisations, sovereignty is no longer limited to where data is stored. As AI moves into core operations, the question is increasingly about control: what is interacting with their data, where models and agents are running, who has access to them and which jurisdiction applies",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -35,24 +39,24 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Vendor product launch offering architectural and governance tooling for sovereign AI, but does not alter direct legal or regulatory compliance obligations.",
+    "significance_reason": "Vendor product launch for enterprise data and AI sovereignty tooling, providing relevant context for hybrid and regulated deployments without altering legal obligations directly.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
       "2.2",
-      "6.5"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "33aa6c04b896560d76e957caca061172c1162f4c2f5613212dee7c99d5d25620",
     "textChars": 5129,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:18:17.785Z",
+    "analysedAt": "2026-12-17T23:12:33.158Z",
     "attempts": 1,
     "via": "recheck"
   }

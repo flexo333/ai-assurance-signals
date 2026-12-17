@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-24T23:53:43.993Z",
   "fetchedAt": "2026-11-25T03:10:54.244Z",
   "status": "summarised",
-  "headline": "DXC launches Claude Mythos-based code security assurance service",
-  "summary": "DXC Technology has launched Frontier Code Assurance, a managed cybersecurity service powered by Anthropic's Claude Mythos AI model. The service identifies software vulnerabilities, which are then validated by DXC specialists, ranked by business impact, and addressed with a prioritised remediation roadmap.",
-  "why_it_matters": "Organisations adopting AI-driven code analysis tools must pair automated vulnerability discovery with human specialist validation and structured remediation workflows to manage security risks effectively.",
+  "headline": "DXC launches AI-driven code security service using Claude Mythos",
+  "summary": "DXC Technology has introduced a managed cybersecurity service called Frontier Code Assurance, which utilises Anthropic's Claude Mythos AI model to help enterprises detect and remediate software vulnerabilities. The service combines automated AI discovery with validation by DXC cybersecurity specialists to deliver a prioritised remediation roadmap. It builds on an existing multi-year global alliance between DXC and Anthropic announced in June 2026.",
+  "why_it_matters": "Organisations adopting AI for vulnerability discovery must ensure that automated findings are paired with human specialist validation and auditable remediation workflows to effectively manage software risk.",
   "quotes": [
     {
       "text": "DXC Technology (NYSE: DXC), a leading enterprise technology and innovation partner, today launched DXC Frontier Code Assurance, a cybersecurity service that uses Anthropic’s Claude Mythos AI model to help enterprises find, validate, and help remediate vulnerabilities in mission-critical software.",
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
@@ -34,23 +38,23 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "It introduces a commercial AI-based code security assurance offering for enterprises, but represents vendor product news rather than a regulatory mandate.",
+    "significance_reason": "Commercial launch of a vendor security product using an AI model, providing tooling for enterprise software assurance but not changing regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "001519457a0c74d5db8b6f37fdb547cfe197eee311d524a54f94a5e614850b35",
-    "textChars": 2114,
+    "promptVersion": 5,
+    "sourceSha256": "b35656764e440dabdd308657f6ac9fd5805dd290f37ce0ac64b9dba31ed8baee",
+    "textChars": 2287,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:18:12.937Z",
+    "analysedAt": "2026-12-17T23:12:28.767Z",
     "attempts": 1,
     "via": "recheck"
   }

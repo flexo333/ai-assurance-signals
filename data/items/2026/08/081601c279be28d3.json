@@ -1,0 +1,60 @@
+{
+  "id": "081601c279be28d3",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
+  "title": "Expanding Daybreak as the Cyber Defense Window Narrows",
+  "publishedAt": "2026-08-10T10:00:00.000Z",
+  "fetchedAt": "2026-12-17T23:07:01.419Z",
+  "status": "summarised",
+  "headline": "OpenAI Expands Daybreak Cybersecurity Access Tiers and Specialized Models",
+  "summary": "OpenAI has expanded its Daybreak program, offering two access tiers for cybersecurity defenders to use frontier models for defensive tasks. Daybreak Blue provides access to general-purpose models like GPT-5.6 Sol with reduced guardrails, while Daybreak Red offers access to the new GPT-5.6-Cyber model. The specialized GPT-5.6-Cyber model is trained to improve performance on tasks like exploit-chain development and to significantly reduce refusal rates for legitimate security research.",
+  "why_it_matters": "Organisations must evaluate whether providing security teams with access to models with reduced safety guardrails aligns with their internal AI risk management frameworks and data security policies.",
+  "quotes": [
+    {
+      "text": "We’re expanding OpenAI Daybreak with two access tiers designed to give approved defenders the right capabilities for their work",
+      "supports": "summary"
+    },
+    {
+      "text": "In production, we deploy system-level safeguards to screen cybersecurity-related requests to prevent misuse, but they can also block legitimate defensive work. Daybreak Blue access removes those guardrails",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "The release of models with reduced safety guardrails for cybersecurity tasks introduces new operational risk considerations for security teams.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f313691b5312a83c9fcd6cd86f9db0b0d2c251fae113e1f6805c2db0d6ea2209",
+    "textChars": 3181,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:20:37.808Z",
+    "attempts": 1
+  }
+}

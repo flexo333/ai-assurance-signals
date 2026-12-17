@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-30T18:35:26.000Z",
   "fetchedAt": "2026-12-01T09:08:42.976Z",
   "status": "summarised",
-  "headline": "Microsoft AI Economy Institute convenes researchers on workplace impacts",
-  "summary": "Microsoft's AI Economy Institute convened senior international researchers and partners to examine the economic and workforce implications of AI deployment. Discussions focused on workflow redesign, the preservation of entry-level apprenticeship, and the shifting scarcity of human attention and judgment. The initiative also announced its fourth research call for proposals focusing on augmented work.",
-  "why_it_matters": "Organisations deploying AI must redesign workflows and maintain training pipelines for junior staff rather than simply automating tasks, as unmanaged AI adoption can degrade internal expertise and shift hidden review costs across teams.",
+  "headline": "Microsoft AI Economy Institute discusses workforce impact and workflows",
+  "summary": "Microsoft's AI Economy Institute convened senior fellows and researchers to examine AI's economic and workforce impacts, emphasizing that outcomes depend on workflow redesign rather than model adoption alone. The discussions highlighted key challenges including shifting demands for human judgment, the changing nature of entry-level apprenticeship, and the difficulties in measuring net productivity. The institute also announced a new call for research proposals focused on designing for augmented work.",
+  "why_it_matters": "Organisations deploying AI must redesign workflows, attention structures, and accountability mechanisms rather than simply bolting tools onto existing processes, as real productivity and risk outcomes emerge from these structural choices.",
   "quotes": [
     {
       "text": "Its economic consequences are not determined by model capability or adoption alone. They emerge from how organizations reorganize workflows, attention, expertise, data, and accountability around AI, and from how markets allocate the resulting value and risk.",
       "supports": "summary"
     },
     {
-      "text": "Automating tasks can raise near-term efficiency while removing the experiences through which people build judgment, and firms have weak short-term incentives to protect those experiences.",
+      "text": "Making a product better is a different goal than making it cheaper, and it requires redesigning workflows, roles, and incentives rather than bolting a tool onto existing work.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,13 +27,16 @@
     {
       "date": "2026-12-31",
       "what": "Deadline for AIEI's fourth call for proposals, AI and Jobs: Designing for Augmented Work",
-      "quote": "deadline is December 31, 2026, at 6:00 PM Pacific Time."
+      "quote": "and the deadline is December 31, 2026, at 6:00 PM Pacific Time."
     }
   ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -41,24 +44,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides valuable economic and organisational insights from a major AI lab regarding workforce and workflow governance, but lacks binding regulatory force.",
+    "significance_reason": "Provides valuable economic and organizational insights on AI deployment and workflow impacts from a major industry research institute, though it sets no direct legal or regulatory obligations.",
     "is_consultation": true,
     "closing_date": "2026-12-31",
     "risks": [
       "5.2",
       "6.2",
-      "6.3"
+      "7.3"
     ],
-    "closing_date_quote": "The call is open to researchers at accredited universities and research institutions worldwide, and the deadline is December 31, 2026, at 6:00 PM Pacific Time."
+    "closing_date_quote": "and the deadline is December 31, 2026, at 6:00 PM Pacific Time."
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "2344dd56670539fb80670e917d445c14f276b84cffa48502e8a18d4b436ba946",
     "textChars": 9001,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:12:34.338Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:07:43.602Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

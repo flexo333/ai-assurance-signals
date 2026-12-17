@@ -10,31 +10,41 @@
   "publishedAt": "2026-11-27T03:58:40.000Z",
   "fetchedAt": "2026-11-28T02:13:22.548Z",
   "status": "summarised",
-  "headline": "Bank of Japan urges stronger safeguards against AI and digital money risks",
-  "summary": "A Bank of Japan executive director stated that global policymakers must strengthen defences against financial stability and cybersecurity risks stemming from new digital money and artificial intelligence. The official highlighted challenges such as fragmentation and the need to protect financial infrastructure.",
-  "why_it_matters": "Financial institutions and regulators must account for emerging systemic risks where artificial intelligence and new financial infrastructures intersect.",
+  "headline": "Bank of Japan executive calls for stronger safeguards against AI and digital money risks",
+  "summary": "Bank of Japan executive director Kazushige Kamiyama has urged global policymakers to enhance defences against financial stability and cybersecurity risks. These risks are linked to the emergence of new digital money forms and evolving financial infrastructure. The official highlighted the need to address challenges arising from the interaction of diverse digital assets.",
+  "why_it_matters": "Financial institutions must prepare for heightened regulatory scrutiny regarding the intersection of AI-driven financial infrastructure and systemic stability risks.",
   "quotes": [
     {
-      "text": "Global policymakers must strengthen defences against financial stability and cybersecurity risks posed by the emergence of new forms of digital money and financial infrastructure, Bank of Japan executive director Kazushige Kamiyama said on Friday.",
+      "text": "Global policymakers must strengthen defences against financial stability and cybersecurity risks posed by the emergence of new forms of digital money and financial infrastructure",
       "supports": "summary"
     },
     {
-      "text": "Global policymakers must strengthen defences against financial stability and cybersecurity risks posed by the emergence of new forms of digital money and financial infrastructure, Bank of Japan executive director Kazushige Kamiyama said on Friday.",
+      "text": "Global policymakers must strengthen defences against financial stability and cybersecurity risks posed by the emergence of new forms of digital money and financial infrastructure",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-27",
+      "what": "Date of the statement by the Bank of Japan executive",
+      "quote": "27 November 2026"
+    }
+  ],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "JP",
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Highlights international central bank concerns regarding AI and financial stability, though lacks detailed regulatory mandates.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Signals an emerging international regulatory focus on the systemic risks posed by AI-integrated financial infrastructure.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +54,13 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "07e017b68b087f8fb04a7ccc691dc953059c9a0848fe1a1b3499f17d92faa65e",
     "textChars": 713,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:41:29.993Z",
+    "analysedAt": "2026-12-17T23:10:18.957Z",
     "attempts": 1,
     "via": "recheck"
   }

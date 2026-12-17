@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-24T22:57:04.602Z",
   "fetchedAt": "2026-11-25T03:10:55.125Z",
   "status": "summarised",
-  "headline": "Managing AI Smart Glasses in the Workplace: Privacy, Security, and Governance",
-  "summary": "AI-powered smart glasses are emerging in technical and field environments to provide hands-free assistance, real-time translation, and documentation. However, their use introduces significant operational, privacy, and security challenges regarding data storage, cloud processing, and employee consent. Organisations must establish clear workplace policies, access controls, and IT safeguards before permitting wearable AI devices in sensitive environments.",
-  "why_it_matters": "Organisations must establish clear policies, access controls, and IT safeguards regarding recording permissions and cloud data processing before permitting wearable AI devices in the workplace.",
+  "headline": "Assessing workplace AI smart glasses for technical and field teams",
+  "summary": "AI-powered smart glasses are increasingly explored for technical and field roles to enable hands-free information access, real-time translation, and documentation. However, these devices introduce significant privacy, data security, and IT management challenges regarding video and audio capture in sensitive environments. Organisations are advised to run careful trials and establish clear policies rather than pursuing company-wide rollouts.",
+  "why_it_matters": "Before allowing smart glasses in the workplace, IT and compliance departments must establish clear rules on recording permissions, data storage, cloud processing, and employee consent to protect confidential data.",
   "quotes": [
     {
       "text": "Before allowing smart glasses in the workplace, IT departments need clear answers about recording permissions, data storage, cloud processing, employee consent, and access controls.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,24 +38,23 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides practical governance and risk considerations for deploying wearable AI devices in technical workplaces, though it is an opinion piece rather than binding regulation.",
+    "significance_reason": "Provides a practical operational and governance assessment for deploying wearable AI devices in technical and field environments.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
-      "2.2",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "42b2a845775e1a10f6bb489ba141de783b5da195593b7bb40ee771df29869550",
     "textChars": 10074,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:18:26.802Z",
+    "analysedAt": "2026-12-17T23:12:44.741Z",
     "attempts": 1,
     "via": "recheck"
   }

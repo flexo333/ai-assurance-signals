@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-30T21:34:56.749Z",
   "fetchedAt": "2026-12-01T09:08:40.942Z",
   "status": "summarised",
-  "headline": "Managing permission sprawl, data hygiene, and licensing in workplace AI deployments",
-  "summary": "The rapid adoption of workplace AI assistants introduces significant operational risks, including permission sprawl, poor data quality, and complex licensing obligations. Organisations must implement rigorous access management, data governance, and legal due diligence to prevent security vulnerabilities and compliance failures. Proactive planning and ongoing monitoring are essential to ensure AI tools deliver value while maintaining security and regulatory standards.",
-  "why_it_matters": "Organisations must treat AI deployment as a governance-heavy process, as failing to manage access rights and data quality can lead to significant security breaches and regulatory non-compliance.",
+  "headline": "Managing permission sprawl, data hygiene, and licensing in workplace AI",
+  "summary": "As organisations rapidly adopt workplace AI assistants, they face significant operational and governance hurdles related to permission sprawl, data hygiene, and licensing compliance. Unmanaged access rights increase cybersecurity attack surfaces, poor data quality leads to erroneous outputs and legal risks, and complex third-party licensing agreements demand careful legal due diligence. Proactive early-stage planning, rigorous data governance policies, and continuous monitoring are essential to mitigate these risks and ensure safe integration.",
+  "why_it_matters": "Organisations must address foundational risks like access permissions, data quality, and licensing before deployment to prevent security breaches, regulatory non-compliance, and operational failure.",
   "quotes": [
     {
-      "text": "Among the most pressing concerns are permission sprawl, data hygiene, and licensing complexities. These issues, if overlooked, can lead to security vulnerabilities, compliance problems, and operational inefficiencies",
+      "text": "Among the most pressing concerns are permission sprawl, data hygiene, and licensing complexities. These issues, if overlooked, can lead to security vulnerabilities, compliance problems, and operational inefficiencies that undermine the very advantages AI promises to deliver.",
       "supports": "summary"
     },
     {
-      "text": "Organisations that rush into AI deployments without addressing permission sprawl, data hygiene, and licensing risks often face setbacks that erode confidence and delay benefits.",
+      "text": "Organisations that rush into AI deployments without addressing permission sprawl, data hygiene, and licensing risks often face setbacks that erode confidence and delay benefits. Conversely, those that invest in early-stage planning create a solid foundation for sustainable AI integration.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides a framework for managing operational risks in AI deployment, though it is a general commentary rather than a specific regulatory or legal development.",
+    "significance_reason": "Provides general governance commentary and risk management practices for deploying workplace AI assistants.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
       "2.2",
-      "7.4"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "17aca7e28f0f15fc9e397a2d8c592223a7da49971f60aad6c72a9db236f72d62",
     "textChars": 10070,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:12:13.771Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:07:20.473Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

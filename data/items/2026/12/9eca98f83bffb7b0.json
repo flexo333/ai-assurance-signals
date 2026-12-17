@@ -1,0 +1,61 @@
+{
+  "id": "9eca98f83bffb7b0",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/south-korea-govt-provides-free--unlimited-ai-to-every-citizen.html",
+  "title": "South Korea govt provides free, unlimited AI to every citizen",
+  "publishedAt": "2026-12-16T23:45:25.000Z",
+  "fetchedAt": "2026-12-17T23:06:54.940Z",
+  "status": "summarised",
+  "headline": "South Korea launches AI for All Project to provide free domestic AI access",
+  "summary": "The South Korean government has launched the 'AI for All Project', providing every citizen with free, unlimited access to domestic AI models through delivery methods including IPTV, phone calls, and messaging apps. The initiative aims to democratise AI access, reduce reliance on foreign tech giants, and prevent potential digital divides. Domestic LLMs are used to deliver transport, government, and commercial services to citizens.",
+  "why_it_matters": "Sovereign AI initiatives highlight how governments are intervening to build domestic capabilities and hedge against potential price hikes or policy changes by global technology platforms.",
+  "quotes": [
+    {
+      "text": "That initiative – which was announced this week by South Korean leaders and the CEOs of SK Telecom, KT and Kakao – is targeting users that have little or no exposure to AI by providing free AI access through IPTV, phone calls, text messaging and messaging apps.",
+      "supports": "summary"
+    },
+    {
+      "text": "“As one’s ability to use AI increasingly determines individual competitiveness, ensuring that the AI divide does not lead to social and economic divides has become an urgent task of our time,” he explained.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "KR",
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights national sovereign AI policy interventions and domestic infrastructure investments, with parallels for Australian strategic technology discussions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.1",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6076f0e13d059f6bf5926de8a11e6930dde47dbbd6dc5c6181982ff7a9d28771",
+    "textChars": 5049,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:19:21.776Z",
+    "attempts": 2
+  }
+}

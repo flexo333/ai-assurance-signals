@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-30T16:31:29.258Z",
   "fetchedAt": "2026-12-01T09:08:42.077Z",
   "status": "summarised",
-  "headline": "Attack policy selection can mislead AI monitor evaluators",
-  "summary": "Research from the UK AI Security Institute shows that false negative rates in AI monitor evaluations are highly sensitive to the methods and optimisation levels used to generate attack policies. Evaluating an ex-production OpenAI monitor, the study found measured false negative rates ranged from 0.5% to 20.8% across optimisation levels of a single method. The authors warn that basic attack methods can provide false confidence in monitor strength, meaning evaluations require explicit justification to be interpreted as evidence of deployment performance.",
-  "why_it_matters": "Organisations relying on control-style evaluations to test safety monitors must justify their attack policy choices and proxies, as basic testing methods can produce misleading results and false confidence.",
+  "headline": "Attack Policy Selection Can Mislead AI Monitor Evaluators",
+  "summary": "Research from the UK AI Security Institute shows that false negative rates in AI monitor evaluations vary significantly depending on the attack policy used. Testing an ex-production OpenAI monitor, false negative rates ranged from 0.5% to 20.8% based solely on optimisation levels. The findings indicate that basic attack methods can provide false confidence in monitor strength.",
+  "why_it_matters": "Organisations relying on safety evaluations must justify why their attack proxies are informative, as using basic methods risks creating false confidence in AI monitor performance.",
   "quotes": [
     {
-      "text": "Control-style evaluations measure a monitor’s false negative rate (FNR, also known as “miss rate”) on transcripts depicting attempts at harmful behaviour.",
+      "text": "We evaluate an ex-production OpenAI monitor as a case study (Section 1) and find that measured FNR is highly sensitive to both the method used to generate attack policies and the level of optimisation applied within that method (Section 2).",
       "supports": "summary"
     },
     {
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -34,7 +38,7 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Highlights a critical methodological vulnerability in AI safety monitoring evaluations, directly impacting how labs and advanced practitioners assess monitor efficacy.",
+    "significance_reason": "Demonstrates critical methodological vulnerabilities in how AI safety monitors are evaluated for evasion, impacting robust AI assurance practices globally.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +49,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "ef09ca5b55adc739e050329dcb41356cbeb30618a74383918d29ef1498136a55",
     "textChars": 2398,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:12:57.240Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:08:29.328Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

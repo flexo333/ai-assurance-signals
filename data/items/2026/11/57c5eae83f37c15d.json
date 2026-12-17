@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-06T00:11:06.158Z",
   "fetchedAt": "2026-11-30T01:41:02.237Z",
   "status": "summarised",
-  "headline": "Fortinet and Equinix launch AI security reference architecture",
-  "summary": "Fortinet has announced the availability of FortiAIGate on the Equinix Distributed AI Hub as a validated reference architecture. The offering provides organisations with a way to secure and govern AI across hybrid and multi-cloud environments. It features capabilities for inspecting prompts and responses, protecting sensitive data, supporting data sovereignty, and controlling AI costs.",
-  "why_it_matters": "Organisations can use this reference architecture to implement security guardrails and policy enforcement directly into distributed AI infrastructure, supporting data sovereignty requirements.",
+  "headline": "Fortinet and Equinix launch FortiAIGate for distributed AI governance",
+  "summary": "Fortinet has announced the availability of FortiAIGate on the Equinix Distributed AI Hub as a validated reference architecture. The offering is designed to help organisations secure and govern AI across hybrid and multi-cloud environments by embedding security and policy enforcement into AI infrastructure. Key features include inspecting AI traffic, enforcing security policies, protecting sensitive data, supporting data sovereignty, and providing visibility into both sanctioned and shadow AI usage.",
+  "why_it_matters": "Organisations scaling AI across distributed hybrid and multi-cloud environments can use integrated reference architectures to enforce consistent security policies, protect sensitive data, and maintain regional data residency compliance.",
   "quotes": [
     {
-      "text": "Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of networking and security, has announced the availability of FortiAIGate on the Equinix Distributed AI Hub, a new validated reference architecture , giving organisations a simpler way to secure and govern AI as models, data, compute, applications, and agents become increasingly distributed.",
+      "text": "FortiAIGate on the Equinix Distributed AI Hub strengthens governance, data protection, and control across hybrid and multi-cloud AI environments.",
       "supports": "summary"
     },
     {
@@ -27,15 +27,17 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "This is a vendor product and reference architecture launch rather than a regulatory mandate or binding standard.",
+    "significance_reason": "This is a vendor product launch and reference architecture providing security tooling for distributed AI environments, which does not directly change legal or regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +49,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "6d7e3fb123b99bcb41791cd8489e0d342354ab030cf69099c27b3da297c74e6f",
     "textChars": 6986,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:43:38.907Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:14:51.579Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

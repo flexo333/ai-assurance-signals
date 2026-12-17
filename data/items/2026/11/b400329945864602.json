@@ -9,12 +9,28 @@
   "title": "Before you buy another GPU: three steps to AI-ready data",
   "publishedAt": "2026-11-30T00:55:54.284Z",
   "fetchedAt": "2026-11-30T01:41:00.934Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Three-step data strategy for AI production readiness",
+  "summary": "Organisations often struggle to scale AI from pilot to production due to poor data management rather than insufficient compute. A three-step strategy is proposed: discovering and governing data, preparing it for AI consumption, and accelerating inference through efficient storage techniques. This approach aims to ensure data quality, security, and operational efficiency for AI deployments.",
+  "why_it_matters": "Effective AI governance requires shifting from application-centric data management to treating data as a primary, governed asset to prevent inaccurate AI outputs and security breaches.",
+  "quotes": [
+    {
+      "text": "First, they need to clearly understand where their data lives, who has access to it and what it means. Second, they should prepare it in a form AI can use. Third, they should serve it to their models fast enough to keep the GPUs working.",
+      "supports": "summary"
+    },
+    {
+      "text": "And if nobody has classified which data is sensitive, there is no reliable way to stop an agent surfacing payroll records to someone who should never see them.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -22,39 +38,25 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Offers strategic guidance on data readiness and governance for AI deployments, highlighting a common operational bottleneck for enterprises.",
+    "significance_reason": "Provides a practical framework for data governance and operational readiness in AI deployments, relevant to Australian organisations managing data sovereignty and technical debt.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.5",
-      "7.3",
+      "2.1",
+      "3.1",
       "7.4"
-    ]
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    },
-    {
-      "found": true,
-      "supports": "summary"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "89ceed2fde1915d06b2b30a7c104662ddc52cae9ba9d180fc2ae73d94dce99dc",
     "textChars": 5941,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:41:48.604Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T23:09:32.920Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-07T05:30:33.481Z",
   "fetchedAt": "2026-11-30T01:41:02.133Z",
   "status": "summarised",
-  "headline": "Claude Code settings files expose secrets in public repositories",
-  "summary": "Researchers at Apiiro found that Claude Code retains approved shell commands containing credentials in local settings files, which can be accidentally committed to public repositories. Examining public GitHub data, the researchers identified thousands of distinct secrets across nearly two thousand repositories. The issue stems from permission rules saving verbatim commands including passwords and API keys when users grant standing approval.",
-  "why_it_matters": "Development teams must review agent configuration files alongside source code to prevent sensitive credentials from being inadvertently committed to version control systems through automated coding tools.",
+  "headline": "Claude Code approval files expose credentials on GitHub",
+  "summary": "Research by Apiiro reveals that AI coding assistants like Claude Code can store approved shell commands containing sensitive credentials in local settings files. When these files are inadvertently committed to public GitHub repositories, secrets such as database passwords and API keys are exposed. The findings highlight a gap between authorising an agent's work and controlling the configuration artefacts it leaves behind.",
+  "why_it_matters": "Development teams must audit their tool configurations and ensure local AI settings files are excluded from version control to prevent the accidental leakage of credentials.",
   "quotes": [
     {
       "text": "Apiiro researchers say remembered commands are carrying credentials into public repositories, exposing a gap between approving an agent’s work and controlling what it leaves behind.",
@@ -25,33 +25,37 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "incident",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Identifies a systemic security risk across public code repositories arising from how AI coding assistants persist permitted shell commands.",
+    "significance_reason": "Highlights a widespread security misconfiguration risk involving AI developer tooling that affects public repositories globally.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
-      "2.2",
-      "5.1"
+      "2.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "63a6bf1c44ccac1b18ad91411d49530786625b8da10c75f082896d3bec22c730",
     "textChars": 6309,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:43:25.742Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T23:14:42.338Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

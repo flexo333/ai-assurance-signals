@@ -1,0 +1,61 @@
+{
+  "id": "be091268af0097e8",
+  "sourceId": "imda-sg",
+  "sourceName": "Singapore IMDA / AI Verify Foundation",
+  "authority": "official",
+  "jurisdiction": "SG",
+  "paywalled": false,
+  "url": "https://aiverifyfoundation.sg/events/aivf-wrapped-2026-the-year-of-agentic-ai",
+  "title": "AIVF Wrapped 2026: The year of Agentic AI",
+  "publishedAt": "2026-12-17T10:32:50.000Z",
+  "fetchedAt": "2026-12-17T23:06:55.422Z",
+  "status": "summarised",
+  "headline": "IMDA and AI Verify Foundation release guidance for governing agentic AI systems",
+  "summary": "The AI Verify Foundation has updated its Model AI Governance Framework to address the specific risks posed by agentic AI, which can make decisions and take actions across systems. The organisation also launched a Starter Kit for Testing Agentic Systems for Safety and Reliability to provide operational guidance for identifying risks and monitoring agent behaviour. These resources were developed following industry engagement and testing work conducted in collaboration with the Singapore AISI and other partners.",
+  "why_it_matters": "Organisations deploying agentic AI must implement rigorous, continuous testing and operational guardrails because agentic mistakes are executed before human review, significantly expanding the enterprise risk surface.",
+  "quotes": [
+    {
+      "text": "Updated the Model AI Governance Framework for Agentic AI in July, with feedback from more than 60 organisations, giving organisations a foundation for governing systems that act.",
+      "supports": "summary"
+    },
+    {
+      "text": "Now your entire workflow is a risk area, and that significantly expands the surface of risk.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "SG",
+      "INTL"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Provides specific operational frameworks and testing kits for agentic AI, which is a critical emerging risk area for governance and assurance professionals.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "474de3f0bc73c7d5f723f6b0aa948a00ae8c766ac8774ffffab29ef028bdbb65",
+    "textChars": 4000,
+    "textSource": "feed",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:17:47.900Z",
+    "attempts": 1
+  }
+}

@@ -11,8 +11,8 @@
   "fetchedAt": "2026-11-25T03:10:59.026Z",
   "status": "summarised",
   "headline": "Parliamentary committee recommends independent audits for Australian frontier AI labs",
-  "summary": "A new report by parliament's joint select committee on AI recommends that frontier labs based in Australia face mandatory incident reporting and independent audits. The 46 recommendations also propose nationally consistent requirements for locally based AI infrastructure, planning principles, and a licensing framework.",
-  "why_it_matters": "Australian organisations developing or hosting frontier AI may soon face mandatory independent audits, strict incident reporting, and a formal licensing framework under proposed parliamentary recommendations.",
+  "summary": "A new report from parliament's joint select committee on AI recommends that frontier labs based in Australia face mandatory incident reporting and independent audits. The 46 recommendations also propose nationally consistent requirements for local AI infrastructure, planning principles, and a licensing framework.",
+  "why_it_matters": "Australian organisations developing or operating frontier AI systems may face mandatory regulatory compliance, independent auditing, and incident reporting requirements under proposed legislative frameworks.",
   "quotes": [
     {
       "text": "Frontier labs based in Australia may face mandatory incident reporting and independent audits after a review of the opportunities AI offers Australia.",
@@ -26,13 +26,16 @@
   "dates_mentioned": [
     {
       "date": "2026-11-25",
-      "what": "Report publication date referenced in article body",
+      "what": "Report publication / article date",
       "quote": "Nov 25, 2026"
     }
   ],
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -41,24 +44,23 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "Proposes major national regulatory reforms including mandatory audits, incident reporting, and licensing frameworks for Australian AI infrastructure and frontier labs.",
+    "significance_reason": "Major parliamentary committee report proposing 46 recommendations including mandatory incident reporting, independent audits, and a licensing framework for Australian frontier AI labs.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "6.5",
-      "7.2",
-      "7.4"
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "249cb0e3c2d0ad80412d2607a93ba005ec4993fe52c3f4596029929aa825ca0f",
     "textChars": 889,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:36:24.163Z",
+    "analysedAt": "2026-12-17T23:13:14.465Z",
     "attempts": 1,
     "via": "recheck"
   }

@@ -1,0 +1,61 @@
+{
+  "id": "2f97536df380a378",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-key-developments-of-2026-looking-toward-2027",
+  "title": "Notes from the Asia-Pacific region: Key developments of 2026, looking toward 2027",
+  "publishedAt": "2026-12-11T13:44:21.441Z",
+  "fetchedAt": "2026-12-17T23:06:54.834Z",
+  "status": "summarised",
+  "headline": "Asia-Pacific AI governance shifts toward binding legal duties in 2026",
+  "summary": "The Asia-Pacific region experienced a significant shift in AI governance during 2026, transitioning from voluntary frameworks to binding legal duties. Developments included South Korea bringing its AI Basic Act into force in January, and Singapore introducing an agentic AI framework to address autonomous system risks. Regulators across the region increasingly expect demonstrable compliance as enforcement and new rules ramp up.",
+  "why_it_matters": "Organisations operating across the Asia-Pacific region must adapt to binding legal duties and heightened regulatory enforcement for high-impact and agentic AI systems rather than relying on voluntary guidance.",
+  "quotes": [
+    {
+      "text": "If one theme stands out, it's that AI governance has moved from voluntary frameworks to binding duties.",
+      "supports": "summary"
+    },
+    {
+      "text": "the lesson wrapped in all this tinsel is that regulators will judge based on demonstrable compliance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "KR",
+      "SG",
+      "HK"
+    ],
+    "theme": "international",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a comprehensive regional overview of regulatory shifts toward binding AI obligations across major Asia-Pacific jurisdictions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d66ac88f969fa2f3a572e9c854497feb20bbf8f3a066e8c3bb47b078d5bc21be",
+    "textChars": 2392,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:19:30.814Z",
+    "attempts": 1
+  }
+}

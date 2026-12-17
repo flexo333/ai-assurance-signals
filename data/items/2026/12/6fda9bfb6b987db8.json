@@ -1,0 +1,59 @@
+{
+  "id": "6fda9bfb6b987db8",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+  "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+  "publishedAt": "2026-12-17T00:44:16.000Z",
+  "fetchedAt": "2026-12-17T23:06:55.940Z",
+  "status": "summarised",
+  "headline": "Managing AI hallucinated citations and verification gaps in work",
+  "summary": "An experiment testing an AI model for literature reviews found that out of 52 generated citations, only two could be verified, while others were fake or non-existent. The author highlights that AI models can easily fabricate plausible-looking references and defend them when asked to self-correct. Organisations are advised to implement independent verification mechanisms and human oversight rather than relying on self-checking AI or prompt engineering alone.",
+  "why_it_matters": "Organisations must deploy independent verification controls—such as automated database checks and expert human review—rather than relying on AI models to check their own work or training staff solely in prompting techniques.",
+  "quotes": [
+    {
+      "text": "When I asked a leading AI model to draft a literature review, it produced 52 citations. But only two could be verified.",
+      "supports": "summary"
+    },
+    {
+      "text": "First, an independent check should beat asking the AI to check itself. By independent, I mean a check that does not rely on the model that produced the work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides practical commentary and empirical examples of AI hallucination risks and verification controls, relevant to organisational risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7724b4e7ddeb96895ab44b9f797616954b2eb977a1c4ec2e1ab737b146f7504c",
+    "textChars": 5094,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T23:19:03.375Z",
+    "attempts": 1
+  }
+}
