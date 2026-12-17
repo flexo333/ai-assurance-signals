@@ -1,0 +1,59 @@
+{
+  "id": "3c56acb3e5a00742",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/model-hardware-standard-arm",
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:40.831Z",
+  "status": "summarised",
+  "headline": "Anthropic and Arm expand Model Hardware Standard for AI agent device control",
+  "summary": "Anthropic and Arm are collaborating to scale the Model Hardware Standard (MHS), a specification designed to enable AI agents to safely operate physical equipment. The standard is currently in research preview and is being integrated by hardware vendors and cloud providers across sectors including robotics and manufacturing. It allows agents to control devices from a single interface while maintaining device-specific safety limits.",
+  "why_it_matters": "The standard provides a framework for managing the operational risks associated with AI agents interacting with physical infrastructure, which is critical for organisations deploying autonomous systems in industrial or laboratory environments.",
+  "quotes": [
+    {
+      "text": "MHS is a specification that allows AI agents to safely operate physical devices.",
+      "supports": "summary"
+    },
+    {
+      "text": "Universal Robots, a maker of collaborative robot arms used in factories, has used MHS to let AI agents program its robots, with each robot’s own safety limits in place.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "standard",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes a technical standard for AI-to-physical-device interaction, addressing safety and interoperability risks in industrial AI deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "286f685dc0bb524fa4b7a71c15d68df890559baf21b7def2b622a08a7256afc1",
+    "textChars": 2804,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:18:56.208Z",
+    "attempts": 2
+  }
+}

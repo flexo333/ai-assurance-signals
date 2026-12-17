@@ -1,0 +1,59 @@
+{
+  "id": "f534e679717e11c5",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/google-to-let-schools-switch-off-ai-search-in-1-55bn-settlement",
+  "title": "Google to let schools switch off AI search in $1.55bn settlement",
+  "publishedAt": "2026-12-17T00:21:19.000Z",
+  "fetchedAt": "2026-12-17T01:06:38.111Z",
+  "status": "summarised",
+  "headline": "Google to allow schools to disable AI search following US FTC settlement",
+  "summary": "Alphabet’s Google has agreed to a US$1 billion settlement with the US Federal Trade Commission. As part of the agreement, the company must provide parents and schools with the option to use its search engine without AI-generated features enabled. This follows criticism regarding the lack of control schools had over AI tools previously forced on their accounts.",
+  "why_it_matters": "This settlement highlights the growing regulatory expectation that organisations providing AI tools to educational or sensitive environments must offer granular control and opt-out mechanisms for AI features.",
+  "quotes": [
+    {
+      "text": "Alphabet’s Google has agreed to pay US$1 billion (A$1.55 billion) and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission",
+      "supports": "summary"
+    },
+    {
+      "text": "Google came under fire this year when it announced it would turn off AI tools by default on school accounts, but provided no way for schools to turn off the",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "enforcement",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Represents a significant regulatory enforcement action by a major competition and consumer regulator regarding user control over AI deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2fbd3a1bed290aa18db23c725496830605f79ef12407035f9235fd31cb003585",
+    "textChars": 622,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:16:34.858Z",
+    "attempts": 1
+  }
+}

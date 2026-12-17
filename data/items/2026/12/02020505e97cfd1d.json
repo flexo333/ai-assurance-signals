@@ -1,0 +1,59 @@
+{
+  "id": "02020505e97cfd1d",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/sa-urged-to-make-robots-a-core-part-of-its-ai-agenda",
+  "title": "SA urged to make robots a ‘core part of its AI agenda’",
+  "publishedAt": "2026-12-16T19:49:43.000Z",
+  "fetchedAt": "2026-12-17T01:06:37.050Z",
+  "status": "summarised",
+  "headline": "South Australian Royal Commission into AI receives submissions on physical AI",
+  "summary": "Industry bodies and technology companies have provided submissions to the South Australian Royal Commission into AI. These submissions advocate for the inclusion of physical AI and robotics as a core component of the state's AI agenda to improve productivity and workplace safety. The submissions highlight potential applications across key sectors including mining, health care, defence, agriculture, and construction.",
+  "why_it_matters": "The Royal Commission's inquiry into the definition and scope of AI will influence how South Australian organisations approach the governance and integration of physical AI systems in industrial settings.",
+  "quotes": [
+    {
+      "text": "Submissions to the SA Royal Commission into AI said industrial artificial intelligence could boost the state’s priority industries like mining, health care, defence, agriculture and construction.",
+      "supports": "summary"
+    },
+    {
+      "text": "Industry group Robotics Australia said the Royal Commission’s definition of AI, as technologies and techniques that enable software to",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "consultation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The Royal Commission into AI is a significant state-level policy development that will shape the regulatory and strategic landscape for AI adoption in South Australia.",
+    "is_consultation": true,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2edecfb131876e499733aab0bac7d836178dbaafb090f3a7cc9f564dbe97a729",
+    "textChars": 725,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:17:25.396Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "f0aa91974e0ad6ca",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/strengthening-democratic-oversight-in-national-security",
+  "title": "Strengthening democratic oversight in national security",
+  "publishedAt": "2026-08-18T19:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:43.647Z",
+  "status": "summarised",
+  "headline": "OpenAI initiative to support democratic oversight of AI in national security",
+  "summary": "OpenAI has announced a new initiative to assist government oversight bodies in monitoring AI systems used for national security. The company plans to provide $5 million in training, technical support, and credits to help these institutions evaluate AI tools and improve the traceability of AI-assisted government decisions. OpenAI emphasizes that it will not perform an oversight role itself, but rather provide technology to support existing democratic institutions in fulfilling their mandates.",
+  "why_it_matters": "This initiative highlights the growing need for oversight bodies to adopt AI-enabled tools to maintain accountability as government agencies increasingly deploy high-speed AI systems in sensitive national security contexts.",
+  "quotes": [
+    {
+      "text": "We will provide $5 million in training, technical support, and OpenAI credits to democratic government oversight bodies to support responsible adoption and evaluation of AI tools.",
+      "supports": "summary"
+    },
+    {
+      "text": "Manual oversight of AI use in government cannot scale. As AI is adopted in national security and other high stakes government work, it should also be used by oversight bodies in a responsible and legible manner in accordance with mandates.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The initiative addresses the critical challenge of maintaining democratic accountability and oversight for AI systems deployed in high-stakes government operations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ac251dab5c10e3fbf0084c52fd84e6090fba391fad1df0876aa370bb965abe45",
+    "textChars": 4748,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:20:02.493Z",
+    "attempts": 1
+  }
+}

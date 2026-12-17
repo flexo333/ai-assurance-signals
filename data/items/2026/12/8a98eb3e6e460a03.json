@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-01T04:29:02.000Z",
   "fetchedAt": "2026-12-01T09:08:38.136Z",
   "status": "summarised",
-  "headline": "Canada detects AI-enabled cyber intrusion on digital networks",
-  "summary": "The Canadian government has detected unauthorised activity on its digital networks by hackers appearing to use AI-enabled tools. Public-facing web pages may be temporarily taken offline as a precaution while security patches are applied.",
-  "why_it_matters": "This incident highlights the operational risks of AI-driven cyber threats targeting government networks, reinforcing the need for robust security controls and incident preparedness.",
+  "headline": "Canadian government detects AI-enabled cyber intrusion",
+  "summary": "The Canadian government has identified unauthorised activity on its digital networks linked to the use of AI-enabled tools. As a precautionary measure, some public-facing web pages have been taken offline to facilitate the application of security patches.",
+  "why_it_matters": "This incident highlights the growing operational risk posed by AI-enhanced cyber threats, necessitating robust incident response and proactive security patching for organisations managing critical digital infrastructure.",
   "quotes": [
     {
-      "text": "The Canadian government has detected unauthorised activity on its digital networks in recent weeks by hackers who appear to be using AI-enabled tools, the Office of the Chief Information Officer said on Monday.",
+      "text": "The Canadian government has detected unauthorised activity on its digital networks in recent weeks by hackers who appear to be using AI-enabled tools",
       "supports": "summary"
     },
     {
-      "text": "Some public-facing web pages may be taken offline temporarily as a precaution while security patches are applied, the office said in a statement.",
+      "text": "Some public-facing web pages may be taken offline temporarily as a precaution while security patches are applied",
       "supports": "why_it_matters"
     }
   ],
@@ -27,15 +27,17 @@
   "classification": {
     "item_kind": "incident",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Reports an early real-world incident of AI-enabled cyber intrusion against a government network, serving as a general threat intelligence signal.",
+    "significance": 3,
+    "significance_reason": "Demonstrates a concrete, state-level incident involving AI-enabled cyberattacks, serving as a warning for critical infrastructure security.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "20f77c1558ed85f86616e4ddbe3ce8187523c2403bab95067245bb03bde7b2a2",
     "textChars": 666,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:09:53.469Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:15:07.398Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

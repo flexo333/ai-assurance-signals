@@ -1,0 +1,56 @@
+{
+  "id": "fadbe815c8e056ff",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/govt-weighed-replacing-tech-jobs-target-with-ai-adoption-kpi.html",
+  "title": "Govt weighed replacing tech jobs target with AI adoption KPI",
+  "publishedAt": "2026-12-16T03:25:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:41.290Z",
+  "status": "summarised",
+  "headline": "Government considered replacing tech jobs target with AI adoption KPI",
+  "summary": "The Department of Industry, Science, and Resources (DISR) considered replacing its 1.2 million technology jobs target with a new performance measure tracking business AI adoption. Documents released under freedom of information laws indicate the department sought to address data gaps and align performance reporting with the National AI Plan. Ultimately, the proposed AI adoption measure was not included in the department's 2026–2030 Corporate Plan.",
+  "why_it_matters": "The shift in government performance metrics highlights an increasing policy focus on measuring AI adoption as a key indicator of national economic productivity and competitiveness.",
+  "quotes": [
+    {
+      "text": "the department's Analysis, Insights and Strategy Division (AISD) had requested the committee endorse a trial survey of businesses' AI uptake, which it said would \"ultimately replace\" DISR's technology jobs performance target.",
+      "supports": "summary"
+    },
+    {
+      "text": "Technology adoption plays a pivotal role in our economy and will continue to increase productivity and improve living standards.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Signals a shift in federal government performance monitoring toward AI adoption metrics, though the specific proposal was not adopted.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "77239ccfa59b7dfc2582bb01544bb31b7d9b0aedfd4edfa20b4156212015395b",
+    "textChars": 4965,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:18:54.024Z",
+    "attempts": 1
+  }
+}

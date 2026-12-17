@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-01T02:35:00.000Z",
   "fetchedAt": "2026-12-01T09:08:40.037Z",
   "status": "summarised",
-  "headline": "Bunnings to deploy facial recognition technology across Australian stores from 2027",
-  "summary": "Bunnings will reintroduce facial recognition technology (FRT) in its Australian stores starting in February 2027, following a tribunal ruling that permitted its use for crime prevention. The system will scan all entrants to compare their biometric templates against watchlists of known offenders. The retailer has implemented specific data retention and access controls, including a two-second deletion policy for non-matches and a requirement for dual-verification by staff for potential matches.",
-  "why_it_matters": "This deployment highlights the critical importance of balancing operational security needs with privacy transparency and notification obligations under the Privacy Act, as established by recent Administrative Review Tribunal findings.",
+  "headline": "Bunnings to deploy facial recognition across Australian stores from 2027",
+  "summary": "Bunnings will reintroduce facial recognition technology across most Australian stores, beginning in South Australia in February 2027. The system converts the faces of all entrants into biometric templates to check against watchlists of previous offenders. This deployment follows an Administrative Review Tribunal ruling that permitted the use of the technology for security purposes, despite earlier privacy concerns.",
+  "why_it_matters": "This deployment highlights the ongoing tension between operational security requirements and privacy compliance, demonstrating how organisations must navigate tribunal rulings and transparency obligations when implementing biometric AI systems.",
   "quotes": [
     {
       "text": "Bunnings will reintroduce facial recognition technology across most of its Australian stores, starting with South Australia in February 2027 and Victoria from mid-2027.",
@@ -27,32 +27,33 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "This is a high-profile, large-scale deployment of biometric AI in a public-facing retail environment, directly testing the boundaries of privacy law and regulatory oversight in Australia.",
+    "significance_reason": "The deployment involves large-scale biometric processing of the public, setting a significant precedent for the intersection of retail security, AI, and Australian privacy law.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
-      "6.5",
-      "7.4"
+      "2.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "853a810da0410852526a3c4ae3efa35e3b0561f6e9e34696cb2b7cfb64c36d3c",
-    "textChars": 3654,
+    "promptVersion": 5,
+    "sourceSha256": "f308a2dfeb7b10c700891d2e84f83630d8fc656c5cbd5e238fa669ee14a83961",
+    "textChars": 3420,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:11:13.572Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:15:41.013Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

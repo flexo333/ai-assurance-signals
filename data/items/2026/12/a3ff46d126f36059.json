@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-01T21:27:22.000Z",
   "fetchedAt": "2026-12-02T15:50:32.884Z",
   "status": "summarised",
-  "headline": "Governing Agentic AI: Insights from HAIP 2.0 Reporting Framework",
-  "summary": "An analysis of recent submissions to the Hiroshima AI Process Reporting Framework 2.0 reveals how organisations are governing agentic AI systems. Most reporting organisations now build or deploy AI agents, addressing risks through prevention, detection, and response controls. However, governance of multi-agent risks and interactions remains concentrated among a small group of organisations.",
-  "why_it_matters": "Organisations deploying agentic AI must implement structured prevention, detection, and response controls while addressing the distinct governance challenges posed by increasing autonomy and multi-agent interactions.",
+  "headline": "OECD.AI report highlights early findings on governing agentic AI",
+  "summary": "Submissions to the Hiroshima AI Process Reporting Framework 2.0 reveal how 31 reporting organisations assess, manage and govern risks associated with agentic AI. Most reporting organisations build or deploy AI agents across various sectors, employing tiered controls including prevention, detection, and emergency response mechanisms. While individual agent risk assessment and human oversight are increasingly common, governance of multi-agent interactions remains an emerging gap.",
+  "why_it_matters": "Organisations deploying agentic AI must treat autonomy levels as a distinct risk dimension, implementing structured preventive gates, runtime monitoring, and clear division of responsibilities between developers and deployers.",
   "quotes": [
     {
-      "text": "The latest submissions to the Hiroshima AI Process (HAIP) Reporting Framework 2.0 offer insights into how the organisations developing and using the most advanced AI systems identify, manage and communicate risks.",
+      "text": "Of the 31 reporting organisations, 26 build or deploy AI agents (Figure 1). Their activities range from a handful of internal research agents to agentic features across thousands of product releases, with uses spanning customer service, legal research, healthcare and online marketplaces.",
       "supports": "summary"
     },
     {
@@ -25,8 +25,11 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides early empirical insights from international reporting on how organisations govern agentic AI and multi-agent risks.",
+    "significance_reason": "Provides valuable international baseline data on how organisations govern agentic AI risks and autonomy levels under the G7 Hiroshima AI Process framework.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.2",
+      "7.1",
       "7.3",
       "7.6"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
-    "sourceSha256": "ee6a35d0028e560c28a4deccc368b8f9c9a534e72518fed4250be6683774b2d3",
-    "textChars": 13119,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "25b49aa776d088d8329b3fa69568404b19d9d4ebcaae8f2a86f5491ffd05973e",
+    "textChars": 13117,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:54:07.306Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:13:15.846Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

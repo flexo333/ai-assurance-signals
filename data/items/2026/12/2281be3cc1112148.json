@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-01T00:00:00.000Z",
   "fetchedAt": "2026-12-01T09:08:39.501Z",
   "status": "summarised",
-  "headline": "Department of Health and Aged Care seeks feedback on AI-supported escalation training",
-  "summary": "The Department of Health and Aged Care is conducting a consultation to evaluate a learning module regarding escalation pathways in aged care. The training covers the role of assessment information and algorithms in clinical or administrative decision-making. Feedback will be used to improve the effectiveness of the training content for relevant personnel.",
-  "why_it_matters": "As government agencies integrate algorithmic tools into health and aged care pathways, ensuring staff understand the role and limitations of these systems is a critical component of operational risk management.",
+  "headline": "Aged Care Learning Element Feedback on Algorithms and Assessment",
+  "summary": "The Department of Health and Aged Care is running a feedback survey on an escalation pathway learning element for the health workforce. The survey evaluates how effectively the training covers assessment information and algorithms, referral requirements, and key responsibilities. Responses will be used to improve the learning experience and support the aged care workforce.",
+  "why_it_matters": "Organisations training staff on algorithmic tools in aged care must ensure training content effectively communicates assessment algorithms and key responsibilities.",
   "quotes": [
     {
-      "text": "Your feedback will help us evaluate how effectively this training has supported your understanding of the escalation pathway, including the role of assessment information and algorithms",
+      "text": "Your feedback will help us evaluate how effectively this training has supported your understanding of the escalation pathway, including the role of assessment information and algorithms, referral requirements and key responsibilities.",
       "supports": "summary"
     },
     {
@@ -23,43 +23,37 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2028-01-01",
-      "what": "Consultation closing date",
-      "quote": "Closes 1 Jan 2028"
-    },
-    {
-      "date": "2026-12-01",
-      "what": "Consultation opening date",
-      "quote": "Opened 1 Dec 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "consultation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "public-sector",
     "audiences": [
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 1,
-    "significance_reason": "This is a narrow consultation on training effectiveness for a specific government pathway, rather than a broad policy or regulatory change.",
+    "significance_reason": "It is a routine feedback survey on a training module that mentions algorithms in aged care, offering minimal direct impact on broader AI governance standards.",
     "is_consultation": true,
-    "closing_date": "2028-01-01",
+    "closing_date": null,
     "risks": [
-      "7.4"
+      "5.1"
     ],
-    "closing_date_quote": "Closes 1 Jan 2028"
+    "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "a325ea5fa8f1a035717ccdefa36f6cc847645c14704453800800ddc8789cf4df",
-    "textChars": 533,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6ee717e4f8288d4124ffc08de823ca20d0da911fc12a328f66b1aaef10acd466",
+    "textChars": 552,
     "textSource": "article",
-    "extractMethod": "citizen-space-v2.4",
-    "analysedAt": "2026-12-01T09:11:41.660Z",
-    "attempts": 1
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:15:58.553Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

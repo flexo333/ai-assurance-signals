@@ -1,0 +1,58 @@
+{
+  "id": "6023038a8912cd08",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/asana",
+  "title": "Asana completed a years-long code migration in 2 weeks with Codex",
+  "publishedAt": "2026-08-18T07:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:45.628Z",
+  "status": "summarised",
+  "headline": "Asana uses AI agents to accelerate legacy code migration",
+  "summary": "Asana utilised AI coding agents to complete a multi-year frontend code migration in two weeks. The process involved using up to four agents working in parallel to remove an outdated testing system, with engineers performing twice-daily progress checks and reviewing all proposed changes. The project cost approximately $12,000 in model and infrastructure expenses, compared to an estimated $6 million in manual engineering effort.",
+  "why_it_matters": "This case study demonstrates how AI-assisted engineering can significantly reduce the operational risk and cost associated with legacy system modernisation, provided that human-in-the-loop review processes remain central to the workflow.",
+  "quotes": [
+    {
+      "text": "With Codex, Asana completed the project in about two weeks.",
+      "supports": "summary"
+    },
+    {
+      "text": "An engineer checked progress twice a day and reviewed every proposed change.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a concrete example of AI-assisted engineering for legacy modernisation, highlighting the importance of human oversight in automated code changes.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "06ac622799615419a2dc36ecfda8cc702e43b3e44b0fd4079a6bfc9a64f6b671",
+    "textChars": 2425,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:20:30.216Z",
+    "attempts": 1
+  }
+}

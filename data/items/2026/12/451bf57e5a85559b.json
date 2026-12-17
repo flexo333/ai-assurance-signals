@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-02T15:58:52.000Z",
   "fetchedAt": "2026-12-03T20:21:49.684Z",
   "status": "summarised",
-  "headline": "Microsoft Publishes AI Schools Guide and Enforceable Safety Standard",
-  "summary": "Microsoft has published a plain-language guide explaining how its education AI products work and how schools control them. The release builds on Microsoft signing an enforceable National AI Safety and Privacy Standard with the American Federation of Teachers, allowing U.S. school districts to add contractually enforceable safety commitments to their licensing agreements. The guide outlines six product commitments, covering data protection, default safety settings, and tools that keep educators in control of classroom AI use.",
-  "why_it_matters": "Contractually enforceable safety and privacy standards provide schools with verifiable mechanisms to govern AI deployments and maintain educator control over student interactions.",
+  "headline": "Microsoft releases AI education guide and enforceable safety standards for schools",
+  "summary": "Microsoft has published a guide for schools and families detailing the design, privacy protections, and control mechanisms of its education-focused AI products. The company has also introduced a contractually enforceable National AI Safety and Privacy Standard for U.S. school districts. These initiatives aim to ensure educators maintain control over AI usage in classrooms and provide transparency regarding data handling and product functionality.",
+  "why_it_matters": "This development highlights a shift toward contractually enforceable AI safety commitments in sensitive sectors, providing a potential model for Australian educational institutions and regulators to demand similar transparency and control from AI vendors.",
   "quotes": [
     {
-      "text": "This fall, Microsoft became the first AI provider to sign an enforceable National AI Safety and Privacy Standard with the American Federation of Teachers. Today we are building on that commitment and publishing “ Understanding AI for Schools ” a plain-language guide that explains how our education AI products work and what control schools have over them.",
+      "text": "The National AI Safety and Privacy Standard sets contractually enforceable commitments for the safety and privacy of our AI education products in schools. These are not just principles: they are commitments schools can hold us to.",
       "supports": "summary"
     },
     {
-      "text": "The National AI Safety and Privacy Standard sets contractually enforceable commitments for the safety and privacy of our AI education products in schools. These are not just principles: they are commitments schools can hold us to.",
+      "text": "Parents can use the guide to ask their school the same questions about any AI product, no matter which company makes it.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,36 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Establishes a notable precedent for contractually enforceable safety and privacy standards in education technology governance.",
+    "significance_reason": "Establishes a precedent for contractually enforceable AI safety and privacy standards in the education sector, which may influence procurement and governance expectations globally.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.2",
-      "6.5",
-      "7.4"
+      "2.1",
+      "3.1",
+      "5.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "1c01a7c3cbc3ddf25ba137e79a4a4199dab6c3423767d6745a4768bb8769094b",
     "textChars": 9706,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:30:05.975Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:10:11.654Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

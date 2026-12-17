@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-01T12:00:23.000Z",
   "fetchedAt": "2026-12-02T15:50:40.048Z",
   "status": "summarised",
-  "headline": "Mistral AI releases Voxtral Transcribe 3 speech models",
-  "summary": "Mistral AI has released the Voxtral Transcribe 3 and Voxtral Transcribe Realtime 3 model families, achieving state-of-the-art results in multilingual transcription, diarization, and context biasing across 53 languages. The models support context biasing through keyphrases and free-form text, enabling deployment in production settings with domain-specific vocabulary without fine-tuning. Evaluation methodologies cover multilingual benchmarks, diarization metrics, and agentic transcription use cases.",
-  "why_it_matters": "Context biasing features allow practitioners to improve transcription accuracy on domain-specific terminology without requiring costly model fine-tuning.",
+  "headline": "Mistral AI releases Voxtral Transcribe 3 with enhanced evaluation and bias controls",
+  "summary": "Mistral AI has released Voxtral Transcribe 3, a family of speech recognition models supporting 53 languages with improved transcription, diarization, and context-biasing capabilities. The release includes a technical deep dive into evaluation methodologies, specifically advocating for transcription-based metrics over traditional timing-based diarization metrics. The models are designed for production use cases, including agentic applications, and allow for domain-specific vocabulary biasing.",
+  "why_it_matters": "The shift from timing-based to transcription-based evaluation metrics like cpWER provides a more robust framework for organisations to assess the accuracy and reliability of AI-driven speech transcription in production environments.",
   "quotes": [
     {
-      "text": "The Small version is built on Mistral Small 4 and achieves state-of-the-art results across both transcription and diarization.",
+      "text": "For diarization, we highlight shortcomings in existing timing-based metrics and motivate the use of transcription-based ones, for which Voxtral Transcribe 3 achieves leading results.",
       "supports": "summary"
     },
     {
-      "text": "Context biasing allows the user to provide explicit input over how such words should be spelled and formatted.",
+      "text": "The biggest advantage of this approach over DER is its robustness to relaxed timing annotations due to the text concatenation operation.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,27 +27,34 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Technical model release and evaluation report from a frontier lab, detailing performance characteristics and context-biasing capabilities for production deployment.",
+    "significance_reason": "Provides methodological advancements for evaluating AI transcription performance, relevant for organisations deploying voice-based AI systems.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a13bc4bc282cfb09871ff5334821465befaa0d026ede12735a8752aad28a6e72",
     "textChars": 19995,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:55:28.178Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:14:44.140Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "cb343ecb8126e3c6",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/global-trends-in-guidance-for-ai-in-the-legal-profession",
+  "title": "Global trends in guidance for AI in the legal profession",
+  "publishedAt": "2026-12-15T21:12:49.090Z",
+  "fetchedAt": "2026-12-17T01:06:41.290Z",
+  "status": "summarised",
+  "headline": "Global trends in guidance for AI in the legal profession",
+  "summary": "Professional bodies and courts are increasingly issuing guidelines to address the ethical and responsible use of AI by legal practitioners. These frameworks aim to manage risks such as data leaks, AI hallucinations, and the potential for improper influence on judicial processes. The American Bar Association's Formal Opinion 512 serves as a key example, linking AI-specific risks to established professional conduct rules.",
+  "why_it_matters": "Legal practitioners and their firms must align their internal AI policies with emerging professional standards to ensure compliance with confidentiality and ethical obligations while leveraging AI tools.",
+  "quotes": [
+    {
+      "text": "As courts, bar associations and other professional bodies continue to issue guidelines for the ethical and responsible use of AI within the legal profession , it is important to examine how the key issues that undergird this body of guidance have been evolving as they spread globally.",
+      "supports": "summary"
+    },
+    {
+      "text": "The ABA went further by linking these risks to existing guidance under the Model Rules of Professional Conduct, which govern the professional responsibilities of U.S. lawyers.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights the global trend of professional bodies formalising AI ethics and risk management standards for legal practice.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "3.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8170a6b797c768b8c07803582bd9f0a3973731b75bfad82257267eb2183521be",
+    "textChars": 1742,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:19:16.184Z",
+    "attempts": 1
+  }
+}

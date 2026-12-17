@@ -10,47 +10,56 @@
   "publishedAt": "2026-12-01T12:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:40.531Z",
   "status": "summarised",
-  "headline": "Enterprise network modernization challenges driven by AI workloads",
-  "summary": "Enterprise networks face severe strain as the deployment of artificial intelligence and agentic AI drastically increases network traffic and bandwidth demands. The shift of AI inference from hyperscale clouds to on-premises infrastructure creates new challenges in architecture, latency, and data sovereignty compliance.",
-  "why_it_matters": "Organisations deploying AI must treat network modernization and architectural governance as ongoing strategies to manage physical infrastructure bottlenecks and comply with global data sovereignty laws.",
+  "headline": "Enterprise network modernization strategies for AI infrastructure",
+  "summary": "The shift toward agentic AI and real-time inference is placing significant strain on enterprise network infrastructure, requiring a move away from centralized cloud-first models. Organizations are increasingly forced to adopt on-premises or near-premises infrastructure to manage latency and bandwidth demands. Additionally, emerging data sovereignty regulations are necessitating the development of localized infrastructure to ensure AI processing remains within national borders.",
+  "why_it_matters": "Organisations must integrate architectural governance and sovereign-capable infrastructure into their long-term planning to meet both performance requirements and evolving regulatory compliance obligations.",
   "quotes": [
     {
       "text": "Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers.",
       "supports": "summary"
     },
     {
-      "text": "A combination of strong architectural governance, reusable design templates, and retained internal expertise supports organizations in adapting to disruptive events without rebuilding their infrastructure from scratch each time.",
+      "text": "Regulators worldwide are passing laws requiring data and AI processing to remain within national borders.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "A combination of strong architectural governance, reusable design templates, and retained internal expertise supports organizations in adapting to disruptive events",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Highlights enterprise infrastructure and governance challenges caused by AI deployment, but is custom sponsored content rather than direct regulation.",
+    "significance_reason": "Highlights the intersection of physical infrastructure, AI performance, and data sovereignty compliance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.5"
+      "6.5",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
-    "sourceSha256": "0fba53d725c24444a0533ec1e1f86462cc8915f96e4c49cf5bd8ed2af068edd6",
-    "textChars": 3583,
-    "textSource": "feed",
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "55fad0ad27ecbbc072a2ac8df94f3cb63090d05f25b660cf21de917e500f263a",
+    "textChars": 3563,
+    "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:55:37.150Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:14:50.546Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

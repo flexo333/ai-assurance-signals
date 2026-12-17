@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-03T16:02:17.000Z",
   "fetchedAt": "2026-12-03T20:21:39.378Z",
   "status": "summarised",
-  "headline": "AI scientific breakthroughs raise data privacy and human agency concerns for researchers",
-  "summary": "Recent AI breakthroughs in science and mathematics are driving researchers to adopt large language models to avoid falling behind. However, controversies over whether proprietary tools are training on unpublished user data have sparked privacy and data governance concerns in academia. RMIT University dean Karin Verspoor notes that while enterprise accounts offer better guardrails, many researchers lack access to them.",
-  "why_it_matters": "Universities and research institutions must secure enterprise-grade AI agreements to protect intellectual property and manage data privacy risks arising from researchers using commercial models.",
+  "headline": "Scientific research sector faces data privacy and AI dependency challenges",
+  "summary": "Researchers are increasingly adopting AI tools to manage scientific workloads, raising concerns about the potential for AI models to ingest unpublished data for training purposes. Academic experts highlight that while these tools offer efficiency, they create risks regarding data privacy and the erosion of human scientific inquiry. Many institutions lack the enterprise-grade agreements necessary to provide adequate data guardrails for researchers.",
+  "why_it_matters": "The lack of institutional enterprise agreements for AI tools leaves researchers vulnerable to data leakage, necessitating stronger governance and procurement policies to protect intellectual property in scientific research.",
   "quotes": [
     {
-      "text": "Some universities have enterprise accounts, which offer more privacy and guardrails around the use of data. However, these deals are expensive and many researchers don’t have access to them, leaving some to pay for accounts themselves if they can afford it.",
+      "text": "My concern is that this information was used to train future versions of the models",
       "supports": "summary"
     },
     {
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Highlights widespread academic data privacy and governance issues surrounding researcher use of commercial AI models, featuring an Australian academic perspective.",
+    "significance_reason": "Highlights critical data governance and intellectual property risks for researchers using AI, relevant to institutional policy development.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
-      "6.3",
-      "7.4"
+      "5.1",
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "9d8534b4ca43ea868246b9668c96d2dce44dab34919664eda8013a7d90a5c49a",
     "textChars": 3938,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:23:14.437Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:07:21.396Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

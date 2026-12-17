@@ -1,0 +1,69 @@
+{
+  "id": "aafa039dccada4d4",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/new-visa-research-reinforces-that-trust-will-accelerate-the-path-to-agentic-commerce",
+  "title": "New Visa research reinforces that trust will accelerate the path to agentic commerce",
+  "publishedAt": "2026-12-16T22:47:35.186Z",
+  "fetchedAt": "2026-12-17T01:06:35.613Z",
+  "status": "summarised",
+  "headline": "Visa research highlights consumer trust requirements for AI-assisted payments in Australia",
+  "summary": "Visa's Trust Index research indicates that while 74% of Australians use generative AI, only 24% are willing to trust AI agents to make purchases. The findings suggest a clear distinction in consumer sentiment between using AI for information and delegating financial transactions to AI agents. Visa identifies a need for secure, permissioned infrastructure to bridge this trust gap as agentic commerce evolves.",
+  "why_it_matters": "For financial institutions and payment providers, the research underscores that consumer adoption of agentic commerce is contingent upon robust security, identity verification, and user-controlled payment frameworks.",
+  "quotes": [
+    {
+      "text": "While 74% use generative AI assistants at least occasionally, only 24% are currently willing to trust AI to purchase regularly bought household items for them.",
+      "supports": "summary"
+    },
+    {
+      "text": "As agentic commerce develops, secure and familiar payment experiences can help give consumers greater confidence and control.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Visa is working with partners across the ecosystem to support the capabilities, standards and infrastructure needed for secure, permissioned agent-initiated transactions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-07-07",
+      "what": "Survey fielding start date",
+      "quote": "The survey was fielded July 7-9, 2026, in Australia."
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides industry-level insight into consumer trust barriers for AI-driven financial services, relevant for risk management and product design.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d815088ccb6d931f9feb73697009109e1a710fd6d49d8f6ccb3fa6199f48bbb9",
+    "textChars": 3574,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:17:00.323Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "8cf87f95f9c77746",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-research/could-a-german-research-project-help-train-self-driving-cars-for-australian-roads",
+  "title": "Could a German research project help train self-driving cars for Australian roads?",
+  "publishedAt": "2026-12-17T01:03:43.812Z",
+  "fetchedAt": "2026-12-17T01:06:34.948Z",
+  "status": "summarised",
+  "headline": "German driving dataset uses AI anonymisation to address privacy",
+  "summary": "Researchers at the Karlsruhe Institute of Technology released the KITScenes driving dataset, combining high-resolution sensors with AI software from Brighter AI to anonymise faces and replace number plates. The technique avoids blurred patches while maintaining high data quality, offering a potential model for local researchers building datasets for left-hand drive environments like Australia.",
+  "why_it_matters": "Demonstrating how AI image modification can maintain data utility while protecting privacy provides a practical reference for Australian researchers handling street-level recording compliance.",
+  "quotes": [
+    {
+      "text": "MRT turned to Brighter AI, part of Milestone Systems, to replace faces and generate new number plates. The software fills in those areas of the image, avoiding the conspicuous blurred patches that concerned the research team.",
+      "supports": "summary"
+    },
+    {
+      "text": "The technique could help Australian and New Zealand researchers build a comparable collection for vehicles that drive on the left.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ",
+      "EU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "Discusses privacy preservation techniques for AI training data via a foreign research case study.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5e9f31aa65a2d779f143c06d2eed51d6c452a166f53524d786f973e92ab6c14f",
+    "textChars": 2846,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:16:07.595Z",
+    "attempts": 1
+  }
+}

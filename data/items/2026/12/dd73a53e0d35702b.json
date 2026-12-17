@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-02T01:18:26.000Z",
   "fetchedAt": "2026-12-02T15:50:33.382Z",
   "status": "summarised",
-  "headline": "Anthropic AI research exposes potential vulnerabilities in post-quantum standards",
-  "summary": "Anthropic published research describing how an unreleased version of its Claude AI discovered a theoretical method to attack two widely rolled-out post-quantum cryptography standards, ML-KEM and ML-DSA. While the company stated the method cannot currently be turned into a practical attack and poses no immediate risk, the findings reduced its confidence in the underlying mathematics. Independent cryptographers recommend continuing the transition to the new standards despite the theoretical findings.",
-  "why_it_matters": "Organisations migrating to post-quantum encryption standards must monitor evolving AI-driven attack capabilities and ensure their systems can adapt to changing cryptographic guidance.",
+  "headline": "Anthropic research shows AI finding theoretical flaws in post-quantum standards",
+  "summary": "Anthropic published research showing unreleased versions of its Claude AI model discovered theoretical methods to attack two widely rolled-out post-quantum cryptography standards, ML-KEM and ML-DSA. While Anthropic noted there are no active risks or practical attacks right now, the findings lowered its long-term confidence in the underlying mathematics. Independent cryptographers recommend continuing current transition efforts while reviewing risk mitigation strategies.",
+  "why_it_matters": "Organisations managing long-term digital security must monitor how frontier AI models could undermine newly adopted cryptographic standards, potentially forcing governments and enterprises to revise migration guidance.",
   "quotes": [
     {
       "text": "In one of four new papers published this week, Anthropic described how a quantum computer could, in theory, attack two advanced cyber security standards using a method discovered by unreleased versions of its flagship AI tool, Claude.",
@@ -27,31 +27,38 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "AU",
+      "US",
+      "UK"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Highlights AI's potential to undermine newly deployed post-quantum cryptography standards, directly impacting national cybersecurity guidance and institutional risk management.",
+    "significance_reason": "Demonstrates frontier AI models identifying vulnerabilities in critical new post-quantum cryptographic standards, impacting global cybersecurity planning and government transition guidance including in Australia.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "801fddaeef10090a46cdba6892ff55377230962c0a3678d75b89cae2a1d00713",
     "textChars": 5252,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:53:03.023Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:12:12.749Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

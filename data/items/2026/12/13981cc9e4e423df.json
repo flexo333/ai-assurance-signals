@@ -10,16 +10,20 @@
   "publishedAt": "2026-12-02T01:50:10.624Z",
   "fetchedAt": "2026-12-02T15:50:32.207Z",
   "status": "summarised",
-  "headline": "Datadog Unveils Autonomous Bits AI and AI Control Plane for Governance",
-  "summary": "Datadog has announced new Bits AI capabilities designed to autonomously detect, investigate, and remediate technical issues. Alongside this, the company introduced an AI Control Plane featuring AI Guard, AI Gateway, and observability tools to help organisations monitor agent behaviour, enforce runtime policies, and control risks and costs.",
-  "why_it_matters": "Organisations deploying autonomous AI agents need centralised observability and runtime guardrails to maintain operational control and prove the reliability of their AI systems.",
+  "headline": "Datadog launches autonomous AI operations and AI Control Plane for governance",
+  "summary": "Datadog has introduced new capabilities for its Bits AI agent to autonomously detect, investigate, and remediate technical issues. The company also launched an AI Control Plane designed to help teams monitor agent behaviour, enforce runtime security policies, and manage costs. These tools aim to provide visibility into AI systems to ensure they remain trustworthy and aligned with operational requirements.",
+  "why_it_matters": "The introduction of centralised guardrails and runtime policy enforcement provides a mechanism for organisations to manage the operational risks associated with deploying autonomous AI agents in production environments.",
   "quotes": [
     {
-      "text": "Datadog, Inc. (NASDAQ: DDOG), the leading AI-powered observability and security platform, today unveiled new Bits AI capabilities that enable the AI agent to autonomously detect, investigate and remediate an issue, from first alert to recovery.",
+      "text": "Bits AI is Datadog’s AI agent that is now capable of making detection, investigation and remediation fully autonomous.",
       "supports": "summary"
     },
     {
-      "text": "Teams will only hand real work to agents they can see into, correct quickly, and rein in when needed. That’s where our AI Control Plane comes in to provide that level of feedback and visibility that teams need to demonstrate the true value of their AI efforts.",
+      "text": "The limiting factor for agents isn’t capability, it’s control and visibility",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "AI Guard , previewed at DASH and now generally available, evaluates agent activity in context, enforces policies, and blocks unsafe actions inline to protect agents and sensitive data at runtime.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +31,34 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Vendor product launch introducing observability and control plane features for autonomous AI agents, relevant to enterprise AI governance.",
+    "significance_reason": "The release provides specific tooling for AI governance and risk management, though it is a vendor product announcement rather than a regulatory development.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "7.3",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "87016bbe08181848eaf6553e7de9a19c347012f26e71eba49cd712a0a7f1c7b4",
     "textChars": 4359,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:52:45.777Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:11:55.219Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "b9e09e746230010f",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+  "title": "How Deutsche Telekom turns conversation into connection",
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:42.125Z",
+  "status": "summarised",
+  "headline": "Deutsche Telekom deploys network-integrated real-time AI translation",
+  "summary": "Deutsche Telekom has integrated OpenAI models directly into its telecommunications network to provide real-time voice translation for mobile calls. The development process involved iterative prototyping using Codex to identify failure modes and refine model behaviour. The service aims to maintain natural conversation flow while balancing translation speed and accuracy.",
+  "why_it_matters": "The deployment demonstrates how telecommunications providers can implement AI-driven services by embedding guardrails and conducting rigorous real-world testing to manage operational risks like model hallucination and latency.",
+  "quotes": [
+    {
+      "text": "The answer the team is working on is live translation directly integrated into a mobile phone call. This works via the integration of the AI directly into the network.",
+      "supports": "summary"
+    },
+    {
+      "text": "We stress-test the model,” she says. “When does it fail, why does it break, and what edge cases might ruin the journey? We need to be aware of those so we can put the right guardrails in place.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Represents a large-scale, network-level integration of generative AI into critical telecommunications infrastructure with explicit focus on safety guardrails and failure mode testing.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "66aecf1271c38700dba16c6996426540bfe50d2d8df68ec1773a557790ff214b",
+    "textChars": 11161,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:19:07.025Z",
+    "attempts": 1
+  }
+}

@@ -11,23 +11,26 @@
   "publishedAt": "2026-12-02T00:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:32.102Z",
   "status": "summarised",
-  "headline": "ASIC speech highlights AI forces and governance across financial markets",
-  "summary": "The Australian Securities and Investments Commission delivered a speech discussing forces reshaping the financial system, including artificial intelligence, globalisation, and capital markets. The speech primarily focused on the rapid growth and governance challenges of Separately Managed Accounts (SMAs) and vertically integrated business models. ASIC highlighted concerns regarding commercial incentives, unmanaged conflicts, sub-par performance, and compliance with best interests duties.",
-  "why_it_matters": "Financial services organisations must ensure that governance, oversight, and conflict management keep pace with rapid commercial growth and technological changes such as AI integration.",
+  "headline": "ASIC speech notes AI forces reshaping financial markets at event",
+  "summary": "ASIC highlighted artificial intelligence alongside globalisation and capital market evolution as forces reshaping the Australian financial system and changing retail investor products, distribution, decisions, and risks. The remarks were delivered at an industry event discussingseparately managed accounts and governance.",
+  "why_it_matters": "Financial sector participants must account for artificial intelligence as a key force reshaping markets, products, and operational risks alongside traditional governance obligations.",
   "quotes": [
     {
       "text": "This year it comes just two weeks after the ASIC Annual Forum held in Sydney, where a lot of the discussion focused on the forces reshaping our financial system: artificial intelligence, globalisation, and the continuing evolution of capital markets.",
       "supports": "summary"
     },
     {
-      "text": "The question we all need to answer is whether standards of governance, scrutiny and accountability have kept pace with that growth.",
+      "text": "They change the products that people can access, how those products are distributed, how decisions are made and the risks that investors are exposed to.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "regulator-guidance",
+    "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,23 +38,22 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "ASIC's official address sets regulatory expectations and highlights emerging financial system risks including AI and governance across wealth management.",
+    "significance": 1,
+    "significance_reason": "AI is mentioned only in passing during opening remarks about broader market forces in a speech primarily focused on separately managed accounts and financial advice.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "6.5"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "a0afcc7c8f2328fa7f4cdbb72f59dc02cfee2b681315b531756d1135ad3c0f76",
     "textChars": 13921,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:53:12.618Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:12:59.717Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

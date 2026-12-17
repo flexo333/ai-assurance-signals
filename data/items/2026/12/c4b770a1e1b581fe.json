@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-02T03:19:12.621Z",
   "fetchedAt": "2026-12-02T15:50:31.883Z",
   "status": "summarised",
-  "headline": "Infosys achieves world first CMMI AI Maturity Level 5 assessment",
-  "summary": "Infosys has become the first organisation to reach Maturity Level 5 of the CMMI AI Maturity (AIM) Model, as assessed by Benchmarked Pty Ltd. The evaluation sampled more than 1,000 projects globally to examine how AI is governed, deployed, and measured across service lines. The milestone reflects the integration of responsible AI governance, risk management, and continuous improvement into the software engineering lifecycle.",
-  "why_it_matters": "Organisations seeking to assure enterprise AI deployments can look to structured benchmarks like the CMMI AIM model to validate their responsible AI governance, risk management, and scaling practices.",
+  "headline": "Infosys Achieves CMMI AI Maturity Level 5 Certification",
+  "summary": "Infosys has become the first organisation globally to be assessed at Maturity Level 5 of the CMMI AI Maturity (AIM) Model. The assessment, conducted by Benchmarked Pty Ltd, evaluated how the company governs, deploys, and measures AI across its global software engineering lifecycle and service delivery. The certification confirms the integration of responsible AI governance and risk management practices into the company's operational processes.",
+  "why_it_matters": "This development highlights the emergence of standardised maturity frameworks as a mechanism for organisations to demonstrate the rigour of their internal AI governance and risk management controls.",
   "quotes": [
     {
       "text": "The assessment recognised Infosys’ focus on adopting mature AI practices and integrating responsible AI governance and risk management into the software engineering lifecycle through use of AI tools and platforms.",
       "supports": "summary"
     },
     {
-      "text": "The milestone demonstrates Infosys’ structured approach to scaling AI across the software engineering lifecycle, with a focus on responsible governance, continuous improvement, and predictable, quality-driven outcomes.",
+      "text": "Infosys's incredible results are proof that CMMI AIM not only helps address the AI challenges enterprises are facing, but adds significant competitive advantage as well.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,34 @@
   "classification": {
     "item_kind": "standard",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "First global enterprise deployment of the CMMI AI Maturity Level 5 standard, though primarily a vendor milestone rather than a regulatory or legal change.",
+    "significance": 3,
+    "significance_reason": "Represents the first industry application of a new global AI maturity standard, setting a benchmark for how organisations might validate their AI governance frameworks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "6.5",
-      "7.3"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "c409c4ea4d9d7e0915084a2c6370f91e1b2080ce92c0631282edd50a81b5324c",
     "textChars": 3590,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:52:35.333Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:11:36.969Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-01T10:25:16.000Z",
   "fetchedAt": "2026-12-02T15:50:41.842Z",
   "status": "summarised",
-  "headline": "Anthropic lattice cryptography breakthrough poses no immediate security threat",
-  "summary": "Anthropic published research detailing a new algorithm that solves math problems underpinning post-quantum cryptography standards faster than previous methods, but only for very large key sizes. Both Anthropic and an expert panel confirmed the findings have no practical, real-world consequences for current security systems. Experts emphasized that the theoretical attack requires impossible computational power and non-existent quantum hardware, advising organisations to continue migrating to post-quantum standards.",
-  "why_it_matters": "While the finding lowers long-term confidence in structured lattices, organisations should continue their transition to post-quantum standards without delay because deferring migration exposes them to far more immediate threats.",
+  "headline": "Anthropic research on post-quantum cryptography standards",
+  "summary": "Anthropic has developed an algorithm capable of solving specific mathematical problems underpinning post-quantum cryptography standards ML-KEM and ML-DSA faster than previous methods, but only for very large key sizes. The company and the Cryptography Incident Review Group (CIRG) confirmed the findings have no immediate practical consequences for current security systems. The research highlights how AI is accelerating cryptanalysis, though the attack remains theoretically complex and not practically feasible.",
+  "why_it_matters": "Organisations should continue their migration to post-quantum cryptography, as the research does not compromise current standards and delaying the transition increases vulnerability to existing quantum risks.",
   "quotes": [
     {
-      "text": "The results do not have practical, real-world consequences for today's security systems,",
+      "text": "The results do not have practical, real-world consequences for today’s security systems",
       "supports": "summary"
     },
     {
-      "text": "Both Anthropic and a newly formed panel of 21 cryptography experts agree: don't slow down the switch to post-quantum standards.",
+      "text": "Nothing in these findings suggests organisations should pause their migration to post-quantum cryptography",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,33 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Advances in AI-driven cryptographic analysis are notable for frontier risk, but the findings currently have no practical impact on production security systems.",
+    "significance": 3,
+    "significance_reason": "The research impacts the long-term security assumptions of global post-quantum cryptographic standards, which are critical for financial and infrastructure security.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
-      "7.3"
+      "2.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
-    "sourceSha256": "11621c50d485f7024fe73a60c96fed53982e8f00ff2feecf5435166d049cc68c",
-    "textChars": 4000,
-    "textSource": "feed",
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "248bcaac889f1f39a582c10d2a3283b2d2148f85e4856cb7193263f124493aab",
+    "textChars": 4436,
+    "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:55:42.201Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:14:52.855Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

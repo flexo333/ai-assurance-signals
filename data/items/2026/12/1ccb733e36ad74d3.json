@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-03T12:00:09.000Z",
   "fetchedAt": "2026-12-03T20:21:42.839Z",
   "status": "summarised",
-  "headline": "Mistral AI Releases Preview of Crashtral Physics Foundation Model",
-  "summary": "Mistral AI has announced an early preview of Mistral Crash Dynamics (Crashtral), a 1.5-billion-parameter physics foundation model that predicts vehicle frontal crash trajectories and structural deformation in seconds. The model is pre-trained on 40,000 full-vehicle crash simulations and its open weights are scheduled for release in January 2027. Automotive and engineering partners, including Stellantis and Tata Consultancy Services, are evaluating the model using their own crash data.",
-  "why_it_matters": "Organisations adopting foundation models for safety-critical engineering simulations must establish rigorous validation frameworks to ensure AI-driven predictions align with physical testing and safety certification standards.",
+  "headline": "Mistral AI Announces Crashtral Physics Foundation Model for Automotive Engineering",
+  "summary": "Mistral AI has introduced 'Crashtral', a physics foundation model designed to predict vehicle crash trajectories and structural deformation in seconds. The model is trained on 40,000 full-vehicle crash simulations and aims to assist engineers in exploring design variants before committing to high-fidelity simulations or physical prototypes. It is currently available as an early preview, with open weights scheduled for release in January 2027.",
+  "why_it_matters": "The deployment of physics-based foundation models in safety-critical engineering requires rigorous validation against traditional simulation methods to ensure AI-generated outputs meet established safety and certification standards.",
   "quotes": [
     {
-      "text": "Today we're announcing Mistral Crash Dynamics, aka Crashtral , our first physics foundation model and the next model in our Forged family.",
+      "text": "Crashtral predicts a vehicle's full crash trajectory in a frontal impact scenario and generalizes crash physics across vehicles",
       "supports": "summary"
     },
     {
@@ -25,32 +25,35 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
-      "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Announces a specialized physics foundation model and its validation approach, but does not alter regulatory obligations or governance standards.",
+    "significance": 3,
+    "significance_reason": "Represents a significant advancement in applying foundation models to safety-critical industrial engineering, requiring new assurance frameworks for AI-assisted design.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "4a4dc2e0a2a6f34bc2dd3c692204df461d2d0115bb175782b13270766eb12d9b",
     "textChars": 19992,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:27:04.476Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:07:54.543Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

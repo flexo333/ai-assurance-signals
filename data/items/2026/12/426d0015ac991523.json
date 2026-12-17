@@ -1,0 +1,65 @@
+{
+  "id": "426d0015ac991523",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+  "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+  "publishedAt": "2026-12-16T20:03:38.000Z",
+  "fetchedAt": "2026-12-17T01:06:38.927Z",
+  "status": "summarised",
+  "headline": "Google DeepMind releases Gemini Live 1 and Gemini Live Duplex 1 with safety guardrails",
+  "summary": "Google DeepMind has introduced Gemini Live 1 and Gemini Live Duplex 1, two new models designed for real-time audio-visual interaction. Gemini Live Duplex 1 enables full-duplex communication, allowing the model to see, listen, and talk simultaneously, while Gemini Live 1 is optimized for production-grade voice agents at scale. The release includes new safety evaluations and the application of SynthID watermarking to all generated audio streams.",
+  "why_it_matters": "Organisations deploying real-time, full-duplex AI agents must account for new safety risks associated with continuous audio-visual streams, such as ensuring active-listening cues do not inadvertently affirm harmful content.",
+  "quotes": [
+    {
+      "text": "Full-duplex audio and live video introduce new safety considerations, from helping to ensure brief active-listening cues don't inadvertently affirm harmful content to monitoring continuous audio-visual streams in real time.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Every audio stream from Gemini Live Duplex 1 and Gemini Live 1 carries an imperceptible SynthID watermark so AI-generated speech stays detectable.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-16",
+      "what": "Announcement date of Gemini Live 1 and Gemini Live Duplex 1",
+      "quote": "Dec 16, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release introduces new safety considerations and benchmarking methodologies for full-duplex AI, which are relevant for practitioners evaluating the risks of real-time voice agent deployments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7ef0df679203cc8844492779c90975f8d40b6a6f5579b3350a627b5950558c73",
+    "textChars": 10063,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:17:17.649Z",
+    "attempts": 1
+  }
+}

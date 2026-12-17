@@ -1,0 +1,60 @@
+{
+  "id": "d66a8a83e73e61e7",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/the-tone-of-a-robot-what-early-childhood-educators-think-about-using-ai-298861",
+  "title": "‘The tone of a robot’: what early childhood educators think about using AI",
+  "publishedAt": "2026-12-16T19:10:53.000Z",
+  "fetchedAt": "2026-12-17T01:06:36.233Z",
+  "status": "summarised",
+  "headline": "Early childhood educators express concerns over AI use in documentation and data privacy",
+  "summary": "A study of Australian early childhood educators reveals mixed sentiment toward AI, with 65% of surveyed professionals using AI tools primarily for administrative tasks. While educators value AI for reducing documentation burdens, they express significant concerns regarding the loss of human voice, the potential for misrepresentation of children's learning, and risks associated with inputting identifiable child data into third-party systems. The findings highlight a lack of comprehensive national policy and clear guidance for the sector.",
+  "why_it_matters": "The absence of clear regulatory standards for AI in early childhood education leaves individual services to manage complex ethical and privacy risks, including data sovereignty and the appropriate use of AI in documenting child development.",
+  "quotes": [
+    {
+      "text": "Educators also expressed strong concerns about feeding identifiable child data into third-party systems. Questions were raised regarding consent, storage, policy alignment, and the risk of data breaches.",
+      "supports": "summary"
+    },
+    {
+      "text": "It reveals how we need clearer guidance from governments and regulators around AI in early childhood education and care.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights a critical gap in sector-specific AI governance and data privacy practices for early childhood education in Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "3.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4f556f10204fd362d95fb51fe4cfc5a24189e5eabc364233cef44291c55a6422",
+    "textChars": 4874,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:17:29.344Z",
+    "attempts": 1
+  }
+}

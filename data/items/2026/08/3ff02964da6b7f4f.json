@@ -1,0 +1,60 @@
+{
+  "id": "3ff02964da6b7f4f",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/new-policy-ideas-for-the-intelligence-age",
+  "title": "New policy ideas for the Intelligence Age",
+  "publishedAt": "2026-08-17T03:15:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:48.172Z",
+  "status": "summarised",
+  "headline": "OpenAI funds 14 independent projects on AI economic policy and societal resilience",
+  "summary": "OpenAI has awarded grants to 14 independent organizations globally to research and develop policy frameworks addressing AI's impact on economic opportunity and societal resilience. The projects cover diverse areas including labor market disruption, tax policy, clinical AI infrastructure, and AI safety frameworks. These initiatives aim to provide evidence-based research and prototypes to inform public debate and government policy development.",
+  "why_it_matters": "The funded projects provide practical policy models and technical frameworks, such as privacy-preserving agent simulations and incident-classification schemas, that offer Australian policymakers and risk professionals actionable templates for governing AI-driven societal and economic changes.",
+  "quotes": [
+    {
+      "text": "OpenAI is awarding grants to 14 projects led by independent organizations to promote economic opportunity and societal resilience as AI advances.",
+      "supports": "summary"
+    },
+    {
+      "text": "These projects are a beginning, and we hope the results will inform a much broader public debate about the policies the Intelligence Age requires.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The initiative supports global research into AI policy and safety frameworks that may influence future international standards and regulatory approaches.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ceb54be9cc1c1be91a96a0202205e2deca06e559e00797255b40465849090c39",
+    "textChars": 10599,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:21:10.092Z",
+    "attempts": 1
+  }
+}

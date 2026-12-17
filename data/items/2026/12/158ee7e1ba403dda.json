@@ -11,12 +11,12 @@
   "publishedAt": "2026-12-01T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:49.462Z",
   "status": "summarised",
-  "headline": "CommBank event highlights regional AI adoption, productivity and data safeguards",
-  "summary": "Commonwealth Bank hosted a Business Masterclass on AI in Wagga Wagga, exploring how regional businesses are adopting AI automation to address skills shortages and productivity pressures. Business owners and bank representatives discussed practical applications ranging from financial analysis and marketing to audit procedures, while noting the need for appropriate safeguards around customer data and privacy.",
-  "why_it_matters": "Financial institutions supporting regional small businesses must balance enthusiasm for AI adoption with necessary safeguards around customer data and privacy.",
+  "headline": "Regional Australian businesses adopt AI to ease skills shortages and productivity pressures",
+  "summary": "Regional businesses in the Riverina Murray area are increasingly adopting AI automations and digital tools to address widespread workforce and skills shortages. Company leaders report using AI for financial analysis, marketing, communications, and routine audit tasks to create operational capacity. Bank and business representatives emphasize that while experimentation is valuable, it must be accompanied by appropriate safeguards for customer data and privacy.",
+  "why_it_matters": "As regional Australian businesses rapidly adopt AI tools to offset skills shortages, practitioners must ensure that experimentation is paired with adequate safeguards for customer data, privacy, and human oversight.",
   "quotes": [
     {
-      "text": "CommBank Data Scientist Bradford Heap, who delivered the Wagga masterclass, said AI represented a significant opportunity for businesses but should be treated as a tool rather than a complete solution.",
+      "text": "A skills shortage affecting 85% of businesses in the Riverina Murray is sharpening the focus on innovation, with regional operators using new technology to ease productivity pressures and create new opportunities.",
       "supports": "summary"
     },
     {
@@ -26,17 +26,19 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "deployment",
+    "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 1,
-    "significance_reason": "A regional bank customer event and commentary piece discussing practical AI adoption and general data privacy safeguards by small businesses.",
+    "significance": 2,
+    "significance_reason": "Reports on practical AI adoption and risk considerations in regional Australian businesses and financial services contexts, but lacks deep regulatory or policy shifts.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "4788efe63615701c125c2e9d51ed1f372857ac34ad4f024ffc9eb3e7e07512de",
     "textChars": 6350,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:31:34.065Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:15:52.026Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

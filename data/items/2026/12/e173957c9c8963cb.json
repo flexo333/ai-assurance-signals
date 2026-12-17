@@ -1,0 +1,57 @@
+{
+  "id": "e173957c9c8963cb",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+  "title": "Modernizing enterprise infrastructure for AI",
+  "publishedAt": "2026-12-16T13:30:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:41.465Z",
+  "status": "summarised",
+  "headline": "Enterprise IT shifts toward hybrid infrastructure driven by AI and data sovereignty",
+  "summary": "Enterprise IT leaders are reassessing cloud-first strategies in favour of hybrid computing environments, with AI acting as a primary catalyst alongside data sovereignty and regulatory requirements. Gartner projects that half of critical enterprise applications will reside outside centralized public cloud locations by 2027. Modern hybrid architectures now integrate public cloud services with on-premises environments, requiring organisations to strategically evaluate workload placement based on governance, resilience, and economic factors.",
+  "why_it_matters": "Organisations must factor data sovereignty, regulatory compliance, and resilience into their hybrid infrastructure planning when deploying AI and business-critical workloads.",
+  "quotes": [
+    {
+      "text": "AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences.",
+      "supports": "summary"
+    },
+    {
+      "text": "Companies must determine which environment best suits the requirements of each workload based on economics, performance, governance, and resilience needs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "General trend commentary on enterprise IT and hybrid cloud adoption driven by AI and data sovereignty, offering broad context rather than specific governance or assurance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "01faa44ddc354378d5ca4a3a7865e0afc3a4da6c9966cd2788dc7994f2e3130c",
+    "textChars": 2320,
+    "textSource": "feed",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:18:23.222Z",
+    "attempts": 1
+  }
+}

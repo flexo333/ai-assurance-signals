@@ -10,65 +10,50 @@
   "publishedAt": "2026-12-03T04:32:34.716Z",
   "fetchedAt": "2026-12-03T20:21:43.166Z",
   "status": "summarised",
-  "headline": "Online Safety Amendment (Digital Duty of Care) Act 2026",
-  "summary": "The Online Safety Amendment (Digital Duty of Care) Act 2026 amends the Online Safety Act 2021 to empower the eSafety Commissioner to issue removal notices, link deletion notices, and access blocking notices against apps, websites, and hosting services predominantly designed or used for generating fake nude material. It establishes a 24-hour compliance window for removal notices and introduces civil penalties for non-compliance. The legislation also provides mechanisms for the Commissioner to waive the requirement for an initial end-user complaint under certain circumstances.",
-  "why_it_matters": "Organisations providing app distribution, hosting, or internet search engine services in Australia face strict 24-hour compliance windows and heavy civil penalties if they host or link to applications or websites designed or used to generate non-consensual deepfake content.",
+  "headline": "Australian Online Safety Amendment (Digital Duty of Care) Act 2026 enacted",
+  "summary": "The Online Safety Amendment (Digital Duty of Care) Act 2026 has been enacted to amend the Online Safety Act 2021 and several other related statutes. The legislation introduces a digital duty of care framework and updates regulatory powers, including provisions for take-down notices and increased penalties. It also repeals existing industry codes and standards for online content schemes.",
+  "why_it_matters": "This legislation establishes a new statutory duty of care for digital platforms, significantly altering the compliance landscape for organisations managing online content and AI-driven digital services in Australia.",
   "quotes": [
     {
-      "text": "The Commissioner may require app distribution services and internet search engine services to take down apps or websites for end ‑ users in Australia if those apps or websites are predominantly designed, or used, for generating fake nude material.",
+      "text": "Online Safety Amendment (Digital Duty of Care) Act 2026No. 117, 2026",
       "supports": "summary"
     },
     {
-      "text": "The provider of an app distribution service or an internet search engine service must comply with a removal notice given under section 86B, to the extent that the provider is capable of doing so, within: (a) 24 hours after the notice was given to the provider; or (b) such longer period as the Commissioner allows. Civil penalty: 6,000 penalty units.",
+      "text": "Schedule 2—Digital duty of care",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-12-02",
-      "what": "Royal Assent and commencement of sections 1 to 3",
-      "quote": "The day this Act receives the Royal Assent. 2 December 2026"
-    },
-    {
-      "date": "2026-12-03",
-      "what": "Commencement of Schedule 1 and Schedule 4",
-      "quote": "The day after this Act receives the Royal Assent. 3 December 2026"
-    },
-    {
-      "date": "2027-12-02",
-      "what": "Commencement of Schedules 2 and 3",
-      "quote": "The day after the end of the period of 12 months beginning on the day this Act receives the Royal Assent. 2 December 2027"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "legislation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 5,
-    "significance_reason": "Direct federal legislation introducing binding legal obligations, 24-hour take-down windows, and substantial civil penalties for platforms connected to generative AI misuse (fake nude material).",
+    "significance_reason": "This is primary legislation introducing a new digital duty of care, which creates significant new legal obligations for digital service providers operating in Australia.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "1.2",
-      "4.3",
       "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "6e9e648dfdbd4552fe34b430d6d7cb1b626b3c8149d49d4e6a3ec616e41328e2",
-    "textChars": 19995,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2f74ae2919b1369523777a810168e3608237066ffcb1471d8db8794f758c46f0",
+    "textChars": 1722,
     "textSource": "article",
-    "extractMethod": "legislation-epub",
-    "analysedAt": "2026-12-03T20:27:44.452Z",
-    "attempts": 1
+    "extractMethod": "main-text",
+    "analysedAt": "2026-12-17T01:08:26.409Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

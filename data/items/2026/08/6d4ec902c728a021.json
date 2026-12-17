@@ -1,0 +1,60 @@
+{
+  "id": "6d4ec902c728a021",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/partnering-with-codeai",
+  "title": "Partnering with CodeAI to prepare the first AI generation",
+  "publishedAt": "2026-08-18T11:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:44.009Z",
+  "status": "summarised",
+  "headline": "OpenAI and CodeAI partner to launch ChatGPT for Teens and AI literacy programs",
+  "summary": "OpenAI and CodeAI have announced a partnership to provide students and educators with resources for AI literacy and responsible use. The initiative coincides with the launch of ChatGPT for Teens, which includes specific safety protections and parental controls. A joint advisory council will be established to provide guidance on emerging risks and responsible AI practices in educational settings.",
+  "why_it_matters": "The partnership highlights the growing industry focus on embedding safety-by-design and critical evaluation skills into AI tools intended for minors, setting a precedent for how AI developers manage risks in educational deployments.",
+  "quotes": [
+    {
+      "text": "This partnership coincides with the launch of ChatGPT for Teens, a dedicated experience designed with learning at the center to help teens think critically, deepen understanding, and use AI with confidence. It includes built-in protections for teens, including features to promote healthy use and additional controls for parents.",
+      "supports": "summary"
+    },
+    {
+      "text": "The council will provide ongoing guidance on emerging risks, responsible AI practices, and evolving educational needs, helping to shape the future development of ChatGPT for Teens.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The announcement details safety-by-design features for a specific demographic (teens) and establishes an advisory council for ongoing risk management in an educational context.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c63993aa753fade548dad940cfe3bccbbd293f5ece6f68551f5f13833551ae56",
+    "textChars": 5115,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:20:05.459Z",
+    "attempts": 1
+  }
+}

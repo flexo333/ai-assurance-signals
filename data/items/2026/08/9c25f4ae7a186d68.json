@@ -1,0 +1,57 @@
+{
+  "id": "9c25f4ae7a186d68",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/pacing-model-development-cyber-capabilities",
+  "title": "Pacing model development in an era of cyber-critical capabilities",
+  "publishedAt": "2026-08-18T11:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:44.784Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "The announcement details specific, high-bar operational security and monitoring controls for frontier models that are likely to influence global safety standards and expectations for AI developers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "11482f1f9ef4ced912aa2438bb2441748a9f0704197dfd44c5e711d5cf0719a0",
+    "textChars": 9367,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:20:14.788Z",
+    "attempts": 2
+  }
+}

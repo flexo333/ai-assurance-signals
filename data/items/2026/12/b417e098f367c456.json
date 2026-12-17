@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-02T19:56:45.000Z",
   "fetchedAt": "2026-12-03T20:21:48.138Z",
   "status": "summarised",
-  "headline": "EU financial supervision may expand to AI companies, regulators warn",
-  "summary": "Regulators and central bankers have warned that artificial intelligence companies could eventually fall under European financial supervision as the technology becomes more embedded in financial markets. The remarks follow recent technology outages impacting finance firms, highlighting growing cyber disruption risks.",
-  "why_it_matters": "Local organisations operating across or interacting with European financial markets should monitor potential regulatory convergence between technology providers and financial supervision.",
+  "headline": "EU regulators signal potential financial supervision for AI companies",
+  "summary": "European regulators and central bankers have indicated that AI companies may eventually fall under financial supervision as their technology becomes deeply integrated into financial markets. This shift is driven by concerns over the systemic risks posed by technology outages and cyber disruptions within the financial sector.",
+  "why_it_matters": "The potential for AI providers to be classified as critical financial infrastructure suggests that AI developers may soon face stringent regulatory oversight similar to that applied to traditional financial institutions.",
   "quotes": [
     {
-      "text": "Artificial intelligence companies could eventually come under European financial supervision as their technology becomes increasingly embedded in financial markets, regulators and central bankers said",
+      "text": "Artificial intelligence companies could eventually come under European financial supervision as their technology becomes increasingly embedded in financial markets",
       "supports": "summary"
     },
     {
-      "text": "warning that cyber disruptions pose a growing risk to the industry.",
+      "text": "regulators and central bankers said, warning that cyber disruptions pose a growing risk to the industry.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,29 +27,36 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Signals potential future regulatory expansion for AI firms in financial markets, though currently at the discussion and warning stage.",
+    "significance": 3,
+    "significance_reason": "Signals a potential shift in global regulatory approaches to AI providers as systemic financial risks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2"
+      "2.2",
+      "6.5",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "4b05101c909db9754db19b4583134ff57f85f7f41c97ea9edcf9cdb422183407",
     "textChars": 689,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:29:56.387Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:10:07.198Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

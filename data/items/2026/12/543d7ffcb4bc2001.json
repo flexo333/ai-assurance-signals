@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-03T20:53:00.000Z",
   "fetchedAt": "2026-12-03T20:21:38.867Z",
   "status": "summarised",
-  "headline": "Woodside Energy reveals financial ROI for its AI-optimised maintenance",
-  "summary": "Woodside Energy projects its agentic AI maintenance tools, Maint Assist and Maint Intel, will deliver US$7.5 million in annual savings and US$50 million over asset lifecycles. Maint Intel is operating on the offshore Angel platform, targeting a 15 percent year-on-year reduction in maintenance hours. The tools integrate with existing systems like SAP to help field crews create maintenance requests and optimise scheduling.",
-  "why_it_matters": "Australian organisations deploying agentic AI in critical operational workflows must rigorously evaluate how operational decisions under uncertainty are augmented and assured.",
+  "headline": "Woodside Energy projects millions in savings from agentic AI maintenance tools",
+  "summary": "Woodside Energy expects two agentic AI maintenance tools, Maint Assist and Maint Intel, to deliver US$7.5 million in annual tool time savings. The tools are designed to help field crews create accurate maintenance requests and optimise scheduling for industrial assets. Maint Intel is currently deployed on the offshore Angel platform off Western Australia's coast.",
+  "why_it_matters": "For Australian industrial and energy organisations deploying agentic AI in high-consequence operations, measuring concrete return on investment and lifecycle savings demonstrates the operational value of AI-driven workflow transformation.",
   "quotes": [
     {
       "text": "Woodside Energy expects its two agentic AI maintenance tools, Maint Assist and Maint Intel, to save US$7.5 million ($11.3 million) a year in tool time.",
@@ -26,8 +26,11 @@
   "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
-    "is_financial_services": false,
-    "theme": "public-sector",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,23 +38,21 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Provides concrete operational and financial return data on a major Australian corporate deployment of agentic AI in a critical sector.",
+    "significance_reason": "Provides a concrete operational case study of agentic AI deployed in a major Australian industrial setting, with quantified financial returns and workflow integration details.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "5.2",
-      "7.3"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "594e5be6d410a863220bab3dd685d72a321c47187dc4d28597c763c370b38063",
     "textChars": 3515,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:22:29.379Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:06:52.755Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

@@ -14,40 +14,43 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "A vendor-specific AI-assisted software modernisation and code upgrade tool with provisions for self-hosted or user-selected models.",
+    "significance_reason": "The tool offers operational utility and data control for legacy enterprise code migrations using external AI models, but represents a vendor product release rather than a novel regulatory or governance standard.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
-      "7.3"
+      "2.1"
     ]
   },
   "grounding": [
     {
-      "found": false,
-      "reason": "not-in-source",
+      "found": true,
       "supports": "summary"
     },
     {
-      "found": true,
+      "found": false,
+      "reason": "not-in-source",
       "supports": "why_it_matters"
     }
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "fea7f55d4893a1febe94004a82768dd4fe9c1c9455d7fea28a5694cf309c9645",
     "textChars": 9481,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:29:15.253Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:09:35.438Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

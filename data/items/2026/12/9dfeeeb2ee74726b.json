@@ -10,47 +10,53 @@
   "publishedAt": "2026-12-02T06:38:40.798Z",
   "fetchedAt": "2026-12-02T15:50:28.109Z",
   "status": "summarised",
-  "headline": "AWS and OpenAI expand partnership on enterprise AI and cybersecurity",
-  "summary": "Amazon Web Services (AWS) and OpenAI have expanded their strategic partnership to focus on cybersecurity, enterprise AI development, and deploying advanced AI models into regulated environments. The collaboration includes integrating OpenAI's cybersecurity models into Amazon Bedrock and providing US$25 million in AWS credits for essential services industries to evaluate these models. Additionally, the companies will offer on-premises model deployment via AWS AI Factories for government and highly regulated organisations.",
-  "why_it_matters": "Organisations operating in regulated environments can leverage joint AWS and OpenAI engineering teams and on-premises infrastructure to meet enterprise-grade security and data sovereignty requirements.",
+  "headline": "AWS and OpenAI expand partnership for enterprise AI security and deployment",
+  "summary": "AWS and OpenAI have expanded their strategic partnership to focus on cybersecurity, enterprise AI development, and the deployment of advanced models. The collaboration includes integrating OpenAI's cybersecurity models into Amazon Bedrock and providing on-premises infrastructure for organisations in highly regulated sectors. Joint engineering teams will assist customers in integrating models while meeting security and compliance requirements.",
+  "why_it_matters": "The partnership provides a framework for organisations in highly regulated industries to deploy frontier AI models while maintaining data sovereignty and meeting enterprise-grade security and compliance standards.",
   "quotes": [
     {
       "text": "The expanded agreement will see the two companies work together to help organisations identify and fix software vulnerabilities, accelerate the deployment of AI applications and bring advanced AI capabilities into highly regulated environments.",
       "supports": "summary"
     },
     {
-      "text": "The offering targets organisations that need to keep data within their own facilities, including government agencies and businesses operating in highly regulated industries or countries with strict data sovereignty requirements.",
+      "text": "Strengthen applications to meet enterprise-grade security and compliance requirements.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "business",
+    "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Expands enterprise availability of frontier models and cybersecurity tools with on-premises deployment options, though primarily a commercial partnership announcement.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "The partnership introduces specific mechanisms for deploying frontier models in highly regulated environments, which is a critical consideration for Australian organisations managing AI risk and compliance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2"
+      "2.2",
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "d4e317e9ade1953abe8c494a67d2fb681e8b1716b42d4e056f1030ef4b79f754",
     "textChars": 5799,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:52:21.187Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:11:24.402Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

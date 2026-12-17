@@ -10,49 +10,56 @@
   "publishedAt": "2026-12-01T13:43:00.000Z",
   "fetchedAt": "2026-12-02T15:50:36.026Z",
   "status": "summarised",
-  "headline": "ATO trials AI smart search with privacy and verification warnings",
-  "summary": "The Australian Taxation Office is conducting a two-phase trial of AI smart search technology until mid-February. The agency warned users not to enter personal information into the tool because data may be processed overseas, and advised verifying AI summaries against official content. A legacy search option will remain available during the second phase of testing.",
-  "why_it_matters": "Australian public sector agencies deploying generative search must address cross-border data handling and accuracy risks by enforcing clear terms of use and human verification safeguards.",
+  "headline": "ATO to trial AI smart search in two phases",
+  "summary": "The Australian Taxation Office (ATO) is conducting a two-phase trial of AI-powered search technology on its website. The trial includes a beta phase followed by a deployment on the main site, with users able to revert to a legacy search version. The agency has explicitly warned users against entering personal information due to potential overseas data processing and advises verifying AI-generated summaries against official content.",
+  "why_it_matters": "This trial highlights critical operational and privacy risks for public sector AI adoption, specifically regarding data sovereignty and the necessity of human-in-the-loop verification for AI-generated information.",
   "quotes": [
     {
       "text": "The ATO is trialling AI smart search technology until mid-February next year, running in two phases.",
       "supports": "summary"
     },
     {
-      "text": "Users must verify AI-generated summaries against official ATO website content and should avoid entering personal information, as data may be processed overseas.",
+      "text": "The tax office warned users that they should not enter any personal information into the AI smart search, as a condition of use.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "However, the ATO cautioned that users should “verify the information generated [by the AI summary] against the official ATO website content”.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
-    "is_financial_services": false,
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "public-sector",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 2,
-    "significance_reason": "A federal agency AI trial involving cross-border data processing warnings and hallucination risk mitigations, though limited to a temporary pilot.",
+    "significance": 3,
+    "significance_reason": "Represents a significant public-sector AI deployment by a major financial regulator, highlighting specific data privacy and accuracy controls.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
       "3.1",
-      "5.1"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "b641787e327a99c82d964bd0d8b5290a9972d4ae7aea9465f6a338316f1598db",
     "textChars": 1853,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:55:00.734Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:14:13.198Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

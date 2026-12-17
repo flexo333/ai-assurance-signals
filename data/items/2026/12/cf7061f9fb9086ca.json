@@ -11,8 +11,8 @@
   "fetchedAt": "2026-12-02T15:50:32.584Z",
   "status": "summarised",
   "headline": "Boomi Launches Autonomous Integration Solution with Guardrails",
-  "summary": "Boomi has announced Boomi Autopilot, an autonomous integration solution that uses specialised AI agents to build, test, deploy, monitor, and secure integrations. The system operates with an expanded Data Control Plane and an Agent Control Plane designed to enforce security, data loss prevention, and AI cost controls. Every implementation starts in an observe-only mode, allowing customers to maintain control over permissions, audit trails, and the pace of automation adoption.",
-  "why_it_matters": "Organisations deploying agentic AI and automated integrations must implement foundational guardrails, such as observe-only initial modes and auditable identity controls, to prevent automated actions from multiplying errors or compromising enterprise security.",
+  "summary": "Boomi has announced Boomi Autopilot, an autonomous integration solution that uses specialised AI agents to build, test, deploy, monitor, and secure integrations and automations. The platform starts in an observe-only mode to give customers control over permissions, audit trails, and the pace of adopting autonomous actions. It operates alongside an expanded Data Control Plane designed to ensure automated actions run on trusted, governed data.",
+  "why_it_matters": "Autonomous integration tools require structured guardrails, such as observe-only initial modes and audit logging, so organisations can scale AI adoption without losing human control over operational risks.",
   "quotes": [
     {
       "text": "Boomi Autopilot deploys specialised AI agents, working alongside an expanded Boomi Data Control Plane , to build, test, deploy, monitor, and continuously secure integrations and automations, ensuring automated actions run only on trusted data, and remain under human control.",
@@ -20,14 +20,21 @@
     },
     {
       "text": "Every implementation starts in observe-only mode, so customers stay in control.",
+      "supports": "summary"
+    },
+    {
+      "text": "Autonomous integration offers enterprises a path forward, provided it operates within boundaries defined by the enterprise.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "product",
-    "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,7 +42,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Announces a commercial product launch featuring governance guardrails and agentic controls, which is relevant for practitioner evaluation but does not constitute a regulatory or legislative mandate.",
+    "significance_reason": "This is a commercial vendor product launch introducing autonomous integration agents with governance controls and observe-only default modes.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +54,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "5edeb6ce61c4e3514711abd7b0b2b8002762b6075d55585677e94ae3366fb0e6",
     "textChars": 8169,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:52:58.263Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:12:06.787Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

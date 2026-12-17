@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-01T03:57:44.000Z",
   "fetchedAt": "2026-12-01T09:08:40.515Z",
   "status": "summarised",
-  "headline": "Frontier AI executives call for government regulation of frontier models",
-  "summary": "Executives from Anthropic and OpenAI have published blog posts advocating for direct government intervention in the regulation of frontier AI models. Anthropic CEO Dario Amodei reported that the company delayed the pre-training of its next model by at least six weeks to enhance security and alignment.",
-  "why_it_matters": "The public advocacy by major AI labs for mandatory government guardrails signals a shift toward formalised regulatory compliance as a standard for frontier model development.",
+  "headline": "Frontier AI leaders renew calls for mandatory government regulation",
+  "summary": "Executives from Anthropic and OpenAI have publicly called for direct government intervention to regulate frontier AI models. Anthropic's CEO reported delaying the pre-training of their next model by at least six weeks to enhance security and alignment quality.",
+  "why_it_matters": "The shift by major frontier labs to advocate for mandatory government guardrails signals a potential move toward standardised safety requirements that may soon influence global and Australian AI policy frameworks.",
   "quotes": [
     {
       "text": "Top executives at both Anthropic and OpenAI have published blogs within hours of each other renewing calls for direct government intervention on the regulation of frontier models.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Major frontier labs are publicly advocating for mandatory government regulation, which may influence global and Australian policy approaches to AI safety.",
+    "significance_reason": "Public calls from major frontier labs for mandatory regulation indicate a shift in industry expectations regarding oversight and safety standards.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "e6903b276eb36afd5f98563438da65e66cebcc7535e2ce4ee0d6a03f8293e6b9",
     "textChars": 643,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:10:11.879Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:15:20.094Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

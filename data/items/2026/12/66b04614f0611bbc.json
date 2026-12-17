@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-03T01:42:19.947Z",
   "fetchedAt": "2026-12-03T20:21:44.998Z",
   "status": "summarised",
-  "headline": "How AI-driven threats are changing business evaluations of IT providers",
-  "summary": "AI is making cyberattacks such as phishing and impersonation more sophisticated, harder to detect, and faster to launch, undermining traditional security measures. Consequently, businesses are reassessing their IT and Managed Service Providers, demanding continuous monitoring, proactive risk reduction, and robust security integration rather than basic support. Research indicates that 65 percent of midmarket IT leaders are considering switching IT partners within a year due to these evolving security expectations.",
-  "why_it_matters": "Organisations must look beyond legacy security tools and evaluate whether their IT providers actively employ advanced monitoring, threat detection, and human-supervised AI defenses to mitigate rapidly scaling AI-enabled cyber threats.",
+  "headline": "Evaluating IT Providers Amidst AI-Driven Cyber Threats",
+  "summary": "The rise of AI-powered cyber threats, such as sophisticated phishing and automated vulnerability scanning, necessitates a shift in how businesses evaluate Managed Service Providers (MSPs). Traditional reactive security measures are increasingly insufficient against adaptive AI-driven attacks. Organisations are now expected to prioritise providers that offer continuous monitoring, proactive threat detection, and clear incident response protocols.",
+  "why_it_matters": "For Australian organisations, the increasing sophistication of AI-enabled cyberattacks means that third-party risk management must evolve to include rigorous assessment of an IT provider's specific AI-driven security capabilities and human oversight processes.",
   "quotes": [
     {
       "text": "AI is making phishing messages harder to spot, attacks faster to launch, and weak spots easier to find.",
       "supports": "summary"
     },
     {
-      "text": "The provider should not just keep systems running. They should help you shrink the window of opportunity for attackers and spot suspicious behavior before it spreads.",
+      "text": "How do you use AI without losing human oversight?",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 2,
-    "significance": 1,
-    "significance_reason": "General market commentary on how AI threats affect IT procurement, offering useful context for risk practitioners but no new regulatory or compliance mandates.",
+    "significance": 2,
+    "significance_reason": "Provides practical guidance for organisations on managing third-party cyber risk in the context of AI-enabled threats.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
+      "4.1",
       "4.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "cf46619c89722492bec4ea4a8172aa886498468f1cc9745c5435dd6ed1e0a3f4",
-    "textChars": 5579,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1ddf862945692e9115822e3c91d6dc692b32ef54b54b4bdd13b4f0b5133c790a",
+    "textChars": 5695,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:27:57.041Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:08:36.483Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

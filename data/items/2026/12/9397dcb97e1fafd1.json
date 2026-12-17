@@ -1,0 +1,58 @@
+{
+  "id": "9397dcb97e1fafd1",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-industry-news/deals/hitachi-vantara-and-hammerspace-expand-strategic-partnership-to-accelerate-ai-outcomes-with-advanced-data-orchestration",
+  "title": "Hitachi Vantara and Hammerspace Expand Strategic Partnership to Accelerate AI Outcomes with Advanced Data Orchestration",
+  "publishedAt": "2026-12-16T23:43:07.579Z",
+  "fetchedAt": "2026-12-17T01:06:35.750Z",
+  "status": "summarised",
+  "headline": "Hitachi Vantara and Hammerspace expand partnership for AI data orchestration",
+  "summary": "Hitachi Vantara and Hammerspace have expanded a strategic partnership to integrate distributed file system and data orchestration technology with Hitachi's enterprise infrastructure. The combined solution aims to unify access to distributed data across sites and clouds, reducing the complexity of preparing data for AI workloads. The offering includes the Hitachi iQ portfolio, which provides tools for designing, deploying, and governing AI agents within secure enterprise environments.",
+  "why_it_matters": "The integration of governance-focused software like Hitachi iQ Studio into enterprise storage infrastructure highlights the increasing importance of embedding data management and model access controls directly into the AI foundation layer to ensure secure and compliant deployments.",
+  "quotes": [
+    {
+      "text": "Hitachi iQ Studio, the AI software component of the Hitachi iQ portfolio, enables organisations to design, deploy and govern AI agents within secure enterprise environments.",
+      "supports": "summary"
+    },
+    {
+      "text": "Recently, the company announced updates for Hitachi iQ Studio, including expanded access to structured and unstructured enterprise data for retrieval-augmented generation (RAG), as well as Model Gateway for governed access to local and external models",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The announcement introduces specific governance features for AI agents and model access within enterprise infrastructure, though it remains a vendor product update.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e61667390966ea480c65f19923d49132f829b3724e07e39c2a774e741894acd7",
+    "textChars": 7033,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:16:51.721Z",
+    "attempts": 1
+  }
+}

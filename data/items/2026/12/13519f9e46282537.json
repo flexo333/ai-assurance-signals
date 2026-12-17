@@ -10,54 +10,57 @@
   "publishedAt": "2026-12-02T14:28:35.000Z",
   "fetchedAt": "2026-12-02T15:50:30.911Z",
   "status": "summarised",
-  "headline": "LSC and Microsoft launch one-year AI legal aid pilot",
-  "summary": "The Legal Services Corporation and Microsoft announced a one-year pilot involving seven civil legal aid organizations to test Microsoft 365 Copilot in legal and operational workflows. The initiative aims to explore responsible AI adoption, governance practices, and implementation experience while easing administrative burdens. LSC will gather feedback and implementation data to share lessons with the broader legal aid community.",
-  "why_it_matters": "The pilot provides practical insights into the governance, accuracy, and privacy practices required when deploying generative AI tools in sensitive legal settings.",
+  "headline": "Legal Services Corporation and Microsoft launch one-year AI legal aid pilot",
+  "summary": "The Legal Services Corporation and Microsoft have launched a one-year pilot program to test the responsible use of Microsoft 365 Copilot within seven civil legal aid organisations. The initiative provides grant funding, technology, and implementation support to help these organisations integrate AI into legal and operational workflows. The program aims to identify effective practices for AI adoption while addressing challenges related to accuracy, confidentiality, and professional judgment.",
+  "why_it_matters": "This pilot provides a practical framework for organisations in high-stakes sectors to develop governance practices and implementation lessons for AI, particularly where maintaining public trust and professional standards is critical.",
   "quotes": [
     {
-      "text": "Seven civil legal aid organizations will test responsible uses of Microsoft 365 Copilot and share lessons with the broader legal aid community",
+      "text": "The pilot will examine where generative AI can help legal aid providers, where it cannot, what barriers organizations encounter, and what governance and implementation practices are required in settings where accuracy, confidentiality, professional judgment , and public trust are especially important.",
       "supports": "summary"
     },
     {
-      "text": "The pilot will examine where generative AI can help legal aid providers, where it cannot, what barriers organizations encounter, and what governance and implementation practices are required in settings where accuracy, confidentiality, professional judgment , and public trust are especially important.",
+      "text": "Participating in this cohort gives us an important opportunity to explore that potential thoughtfully, while paying close attention to accuracy, privacy, equity, and the needs of the communities we serve.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-12-02",
-      "what": "Announcement of the one-year AI legal aid pilot",
-      "quote": "[Washington, DC] – [Dec. 2, 2026] – The Legal Services Corporation (LSC), with support from Microsoft, today announced a one-year pilot to explore how Microsoft 365 Copilot can be used responsibly and effectively by civil legal aid organizations."
+      "what": "Announcement of the one-year pilot",
+      "quote": "Dec. 2, 2026"
     }
   ],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "policy-legislation",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "public-sector",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "A targeted pilot exploring responsible AI adoption and governance practices within legal aid organizations.",
+    "significance_reason": "The pilot focuses on developing governance and implementation practices for AI in a professional services context, providing transferable lessons for other sectors.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
-      "7.3",
-      "7.4"
+      "7.4",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "2e3d5f11c7e08ceb812bd38afb008d4fd6f62101ff79ba0ac286b4eef0c7eb0a",
     "textChars": 7273,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:51:31.145Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:10:31.352Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

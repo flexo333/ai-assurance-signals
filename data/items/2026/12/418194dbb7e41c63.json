@@ -1,0 +1,61 @@
+{
+  "id": "418194dbb7e41c63",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/there-s-a-cheaper-way-for-business-to-find-and-fix-ai-hacks-20261217-p61muy",
+  "title": "There’s a cheaper way for business to find and fix AI hacks",
+  "publishedAt": "2026-12-16T22:06:28.000Z",
+  "fetchedAt": "2026-12-17T01:06:35.227Z",
+  "status": "summarised",
+  "headline": "Proposal for free AI security agents to identify and remediate vulnerabilities",
+  "summary": "The article argues that increasing regulation on US AI laboratories is insufficient to prevent cyberattacks using open-source models. It proposes that businesses should be provided with free AI agents designed to detect and remediate security weaknesses in their systems.",
+  "why_it_matters": "This perspective highlights a shift in focus from top-down regulatory compliance to practical, automated security tooling as a primary method for managing AI-related operational risks.",
+  "quotes": [
+    {
+      "text": "We should build and give businesses free agents that find and fix security weaknesses.",
+      "supports": "summary"
+    },
+    {
+      "text": "More rules for US labs will not stop attackers using free Chinese models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "CN"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "This is a brief opinion piece advocating for a specific technical approach to AI security rather than a formal policy or regulatory change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "fd303678196e3322d64c3a6e13407dd113ce7d9d06c4515eefb343a86293a258",
+    "textChars": 160,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-17T01:17:04.409Z",
+    "attempts": 1
+  }
+}

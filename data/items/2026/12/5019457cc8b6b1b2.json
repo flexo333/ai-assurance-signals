@@ -1,0 +1,61 @@
+{
+  "id": "5019457cc8b6b1b2",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/election-effects-how-the-2026-midterms-changed-the-us-state-attorneys-general-landscape",
+  "title": "Election effects: How the 2026 midterms changed the US state attorneys general landscape",
+  "publishedAt": "2026-12-15T02:45:50.825Z",
+  "fetchedAt": "2026-12-17T01:06:41.290Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The shift in US state-level enforcement priorities and the emergence of new AI-specific state laws create a more complex regulatory environment for multinational organisations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.1",
+      "2.1",
+      "6.5"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    },
+    {
+      "found": true,
+      "supports": "summary"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ba81d3c386c3def97a08d4cab1bba5eef260a17bf6c60de7d9fd6cc5e10e2972",
+    "textChars": 8306,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:19:29.899Z",
+    "attempts": 2
+  }
+}

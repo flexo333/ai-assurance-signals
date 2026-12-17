@@ -9,44 +9,52 @@
   "title": "Wellbeing and AI use: a study of 2,000 Claude users",
   "publishedAt": "2026-12-02T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:48.601Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
-  "classification": {
-    "item_kind": "evaluation-research",
-    "is_financial_services": false,
-    "theme": "frontier-labs",
-    "audiences": [
-      "risk-compliance",
-      "practitioners"
-    ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides early empirical research from a leading lab on user wellbeing and AI interaction patterns, though it does not establish regulatory or legal obligations.",
-    "is_consultation": false,
-    "closing_date": null,
-    "risks": [
-      "5.1"
-    ]
-  },
-  "grounding": [
+  "status": "summarised",
+  "headline": "Study of 2,000 Claude users examines AI use and wellbeing",
+  "summary": "Anthropic conducted a paid observational study of around 2,000 Claude users to examine the relationship between their AI use and wellbeing. The research evaluated life satisfaction, capabilities, self-knowledge, and relationships, finding that intentional AI use and augmentation were associated with higher wellbeing. Conversely, users who reported skill degradation or resignation tended to report lower wellbeing.",
+  "why_it_matters": "Understanding how AI integration affects human capabilities and wellbeing helps organizations design better deployment strategies and support mechanisms for users, particularly younger staff.",
+  "quotes": [
     {
-      "found": true,
+      "text": "To find out whether the same is true of AI, we ran a paid observational study of around 2,000 Claude users, examining how their wellbeing related to their AI use.",
       "supports": "summary"
     },
     {
-      "found": false,
-      "reason": "not-in-source",
+      "text": "The age pattern also suggests that we should pay careful attention to how young adults are using and being affected by AI.",
       "supports": "why_it_matters"
     }
   ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides early empirical research into user wellbeing and capability impacts from AI usage, relevant to organizational deployment practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1",
+      "6.2"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "d31be9a6d32cad1d6551d10b940ec05755390bd31549b4d148af00493a19f830",
     "textChars": 20000,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:30:42.730Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:12:49.299Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

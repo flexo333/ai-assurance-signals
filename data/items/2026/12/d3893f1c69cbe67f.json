@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-03T14:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:41.343Z",
   "status": "summarised",
-  "headline": "Designing AI workflows for appropriate autonomy and safety",
-  "summary": "DevRev CTO Ahmed Bashir outlines a framework for balancing AI assistance and autonomy across a four-level hierarchy, ranging from information retrieval to cross-system coordination. The approach emphasizes intentional workflow design, granular data-access policies, audit trails, and the ability to reverse AI actions. Enterprises are urged to move beyond simple prompt engineering and human-in-the-loop reflexes toward structured frameworks that manage risk and accountability.",
-  "why_it_matters": "Organisations deploying autonomous AI agents must establish rigorous operational guardrails, rollback mechanisms, and clear definitions of AI authority rather than relying solely on default human oversight.",
+  "headline": "Framework for balancing AI assistance and autonomy in enterprise workflows",
+  "summary": "The article outlines a framework for organisations to determine the appropriate level of AI autonomy by distinguishing between 'AI teammates' that assist and 'AI operators' that execute tasks. It proposes a six-step approach to workflow design, including setting clear authority limits, providing context, defining success metrics, and ensuring systems can record actions and reverse mistakes. The guidance emphasises that human-in-the-loop oversight should be a deliberate design choice rather than a default reflex.",
+  "why_it_matters": "Organisations must move beyond simple human-in-the-loop requirements to design robust, permission-aware frameworks that account for the operational risks of AI-driven execution and the necessity of error-reversal mechanisms.",
   "quotes": [
     {
-      "text": "Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track.",
+      "text": "An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.",
       "supports": "summary"
     },
     {
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Offers practical enterprise guidance on AI autonomy hierarchies and workflow risk management, but represents vendor-backed commentary rather than binding regulation or standard.",
+    "significance_reason": "Provides a practical, structured approach for risk and compliance professionals to evaluate AI autonomy levels and implement necessary safety guardrails.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "5.2",
-      "6.5",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "965d30dd0763fac06043ac375d642985838dafef293da90bb1f939b120f8e46d",
     "textChars": 8794,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:23:47.492Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:07:39.708Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

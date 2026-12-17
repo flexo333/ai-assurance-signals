@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-02T08:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:49.462Z",
   "status": "summarised",
-  "headline": "OpenAI and major tech firms issue joint statement supporting NIST post-quantum standards",
-  "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have released a joint statement strongly supporting U.S. government guidance to migrate to NIST Post-Quantum Cryptography standards. The organizations are actively working to assist governments and entities in implementing this cryptographic transition across the internet.",
-  "why_it_matters": "Organisations securing large-scale AI infrastructure and model weights must align their cryptographic safeguards with emerging post-quantum standards to protect sensitive data and systems against future decryption threats.",
+  "headline": "Technology firms commit to NIST post-quantum cryptography standards",
+  "summary": "A coalition of major technology companies, including OpenAI, Amazon, and Microsoft, has issued a joint statement supporting U.S. government guidance on post-quantum cryptography. The group is urging organisations to transition to the National Institute of Standards and Technology (NIST) standards to secure systems against future quantum computing threats. The signatories are collaborating to assist governments and organisations in implementing these cryptographic changes.",
+  "why_it_matters": "Organisations must prioritise the migration to NIST-approved post-quantum algorithms to ensure long-term data security and resilience against future decryption capabilities.",
   "quotes": [
     {
-      "text": "We strongly support the guidance issued ⁠ (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
+      "text": "We strongly support the guidance issued ⁠ (opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards",
       "supports": "summary"
     },
     {
@@ -27,15 +27,18 @@
   "classification": {
     "item_kind": "other",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "While a notable alignment of major frontier labs and tech providers on cryptographic standards, it is a high-level joint statement rather than a binding regulatory mandate or specific AI governance framework.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "The alignment of major technology providers on cryptographic standards sets a global expectation for security infrastructure, which is critical for AI system integrity.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "89883694b3583e85ec91464956808035be7614e1bdc692dbe330bdb845869d34",
-    "textChars": 503,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0405f62d26f8a2a27048c4b4e090251f85004b9bbe2ddb7e52b26d74f11a2b8f",
+    "textChars": 509,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:30:19.533Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:11:15.708Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

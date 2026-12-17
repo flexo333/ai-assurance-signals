@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-01T16:30:00.000Z",
   "fetchedAt": "2026-12-02T15:50:36.803Z",
   "status": "summarised",
-  "headline": "OpenAI and AWS expand partnership for enterprise AI deployment and security",
-  "summary": "OpenAI and AWS are expanding their partnership to help enterprises deploy AI and strengthen cyber defences using OpenAI models on Amazon Bedrock. The collaboration includes introducing GPT-6 Cyber models for red teaming and penetration testing, offering up to $25 million in credits for essential services, and integrating AWS Continuum with OpenAI models for vulnerability prioritisation and patching. Additionally, the companies launched a joint forward-deployed engineering program and local data center deployment options for regulated entities.",
-  "why_it_matters": "Organisations adopting enterprise AI and automated cyber defences must balance operational efficiency with rigorous security controls, data sovereignty requirements, and human oversight in remediation decisions.",
+  "headline": "OpenAI and AWS expand partnership for AI-driven cybersecurity and production deployment",
+  "summary": "OpenAI and AWS have expanded their partnership to integrate AI models into enterprise cybersecurity and production environments. The collaboration includes the release of 'Cyber' models for red teaming and vulnerability assessment, and the general availability of AWS Continuum for prioritizing code vulnerabilities. Additionally, the companies are launching a joint engineering program and on-premises deployment options to support organisations with strict data sovereignty and security requirements.",
+  "why_it_matters": "The integration of AI-driven vulnerability discovery and automated remediation tools into enterprise workflows necessitates robust governance to ensure that human oversight remains central to security decision-making and risk prioritisation.",
   "quotes": [
     {
-      "text": "Eligible AWS customers can now access GPT‑6 Cyber through Daybreak Red and GPT‑6 Sol and GPT‑6 Luna through Daybreak Blue to find exploitable flaws in their applications and test their defenses.",
+      "text": "JPMorgan Chase is putting OpenAI Cyber models to work on Amazon Bedrock for red teaming and penetration testing.",
       "supports": "summary"
     },
     {
@@ -26,22 +26,24 @@
   "dates_mentioned": [
     {
       "date": "2027-03-31",
-      "what": "Credits expire",
+      "what": "Expiry of AWS credits for eligible customers",
       "quote": "Credits expire March 31, 2027."
     }
   ],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Announces enterprise product integrations and cybersecurity tooling, which have operational relevance for financial institutions but do not directly alter regulatory compliance obligations.",
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The deployment of AI models for automated red teaming and vulnerability remediation in major financial institutions represents a significant shift in operational security and risk management practices.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -52,13 +54,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
-    "sourceSha256": "d075ef12e09f555a9851d1319faa132bab4a0c9b403972dd8a9b9bb24956a72f",
-    "textChars": 4857,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "df13fa6a923b996a452ec6cb8cf216ede86670591a7856752d3673130d28bdf3",
+    "textChars": 4861,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:54:51.542Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:13:55.633Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-01T03:58:32.000Z",
   "fetchedAt": "2026-12-01T09:08:39.501Z",
   "status": "summarised",
-  "headline": "Bunnings rolls out facial recognition nationally following privacy ruling",
-  "summary": "Bunnings has announced plans to deploy facial recognition cameras across its Australian store network starting in February. The hardware giant stated the technology will be used to protect staff from harm and reduce theft, following a legal victory against the Privacy Commissioner earlier in the year.",
-  "why_it_matters": "This national retail rollout signals a significant escalation in commercial biometric surveillance and privacy compliance challenges for Australian organisations.",
+  "headline": "Bunnings to deploy facial recognition across national store network",
+  "summary": "Bunnings has announced plans to implement facial recognition technology across its national store network starting in February. The retailer intends to use the system to mitigate theft and protect staff from aggressive or threatening behaviour. This rollout follows a successful legal challenge by the company against the Privacy Commissioner earlier in 2026.",
+  "why_it_matters": "The deployment sets a significant precedent for the use of biometric surveillance in Australian retail environments following a successful legal challenge to regulatory oversight.",
   "quotes": [
     {
-      "text": "Bunnings will roll out facial recognition cameras to scan shoppers across its network of stores from February, after winning a legal battle against the Privacy Commissioner earlier this year.",
+      "text": "Bunnings will roll out facial recognition cameras to scan shoppers across its network of stores from February",
       "supports": "summary"
     },
     {
@@ -27,31 +27,33 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
-    "significance": 3,
-    "significance_reason": "A major Australian commercial deployment of biometric facial recognition technology following significant regulatory scrutiny and privacy litigation.",
+    "significance": 4,
+    "significance_reason": "Represents a major shift in the deployment of biometric AI in public-facing retail, following a significant legal outcome regarding privacy regulation.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
-      "4.1"
+      "2.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "35934e85d5ae190b2235821c2cda98ca82e2d6283d444a028cd2ea599414ca45",
     "textChars": 677,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:10:07.242Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:15:16.900Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

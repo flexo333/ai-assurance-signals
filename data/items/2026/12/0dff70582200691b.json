@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-01T19:15:49.000Z",
   "fetchedAt": "2026-12-02T15:50:35.823Z",
   "status": "summarised",
-  "headline": "Bipartisan AI committee consensus breaks over legislative delays",
-  "summary": "The political consensus surrounding the Joint Select Committee on AI has broken down following the release of its final report. The opposition criticised the federal government for ongoing delays in drafting artificial intelligence legislation.",
-  "why_it_matters": "Delays in federal AI legislation leave Australian organisations operating without clear statutory guardrails, heightening regulatory uncertainty for risk and compliance professionals.",
+  "headline": "Bipartisan AI consensus shatters over legislative delays in Australia",
+  "summary": "The political bipartisanship surrounding the Joint Select Committee on AI has collapsed following the release of its final report. The opposition has criticised the federal government for ongoing delays in drafting artificial intelligence legislation.",
+  "why_it_matters": "Political friction over regulatory timelines creates uncertainty for Australian organisations seeking clear legislative direction on AI governance and compliance obligations.",
   "quotes": [
     {
       "text": "The bipartisanship that characterised the Joint Select Committee on AI’s (JSCAI) work has shattered just days after its final report was published, with the opposition lashing government for delays in drafting legislation.",
@@ -25,16 +25,20 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Reflects political friction and delays regarding federal AI legislation in Australia, though it does not introduce new regulatory obligations.",
+    "significance_reason": "Highlights a breakdown in political consensus over federal AI regulation, signalling potential policy friction and delays for national governance frameworks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -43,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ad377229146f6b44ed7b133268045dcad36e0709efd777f2401fa57dc6ee3596",
     "textChars": 667,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:54:25.075Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:13:31.077Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

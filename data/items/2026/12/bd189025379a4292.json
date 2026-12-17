@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-02T14:57:58.000Z",
   "fetchedAt": "2026-12-02T15:50:27.731Z",
   "status": "summarised",
-  "headline": "DWP cyber-attack highlights public sector AI risks and legacy IT",
-  "summary": "Following a cyber-attack on the UK Department for Work and Pensions enabled by AI, officials noted that while personal data may not have been stolen, the incident disrupted public benefit portals and harmed vulnerable claimants. The attack underscores how AI can accelerate and lower the cost of attacks against government systems operating on legacy technology. Experts advocate for improved oversight, mandatory offline alternatives for digital services, and a broader focus on service continuity in public sector cybersecurity.",
-  "why_it_matters": "The incident demonstrates that public sector AI and cybersecurity incidents can cause significant harm through service disruption rather than data theft, highlighting the need for robust governance and continuity planning for government digital infrastructure.",
+  "headline": "Government cyber-attack highlights AI-enabled threats to public service resilience",
+  "summary": "The UK Department for Work and Pensions (DWP) experienced a cyber-attack reportedly enabled by AI, which disrupted essential public services despite no evidence of data theft. The incident forced the department to move staff to phone lines and suspend sanctions for missed appointments due to system outages. The event highlights how AI can accelerate traditional hacking tactics, disproportionately impacting vulnerable citizens who rely on digital government services.",
+  "why_it_matters": "The incident demonstrates that AI-enabled cyber-attacks can cause significant operational harm and loss of public trust even without data exfiltration, necessitating a shift in governance to focus on service continuity and resilience rather than just data protection.",
   "quotes": [
     {
-      "text": "Claimants of universal credit, the state pension and personal independence payment (Pip) have been locked out of online services for days – and the department has moved 600 extra staff on to its phone lines . Much of the harm has already happened, whether or not a single piece of data ever left DWP’s offices.",
+      "text": "The National Cyber Security Centre has reported attacks in which AI models plan, test and adapt their tactics with ordinary hacking tools against weaknesses that are mostly old.",
       "supports": "summary"
     },
     {
-      "text": "Public sector cybersecurity should therefore be judged on the continuity of a service to citizens – and interruptions should be reported as openly as data loss.",
+      "text": "Burnham’s work now should start from a simple principle on AI, which is that in public services a cyber-attack that steals nothing can still take a great deal.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "incident",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "UK"
+    ],
+    "theme": "public-sector",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides substantive commentary on public sector AI risk, legacy technology vulnerabilities, and service continuity resilience following an AI-enabled cyber incident.",
+    "significance_reason": "Highlights the operational risks of AI-enabled cyber-attacks on critical public infrastructure, providing a framework for assessing resilience and governance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.5",
-      "7.3"
+      "4.2",
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "e1ccbb20e1a535d3683c16dc57e863029e8e3bb322da7d855bf1ea353adef082",
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7083260cbc4f6e6a79605bf8b9592db12a1067e74c6df54e57dd3b3885da3a57",
     "textChars": 4421,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:51:21.429Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:10:29.190Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

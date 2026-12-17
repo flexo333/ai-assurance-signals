@@ -10,12 +10,12 @@
   "publishedAt": "2026-12-02T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:48.602Z",
   "status": "summarised",
-  "headline": "Anthropic research evaluates LLMs for finding software logic bugs",
-  "summary": "Anthropic researchers published a study evaluating how effectively large language models can discover software logic bugs without general-purpose bug oracles. The researchers tested multiple methods against a benchmark of 21 historical logic bugs and used agentic code review to find previously unknown zero-day vulnerabilities in targets including Caliptra and macOS. The findings indicate that simpler techniques, such as running an agentic code review harness, outperform complex setups like LLM-driven fuzzing or symbolic execution.",
-  "why_it_matters": "Organisations securing complex codebases can leverage autonomous LLM agent reviews to discover logic and type-safety vulnerabilities that traditional automated fuzzers and memory-safety sanitizers miss.",
+  "headline": "Anthropic research evaluates LLMs for discovering software logic bugs",
+  "summary": "Anthropic researchers evaluated methods for using large language models to detect logic bugs, comparing agentic code review, informal correctness proofs, and LLM-driven fuzzing and symbolic execution. Testing across a benchmark of 21 historical logic bugs and target programs including Caliptra, macOS, and the Rust compiler showed that simpler agentic workflows significantly outperformed complex specialized tooling. Newer frontier models demonstrated an improved ability to autonomously form hypotheses and discover 0-day logic bugs.",
+  "why_it_matters": "Organisations assuring or governing software security and AI deployments can use agentic LLM code reviews to catch complex logic bugs that bypass traditional memory-safety tools and automated bug oracles.",
   "quotes": [
     {
-      "text": "In this post, we describe and evaluate several ways of using LLMs to identify logic bugs.",
+      "text": "Across our testing, simpler techniques—such as using LLMs to perform agentic code reviews—achieved the best results. Our results suggest that recent LLMs are capable of identifying logic bugs without human guidance or specialized tooling.",
       "supports": "summary"
     },
     {
@@ -27,31 +27,34 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Evaluates technical AI capabilities and security assurance methods for bug discovery, but does not alter direct regulatory obligations.",
+    "significance": 3,
+    "significance_reason": "Provides empirical evaluation of frontier model capabilities for security assurance and bug discovery, though not tied to specific regulatory requirements.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "fb5fb9c10c88bc20e2f2ec8f6f3100578251322cccbdd297dd0f561175a8fdd0",
     "textChars": 19999,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:30:51.843Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:13:01.993Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

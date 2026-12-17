@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-02T10:43:32.000Z",
   "fetchedAt": "2026-12-02T15:50:29.066Z",
   "status": "summarised",
-  "headline": "Mistral AI releases generative output marking and watermarking tools",
-  "summary": "Mistral AI has announced the release of output marking and detection capabilities across its products and inference layer, combining imperceptible statistical watermarking with C2PA-compliant digital metadata. The features are automatically enabled for Vibe users and available via opt-in controls for API and Studio users to support content provenance and compliance. The initiative aligns with international regulatory expectations, such as the EU AI Act, regarding transparency in generative AI content.",
-  "why_it_matters": "Organisations deploying generative AI models must evaluate how provenance tools like watermarking and C2PA metadata integrate with their compliance workflows to meet emerging regulatory transparency expectations.",
+  "headline": "Mistral AI introduces generative output watermarking and metadata provenance tools",
+  "summary": "Mistral AI has launched generative output marking and detection features across its products, including its API, Studio, and Vibe platforms. The system uses a combination of imperceptible statistical watermarking and C2PA-compliant metadata to identify AI-generated content. These tools are designed to support transparency and align with global regulatory requirements, such as the EU AI Act, regarding content provenance.",
+  "why_it_matters": "The implementation of standardized provenance markers and detection tools provides organisations with a technical mechanism to verify AI-generated content, assisting with compliance obligations related to transparency and the integrity of information.",
   "quotes": [
     {
-      "text": "Today Mistral announces the availability of generative output marking and detection in its products and inference layer. Mistral relies on two complementary, but independent techniques to achieve this: metadata and watermarking.",
+      "text": "Today’s output marking features help individuals and businesses detect generative AI content that comes from Mistral, in line with current regulations around the world, including but not limited to the EU AI Act, that aim to ensure the integrity of human-created content.",
       "supports": "summary"
     },
     {
-      "text": "Today’s output marking features help individuals and businesses detect generative AI content that comes from Mistral, in line with current regulations around the world, including but not limited to the EU AI Act, that aim to ensure the integrity of human-created content.",
+      "text": "Knowing which content has been AI-generated, and which has not, is of critical importance to businesses, institutions, and individuals everywhere.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,15 +27,17 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides practical provenance and watermarking tooling for frontier models, supporting regulatory transparency compliance but representing a vendor feature rollout rather than a direct regulatory mandate.",
+    "significance_reason": "Provides technical tools for AI provenance and transparency, supporting compliance with emerging global AI regulations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "28dca0708b53955ab5d517e09abf7437fb1300f258651e2ae8a947f5814088f3",
     "textChars": 5624,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:51:58.595Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:10:54.699Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

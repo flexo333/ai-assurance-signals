@@ -1,0 +1,59 @@
+{
+  "id": "724aec08874cf9c9",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
+  "title": "Making data security an advantage in the AI era",
+  "publishedAt": "2026-12-16T13:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:41.691Z",
+  "status": "summarised",
+  "headline": "Capital One Software discusses data tokenization for secure AI model training",
+  "summary": "Capital One Software describes using data tokenization to secure sensitive information for AI training and analytics. By replacing sensitive data with tokens, the company maintains referential integrity while ensuring data remains protected during model training and inference. This approach aims to resolve the tension between data accessibility and security, allowing enterprises to scale AI initiatives within regulatory guardrails.",
+  "why_it_matters": "Implementing robust data protection techniques like tokenization allows organisations to maintain strict compliance and security while enabling the data accessibility required for effective AI model training.",
+  "quotes": [
+    {
+      "text": "By replacing raw, sensitive data with tokens before models access it, tokenization helps Capital One scale AI initiatives safely in alignment with strict regulatory and privacy guardrails.",
+      "supports": "summary"
+    },
+    {
+      "text": "Companies that are looking to accelerate their AI capabilities, they require data protection methods that can reduce that risk of sensitive data exposure, especially when they're training AI models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a practical case study on managing data security risks for AI at scale in a regulated financial institution.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "89ce22c8ae422bf41272e79fb7c04df9cd6513989c31b29f2867513ffc6f67cc",
+    "textChars": 15929,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:18:39.360Z",
+    "attempts": 1
+  }
+}

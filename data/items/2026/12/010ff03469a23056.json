@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-02T02:24:58.241Z",
   "fetchedAt": "2026-12-02T15:50:31.987Z",
   "status": "summarised",
-  "headline": "Smartsheet supports Claude auto-connect with admin oversight controls",
-  "summary": "Smartsheet has announced general availability for Claude auto-connect, allowing administrators to authorize the Smartsheet connector once for entire teams or departments. The integration enforces existing role-based access policies, sharing controls, and audit logging to maintain IT oversight. Admins can control which roles receive the connector and enforce authentication via Okta or Claude.",
-  "why_it_matters": "Claude auto-connect helps IT leaders scale AI adoption across teams while retaining centralized governance and enforcing existing enterprise permissions.",
+  "headline": "Smartsheet introduces auto-connect for Claude to centralise AI administrative oversight",
+  "summary": "Smartsheet has launched an auto-connect feature for Claude, allowing administrators to manage permissions and data access for teams centrally. This integration enables approved users to access Smartsheet data within Claude without individual authentication steps. The system maintains existing role-based access policies and audit logging to ensure enterprise-grade security and governance.",
+  "why_it_matters": "By centralising administrative control and enforcing existing data permissions, this feature allows organisations to scale AI adoption while maintaining the oversight necessary for secure enterprise deployment.",
   "quotes": [
     {
       "text": "Admins set up the connection once and manage permissions all in one place, so teams can work with their Smartsheet data in Claude right away without sacrificing IT oversight.",
@@ -27,15 +27,17 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "It describes a vendor product feature enabling enterprise admin controls for AI integrations, which is relevant for IT governance but does not change regulatory obligations.",
+    "significance_reason": "Provides a mechanism for enterprise-wide AI governance and permission management, though it is a vendor product feature rather than a regulatory or policy change.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "eeb2254a9f25e87856244d1f2a2b36a3636732e6c5fec2166170a5461c371864",
-    "textChars": 4784,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3bd9f58c2ddf654fd2cdbad14fb4c6951ab4517392320ed21cc8b3098b2d386a",
+    "textChars": 4681,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:52:40.303Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:11:40.918Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

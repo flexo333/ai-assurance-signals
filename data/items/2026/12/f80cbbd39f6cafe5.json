@@ -1,0 +1,59 @@
+{
+  "id": "f80cbbd39f6cafe5",
+  "sourceId": "information-age",
+  "sourceName": "Information Age (ACS)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://ia.acs.org.au/article/2026/ai-threatens-more-than-a-quarter-of-australian-jobs.html",
+  "title": "AI threatens more than a quarter of Australian jobs",
+  "publishedAt": "2026-12-16T12:59:26.000Z",
+  "fetchedAt": "2026-12-17T01:06:41.204Z",
+  "status": "summarised",
+  "headline": "Deloitte report identifies Australian occupations at risk of AI-driven disruption",
+  "summary": "A new Deloitte Access Economics report indicates that over 25 per cent of the Australian workforce faces potential job displacement due to AI automation. The analysis identifies 86 occupations experiencing disruption, with corporate and management roles most affected, while other sectors are expected to see growth through AI augmentation. The report suggests that the overall impact on the labour market may be neutral, though it highlights significant divergence across different career stages and industries.",
+  "why_it_matters": "Organisations must move beyond simple cost-reduction strategies and instead focus on deliberate workforce redesign and reskilling to effectively integrate AI while maintaining productivity and value.",
+  "quotes": [
+    {
+      "text": "More than a quarter of the Australian workforce is under threat of being replaced by AI as the technological revolution picks up pace, a new report has found.",
+      "supports": "summary"
+    },
+    {
+      "text": "The organisations that benefit most will be those that deliberately redesign work around people and technology together, and reskill and reshape their workforces",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides economic analysis on AI-driven labour market shifts relevant to organisational workforce governance and strategic planning.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e4e09866d822991d8df90efc4c77e81bc2bac95414608958bcca987edf921bd5",
+    "textChars": 4780,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:18:49.777Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "0e1e53d57a7bef0c",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/wheres-ai-heading-in-2027-the-trends-that-may-shape-the-year-ahead-298616",
+  "title": "Where’s AI heading in 2027? The trends that may shape the year ahead",
+  "publishedAt": "2026-12-16T13:05:29.000Z",
+  "fetchedAt": "2026-12-17T01:06:40.066Z",
+  "status": "summarised",
+  "headline": "AI trends for 2027: Agents, financial pressures and systemic risk",
+  "summary": "The article outlines four key AI trends expected to shape 2027, including the increased adoption of autonomous AI agents in workplaces, investor scrutiny over massive capital expenditure, the rising credibility of a systemic AI failure, and scientific discoveries outpacing human verification. It highlights that while financial institutions are rapidly deploying agents, very few use broad autonomy due to the severe consequences of errors. Organisations will need to carefully govern system access, human approvals, and error reversal.",
+  "why_it_matters": "As organisations increasingly deploy autonomous AI agents with the permission to take action, they must establish rigorous controls regarding what systems can access, which actions require human approval, and how mistakes can be reversed.",
+  "quotes": [
+    {
+      "text": "Unlike conventional chatbots, which respond to questions, agents can carry out a series of tasks to achieve a goal, such as searching for information, using software and making arrangements.",
+      "supports": "summary"
+    },
+    {
+      "text": "In 2027, organisations will need to decide what these systems can access, which actions require human approval and how mistakes can be reversed.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "UK",
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a useful forward-looking analysis of agentic AI risks, financial pressures, and systemic failure scenarios relevant to risk and compliance professionals.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "aba3d3e7f797e7376e3a452d7022e0ae1a263635ea3bf2c1ea4b4025cc123fad",
+    "textChars": 5727,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:18:26.382Z",
+    "attempts": 1
+  }
+}

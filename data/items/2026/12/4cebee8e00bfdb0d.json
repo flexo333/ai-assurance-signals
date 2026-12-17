@@ -1,0 +1,60 @@
+{
+  "id": "4cebee8e00bfdb0d",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "publishedAt": "2026-12-16T16:00:35.000Z",
+  "fetchedAt": "2026-12-17T01:06:40.831Z",
+  "status": "summarised",
+  "headline": "Google DeepMind introduces Gemini Titanium for frontier cybersecurity defense",
+  "summary": "Google DeepMind has launched Gemini Titanium, a frontier cybersecurity model designed for vulnerability discovery, penetration testing, and automated patching. The model is being released through a new, highly restricted tier of the Fairwind Program called Fairwind Beacon, which requires additional vetting and security controls. Access is limited to approved critical infrastructure operators, allied governments, and authorized security research providers.",
+  "why_it_matters": "The introduction of a restricted-access, high-capability cybersecurity model highlights a shift toward tiered governance models for dual-use AI, where access to powerful offensive and defensive capabilities is gated by strict eligibility and vetting requirements to mitigate misuse risks.",
+  "quotes": [
+    {
+      "text": "Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program",
+      "supports": "summary"
+    },
+    {
+      "text": "To match strong dual-use capabilities with proportional vetting and safeguards, we’re introducing a new tier to the Fairwind Program , our trusted cyber defenders program.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The release establishes a new governance model for high-risk, dual-use cybersecurity AI, setting a precedent for how labs manage access to models capable of automated exploitation and patching.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "834c10cfacac18737a14eb8d3c21708f436c71a0df78f4e77ddee3a25a709e31",
+    "textChars": 15614,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:18:00.331Z",
+    "attempts": 1
+  }
+}

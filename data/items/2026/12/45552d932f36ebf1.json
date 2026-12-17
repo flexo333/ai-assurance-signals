@@ -10,32 +10,34 @@
   "publishedAt": "2026-12-03T01:28:35.132Z",
   "fetchedAt": "2026-12-03T20:21:44.825Z",
   "status": "summarised",
-  "headline": "2027 Security Predictions: AI and Trusted Systems Targeted in Phishing",
-  "summary": "Security analysis predicts that by 2027, threat actors will increasingly leverage artificial intelligence, trusted cloud services, and compromised infrastructure to execute sophisticated, personalised phishing campaigns. Generative AI will be used for automated target profiling, near-real-time campaign adaptation, and four-fold higher click rates through polished lures. Furthermore, attackers will target organisational AI assistants via indirect prompt injections to exfiltrate data or authorise actions.",
-  "why_it_matters": "Organisations deploying AI assistants with access to internal tools or communication channels must implement strict privilege controls and require human confirmation for sensitive actions to prevent automated exploitation.",
+  "headline": "Security Predictions 2027: Evasive Phishing Tactics and AI-Driven Threats",
+  "summary": "The report outlines 10 emerging phishing tactics for 2027, highlighting how attackers are increasingly leveraging AI to create personalised lures and automate campaign adaptation. It warns that adversaries are shifting focus toward exploiting trusted systems, such as legitimate cloud services, corporate email infrastructure, and AI assistants, to bypass traditional security controls. The analysis suggests that AI-powered phishing will become more effective, with attackers using generative models to profile targets and refine campaigns in real-time.",
+  "why_it_matters": "Organisations must move beyond relying on traditional perimeter defences and 'trusted' signals, instead implementing phishing-resistant MFA and human-in-the-loop verification for AI-driven workflows to mitigate the risk of sophisticated, AI-enabled social engineering.",
   "quotes": [
     {
-      "text": "Our research shows four-fold higher click rates for AI-personalized lures compared with generic templates in 2025–2026 red-team exercises, and every major PhaaS kit now either ships with LLM integration or offers it as an add-on tier.",
+      "text": "In 2027, the use of generative AI in phishing campaigns will deepen beyond lure personalisation into automated profiling of targets and real-time campaign adaptation.",
       "supports": "summary"
     },
     {
-      "text": "Give agents only the access they need. Require human confirmation for sending, writing, and approvals, and ensure externally supplied material is treated as untrusted content, not an instruction.",
+      "text": "No single trusted sender, platform, login, or voice should be enough to authorise a sensitive action.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "prediction",
+    "item_kind": "other",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Outlines future threat trends and security control guidance regarding AI-assisted phishing and AI agent vulnerabilities, but contains no regulatory mandates.",
+    "significance_reason": "Provides actionable security intelligence for organisations to update their AI risk management and phishing defence strategies.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +48,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "f928502e57ba7fc73b8f7dc985065c28be28303f6ada3f76b7d1cea35d249e73",
     "textChars": 12420,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:28:06.478Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:08:50.797Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

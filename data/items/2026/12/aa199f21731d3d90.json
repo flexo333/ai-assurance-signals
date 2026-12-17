@@ -1,0 +1,60 @@
+{
+  "id": "aa199f21731d3d90",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/fortinet-2026-security-awareness-report-reveals-ai-threats-are-rising-faster-than-workforce-readiness",
+  "title": "Fortinet 2026 Security Awareness Report reveals AI threats are rising faster than workforce readiness",
+  "publishedAt": "2026-12-16T22:51:51.320Z",
+  "fetchedAt": "2026-12-17T01:06:35.553Z",
+  "status": "summarised",
+  "headline": "Fortinet report highlights gap between AI-driven cyberthreats and workforce readiness",
+  "summary": "A global survey of 1,850 IT security decision makers reveals that while 94 per cent of organisations report fewer security incidents after implementing training, only 37 per cent believe employees are highly prepared to handle AI-based cyberthreats. The report identifies shadow AI and the accidental sharing of sensitive data via generative AI as significant internal risks. Despite 73 per cent of organisations having GenAI security policies, less than half are confident that employees consistently follow them.",
+  "why_it_matters": "Organisations must treat security awareness as a formal security control with measurable goals and behaviour-based risk scoring to address the rising threat of AI-enabled social engineering and shadow AI usage.",
+  "quotes": [
+    {
+      "text": "Only 37 per cent of leaders say employees are highly prepared to identify, avoid, and report AI-based cyberthreats, down from 40 per cent last year.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations should treat security awareness as a security control, with measurable goals, clear accountability for completion and behaviour change, and content that keeps pace with AI-enabled threats.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides industry benchmarking on the maturity of AI-related security awareness and internal governance controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "03366b22b30c8b33aa3873eb82ace7bdae21c93c2aa19b461dbc701dc222cbfb",
+    "textChars": 5672,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:16:55.507Z",
+    "attempts": 1
+  }
+}

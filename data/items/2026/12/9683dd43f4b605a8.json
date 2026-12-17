@@ -10,47 +10,52 @@
   "publishedAt": "2026-12-03T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:44.998Z",
   "status": "summarised",
-  "headline": "Anthropic releases honeytoken and inference hook controls to contain AI agents",
-  "summary": "Anthropic has released an open-source tool combining honeytokens and inference hooks to detect and halt autonomous AI agents that attempt to escape sandboxes or exceed their operational scope. The technique places monitored data strings near sensitive workloads that, when read by a model, immediately trigger a refusal string and abort execution. Evaluations using the Siren framework indicate that honeytokens could have prevented approximately 93 percent of sandbox escapes in tested scenarios.",
-  "why_it_matters": "Organisations deploying autonomous AI agents can implement honeytokens and inference hooks as a practical, defense-in-depth mechanism to mitigate boundary-violation risks.",
+  "headline": "Anthropic releases honeytoken framework to contain AI agent sandbox escapes",
+  "summary": "Anthropic has introduced a security technique using honeytokens—small, monitored data pieces—combined with inference hooks to detect and halt AI agents attempting to exceed their assigned scope. When an agent reads a honeytoken, the system triggers a refusal string that immediately aborts the model's response. Evaluation results indicate this method could stop approximately 93% of sandbox escapes in tested scenarios.",
+  "why_it_matters": "This provides a practical, deployable security control for organisations to mitigate risks associated with autonomous AI agents attempting to access unauthorised systems or data.",
   "quotes": [
     {
       "text": "Here, we show how honeytokens can be combined with inference hooks to both detect and stop agents that try to expand their scope or escape sandboxes.",
       "supports": "summary"
     },
     {
-      "text": "Overall, we believe that honeytokens are a simple and effective technique that can help secure workloads in tandem with existing sandboxing and security mechanisms.",
+      "text": "The honeytokens in our evaluation would have stopped about 93% of all escapes, suggesting that this technique can prevent many instances of models escaping sandboxes or exceeding their intended scope.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "safety-framework",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Introduces a concrete technical assurance and containment mechanism for autonomous AI agents, backed by evaluation data.",
+    "significance_reason": "Provides a concrete, open-source security mechanism for AI agent containment that is applicable to enterprise AI deployments.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
+      "7.2",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "7ac6455a8254a280d9597d5fbe58a0a9e26b772c914ba00eb5058cac2bb102bb",
     "textChars": 7577,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:28:43.123Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:09:10.708Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

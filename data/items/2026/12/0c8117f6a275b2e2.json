@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-03T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:44.998Z",
   "status": "summarised",
-  "headline": "Anthropic reports on Claude usage and election safeguards during 2026 midterms",
-  "summary": "Anthropic analyzed user conversations on Claude.ai during the 2026 US midterms to understand how people use AI for political and voting information. The analysis showed that most users sought factual information or help comparing ballot options rather than asking the AI to make decisions. Anthropic's safety measures, including partnerships with Democracy Works and the Associated Press, directed users to reliable voting resources, while election-related abuse and policy violations remained rare.",
-  "why_it_matters": "Organisations deploying generative AI for public-facing use cases must implement robust safeguards, trusted data partnerships, and monitoring to ensure systems provide balanced information and resist political misuse during major elections.",
+  "headline": "Anthropic analysis of AI usage and safety safeguards during 2026 US midterm elections",
+  "summary": "Anthropic analyzed user interactions with its Claude AI model during the 2026 US midterm elections to understand how the public utilizes AI for political information. The report details that while most users sought factual voting information, a significant portion requested assistance in weighing options for lower-profile contests like judicial races. Anthropic also reported on the efficacy of its election integrity safeguards, noting that misuse was rare and that it proactively disrupted attempts to use the model for generating deceptive political content.",
+  "why_it_matters": "This report provides empirical evidence on how AI models are used for political decision-making and demonstrates the operational effectiveness of specific safety interventions, such as linking to authoritative voting resources and monitoring for inauthentic content generation.",
   "quotes": [
     {
       "text": "During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse was extremely rare.",
@@ -27,15 +27,18 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides empirical data and transparency from a frontier lab on election safeguards, usage patterns, and misuse mitigation during a major democratic event.",
+    "significance_reason": "Provides rare, transparent data on AI model usage patterns and the effectiveness of safety mitigations during a major democratic event.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +49,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "5c7bc777e8e700198fabe8a706ddbcbb6930ea867a2efab95a767e0c3b3c5fd1",
     "textChars": 8755,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:28:38.828Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:08:57.641Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

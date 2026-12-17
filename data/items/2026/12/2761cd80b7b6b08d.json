@@ -10,54 +10,56 @@
   "publishedAt": "2026-12-03T07:37:26.000Z",
   "fetchedAt": "2026-12-03T20:21:43.925Z",
   "status": "summarised",
-  "headline": "ResetData launches $1m AI Impact Award for scaling Australian projects",
-  "summary": "ResetData has opened applications for its 2027 AI Impact Award, offering an Australian organisation $1 million in credits for sovereign AI infrastructure and support services. The initiative targets proven projects ready to scale rather than early-stage concepts. Applications close on 20 January 2027.",
-  "why_it_matters": "Australian organisations looking to scale AI projects face significant infrastructure bottlenecks, highlighting the broader policy and sovereign challenges around local IP and computing capacity.",
+  "headline": "ResetData launches 2027 AI Impact Award to support sovereign AI infrastructure scaling",
+  "summary": "ResetData has launched its 2027 AI Impact Award, offering $1 million in credits for sovereign AI computing services to an Australian organisation. The initiative aims to support startups, scaleups, and research bodies that have proven AI concepts but lack the infrastructure to scale them. The program seeks to address local compute gaps and promote the development of Australian intellectual property.",
+  "why_it_matters": "The initiative highlights the growing focus on AI sovereignty in Australia, emphasising that organisations must consider data ownership, operational control, and legal jurisdiction alongside infrastructure access when deploying AI.",
   "quotes": [
     {
       "text": "ResetData’s 2027 AI Impact Award aims to address this gap, providing one Australian organisation with $1 million in credits to access its sovereign AI services.",
       "supports": "summary"
     },
     {
-      "text": "That support matters for organisations ready to scale an AI project but are unable to build or manage the infrastructure it requires.",
+      "text": "Mr Salah argues that keeping data within Australia is only one element of sovereignty. Ownership, operational control, legal jurisdiction, and who ultimately benefits from the intellectual property created on the infrastructure must also be considered.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2027-01-20",
-      "what": "Applications close for the 2027 AI Impact Award",
+      "what": "Application closing date",
       "quote": "Applications for the 2027 AI Impact Award close on 20 January 2027."
     }
   ],
   "classification": {
     "item_kind": "business",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "international",
     "audiences": [
-      "boards",
-      "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Announces a commercial grant and infrastructure award for scaling AI projects in Australia, alongside commentary on sovereign AI policy.",
-    "is_consultation": true,
+    "significance_reason": "The item highlights industry-led efforts to address sovereign AI infrastructure gaps and calls for clearer national definitions of AI sovereignty.",
+    "is_consultation": false,
     "closing_date": "2027-01-20",
     "risks": [
-      "6.1",
-      "6.4"
+      "6.4",
+      "6.5"
     ],
     "closing_date_quote": "Applications for the 2027 AI Impact Award close on 20 January 2027."
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "4dbe56b17aee85589a933474f90cf3334a02ecbcc81f3adc3279c78db9d111c2",
     "textChars": 4914,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:27:29.313Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:08:12.630Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

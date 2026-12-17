@@ -9,47 +9,58 @@
   "title": "AI is writing police reports, but studies find it doesn’t save time and can introduce errors even when officers review them",
   "publishedAt": "2026-12-01T13:40:14.000Z",
   "fetchedAt": "2026-12-02T15:50:37.507Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Risks of AI-generated police reports and the impact on evidence integrity",
+  "summary": "Research indicates that AI tools used for drafting police reports often fail to save time and can introduce significant inaccuracies, such as fabricating threats. Studies show that supervisors struggle to distinguish between human-written and AI-assisted reports, and officers are susceptible to automation bias, leading them to overlook errors in generated drafts. These systems often lack robust auditing and training, raising concerns about the reliability of evidence used in criminal proceedings.",
+  "why_it_matters": "Organisations deploying AI in high-stakes decision-making environments must implement rigorous accuracy audits, maintain comprehensive audit trails, and address automation bias to prevent systemic errors that could undermine legal evidence and human rights.",
+  "quotes": [
+    {
+      "text": "The danger is plausible prose that contradicts the recording or lacks support , which some researchers call “confabulation .”",
+      "supports": "summary"
+    },
+    {
+      "text": "In our view, an agency that adopts software known to invent details, weaken review and discard drafts produces systemic errors, not isolated ones.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "People tend to place blind trust in automated systems, a problem known as automation bias.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU",
+      "US"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Highlights critical operational and evidentiary risks of deploying generative AI in law enforcement and criminal justice contexts.",
+    "significance_reason": "Highlights critical risks in AI deployment within law enforcement, relevant to broader discussions on AI assurance in high-stakes public sector decision-making.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "3.1",
       "5.1",
-      "7.3"
-    ]
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    },
-    {
-      "found": true,
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "2f5ad171dfbc6df9c18e831a69148ae245bb40b767b764c37590b95327ecc972",
     "textChars": 8824,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:55:14.935Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:14:34.177Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

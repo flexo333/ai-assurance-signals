@@ -10,48 +10,56 @@
   "publishedAt": "2026-12-01T15:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:40.265Z",
   "status": "summarised",
-  "headline": "Mitigating silent cognitive failures in multi-agent AI systems",
-  "summary": "As organisations increasingly adopt multi-agent AI systems, research highlights the risk of silent cognitive failures where agents coordinate smoothly on the surface while reaching incorrect conclusions. To address this, open-source frameworks such as SCOPE, ACCORD, and CONCORD have been introduced to establish intent contracts, coordinate decisions, and observe reasoning traces. These tools aim to move multi-agent architectures from mere connectivity to coordinated intelligence.",
-  "why_it_matters": "Organisations deploying multi-agent AI systems must implement cognitive observability and explicit intent contracts rather than relying on standard operational monitoring, which fails to detect when agents reach a false consensus.",
+  "headline": "Addressing cognitive failures in multi-agent AI systems",
+  "summary": "Multi-agent systems (MAS) face significant risks of silent failure where individual agents perform tasks correctly but the collective outcome is incorrect. Research by Outshift indicates that agents can reach a false consensus, with experiments showing high rates of unanimous agreement on wrong answers. To mitigate these risks, new protocols are being developed to provide shared intent, context, and reasoning across agentic workflows.",
+  "why_it_matters": "Organisations deploying multi-agent AI must implement cognitive observation and verification frameworks to detect silent failures that traditional operational monitoring tools fail to identify.",
   "quotes": [
     {
-      "text": "Without this, even connected systems can fail silently—when the systems run as designed but the reasoning breaks.",
+      "text": "Each agent can do its local job well while the group moves toward the wrong outcome",
       "supports": "summary"
     },
     {
-      "text": "To understand where reasoning breaks down, a multi-agent system (MAS) must be cognitively observed, says Pandey.",
+      "text": "Traditional operational signals may remain healthy even while the quality of the collective outcome degrades.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "Outshift found that 75% of multi-agent debates ended with agents unanimously agreeing on the wrong answer.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "other",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Introduces open-source observability and governance tools for multi-agent systems, though it originates from vendor-backed custom content rather than formal regulation.",
+    "significance": 3,
+    "significance_reason": "Highlights a critical, emerging operational risk in multi-agent AI deployments where standard monitoring fails to detect systemic reasoning errors.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.2",
       "7.3",
-      "7.4"
+      "7.4",
+      "7.6"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "175dfd78230b86974d0bc22266b4c128bed007cf8950a8ef36b4fc6aff280044",
     "textChars": 7937,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:54:56.609Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:13:58.366Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

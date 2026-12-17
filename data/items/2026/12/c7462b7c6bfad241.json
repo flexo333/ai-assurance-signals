@@ -10,38 +10,41 @@
   "publishedAt": "2026-12-03T14:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:40.558Z",
   "status": "summarised",
-  "headline": "Rethinking AI governance at scale through structural integration",
-  "summary": "MIT Technology Review Insights surveyed 250 enterprise leaders across seven industries to examine AI governance preparedness, vendor requirements, and pre-deployment review rates. Mastercard chief AI and data officer Greg Ulrich highlights the need to embed supervision directly into workflows. The findings indicate that embedded AI governance is not yet universal across all sectors.",
-  "why_it_matters": "Organisations must move beyond bolted-on compliance and integrate AI governance directly into workflows by default as structural bedrock.",
+  "headline": "Embedding AI governance as structural bedrock for enterprise scale",
+  "summary": "A report by MIT Technology Review Insights surveyed 250 enterprise leaders across seven industries to assess AI governance preparedness. The findings indicate that while embedded AI governance is not yet universal, some sectors are further ahead in integrating oversight into AI workflows. Mastercard's chief AI and data officer suggests that effective governance requires balancing structural frameworks with stakeholder communication.",
+  "why_it_matters": "For Australian organisations, this highlights the shift from 'bolted-on' compliance to embedding AI oversight as structural bedrock, a practice increasingly essential for managing AI risk at scale.",
   "quotes": [
     {
-      "text": "MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness.",
+      "text": "The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding.",
       "supports": "summary"
     },
     {
-      "text": "The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding.",
+      "text": "The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-12-03",
-      "what": "Publication date of the article",
+      "what": "Publication date of the report",
       "quote": "December 3, 2026"
     }
   ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 1,
-    "significance_reason": "This is a sponsored promotional article for a custom content report rather than a substantive new regulatory, legal, or operational framework.",
+    "significance": 2,
+    "significance_reason": "Provides industry-level insights on AI governance maturity, though it is a sponsored report rather than a regulatory or technical standard.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -50,13 +53,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "465a76cc65672059b605b8862570d8e451b9a0d278a1dd3f13ace0f9b6ca74b8",
     "textChars": 2107,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:23:42.590Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:07:35.881Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

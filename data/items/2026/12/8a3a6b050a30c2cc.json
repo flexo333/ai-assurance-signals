@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-01T16:58:29.000Z",
   "fetchedAt": "2026-12-02T15:50:37.946Z",
   "status": "summarised",
-  "headline": "Google DeepMind Releases Antigravity Scientific Literature Plugin with Provenance Controls",
-  "summary": "Google DeepMind has introduced new Scientific Literature customizations in its agentic science workbench, Antigravity, featuring automated dataset curation and citation verification. The tools are built around strict provenance and traceability, enabling users to trace extracted data points and audited claims directly to their source documents via interactive viewers. The release includes performance benchmarks and automated rate-limiting for literature retrieval across open repositories.",
-  "why_it_matters": "Provenance verification and traceability controls help organisations ensure that AI-driven research and document synthesis remain verifiable against primary sources, reducing hallucination risks.",
+  "headline": "Google DeepMind introduces AI-powered scientific literature verification tools",
+  "summary": "Google DeepMind has released two new features for its 'Antigravity' agentic workbench: Dataset Curator and Citation Checker. These tools are designed to automate the extraction of scientific data from documents and verify the accuracy of bibliographic citations and in-text claims. The system uses provenance tracking to link extracted data and audit claims against primary sources to reduce manual research effort.",
+  "why_it_matters": "The implementation of automated provenance and claim verification tools provides a model for organisations to mitigate risks of AI-generated hallucinations and ungrounded attributions in high-stakes research and reporting environments.",
   "quotes": [
     {
       "text": "The new customizations are built around strict provenance and traceability and aim to support scientists by enhancing human-agent collaboration",
@@ -26,21 +26,23 @@
   "dates_mentioned": [
     {
       "date": "2026-12-01",
-      "what": "Standard public list prices and model performance metrics published",
-      "quote": "API costs reflect standard public list prices as of Dec 1, 2026"
+      "what": "API costs reflect standard public list prices as of Dec 1, 2026",
+      "quote": "API costs reflect standard public list prices as of Dec 1, 2026 (including prompt caching and thinking tokens, excluding harness pricing for Google Antigravity, Claude Code or OpenAI Codex-see whitepaper for details)."
     }
   ],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Introduces new agentic workflows with provenance features for scientific research, but represents a product release rather than a binding regulatory or governance standard.",
+    "significance_reason": "Introduces specific technical controls for provenance and citation verification in AI-assisted research, relevant to assurance practices.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -50,13 +52,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "60e593c57818c6a34e0ae3b657c6016341385f0d88e1047d5ced178609653709",
     "textChars": 14562,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:54:42.729Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:13:46.017Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

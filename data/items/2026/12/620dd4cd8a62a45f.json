@@ -1,0 +1,64 @@
+{
+  "id": "620dd4cd8a62a45f",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "publishedAt": "2026-12-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:42.471Z",
+  "status": "summarised",
+  "headline": "Brex tests OpenAI Daybreak for automated application security reviews",
+  "summary": "Financial services provider Brex is trialling OpenAI's Daybreak cybersecurity tools to accelerate security reviews of software code. The deployment focuses on identifying security flaws in code repositories, with the system proposing findings for human engineers to verify and remediate. Brex selected the tool based on its enterprise data controls, specifically regarding data retention and the exclusion of customer data from model training.",
+  "why_it_matters": "For financial institutions, integrating AI into security workflows requires strict adherence to data governance and human-in-the-loop oversight to maintain operational integrity and regulatory compliance.",
+  "quotes": [
+    {
+      "text": "Brex chose application security for its first tests of Daybreak, OpenAI’s suite of cybersecurity tools.",
+      "supports": "summary"
+    },
+    {
+      "text": "As Filmus puts it, “The AI proposes, and a human decides.”",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "She said OpenAI’s ability to meet Brex’s enterprise data controls around retention and no training on Brex’s data out of the box helped her team decide to try Daybreak.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates a concrete production-level deployment of AI in a critical financial services security function, highlighting the importance of data governance controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e6444a6456894d1ad0dcf820b9a6956ddfd3e8dcbdb28e5f53d76fd95e3b632c",
+    "textChars": 1604,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:19:14.237Z",
+    "attempts": 1
+  }
+}

@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-01T01:00:00.000Z",
   "fetchedAt": "2026-12-01T09:08:39.138Z",
   "status": "summarised",
-  "headline": "Commentary on AI copyright and training",
-  "summary": "Authors Thomas Keneally, Peter Carey and Richard Flanagan have characterised AI companies as thieves in relation to copyright. The article argues that this position represents a flawed logical leap regarding the nature of AI model training.",
-  "why_it_matters": "The debate over whether AI training constitutes copyright infringement remains a critical legal and ethical uncertainty for Australian organisations deploying generative AI models.",
+  "headline": "Booker Prize winners criticise AI companies over copyright",
+  "summary": "Authors Thomas Keneally, Peter Carey and Richard Flanagan labelled AI companies as thieves over AI training practices. An opinion piece argues this claim relies on a flawed logical leap regarding copyright.",
+  "why_it_matters": "The copyright status of training data remains a central point of contention for organisations deploying AI models and managing legal risk.",
   "quotes": [
     {
-      "text": "Thomas Keneally, Peter Carey and Richard Flanagan described AI companies as “the richest thieves in history”",
+      "text": "Thomas Keneally, Peter Carey and Richard Flanagan described AI companies as “the richest thieves in history”, but make an awkward logical leap at best.",
       "supports": "summary"
     },
     {
-      "text": "but make an awkward logical leap at best.",
+      "text": "Thomas Keneally, Peter Carey and Richard Flanagan described AI companies as “the richest thieves in history”, but make an awkward logical leap at best.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,30 +27,31 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "boards",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 3,
     "significance": 1,
-    "significance_reason": "This is an opinion piece on a high-level legal debate rather than a change in regulation or policy.",
+    "significance_reason": "Opinion commentary reflecting local authors' public positions on copyright, without new legal or regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "6.5"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "7671fecb3bb1f67a6bdc5cd4bf048f21334465e721f8b08e0ed962a63c8629b5",
     "textChars": 151,
-    "textSource": "feed",
-    "extractMethod": null,
-    "analysedAt": "2026-12-01T09:11:22.307Z",
-    "attempts": 2
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-17T01:15:45.142Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

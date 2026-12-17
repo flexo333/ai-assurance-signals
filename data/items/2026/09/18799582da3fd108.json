@@ -1,0 +1,66 @@
+{
+  "id": "18799582da3fd108",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/news-items/asic-and-apra-host-super-ceos-to-discuss-frontier-ai-cyber-and-operational-resilience",
+  "title": "ASIC and APRA host super CEOs to discuss frontier AI, cyber and operational resilience",
+  "publishedAt": "2026-09-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:41.290Z",
+  "status": "summarised",
+  "headline": "ASIC and APRA host superannuation CEOs to discuss frontier AI and operational resilience",
+  "summary": "ASIC and APRA held joint roundtables with superannuation chief executive officers on 24 and 30 June 2026. The discussions focused on frontier artificial intelligence, cyber security, operational resilience, and crisis preparedness within the sector.",
+  "why_it_matters": "The joint focus by Australia's primary financial regulators on frontier AI indicates that operational resilience and AI governance are becoming core supervisory priorities for the superannuation industry.",
+  "quotes": [
+    {
+      "text": "Attendees discussed frontier artificial intelligence (AI), cyber and operational resilience, and crisis preparedness",
+      "supports": "summary"
+    },
+    {
+      "text": "The regulators jointly hosted superannuation chief executive officers representing a broad cross-section of the industry.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-06-30",
+      "what": "Second roundtable date",
+      "quote": "held on 24 and 30 June 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Direct engagement between financial regulators and industry leaders on frontier AI signals heightened regulatory scrutiny and expectations for AI governance in the sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "01e9c547edb223aa0eecd0902366af78ff5d5e58bb48e7f98289429f5bb3659c",
+    "textChars": 462,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:19:47.300Z",
+    "attempts": 1
+  }
+}

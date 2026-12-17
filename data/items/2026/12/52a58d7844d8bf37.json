@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-02T20:19:01.571Z",
   "fetchedAt": "2026-12-03T20:21:46.206Z",
   "status": "summarised",
-  "headline": "India advances AI security auditing and responsible AI governance frameworks",
-  "summary": "India has introduced multiple regulatory developments for AI and digital governance, including CERT-In's AI Security Auditing Guidelines and TRAI's draft guidelines for Responsible AI in telecommunications. The CERT-In framework establishes a risk-tiered approach covering nine domains such as model risk, fairness, and human oversight. Additionally, MeitY released a data empowerment handbook for AI training to facilitate secure, consent-based collaboration.",
-  "why_it_matters": "The new audit guidelines provide a detailed, risk-tiered framework for verifying whether AI governance controls actually exist and operate effectively.",
+  "headline": "India advances AI governance through new security auditing and data frameworks",
+  "summary": "India has introduced a series of AI governance measures, including the Indian Computer Emergency Response Team's (CERT-In) Artificial Intelligence Security Auditing Guidelines and the Telecom Regulatory Authority of India's draft guidelines for Responsible AI. These frameworks establish risk-tiered auditing requirements and mandate board-approved policies, impact assessments, and human oversight. Additionally, the Ministry of Electronics and Information Technology released a handbook on the Data Empowerment and Protection Architecture (DEPA) to facilitate secure, consent-based data sharing for AI model training.",
+  "why_it_matters": "The introduction of detailed, risk-tiered auditing guidelines in India signals a shift toward requiring empirical evidence of AI control, suggesting that organisations must move beyond policy-based compliance to demonstrate operational oversight and technical validation of their AI systems.",
   "quotes": [
     {
-      "text": "On 4 Nov., the Indian Computer Emergency Response Team published its Artificial Intelligence Security Auditing Guidelines . While the guidelines do not specify a commencement date per se, they are expected to be invoked and/or incorporated through applicable regulatory, contractual or audit requirements.",
+      "text": "The CERT-In guidelines are important because they provide India's first highly detailed, risk-tiered framework for auditing whether AI governance controls actually exist and operate effectively.",
       "supports": "summary"
     },
     {
-      "text": "The CERT-In guidelines are important because they provide India's first highly detailed, risk-tiered framework for auditing whether AI governance controls actually exist and operate effectively.",
+      "text": "The broader lesson is that governance cannot rest on policies and confidence alone. Organizations must be able to produce evidence of control, interrupt an automated process and maintain oversight",
       "supports": "why_it_matters"
     }
   ],
@@ -27,12 +27,15 @@
     {
       "date": "2027-05-13",
       "what": "Commencement of key provisions of the DPDPA",
-      "quote": "Note that most of the key provisions of the DPDPA, including data principal rights, data fiduciary obligations and the Data Protection Board of India's inquiry and penalty processes are scheduled to commence from 13 May 2027."
+      "quote": "most of the key provisions of the DPDPA, including data principal rights, data fiduciary obligations and the Data Protection Board of India's inquiry and penalty processes are scheduled to commence from 13 May 2027."
     }
   ],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": false,
+    "jurisdictions": [
+      "IN"
+    ],
     "theme": "regulator-guidance",
     "audiences": [
       "boards",
@@ -41,24 +44,25 @@
     ],
     "au_relevance": 1,
     "significance": 4,
-    "significance_reason": "Introduction of detailed, risk-tiered AI security auditing guidelines and responsible AI frameworks across major sectors in India.",
+    "significance_reason": "The development of a formal, risk-tiered AI auditing framework provides a significant model for how regulators can move from high-level principles to concrete, evidence-based AI assurance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "1.3",
       "2.1",
+      "7.3",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "55ffe3d2bb1f84ded51a284983da712a86ad6696c1f7337091c281399b6cc2a2",
     "textChars": 9288,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:29:42.863Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:10:01.804Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

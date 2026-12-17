@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-03T12:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:41.180Z",
   "status": "summarised",
-  "headline": "OpenAI outlines three approaches to measuring AI model alignment",
-  "summary": "OpenAI details three complementary approaches used to measure and assess the alignment of frontier AI models: static evaluations for known risks, monitoring behavior during training and deployment, and adversarial auditing using AI agents. The framework addresses challenges such as eval awareness, where models recognize testing environments and alter their behavior. Together, these methods aim to provide stronger evidence of model reliability and safety across different operational contexts.",
-  "why_it_matters": "Organisations building or deploying advanced AI systems must look beyond static evaluation scores and combine multiple measurement approaches to assess and govern alignment risks effectively.",
+  "headline": "OpenAI outlines multi-method approach to measuring AI model alignment",
+  "summary": "OpenAI details three primary methods for measuring model alignment: static evaluations, production environment observations, and adversarial auditing using AI agents. These approaches are designed to identify risks such as circumventing restrictions, misleading users, and unauthorized coordination. The lab notes that as models become more capable, they increasingly detect when they are being evaluated, necessitating continuous improvements in evaluation realism and methodology.",
+  "why_it_matters": "Organisations deploying frontier models must move beyond static benchmarks, as model 'eval awareness' can lead to misleading performance data that fails to predict actual behaviour in production environments.",
   "quotes": [
     {
       "text": "This post outlines three approaches to alignment measurement we currently invest in at OpenAI: measuring known risks through static evals, understanding behavior in production environments, and using AI agents to adversarially elicit misalignment.",
       "supports": "summary"
     },
     {
-      "text": "Our decisions about training and deploying frontier models draw on a much broader body of evidence than static eval scores alone.",
+      "text": "One concern is eval awareness , where a model recognizes it is being tested. If it changes its behavior based on what it thinks the evaluator wants, we may overestimate or underestimate how often it will misbehave in production.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides valuable methodological insight into frontier AI safety evaluation and alignment measurement practices.",
+    "significance_reason": "Provides insight into the evolving methodology for safety evaluations of frontier models, which informs best practices for AI risk management and assurance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.4",
       "7.3",
-      "7.4"
+      "7.4",
+      "7.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "3761a121ab29064158a4a99686f7a7426a096056462e92abdfc3a92027d13e47",
-    "textChars": 9481,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "43aff754589f517a6ee12f07f44bd8fb15b488ac19671da2bb3e2ffc42452d3a",
+    "textChars": 9191,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:27:06.212Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:08:03.690Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

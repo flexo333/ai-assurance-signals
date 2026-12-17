@@ -1,0 +1,60 @@
+{
+  "id": "ebad7ac5f4999a02",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/church-leaders-are-setting-limits-on-ai-use-and-prioritizing-human-connections-study-finds-296561",
+  "title": "Church leaders are setting limits on AI use and prioritizing human connections, study finds",
+  "publishedAt": "2026-12-16T13:41:26.000Z",
+  "fetchedAt": "2026-12-17T01:06:39.668Z",
+  "status": "summarised",
+  "headline": "Church leaders establish ethical frameworks and limits for AI adoption",
+  "summary": "A study of 66 Christian leaders across the US, Germany, and Switzerland reveals that religious organizations are implementing AI by aligning it with core values and biblical teachings. Leaders are actively setting boundaries to ensure AI does not replace human judgment, empathy, or spiritual presence. The research highlights a collaborative approach to decision-making, involving staff and congregants to manage risks related to privacy and the maintenance of human connections.",
+  "why_it_matters": "The study demonstrates that organisations managing sensitive personal data and high-trust relationships must establish clear governance boundaries to determine which tasks require human intervention versus automation.",
+  "quotes": [
+    {
+      "text": "Christian church leaders are trying out artificial intelligence in a way that conforms with their values and biblical teachings while setting limits on its use",
+      "supports": "summary"
+    },
+    {
+      "text": "Leaders therefore need to decide which tasks can be automated, when a human leader should respond and how to explain the chatbot’s role and limits.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "OTHER"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a framework for values-based AI governance in high-trust, non-profit sectors, relevant to Australian organisations managing sensitive community data.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e12248d38da4c69e2026f4a97b2f2138f3d2c08f51e4a6b1a3616ec113625def",
+    "textChars": 5600,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:18:19.518Z",
+    "attempts": 1
+  }
+}

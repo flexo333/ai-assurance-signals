@@ -14,17 +14,21 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "It introduces technical safety and provenance infrastructure from a frontier lab, relevant for practitioners implementing AI assurance controls.",
+    "significance": 3,
+    "significance_reason": "Provides a new technical standard for AI provenance and watermarking that addresses previous limitations in diversity and speculative decoding compatibility.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "3.1",
       "7.4"
     ]
   },
@@ -40,13 +44,14 @@
     }
   ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "74cb94f4e4465e6cb2bd40bf19cb6c0f935b2cab34f97dc3ce0029c6c95b152e",
     "textChars": 20000,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:51:50.344Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:10:45.547Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

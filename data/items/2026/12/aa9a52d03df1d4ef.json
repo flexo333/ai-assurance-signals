@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-01T22:15:51.000Z",
   "fetchedAt": "2026-12-02T15:50:32.884Z",
   "status": "summarised",
-  "headline": "Aussie firms urged to put AI governance first",
-  "summary": "Nearly 55,000 Australian businesses are running artificial intelligence with minimal guardrails. As the year 2027 approaches, improving data controls is becoming the dividing line between stalled pilots and genuine productivity.",
-  "why_it_matters": "Organisations must establish robust data controls and guardrails to move past stalled AI pilots and achieve real productivity gains.",
+  "headline": "Aussie firms urged to prioritise AI governance",
+  "summary": "Nearly 55,000 Australian businesses are currently operating artificial intelligence systems with minimal guardrails. As organisations head towards 2027, fixing data controls is emerging as the critical factor separating stalled pilots from genuine productivity.",
+  "why_it_matters": "Australian organisations must establish robust data controls and governance guardrails to move past stalled AI pilots and achieve real productivity gains.",
   "quotes": [
     {
       "text": "Nearly 55,000 Australian businesses are running AI with minimal guardrails.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,22 +38,24 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Highlights the broad adoption of AI without guardrails across Australian businesses and the importance of data controls, but lacks operational or regulatory detail.",
+    "significance_reason": "Highlights a broad governance gap among Australian businesses but offers commentary rather than binding regulatory or technical obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.5"
+      "6.5",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "344264dffcf03b43455aeeccde3de947f5cb5461195b70cbfd44d5a34a9884a9",
     "textChars": 191,
-    "textSource": "feed",
-    "extractMethod": null,
-    "analysedAt": "2026-12-02T15:53:50.940Z",
-    "attempts": 1
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-17T01:13:13.936Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -9,45 +9,53 @@
   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
   "publishedAt": "2026-12-03T14:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:40.403Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Intuit and OpenAI release NightFalcon for automated security review of business workflows",
+  "summary": "Intuit and OpenAI have developed NightFalcon, an AI-powered system designed to identify security vulnerabilities across complex business workflows, services, and repositories. The tool uses AI agents to map application code, evaluate authorization and authentication rules, and perform adversarial reviews of findings to reduce manual engineering effort. Intuit reports that 87% of the system's findings were confirmed as vulnerabilities that were subsequently fixed.",
+  "why_it_matters": "This deployment demonstrates a practical application of AI agents for automated security assurance in complex financial systems, providing a model for organisations to improve the detection of business logic flaws that traditional functional testing may miss.",
+  "quotes": [
+    {
+      "text": "Intuit and OpenAI collaborated to tackle a challenge many companies share: finding security flaws in complex business workflows that span services and repositories.",
+      "supports": "summary"
+    },
+    {
+      "text": "NightFalcon reduces that effort by explaining findings in terms of application workflows and business rules, and having agents debate the evidence before engineering review.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
-    "significance": 3,
-    "significance_reason": "Demonstrates a concrete production deployment of multi-agent AI for cross-service security reviews in a major financial technology firm.",
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Represents a significant operational deployment of AI agents for security assurance in a large-scale financial services environment, with the tool being open-sourced for broader industry adoption.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2"
-    ]
+      "4.3",
+      "7.3"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "363460aa2c0d223b564b1d8bba71bfc1ed90cdf578483af525f541624a6863bf",
-    "textChars": 6432,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "bbdfdfafb006f1e526eb1e946878164bf14fa4986f8458e1b37f2de20508bd70",
+    "textChars": 6282,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:23:33.725Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:07:32.584Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

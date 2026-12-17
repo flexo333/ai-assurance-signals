@@ -10,59 +10,61 @@
   "publishedAt": "2026-12-02T00:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:34.503Z",
   "status": "summarised",
-  "headline": "OpenAI expands ChatGPT 'dots' personal assistants and privacy controls",
-  "summary": "OpenAI has expanded the availability of its 'dots' proactive AI personal assistants to ChatGPT Plus, Pro, Business, and Enterprise plans across global regions including the EEA, UK, and Switzerland. The update introduces new privacy controls, safety protections detailed in a system card, and integrations with password managers and payment wallets. Additionally, Enterprise workspaces have been given a trial period until January 13, 2027, to evaluate the tool before billing begins.",
-  "why_it_matters": "Organisations deploying autonomous assistant tools must establish robust governance frameworks to manage automated background actions, credential handling, and cross-platform data integrations.",
+  "headline": "OpenAI expands ChatGPT proactive assistant features and privacy controls",
+  "summary": "OpenAI is rolling out proactive AI assistants known as dots to ChatGPT Plus, Pro, and business plans across the European Economic Area, UK, Switzerland, and globally. The updated features include expanded model capabilities, integration with password managers and payment wallets, multi-platform accessibility, and a new privacy center. Additionally, Enterprise teams can evaluate the feature without additional charges ahead of billing changes.",
+  "why_it_matters": "Organisations deploying AI assistants into workplace environments must ensure robust privacy, security, and safety controls are implemented from the ground up to maintain user trust and manage data access.",
   "quotes": [
     {
       "text": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
       "supports": "summary"
     },
     {
-      "text": "That’s why we’ve built privacy, security, and safety into dots ⁠ from the ground up.",
+      "text": "For an assistant to be truly helpful, you need to feel comfortable trusting it with the things that matter to you. That’s why we’ve built privacy, security, and safety into dots ⁠ from the ground up.",
       "supports": "why_it_matters"
-    },
-    {
-      "text": "Enterprise teams can try dots at no additional charge through January 13, 2027. That gives teams time to evaluate where dots can help, understand what controls your teams need, and plan how to deploy them before billing begins on January 14.",
-      "supports": "summary"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2027-01-13",
-      "what": "Enterprise teams free trial period for dots ends",
+      "what": "End of free trial period for Enterprise teams to try dots",
       "quote": "Enterprise teams can try dots at no additional charge through January 13, 2027."
     }
   ],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US",
+      "UK"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
+      "practitioners",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Expands agentic AI deployment and consumer privacy controls but represents a commercial product release rather than a direct regulatory mandate.",
+    "significance_reason": "Expands availability and features of agentic AI assistants for consumers and businesses, introducing new privacy controls and enterprise evaluation periods.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
-      "5.2",
+      "2.2",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "a93ef14f13562d64fa945613c1fc7d27da3439533d60cdcceac2b6612028a285",
-    "textChars": 8409,
+    "promptVersion": 5,
+    "sourceSha256": "112de219baac86e7c49a82aaf714e2c3ea031505588316ea5af7328bda9c04f1",
+    "textChars": 8244,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:53:31.068Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:12:31.514Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

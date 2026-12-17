@@ -1,0 +1,55 @@
+{
+  "id": "39238065c3fe953f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/queensland-businesses-harness-ai-to-help-restore-the-great-barrier-reef",
+  "title": "Queensland businesses harness AI to help restore the Great Barrier Reef",
+  "publishedAt": "2026-12-17T00:49:04.711Z",
+  "fetchedAt": "2026-12-17T01:06:35.166Z",
+  "status": "summarised",
+  "headline": "TechConnect and Monsoon Aquatics deploy AI platform for coral lineage tracking",
+  "summary": "TechConnect and Monsoon Aquatics have deployed an AI-enabled platform to automate coral tracking and genetic lineage management for reef restoration. The system replaces manual spreadsheet processes, providing real-time data on coral health, mortality, and breeding lines. The partners are now investigating the use of AI-informed underwater drones to monitor coral planted on the Great Barrier Reef.",
+  "why_it_matters": "The project demonstrates how AI-driven data traceability can support organisations in meeting stringent environmental compliance requirements while managing complex biological assets.",
+  "quotes": [
+    {
+      "text": "The solution replaced a manual, spreadsheet-based system with an automated, real-time platform that tracks the lifecycle of tens of thousands of individual corals cultivated for commercial distribution.",
+      "supports": "summary"
+    },
+    {
+      "text": "It also plays a key role in helping Monsoon Aquatics meet stringent regulatory and environmental compliance requirements.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "This is a specific industry deployment of AI for environmental compliance and resource management, rather than a broad governance development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6ffec4c3a65bb0f877ab984f29a82e796bfb3178954b9d868672d3e4111326f9",
+    "textChars": 5892,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:16:17.861Z",
+    "attempts": 1
+  }
+}

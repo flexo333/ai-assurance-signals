@@ -1,0 +1,60 @@
+{
+  "id": "c3b0ed374d416807",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/chatgpt-for-teens",
+  "title": "Introducing ChatGPT for Teens: Built for learning, backed by protections",
+  "publishedAt": "2026-08-18T11:00:00.000Z",
+  "fetchedAt": "2026-12-17T01:06:45.185Z",
+  "status": "summarised",
+  "headline": "OpenAI Launches ChatGPT for Teens with Enhanced Safety Protections",
+  "summary": "OpenAI has introduced ChatGPT for Teens, a version of its platform featuring built-in safety protections and educational tools for users aged 13 to 17. The system includes features like Study Mode, homework reminders, and age-appropriate content filters based on developmental science. These protections are designed to limit exposure to harmful content and prevent emotional dependence on the AI.",
+  "why_it_matters": "The integration of teen-specific safety evaluations into system cards represents a shift toward more transparent, evidence-based reporting on model performance against specific safety standards.",
+  "quotes": [
+    {
+      "text": "For users under 18, ChatGPT for Teens applies age-appropriate safeguards designed to reduce exposure to content that may be harmful or developmentally inappropriate",
+      "supports": "summary"
+    },
+    {
+      "text": "We are beginning to share more of this work publicly, starting with new under 18 evaluations we’ve added to our system cards",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Establishes new industry standards for age-appropriate AI safety interventions and public reporting of model performance evaluations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "5.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e1b8447c9fb2d5e5907c9800fa415fb78d9b99764f1b1639e3299daf98aaf1de",
+    "textChars": 8587,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:20:21.470Z",
+    "attempts": 2
+  }
+}

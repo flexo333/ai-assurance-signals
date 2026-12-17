@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-03T01:32:31.620Z",
   "fetchedAt": "2026-12-03T20:21:44.720Z",
   "status": "summarised",
-  "headline": "SailPoint and AWS collaborate on real-time AI agent identity governance",
-  "summary": "SailPoint has announced new integrations with Amazon Web Services to secure enterprise AI adoption, manage non-human identities, and unify cloud access governance. The tooling provides runtime policy control using Amazon Bedrock AgentCore Gateway, automated AI agent discovery, and credential protection across AWS environments. These integrations aim to give security teams visibility and control over autonomous agents and their permissions.",
-  "why_it_matters": "Organisations deploying autonomous AI agents need automated runtime policy guardrails and unified identity management to maintain security and regulatory compliance as machine access scales.",
+  "headline": "SailPoint and AWS Integrate Identity Governance for AI Agents",
+  "summary": "SailPoint has launched new integrations with AWS to provide real-time policy control and identity governance for autonomous AI agents and large language models. The solution enables automated discovery of AI agents, runtime policy enforcement via Amazon Bedrock AgentCore Gateway, and unified management of human and machine identities. These tools aim to address security and compliance risks associated with scaling generative AI in multi-account cloud environments.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must implement robust, real-time identity and access governance to prevent security vulnerabilities and ensure compliance with internal policies.",
   "quotes": [
     {
-      "text": "SailPoint, Inc. (Nasdaq: SAIL ), a leader in enterprise identity security, today announced a suite of new integrations with Amazon Web Services (AWS) designed to secure enterprise AI adoption, manage non-human identities, and unify cloud access governance across multi-account AWS environments.",
+      "text": "This automatically governs and protects agents connecting through AgentCore Gateways by enforcing dynamic security policies before actions execute, with clear visibility into access decisions to help support compliance with centralised, searchable audit logs.",
       "supports": "summary"
     },
     {
-      "text": "By combining the power and flexibility of AWS infrastructure with SailPoint’s identity security leadership, we are giving joint customers the confidence to scale autonomous agents on Amazon Bedrock while maintaining strict zero standing privilege principles.",
+      "text": "Securing this new frontier requires dynamic, real-time policy controls that govern non-human and agentic identities with the same precision and rigor applied to human employees.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,34 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "A vendor product integration launch providing operational controls for AI agents, but without altering baseline legal or regulatory obligations.",
+    "significance_reason": "Provides technical tooling for AI governance and identity security, though it is a vendor product announcement rather than a regulatory or policy development.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.5",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ccb1e38d57b7a20077718a3d96c8d861aa9417706a9cbf31865ab2bf7acf2737",
     "textChars": 5880,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:28:02.449Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:08:43.768Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

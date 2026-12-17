@@ -10,9 +10,9 @@
   "publishedAt": "2026-12-02T21:10:51.439Z",
   "fetchedAt": "2026-12-03T20:21:46.064Z",
   "status": "summarised",
-  "headline": "EU push for physical AI and robotics gains momentum",
-  "summary": "The European Commission has received a new set of recommendations from industry leaders proposing an action plan to position Europe as a global benchmark for physical AI and robotics. The blueprint aims to preserve human agency, accelerate industrial adoption, and leverage Europe's industrial infrastructure. The Commission is currently seeking public feedback on the recommendations.",
-  "why_it_matters": "Organisations operating in European markets must prepare for accelerated AI adoption frameworks and governance structures tailored to industrial robotics and physical AI systems.",
+  "headline": "EU blueprint for industrial AI and robotics focuses on physical AI strategy",
+  "summary": "The European Commission received an initial set of recommendations on industrial AI and physical robotics, presented by Special Envoy Jim Hagemann Snabe to President Ursula von der Leyen. The blueprint aims to accelerate adoption across key sectors like healthcare, manufacturing, and agriculture while preserving human agency and strengthening the industrial AI stack. The European Commission has opened the recommendations for public feedback until January 2027.",
+  "why_it_matters": "Organisations operating in European markets should monitor this evolving industrial AI strategy, as it aims to rapidly accelerate the deployment of physical AI and robotics while setting regional benchmarks for safety and human agency.",
   "quotes": [
     {
       "text": "The blueprint , which is open for public comment and comes nearly four months before its original deadline, aims to preserve human agency and names a set of \"game changers\" that it recommends the Commission should move forward, from healthcare to transportation, agriculture to defense, AI models to AI governance.",
@@ -26,39 +26,42 @@
   "dates_mentioned": [
     {
       "date": "2027-01-22",
-      "what": "Deadline for submissions on the draft blueprint",
+      "what": "Deadline for public submissions and feedback on the draft blueprint",
       "quote": "The deadline for submissions is 22 Jan. 2027."
     }
   ],
   "classification": {
-    "item_kind": "consultation",
+    "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 0,
     "significance": 3,
-    "significance_reason": "Sets out a strategic regional blueprint and public consultation for physical AI and industrial robotics governance.",
+    "significance_reason": "The European Commission's strategic blueprint for industrial AI and physical robotics outlines major policy directions and deployment acceleration across key sectors in the EU.",
     "is_consultation": true,
     "closing_date": "2027-01-22",
     "risks": [
-      "5.2",
-      "6.4",
-      "6.5"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": "The deadline for submissions is 22 Jan. 2027."
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "99dbac0528462b1132ead28557b154f567f455b286f6847cfe59d709f15de418",
     "textChars": 9194,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:29:24.571Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:09:53.622Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

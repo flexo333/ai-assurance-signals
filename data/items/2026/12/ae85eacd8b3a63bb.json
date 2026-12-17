@@ -1,0 +1,61 @@
+{
+  "id": "ae85eacd8b3a63bb",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-industry-news/supply-chain/fragmented-supply-chains-are-quietly-capping-what-ai-can-deliver",
+  "title": "Fragmented Supply Chains Are Quietly Capping What AI Can Deliver",
+  "publishedAt": "2026-12-17T00:33:08.972Z",
+  "fetchedAt": "2026-12-17T01:06:34.790Z",
+  "status": "summarised",
+  "headline": "Fragmented Data and Systems Limit Agentic AI Effectiveness in Supply Chains",
+  "summary": "Research from Manhattan Associates indicates that while supply chain leaders trust agentic AI in principle, operational silos and fragmented data significantly limit its practical deployment. Only 18% of surveyed organisations have fully embedded AI across their supply chains, with many citing inadequate data quality and governance as primary barriers. Effective AI adoption is currently constrained by a lack of unified execution environments and clear accountability frameworks.",
+  "why_it_matters": "For organisations seeking to deploy agentic AI, the findings highlight that technical investment alone is insufficient without addressing foundational data governance, transparent decision-making, and clear accountability policies to support AI autonomy.",
+  "quotes": [
+    {
+      "text": "While 95% of respondents say their organizations trust agentic AI to support operational decisions, only 37% allow it to adjust priorities in real time",
+      "supports": "summary"
+    },
+    {
+      "text": "trust, however, remains a friction point depending on strong foundations including: reliable data (44%), clear governance policies and accountability (38%), transparent decision-making (37%) and the ability to override AI decisions (37%).",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides industry-level insights into the operational and governance barriers preventing the effective scaling of agentic AI in complex supply chain environments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "78129b5283ae180a960508dbdb96696e9a9af1544c7e744ac363b3f123f6ad43",
+    "textChars": 4890,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-17T01:16:25.817Z",
+    "attempts": 1
+  }
+}

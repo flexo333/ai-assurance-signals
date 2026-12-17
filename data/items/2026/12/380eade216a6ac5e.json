@@ -11,8 +11,8 @@
   "fetchedAt": "2026-12-03T20:21:46.859Z",
   "status": "summarised",
   "headline": "NSA warns AI discoveries pose significant threat to encryption",
-  "summary": "The US National Security Agency stated that recent discoveries by leading artificial intelligence companies present a significant threat to encryption. However, a subsequent joint statement issued with other US officials indicated that the risk is neither immediate nor widespread.",
-  "why_it_matters": "Cryptographic security vulnerabilities stemming from AI advancements require risk and compliance professionals to monitor evolving technological threats to data protection.",
+  "summary": "The US National Security Agency reported that unspecified discoveries by leading AI companies pose a significant threat to encryption. A subsequent joint statement issued by the NSA and other US officials noted that this risk is not currently immediate and widespread.",
+  "why_it_matters": "Organisations relying on cryptographic security must monitor how frontier AI developments impact encryption standards and long-term data protection strategies.",
   "quotes": [
     {
       "text": "The US National Security Agency said on Wednesday that unspecified discoveries by leading AI companies pose a “significant threat” to encryption",
@@ -27,30 +27,34 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Highlights a strategic security warning from an intelligence agency regarding AI and encryption, but lacks specific operational or regulatory details.",
+    "significance": 3,
+    "significance_reason": "Highlights national security warnings regarding frontier AI capabilities and encryption threats, impacting long-term technical assurance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2"
+      "2.2",
+      "6.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "8cea496e597cc7594ad3e7add8fa7400e2cf3b4807520faa8b5ef78d04848642",
     "textChars": 641,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:28:56.228Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:09:23.139Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

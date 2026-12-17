@@ -9,50 +9,56 @@
   "title": "Notes from the AI Governance Center: Finding the middle road",
   "publishedAt": "2026-12-02T15:51:07.655Z",
   "fetchedAt": "2026-12-03T20:21:47.283Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Evolving AI Governance: Shifting Focus Toward Human-Centric Assurance and Oversight",
+  "summary": "As 2026 concludes, AI governance has shifted from experimental adoption toward more mature, measured implementation strategies. Global discussions are increasingly focused on the necessity of human oversight, with a growing emphasis on independent auditing, risk assessment, and the practical application of technical standards. Policymakers and industry leaders are prioritising human-centric frameworks to ensure AI development remains aligned with societal safety and responsibility.",
+  "why_it_matters": "Organisations must move beyond high-level policy to implement concrete assurance mechanisms, such as independent audits and technical quality management systems, to meet emerging regulatory expectations for high-risk AI systems.",
+  "quotes": [
+    {
+      "text": "The people who purchase, use and govern these systems also have a crucial role to play in shaping how AI evolves in our individual workplaces and society.",
+      "supports": "summary"
+    },
+    {
+      "text": "we discussed the rapidly evolving landscape of AI assurance initiatives ranging from standardized risk assessments to emerging rules for independent auditors.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL",
+      "EU",
+      "US"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides a high-level year-in-review perspective on global AI governance trends, regulatory compliance shifts, and emerging assurance practices.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights the global shift toward operationalising AI assurance and independent auditing, which informs best practices for Australian organisations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.2",
-      "6.5"
-    ]
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    },
-    {
-      "found": true,
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "67ab015283872f035fbbea109d654115e7042cd68bd30f17f2ea3f18596dcd4a",
     "textChars": 6355,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:30:11.155Z",
-    "attempts": 2
+    "analysedAt": "2026-12-17T01:10:17.292Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

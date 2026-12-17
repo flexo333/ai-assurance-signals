@@ -10,16 +10,16 @@
   "publishedAt": "2026-12-01T03:59:16.725Z",
   "fetchedAt": "2026-12-01T09:08:38.301Z",
   "status": "summarised",
-  "headline": "Informatica Expands AWS Collaboration for Governed Enterprise AI Workflows",
-  "summary": "Informatica from Salesforce has announced new integrations across AWS agentic surfaces, embedding headless data governance and automated data pipelines directly into Amazon Bedrock AgentCore, AWS Agent Registry, Kiro, and AWS Quick. The announcements aim to provide trusted, governed data and enterprise context for autonomous agents and enterprise AI workflows. The release includes general availability for several components and preview availability for others.",
-  "why_it_matters": "Autonomous agents require governed, authoritative enterprise data and compliance boundaries to prevent executing high-stakes business logic on inaccurate or unauthorized inputs.",
+  "headline": "Informatica Integrates Data Governance and Pipeline Tools into AWS Agentic Services",
+  "summary": "Informatica has announced new integrations with AWS agentic services, including Amazon Bedrock AgentCore, AWS Agent Registry, Kiro, and AWS Quick. These tools embed headless data management, metadata intelligence, and automated data pipelines directly into AWS workflows. The initiative aims to provide enterprise teams with governed, trusted data and context for autonomous AI agents.",
+  "why_it_matters": "By embedding governance guardrails and data provenance directly into agentic development environments, organisations can mitigate risks associated with autonomous agents executing high-stakes business logic on inaccurate or unauthorised data.",
   "quotes": [
     {
-      "text": "Informatica from Salesforce announced four key innovations across Amazon Web Services (AWS) agentic surfaces at AWS re:Invent.",
+      "text": "these innovations bring headless data management and automated data pipeline creation natively into Amazon Bedrock AgentCore, AWS Agent Registry, Kiro, and AWS Quick",
       "supports": "summary"
     },
     {
-      "text": "Without catalogued assets, authoritative definitions, and governance guardrails, enterprise AI tools face critical operational gaps",
+      "text": "Unverified compliance boundaries where agents cannot confirm whether underlying data is authorised or permitted for a specific user or operational task.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,17 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Vendor product and partnership announcement introducing data governance tools for AWS agentic workflows, without creating new regulatory or legal obligations.",
+    "significance_reason": "The announcement introduces technical controls for data governance in AI agent workflows, though it is primarily a vendor product update.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "63d4169877fed0457fd4843ef3a70982e0dd24f004ba971c30a330a41622e6e9",
     "textChars": 6496,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:10:02.541Z",
-    "attempts": 1
+    "analysedAt": "2026-12-17T01:15:10.864Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }
