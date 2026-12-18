@@ -6,24 +6,29 @@
   },
   "topSignals": [
     {
-      "id": "aa1e34113f080f11",
-      "score": 5.966,
+      "id": "c99c47ebc60e24c2",
+      "score": 6.509,
       "also": [
-        "aa941e9da33f4ff6",
-        "0a002c56f1b0f641"
+        "6a61f8adffed7158",
+        "37e4452e64c861cf",
+        "e9f2fa3f319f02ed"
       ]
     },
     {
-      "id": "c99c47ebc60e24c2",
+      "id": "91592a3f8d77d789",
       "score": 5.66
     },
     {
-      "id": "91592a3f8d77d789",
-      "score": 4.245
+      "id": "041c334af2989036",
+      "score": 4.864
     },
     {
-      "id": "0e9fb0eb84f13acf",
-      "score": 3.474
+      "id": "aa941e9da33f4ff6",
+      "score": 3.184
+    },
+    {
+      "id": "c0744c0257c7293c",
+      "score": 2.976
     }
   ],
   "sections": [
@@ -36,16 +41,20 @@
           "score": 3.39
         },
         {
-          "id": "fdbf46421d727769",
-          "score": 2.77
+          "id": "aa1e34113f080f11",
+          "score": 2.766
         },
         {
           "id": "ea667207df0fb78c",
           "score": 2.125
         },
         {
+          "id": "fdbf46421d727769",
+          "score": 1.847
+        },
+        {
           "id": "f79225b4bdb7d563",
-          "score": 1.942
+          "score": 0.826
         }
       ],
       "more": [],
@@ -58,10 +67,6 @@
         {
           "id": "0a82fe78baeec366",
           "score": 3.845
-        },
-        {
-          "id": "6a61f8adffed7158",
-          "score": 2.563
         }
       ],
       "more": [],
@@ -73,7 +78,7 @@
       "items": [
         {
           "id": "5652d551e33610ad",
-          "score": 2.285
+          "score": 0.971
         }
       ],
       "more": [],
@@ -84,22 +89,23 @@
       "title": "Frontier Labs",
       "items": [
         {
-          "id": "5b69826eead48a96",
-          "score": 2.913
-        },
-        {
-          "id": "952d2516af2e9054",
-          "score": 2.734,
-          "also": [
-            "37e4452e64c861cf",
-            "02e9abf47eaf3fa0",
-            "c0744c0257c7293c",
-            "3ced125dc9f1dc75"
-          ]
+          "id": "55ff14dc4213127d",
+          "score": 2.671
         },
         {
           "id": "55cb0588b3e8436e",
           "score": 2.627
+        },
+        {
+          "id": "952d2516af2e9054",
+          "score": 2.609,
+          "also": [
+            "275b523e8a8aa432"
+          ]
+        },
+        {
+          "id": "0e9fb0eb84f13acf",
+          "score": 2.606
         },
         {
           "id": "6b6709b612e5913e",
@@ -110,29 +116,26 @@
           "score": 1.871
         },
         {
-          "id": "9092d5eb66f29547",
-          "score": 1.809,
-          "also": [
-            "1888274c5a3b0418"
-          ]
-        },
-        {
           "id": "69d4d9d74efa0162",
           "score": 1.726
         },
         {
-          "id": "55ff14dc4213127d",
-          "score": 1.526
+          "id": "43af641572cb998c",
+          "score": 1.474
         }
       ],
       "more": [
         {
-          "id": "43af641572cb998c",
-          "score": 1.474
-        },
-        {
           "id": "a0a44ed09dc9a108",
           "score": 1.413
+        },
+        {
+          "id": "02e9abf47eaf3fa0",
+          "score": 1.405
+        },
+        {
+          "id": "5b69826eead48a96",
+          "score": 1.165
         },
         {
           "id": "b9840fd67063a36a",
@@ -143,34 +146,31 @@
           "score": 0.806
         }
       ],
-      "overflow": 4
+      "overflow": 5
     },
     {
       "id": "financial-services",
       "title": "Financial Services",
       "items": [
         {
+          "id": "9092d5eb66f29547",
+          "score": 2.584
+        },
+        {
           "id": "65b96c238445cded",
-          "score": 3.788,
-          "also": [
-            "bba597e7b67baeb2"
-          ]
+          "score": 2.405
+        },
+        {
+          "id": "d82785593cf73221",
+          "score": 2.14
         },
         {
           "id": "ba4e87c1d8ec3b1b",
           "score": 1.889
         },
         {
-          "id": "275b523e8a8aa432",
-          "score": 0.796
-        },
-        {
-          "id": "d82785593cf73221",
-          "score": 0.713
-        },
-        {
           "id": "c9fdd2dd094f758b",
-          "score": 0.629
+          "score": 0.314
         }
       ],
       "more": [],
@@ -181,69 +181,85 @@
       "title": "News & Commentary",
       "items": [
         {
+          "id": "b683f5a80f025ddb",
+          "score": 2.604,
+          "also": [
+            "1a94810c7d36654d"
+          ]
+        },
+        {
           "id": "f391ddbd91cf7ed3",
-          "score": 2.682
+          "score": 2.384
         },
         {
-          "id": "e0eb19aec7710c8f",
-          "score": 2.425
-        },
-        {
-          "id": "508a540c21e44dcf",
-          "score": 2.269
-        },
-        {
-          "id": "03ce8b7a15798475",
-          "score": 2.174
+          "id": "8f7d1d8e3c1847b0",
+          "score": 2.162
         },
         {
           "id": "d336b8094a4e6a45",
           "score": 2.066
         },
         {
-          "id": "b683f5a80f025ddb",
-          "score": 1.953,
-          "also": [
-            "1a94810c7d36654d"
-          ]
+          "id": "0a002c56f1b0f641",
+          "score": 2.058
         },
         {
           "id": "2468a699668bbfe9",
           "score": 1.952
         },
         {
-          "id": "2d0f7fa837069351",
-          "score": 1.564
+          "id": "03ce8b7a15798475",
+          "score": 1.848
+        },
+        {
+          "id": "026e77283c816a47",
+          "score": 1.76
         }
       ],
       "more": [
         {
-          "id": "db217c9b871dd336",
-          "score": 1.512
+          "id": "e0eb19aec7710c8f",
+          "score": 1.616
         },
         {
-          "id": "8f7d1d8e3c1847b0",
-          "score": 1.442
+          "id": "147bb24011e6a423",
+          "score": 1.59
+        },
+        {
+          "id": "2d0f7fa837069351",
+          "score": 1.564
+        },
+        {
+          "id": "1888274c5a3b0418",
+          "score": 1.507
+        },
+        {
+          "id": "f511750574538024",
+          "score": 1.502
+        },
+        {
+          "id": "76435cddf82655f9",
+          "score": 1.493
         },
         {
           "id": "250efbf87904f833",
           "score": 1.385
         },
         {
-          "id": "fd82a7155ac40f3a",
-          "score": 1.378
-        },
-        {
           "id": "cf6e2fcf7e37a44a",
           "score": 1.374
+        },
+        {
+          "id": "70b7e8ec8f440669",
+          "score": 1.353
         },
         {
           "id": "07a15b7210355805",
           "score": 1.318
         },
         {
-          "id": "13092e908c00b5ee",
-          "score": 1.281
+          "id": "508a540c21e44dcf",
+          "score": 1.286
         },
         {
           "id": "33dc3be4b95034f8",
@@ -254,44 +270,44 @@
           "score": 1.228
         },
         {
-          "id": "147bb24011e6a423",
-          "score": 1.212
-        },
-        {
-          "id": "026e77283c816a47",
-          "score": 1.173
-        },
-        {
-          "id": "e9f2fa3f319f02ed",
-          "score": 1.108
-        },
-        {
-          "id": "b044b38a5098318b",
-          "score": 1.054
+          "id": "fd82a7155ac40f3a",
+          "score": 1.225
         },
         {
           "id": "f9ec69b12e86c3bc",
           "score": 1.009
         },
         {
-          "id": "f511750574538024",
-          "score": 1.001
-        },
-        {
-          "id": "76435cddf82655f9",
-          "score": 0.996
-        },
-        {
-          "id": "ea8a941d5f203972",
-          "score": 0.976
-        },
-        {
           "id": "e1b06c6b65329822",
           "score": 0.917
         },
         {
+          "id": "b044b38a5098318b",
+          "score": 0.903
+        },
+        {
+          "id": "ea8a941d5f203972",
+          "score": 0.867
+        },
+        {
+          "id": "11f051776fa05cb5",
+          "score": 0.865
+        },
+        {
+          "id": "13dfc795bb7bc0e6",
+          "score": 0.863
+        },
+        {
+          "id": "bba597e7b67baeb2",
+          "score": 0.794
+        },
+        {
           "id": "720395cd55a866db",
           "score": 0.791
+        },
+        {
+          "id": "8d35819e9851b10e",
+          "score": 0.79
         },
         {
           "id": "cabef7edb22aaedd",
@@ -306,30 +322,26 @@
           "score": 0.736
         },
         {
-          "id": "70b7e8ec8f440669",
-          "score": 0.676
+          "id": "db217c9b871dd336",
+          "score": 0.734
         },
         {
-          "id": "13dfc795bb7bc0e6",
-          "score": 0.431
+          "id": "3ced125dc9f1dc75",
+          "score": 0.684
         },
         {
-          "id": "8d35819e9851b10e",
-          "score": 0.395
-        },
-        {
-          "id": "11f051776fa05cb5",
-          "score": 0.379
+          "id": "13092e908c00b5ee",
+          "score": 0.56
         }
       ],
-      "overflow": 26
+      "overflow": 29
     }
   ],
   "counts": {
-    "candidates": 71,
-    "stories": 62,
-    "summarised": 65,
-    "headlineOnly": 6
+    "candidates": 72,
+    "stories": 67,
+    "summarised": 70,
+    "headlineOnly": 2
   },
   "publishedAt": "2026-11-13T04:17:00.000Z",
   "backfilled": true

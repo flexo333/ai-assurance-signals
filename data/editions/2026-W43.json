@@ -6,19 +6,19 @@
   },
   "topSignals": [
     {
+      "id": "68266698ff1ee460",
+      "score": 4.46
+    },
+    {
       "id": "0dba035a5e3bd267",
-      "score": 5.66,
+      "score": 4.245,
       "also": [
         "10021f5c7f3c5a30"
       ]
     },
     {
       "id": "a813ae8efe4c8bcc",
-      "score": 4.493
-    },
-    {
-      "id": "68266698ff1ee460",
-      "score": 4.46
+      "score": 3.932
     },
     {
       "id": "9732b2763df5a67a",
@@ -34,6 +34,10 @@
       "id": "regulator-guidance",
       "title": "Regulator Guidance & Enforcement",
       "items": [
+        {
+          "id": "fd99228c6ee8914b",
+          "score": 3.836
+        },
         {
           "id": "78f181f8edee45ab",
           "score": 3.659
@@ -59,12 +63,20 @@
       "title": "Frontier Labs",
       "items": [
         {
+          "id": "8f93170faf71fda6",
+          "score": 2.892
+        },
+        {
           "id": "6172089eff8b6e8a",
           "score": 2.806
         },
         {
-          "id": "fb3a8709085d1d40",
-          "score": 2.566
+          "id": "856c26ca4c2d04bc",
+          "score": 2.738
+        },
+        {
+          "id": "1d7075b06143eaf3",
+          "score": 2.671
         },
         {
           "id": "6a6d13ff206d066f",
@@ -81,20 +93,12 @@
         {
           "id": "0dc73e009fc04960",
           "score": 1.871
-        },
-        {
-          "id": "f9a9e399ecd4c4fa",
-          "score": 1.871
-        },
-        {
-          "id": "856c26ca4c2d04bc",
-          "score": 1.825
         }
       ],
       "more": [
         {
-          "id": "1d7075b06143eaf3",
-          "score": 1.781
+          "id": "f9a9e399ecd4c4fa",
+          "score": 1.871
         },
         {
           "id": "e270f5ba4688033d",
@@ -107,10 +111,6 @@
         {
           "id": "d3ccea06eed40094",
           "score": 1.535
-        },
-        {
-          "id": "8f93170faf71fda6",
-          "score": 1.446
         },
         {
           "id": "de9db6f384cbc788",
@@ -145,15 +145,35 @@
           "score": 0.843
         }
       ],
-      "overflow": 13
+      "overflow": 12
+    },
+    {
+      "id": "international",
+      "title": "International",
+      "items": [
+        {
+          "id": "fb3a8709085d1d40",
+          "score": 2.566
+        }
+      ],
+      "more": [],
+      "overflow": 0
     },
     {
       "id": "financial-services",
       "title": "Financial Services",
       "items": [
         {
+          "id": "554863ac8fc62d03",
+          "score": 3.418
+        },
+        {
           "id": "aa8847d44cbae332",
           "score": 2.579
+        },
+        {
+          "id": "2b1d3d3d155808ba",
+          "score": 2.07
         },
         {
           "id": "d9f9f0b785d7c4a4",
@@ -222,10 +242,10 @@
     }
   ],
   "counts": {
-    "candidates": 43,
-    "stories": 42,
-    "summarised": 36,
-    "headlineOnly": 7
+    "candidates": 46,
+    "stories": 45,
+    "summarised": 40,
+    "headlineOnly": 6
   },
   "publishedAt": "2026-10-23T04:17:00.000Z",
   "backfilled": true

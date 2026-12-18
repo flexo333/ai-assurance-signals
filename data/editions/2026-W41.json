@@ -6,19 +6,19 @@
   },
   "topSignals": [
     {
-      "id": "e130f376e5e81711",
+      "id": "8f10e178b668b3f2",
+      "score": 4.291
+    },
+    {
+      "id": "addd5005e18bb8d9",
       "score": 4.291,
       "also": [
-        "addd5005e18bb8d9"
+        "e130f376e5e81711"
       ]
     },
     {
       "id": "ebb413cc5359756b",
       "score": 3.97
-    },
-    {
-      "id": "dd18a761f9db1395",
-      "score": 3.234
     },
     {
       "id": "3e323611542e427a",
@@ -35,8 +35,28 @@
       "title": "Standards & Frameworks",
       "items": [
         {
+          "id": "dd18a761f9db1395",
+          "score": 3.234
+        },
+        {
+          "id": "48e7c9ead6fa5a86",
+          "score": 3.218
+        },
+        {
+          "id": "72163d06070a07b7",
+          "score": 3.218
+        },
+        {
+          "id": "bb18fedf1f454e94",
+          "score": 3.218
+        },
+        {
+          "id": "c07393fb53c66e4c",
+          "score": 2.136
+        },
+        {
           "id": "8bd226af1d8a54c8",
-          "score": 2.688
+          "score": 1.344
         }
       ],
       "more": [],
@@ -51,12 +71,12 @@
           "score": 3.218
         },
         {
-          "id": "bb18fedf1f454e94",
-          "score": 3.218
-        },
-        {
           "id": "ad9f073b4701b9e8",
           "score": 2.949
+        },
+        {
+          "id": "d0113c0cdfc861ac",
+          "score": 2.806
         },
         {
           "id": "d9e485b409fe8517",
@@ -67,26 +87,26 @@
           "score": 2.806
         },
         {
-          "id": "6f131bbed5e7925d",
-          "score": 2.606
+          "id": "dedfd77a2ec2f331",
+          "score": 2.542
         },
         {
           "id": "d2b5b29b4c815525",
           "score": 2.495
         },
         {
-          "id": "48e7c9ead6fa5a86",
-          "score": 2.146
+          "id": "2896758265cec81d",
+          "score": 2.002
         }
       ],
       "more": [
         {
-          "id": "2896758265cec81d",
-          "score": 2.002
-        },
-        {
           "id": "45d6a2b79938283a",
           "score": 1.918
+        },
+        {
+          "id": "fd0dc27ca8ea6554",
+          "score": 1.871
         },
         {
           "id": "00427e47df5ef306",
@@ -101,20 +121,12 @@
           "score": 1.684
         },
         {
-          "id": "8f10e178b668b3f2",
-          "score": 1.609
+          "id": "6f131bbed5e7925d",
+          "score": 1.563
         },
         {
           "id": "c38af6e5cae43e23",
           "score": 1.437
-        },
-        {
-          "id": "72163d06070a07b7",
-          "score": 1.287
-        },
-        {
-          "id": "dedfd77a2ec2f331",
-          "score": 1.271
         },
         {
           "id": "661f64ddb5f472a2",
@@ -133,19 +145,7 @@
           "score": 0.988
         }
       ],
-      "overflow": 13
-    },
-    {
-      "id": "international",
-      "title": "International",
-      "items": [
-        {
-          "id": "c07393fb53c66e4c",
-          "score": 0.908
-        }
-      ],
-      "more": [],
-      "overflow": 0
+      "overflow": 11
     },
     {
       "id": "financial-services",
@@ -153,7 +153,7 @@
       "items": [
         {
           "id": "b3797f8729770c47",
-          "score": 0.948
+          "score": 2.23
         }
       ],
       "more": [],
@@ -202,6 +202,10 @@
           "score": 1.738
         },
         {
+          "id": "fbcaa9f1941ef308",
+          "score": 1.506
+        },
+        {
           "id": "b6e99bb037b7c55d",
           "score": 1.496
         },
@@ -228,10 +232,6 @@
         {
           "id": "9225a046f9a6f252",
           "score": 1.008
-        },
-        {
-          "id": "fbcaa9f1941ef308",
-          "score": 1.004
         },
         {
           "id": "6e007bde67a99933",
@@ -338,10 +338,10 @@
     }
   ],
   "counts": {
-    "candidates": 72,
-    "stories": 71,
-    "summarised": 67,
-    "headlineOnly": 5
+    "candidates": 74,
+    "stories": 73,
+    "summarised": 72,
+    "headlineOnly": 2
   },
   "publishedAt": "2026-10-09T04:17:00.000Z",
   "backfilled": true

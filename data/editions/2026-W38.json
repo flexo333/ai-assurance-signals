@@ -40,6 +40,14 @@
           "score": 2.766
         },
         {
+          "id": "7d2872733a614740",
+          "score": 1.814
+        },
+        {
+          "id": "968c32634dc2a1cb",
+          "score": 1.613
+        },
+        {
           "id": "4aeb82da9975e2f5",
           "score": 1.437
         },
@@ -48,12 +56,15 @@
           "score": 1.419
         },
         {
-          "id": "192794312f979cbd",
-          "score": 1.123
+          "id": "eba96cdd2cacda43",
+          "score": 1.403
         },
         {
           "id": "6aae488b1bb65e59",
-          "score": 1.053
+          "score": 1.106,
+          "also": [
+            "192794312f979cbd"
+          ]
         }
       ],
       "more": [],
@@ -64,8 +75,16 @@
       "title": "Financial Services",
       "items": [
         {
+          "id": "2be9332dd2c855e5",
+          "score": 2.525
+        },
+        {
+          "id": "621a262616fe5064",
+          "score": 2.084
+        },
+        {
           "id": "80a56e7e049af0a0",
-          "score": 2.745
+          "score": 1.83
         },
         {
           "id": "9b9faaf84978c7d7",
@@ -93,10 +112,10 @@
     }
   ],
   "counts": {
-    "candidates": 13,
-    "stories": 13,
-    "summarised": 13,
-    "headlineOnly": 0
+    "candidates": 18,
+    "stories": 17,
+    "summarised": 17,
+    "headlineOnly": 1
   },
   "publishedAt": "2026-09-18T04:17:00.000Z",
   "backfilled": true

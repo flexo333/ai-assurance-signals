@@ -6,16 +6,24 @@
   },
   "topSignals": [
     {
+      "id": "0d57384f88e6abd8",
+      "score": 4.245
+    },
+    {
       "id": "94ee28b93f9d2d83",
       "score": 4.129
+    },
+    {
+      "id": "b79f3ae1e52917df",
+      "score": 3.742
     },
     {
       "id": "a8b8c31de898145e",
       "score": 3.613
     },
     {
-      "id": "44931fce3cc2685b",
-      "score": 3.155
+      "id": "b76b11a1199f73b7",
+      "score": 3.576
     }
   ],
   "sections": [
@@ -23,10 +31,6 @@
       "id": "public-sector",
       "title": "Public Sector AI",
       "items": [
-        {
-          "id": "0d57384f88e6abd8",
-          "score": 2.83
-        },
         {
           "id": "33d55eca06eedf61",
           "score": 2.051
@@ -40,8 +44,8 @@
       "title": "Standards & Frameworks",
       "items": [
         {
-          "id": "0a03fec6cb309e0f",
-          "score": 2.103
+          "id": "44931fce3cc2685b",
+          "score": 3.155
         }
       ],
       "more": [],
@@ -51,6 +55,10 @@
       "id": "frontier-labs",
       "title": "Frontier Labs",
       "items": [
+        {
+          "id": "1dc99b611b2499a3",
+          "score": 3.53
+        },
         {
           "id": "7a1cd32307fdcbaa",
           "score": 2.949
@@ -68,19 +76,15 @@
           "score": 2.919
         },
         {
-          "id": "b79f3ae1e52917df",
-          "score": 2.806
-        },
-        {
           "id": "762a2da9be9c9b01",
           "score": 2.671
         },
         {
-          "id": "4e31b829ae688591",
-          "score": 2.627
+          "id": "bd039d8a938bf0d2",
+          "score": 2.419
         },
         {
-          "id": "bd039d8a938bf0d2",
+          "id": "e80312ced00a18ef",
           "score": 2.419
         }
       ],
@@ -121,12 +125,12 @@
           "score": 1.41
         },
         {
-          "id": "1dc99b611b2499a3",
-          "score": 1.324
-        },
-        {
           "id": "370d8453b070a7bf",
           "score": 1.151
+        },
+        {
+          "id": "4e31b829ae688591",
+          "score": 1.051
         },
         {
           "id": "a6470fd3972ef917",
@@ -136,16 +140,31 @@
       "overflow": 11
     },
     {
+      "id": "international",
+      "title": "International",
+      "items": [
+        {
+          "id": "0a03fec6cb309e0f",
+          "score": 3.313,
+          "also": [
+            "d1ebfbbdc7d04484"
+          ]
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
+    {
       "id": "financial-services",
       "title": "Financial Services",
       "items": [
         {
-          "id": "b6756c0a180ee554",
-          "score": 2.949
+          "id": "42a9ef36a983152f",
+          "score": 3.19
         },
         {
-          "id": "b76b11a1199f73b7",
-          "score": 2.682
+          "id": "b6756c0a180ee554",
+          "score": 2.949
         },
         {
           "id": "e9e144fc152f3259",
@@ -158,10 +177,6 @@
         {
           "id": "29e14a4f14e8fa23",
           "score": 2.04
-        },
-        {
-          "id": "42a9ef36a983152f",
-          "score": 2.034
         }
       ],
       "more": [],
@@ -180,24 +195,20 @@
           "score": 1.727
         },
         {
-          "id": "d1ebfbbdc7d04484",
-          "score": 1.21
+          "id": "8a5782794e681e7c",
+          "score": 1.654
+        },
+        {
+          "id": "fc632625f8c37fb1",
+          "score": 1.248
         },
         {
           "id": "ab3d64682edb2c10",
           "score": 1.112
         },
         {
-          "id": "8a5782794e681e7c",
-          "score": 1.102
-        },
-        {
           "id": "fa6497a3d6a462a5",
           "score": 0.898
-        },
-        {
-          "id": "fc632625f8c37fb1",
-          "score": 0.53
         }
       ],
       "more": [],
@@ -205,10 +216,10 @@
     }
   ],
   "counts": {
-    "candidates": 39,
+    "candidates": 40,
     "stories": 38,
-    "summarised": 37,
-    "headlineOnly": 2
+    "summarised": 39,
+    "headlineOnly": 1
   },
   "publishedAt": "2026-10-16T04:17:00.000Z",
   "backfilled": true

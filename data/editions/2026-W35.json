@@ -14,8 +14,12 @@
       ]
     },
     {
-      "id": "44241c5990465815",
-      "score": 4.04
+      "id": "be193ed3131be338",
+      "score": 5.387
+    },
+    {
+      "id": "34e62ff4c7cf4def",
+      "score": 4.451
     },
     {
       "id": "d2793eebd3575dd3",
@@ -23,6 +27,18 @@
     }
   ],
   "sections": [
+    {
+      "id": "regulator-guidance",
+      "title": "Regulator Guidance & Enforcement",
+      "items": [
+        {
+          "id": "44241c5990465815",
+          "score": 4.04
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
     {
       "id": "public-sector",
       "title": "Public Sector AI",
@@ -64,8 +80,16 @@
           "score": 2.883
         },
         {
+          "id": "4fc8c1a37b886671",
+          "score": 2.806
+        },
+        {
           "id": "0d630511641b1c25",
           "score": 2.671
+        },
+        {
+          "id": "62003111f3b592c5",
+          "score": 2.542
         },
         {
           "id": "4d6cfd56d2070fee",
@@ -74,6 +98,15 @@
         {
           "id": "b986aec5588ee129",
           "score": 2.502
+        }
+      ],
+      "more": [
+        {
+          "id": "fa2791fbc9af008f",
+          "score": 1.909,
+          "also": [
+            "179d0e954e35573b"
+          ]
         },
         {
           "id": "d3faffdf2e166768",
@@ -82,15 +115,30 @@
         {
           "id": "76900827bd8bbfff",
           "score": 1.221
-        }
-      ],
-      "more": [
+        },
+        {
+          "id": "51cfe3db04ed0bd3",
+          "score": 1.032
+        },
+        {
+          "id": "fe23f369e01db08d",
+          "score": 0.888,
+          "also": [
+            "cb1db0d5c74b6e9e",
+            "1264ce635e84d86a",
+            "27efb8f9f5abc6ef"
+          ]
+        },
         {
           "id": "cb7928ba1a13a260",
           "score": 0.714
+        },
+        {
+          "id": "33eae878317d27dc",
+          "score": 0.508
         }
       ],
-      "overflow": 1
+      "overflow": 7
     },
     {
       "id": "international",
@@ -117,8 +165,8 @@
       "title": "Financial Services",
       "items": [
         {
-          "id": "27efb8f9f5abc6ef",
-          "score": 3.238
+          "id": "76c95cd852987031",
+          "score": 1.781
         },
         {
           "id": "f17ddcb9e9d522df",
@@ -130,10 +178,10 @@
     }
   ],
   "counts": {
-    "candidates": 21,
-    "stories": 19,
-    "summarised": 21,
-    "headlineOnly": 0
+    "candidates": 33,
+    "stories": 27,
+    "summarised": 32,
+    "headlineOnly": 1
   },
   "publishedAt": "2026-08-28T04:17:00.000Z",
   "backfilled": true

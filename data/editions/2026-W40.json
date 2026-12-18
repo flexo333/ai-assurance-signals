@@ -6,6 +6,17 @@
   },
   "topSignals": [
     {
+      "id": "94a519324b35e34e",
+      "score": 5.943,
+      "also": [
+        "ce627beaf32114aa"
+      ]
+    },
+    {
+      "id": "d89caa335f0a76de",
+      "score": 5.677
+    },
+    {
       "id": "50d71cd52400f551",
       "score": 5.391
     },
@@ -14,15 +25,11 @@
       "score": 5.387
     },
     {
-      "id": "94a519324b35e34e",
-      "score": 4.457,
+      "id": "ae05aec856e89806",
+      "score": 3.929,
       "also": [
-        "ce627beaf32114aa"
+        "882596cbc7639eb4"
       ]
-    },
-    {
-      "id": "b8dca6a4a0b02302",
-      "score": 3.389
     }
   ],
   "sections": [
@@ -31,8 +38,20 @@
       "title": "Frontier Labs",
       "items": [
         {
+          "id": "e42d79ea1880a3e9",
+          "score": 3.903
+        },
+        {
           "id": "b49099cde7e97e60",
-          "score": 2.783
+          "score": 3.711
+        },
+        {
+          "id": "b8dca6a4a0b02302",
+          "score": 3.389
+        },
+        {
+          "id": "21f85b0570183a20",
+          "score": 2.889
         },
         {
           "id": "08aa8115cb5d9c89",
@@ -49,7 +68,9 @@
         {
           "id": "4bfafb7a8adfa414",
           "score": 1.871
-        },
+        }
+      ],
+      "more": [
         {
           "id": "faa95c3d6b8fc5b7",
           "score": 1.781
@@ -57,16 +78,6 @@
         {
           "id": "e7ff49d5cb834835",
           "score": 1.695
-        },
-        {
-          "id": "21f85b0570183a20",
-          "score": 1.637
-        }
-      ],
-      "more": [
-        {
-          "id": "ee4dc087c2001832",
-          "score": 1.429
         },
         {
           "id": "d6b9f5e651b1891e",
@@ -77,6 +88,10 @@
           "score": 1.017
         },
         {
+          "id": "ee4dc087c2001832",
+          "score": 0.833
+        },
+        {
           "id": "0adf5bb2a473897d",
           "score": 0.701
         },
@@ -85,34 +100,27 @@
           "score": 0.195
         }
       ],
-      "overflow": 5
+      "overflow": 7
     },
     {
       "id": "financial-services",
       "title": "Financial Services",
       "items": [
         {
+          "id": "c6743b05c240b408",
+          "score": 3.359
+        },
+        {
           "id": "f2578dc311c022f9",
           "score": 3.19
         },
         {
-          "id": "ae05aec856e89806",
-          "score": 2.946,
-          "also": [
-            "882596cbc7639eb4"
-          ]
-        },
-        {
-          "id": "c6743b05c240b408",
-          "score": 2.239
+          "id": "b79d22df6b0123ab",
+          "score": 2.528
         },
         {
           "id": "690f93d6f75bdf27",
           "score": 2.122
-        },
-        {
-          "id": "b79d22df6b0123ab",
-          "score": 1.348
         },
         {
           "id": "0b43a77d03c5d2d9",
@@ -155,15 +163,19 @@
           "score": 1.306
         },
         {
-          "id": "f69945118e699f4c",
-          "score": 1.293
+          "id": "653d51b284e67ca2",
+          "score": 1.296
         },
         {
-          "id": "7fd5f1752fb3a6a3",
-          "score": 1.157
+          "id": "f69945118e699f4c",
+          "score": 1.293
         }
       ],
       "more": [
+        {
+          "id": "7fd5f1752fb3a6a3",
+          "score": 1.157
+        },
         {
           "id": "63bd80bcba2d8f59",
           "score": 1.109,
@@ -172,25 +184,25 @@
           ]
         },
         {
+          "id": "960c2e247313967e",
+          "score": 1.099
+        },
+        {
           "id": "f1c7a3bf8e271a75",
           "score": 0.876
         },
         {
           "id": "6611c0bbb29138a7",
           "score": 0.681
-        },
-        {
-          "id": "960c2e247313967e",
-          "score": 0.549
         }
       ],
-      "overflow": 4
+      "overflow": 5
     }
   ],
   "counts": {
-    "candidates": 39,
-    "stories": 36,
-    "summarised": 37,
+    "candidates": 42,
+    "stories": 39,
+    "summarised": 40,
     "headlineOnly": 2
   },
   "publishedAt": "2026-10-02T04:17:00.000Z",

@@ -11,33 +11,45 @@
     },
     {
       "id": "085402a1bddf51fb",
-      "score": 3.888
+      "score": 3.402
     },
     {
-      "id": "a1e3cfc4539f0322",
-      "score": 3.888
+      "id": "9adb0a1e57f4a143",
+      "score": 3.402
     }
   ],
   "sections": [
+    {
+      "id": "policy-legislation",
+      "title": "Australian Policy & Legislation",
+      "items": [
+        {
+          "id": "3c46e9ed83a7c809",
+          "score": 0.814
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
     {
       "id": "standards-frameworks",
       "title": "Standards & Frameworks",
       "items": [
         {
+          "id": "a1e3cfc4539f0322",
+          "score": 3.402
+        },
+        {
           "id": "a65123ee281d2118",
-          "score": 3.887
+          "score": 3.401
         },
         {
           "id": "ead75bead5aece1a",
-          "score": 3.304
+          "score": 2.891
         },
         {
           "id": "e804e65e5897e5d1",
           "score": 2.825
-        },
-        {
-          "id": "6795916e20999ed0",
-          "score": 1.943
         }
       ],
       "more": [],
@@ -54,6 +66,10 @@
         {
           "id": "10538c022345675d",
           "score": 2.822
+        },
+        {
+          "id": "d1b1ae3ebcfcedeb",
+          "score": 2.806
         },
         {
           "id": "1043d9fe80283e6f",
@@ -74,16 +90,12 @@
         {
           "id": "08ffdb24bebd9aa2",
           "score": 2.48
-        },
-        {
-          "id": "347b65ce144a221e",
-          "score": 2.327
         }
       ],
       "more": [
         {
-          "id": "d1b1ae3ebcfcedeb",
-          "score": 1.871
+          "id": "347b65ce144a221e",
+          "score": 2.327
         },
         {
           "id": "4e56c7312349a760",
@@ -124,12 +136,8 @@
       "title": "International",
       "items": [
         {
-          "id": "9adb0a1e57f4a143",
-          "score": 3.887
-        },
-        {
           "id": "edf416eede6ebeb9",
-          "score": 3.887
+          "score": 3.401
         },
         {
           "id": "a759b2511d42d0a8",
@@ -144,8 +152,20 @@
       "title": "Financial Services",
       "items": [
         {
+          "id": "6795916e20999ed0",
+          "score": 3.401
+        },
+        {
+          "id": "90ed5eb6e9ae92ad",
+          "score": 3.288
+        },
+        {
           "id": "c1cb0d9ae09d9e88",
           "score": 3.268
+        },
+        {
+          "id": "48a21f3ecb9e60ea",
+          "score": 1.078
         },
         {
           "id": "d2871d486c61275a",
@@ -157,10 +177,10 @@
     }
   ],
   "counts": {
-    "candidates": 29,
-    "stories": 28,
-    "summarised": 27,
-    "headlineOnly": 2
+    "candidates": 32,
+    "stories": 31,
+    "summarised": 31,
+    "headlineOnly": 1
   },
   "publishedAt": "2026-09-25T04:17:00.000Z",
   "backfilled": true

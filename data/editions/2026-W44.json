@@ -7,9 +7,9 @@
   "topSignals": [
     {
       "id": "163303348ed14c45",
-      "score": 4.882,
+      "score": 6.509,
       "also": [
-        "4c24cadf949630ab",
+        "3e14679f39d2e950",
         "78b2c02956ae3f1f",
         "d520becff781c127",
         "b851118fad31e7b7"
@@ -17,18 +17,37 @@
     },
     {
       "id": "4622f166eb47cd21",
-      "score": 3.659
+      "score": 4.879
+    },
+    {
+      "id": "4c24cadf949630ab",
+      "score": 4.569,
+      "also": [
+        "251a30fffad22960"
+      ]
     },
     {
       "id": "03917b725ddac2a4",
       "score": 3.389
     },
     {
-      "id": "9ca31dd5380ae224",
-      "score": 2.016
+      "id": "7bb9e6c78819ef44",
+      "score": 2.733
     }
   ],
   "sections": [
+    {
+      "id": "standards-frameworks",
+      "title": "Standards & Frameworks",
+      "items": [
+        {
+          "id": "8b9213589a40c0fa",
+          "score": 1.831
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
     {
       "id": "frontier-labs",
       "title": "Frontier Labs",
@@ -36,10 +55,6 @@
         {
           "id": "9349f418e7bc7ab4",
           "score": 2.907
-        },
-        {
-          "id": "5a25565ab71a8d06",
-          "score": 2.877
         },
         {
           "id": "0f01adb2acab0a67",
@@ -64,17 +79,13 @@
         {
           "id": "ee4c22366ef7e7ab",
           "score": 1.851
-        }
-      ],
-      "more": [
-        {
-          "id": "3e32bae570ff21ee",
-          "score": 1.844
         },
         {
           "id": "e960e8891f7d7ad8",
           "score": 1.752
-        },
+        }
+      ],
+      "more": [
         {
           "id": "574dbaf7fc8731e4",
           "score": 1.671
@@ -93,6 +104,10 @@
           "also": [
             "fb1e5df798dfaef7"
           ]
+        },
+        {
+          "id": "3e32bae570ff21ee",
+          "score": 1.106
         },
         {
           "id": "c44dc9ed271ff418",
@@ -122,15 +137,27 @@
           ]
         }
       ],
-      "overflow": 12
+      "overflow": 11
+    },
+    {
+      "id": "international",
+      "title": "International",
+      "items": [
+        {
+          "id": "350eff920b94a816",
+          "score": 2.27
+        }
+      ],
+      "more": [],
+      "overflow": 0
     },
     {
       "id": "financial-services",
       "title": "Financial Services",
       "items": [
         {
-          "id": "251a30fffad22960",
-          "score": 3.023
+          "id": "c62874d85569bdf9",
+          "score": 3.092
         },
         {
           "id": "1e3ebf94e41ebe19",
@@ -141,8 +168,11 @@
           "score": 1.32
         },
         {
-          "id": "94aa8e67585b1dbe",
-          "score": 0.903
+          "id": "5a25565ab71a8d06",
+          "score": 1.209,
+          "also": [
+            "94aa8e67585b1dbe"
+          ]
         }
       ],
       "more": [],
@@ -165,8 +195,8 @@
           "score": 2.054
         },
         {
-          "id": "7bb9e6c78819ef44",
-          "score": 2.05
+          "id": "9ca31dd5380ae224",
+          "score": 2.016
         },
         {
           "id": "1f82c819154eacf8",
@@ -181,11 +211,15 @@
           "score": 1.695
         },
         {
-          "id": "30c9d1d97171a0b6",
-          "score": 1.662
+          "id": "4dfa7745f92e6211",
+          "score": 1.663
         }
       ],
       "more": [
+        {
+          "id": "30c9d1d97171a0b6",
+          "score": 1.662
+        },
         {
           "id": "c90cfa25969bf4a3",
           "score": 1.504
@@ -203,8 +237,8 @@
           "score": 1.175
         },
         {
-          "id": "4dfa7745f92e6211",
-          "score": 1.109
+          "id": "21cefd7fe96f411d",
+          "score": 1.097
         },
         {
           "id": "d2f17c8623b90525",
@@ -229,20 +263,16 @@
         {
           "id": "0ab03cef6c8354a2",
           "score": 0.832
-        },
-        {
-          "id": "21cefd7fe96f411d",
-          "score": 0.549
         }
       ],
       "overflow": 12
     }
   ],
   "counts": {
-    "candidates": 54,
-    "stories": 48,
-    "summarised": 52,
-    "headlineOnly": 2
+    "candidates": 58,
+    "stories": 50,
+    "summarised": 57,
+    "headlineOnly": 1
   },
   "publishedAt": "2026-10-30T04:17:00.000Z",
   "backfilled": true

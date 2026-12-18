@@ -7,15 +7,15 @@
   "topSignals": [
     {
       "id": "c097852cfe777a99",
-      "score": 5.425
+      "score": 6.782
+    },
+    {
+      "id": "a7c183de5112de47",
+      "score": 3.658
     },
     {
       "id": "8b9a61488ff4bf89",
       "score": 3.561
-    },
-    {
-      "id": "56bfec926244076b",
-      "score": 2.738
     }
   ],
   "sections": [
@@ -23,6 +23,10 @@
       "id": "standards-frameworks",
       "title": "Standards & Frameworks",
       "items": [
+        {
+          "id": "7403c2fe64159d16",
+          "score": 2.581
+        },
         {
           "id": "e9c838cb4f3e07ef",
           "score": 2.264
@@ -36,44 +40,109 @@
       "title": "Frontier Labs",
       "items": [
         {
+          "id": "3802aa15c4b6ae22",
+          "score": 2.847
+        },
+        {
+          "id": "3eb3e9557eb7038e",
+          "score": 2.766
+        },
+        {
+          "id": "56bfec926244076b",
+          "score": 2.738
+        },
+        {
+          "id": "a00fc889a2dd293b",
+          "score": 2.611
+        },
+        {
           "id": "ebfec635e6eb6345",
           "score": 2.405
         },
         {
+          "id": "3784d7aba9718af9",
+          "score": 2.34
+        },
+        {
+          "id": "7948c39493cbd65e",
+          "score": 1.726
+        },
+        {
+          "id": "2c827cba158d2f26",
+          "score": 1.297
+        }
+      ],
+      "more": [
+        {
           "id": "6a886414536a09e3",
           "score": 1.158
+        },
+        {
+          "id": "333ccaae81484d3a",
+          "score": 1.093
         },
         {
           "id": "825546b9e9e150a7",
           "score": 1.047
         },
         {
+          "id": "1dcea8b0f8acab14",
+          "score": 1.041
+        },
+        {
+          "id": "e0f75446731d598c",
+          "score": 0.997
+        },
+        {
           "id": "4d11ed62a144a3f4",
           "score": 0.869
-        }
-      ],
-      "more": [],
-      "overflow": 0
-    },
-    {
-      "id": "international",
-      "title": "International",
-      "items": [
+        },
         {
-          "id": "7403c2fe64159d16",
-          "score": 1.721
+          "id": "b32e9b8471353987",
+          "score": 0.561
+        },
+        {
+          "id": "b8a75fb67d817922",
+          "score": 0.561
         }
       ],
-      "more": [],
-      "overflow": 0
+      "overflow": 8
     },
     {
       "id": "financial-services",
       "title": "Financial Services",
       "items": [
         {
+          "id": "aea7bc5cbd1fb834",
+          "score": 3.333
+        },
+        {
+          "id": "dc81acf22b258bd0",
+          "score": 2.581
+        },
+        {
+          "id": "a1b72811dd254b50",
+          "score": 1.695
+        },
+        {
           "id": "2947b34346514aae",
-          "score": 1.312
+          "score": 1.148
+        },
+        {
+          "id": "0bb946f0c4215389",
+          "score": 1.139
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
+    {
+      "id": "news-commentary",
+      "title": "News & Commentary",
+      "items": [
+        {
+          "id": "c9f2536b5f6d840d",
+          "score": 1.364
         }
       ],
       "more": [],
@@ -81,10 +150,10 @@
     }
   ],
   "counts": {
-    "candidates": 10,
-    "stories": 10,
-    "summarised": 10,
-    "headlineOnly": 0
+    "candidates": 27,
+    "stories": 27,
+    "summarised": 22,
+    "headlineOnly": 5
   },
   "publishedAt": "2026-09-11T04:17:00.000Z",
   "backfilled": true

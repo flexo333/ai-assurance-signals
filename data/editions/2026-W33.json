@@ -6,30 +6,62 @@
   },
   "topSignals": [
     {
+      "id": "f38d27922a74f31f",
+      "score": 4.101
+    },
+    {
       "id": "7c06bf54140fc9c9",
       "score": 2.949
     },
     {
-      "id": "15b65d0b9baa732c",
-      "score": 2.379
+      "id": "e66cc71d0943fe40",
+      "score": 2.87
     },
     {
-      "id": "c26c8d5a4e90c678",
-      "score": 1.833
+      "id": "93068a376d059929",
+      "score": 2.716
     }
   ],
   "sections": [
+    {
+      "id": "standards-frameworks",
+      "title": "Standards & Frameworks",
+      "items": [
+        {
+          "id": "15b65d0b9baa732c",
+          "score": 2.379
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
     {
       "id": "frontier-labs",
       "title": "Frontier Labs",
       "items": [
         {
+          "id": "c26c8d5a4e90c678",
+          "score": 1.833
+        },
+        {
+          "id": "e063daae6225e156",
+          "score": 1.803
+        },
+        {
           "id": "98513b0db9bd724e",
+          "score": 1.781
+        },
+        {
+          "id": "9bafa93fe08b847d",
           "score": 1.781
         },
         {
           "id": "d181d3a449209c34",
           "score": 1.403
+        },
+        {
+          "id": "b19ec562c455e753",
+          "score": 1.186
         },
         {
           "id": "d8531b3bebbaf664",
@@ -40,14 +72,51 @@
           "score": 1.042
         }
       ],
+      "more": [
+        {
+          "id": "5d3aff0aba5d0b8a",
+          "score": 1.038
+        },
+        {
+          "id": "081601c279be28d3",
+          "score": 0.988
+        },
+        {
+          "id": "29b0e61ec6cd1ed3",
+          "score": 0.988
+        }
+      ],
+      "overflow": 3
+    },
+    {
+      "id": "financial-services",
+      "title": "Financial Services",
+      "items": [
+        {
+          "id": "5367cc95a8fd9817",
+          "score": 2.505
+        },
+        {
+          "id": "95f74aeac90a93bb",
+          "score": 2.48
+        },
+        {
+          "id": "65c2096ca9099670",
+          "score": 2.407
+        },
+        {
+          "id": "c0986f6628d189a1",
+          "score": 1.146
+        }
+      ],
       "more": [],
       "overflow": 0
     }
   ],
   "counts": {
-    "candidates": 7,
-    "stories": 7,
-    "summarised": 6,
+    "candidates": 20,
+    "stories": 20,
+    "summarised": 19,
     "headlineOnly": 1
   },
   "publishedAt": "2026-08-14T04:17:00.000Z",
