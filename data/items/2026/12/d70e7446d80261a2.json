@@ -1,0 +1,60 @@
+{
+  "id": "d70e7446d80261a2",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420",
+  "title": "AI is changing the cybersecurity threats facing Canada. Is the country ready?",
+  "publishedAt": "2026-12-18T16:19:50.000Z",
+  "fetchedAt": "2026-12-18T23:07:05.792Z",
+  "status": "summarised",
+  "headline": "Canada's Cyber Resilience Action Plan Responds to AI Threats",
+  "summary": "The Canadian federal government has published an Action Plan to Strengthen Canadian Cyber Resilience alongside a public checklist for digital disruptions. This response is prompted by artificial intelligence making cyberattacks faster, easier, and cheaper, with autonomous AI agents threatening to outpace traditional defences in critical infrastructure sectors.",
+  "why_it_matters": "As AI increases the severity of cyberattacks, organisations can no longer treat cybersecurity as an afterthought or an avoidable cost, necessitating urgent investment and institutional preparedness.",
+  "quotes": [
+    {
+      "text": "The federal government’s National Cyber Threat Assessment warns that increasingly autonomous AI agents could allow attackers to conduct operations at a scale and speed that outpaces traditional defensive responses.",
+      "supports": "summary"
+    },
+    {
+      "text": "But as AI is making cyberattacks more severe, organizations can no longer afford to put off those investments.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines a national government cyber resilience policy addressing AI-driven cyber threats across critical infrastructure, including the financial sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ccc05c5a235147bfdcba8d4b3e9ce7de2487f3c8591272f2314427509b2c5cc6",
+    "textChars": 6925,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:14.234Z",
+    "attempts": 2
+  }
+}

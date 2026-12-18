@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-19T12:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:55.582Z",
   "status": "summarised",
-  "headline": "OpenAI releases new models and evaluations for low-resource languages",
-  "summary": "OpenAI has introduced new model capabilities and evaluation benchmarks targeting low-resource programming languages like COBOL, Fortran, and Visual Basic. The company developed MultiLangBench and a COBOL migration evaluation to measure progress in building software and preserving existing behavior. Their latest models demonstrate substantial accuracy improvements and cost reductions across these benchmarks.",
-  "why_it_matters": "While improved models and benchmarks assist organisations in maintaining and modernizing legacy critical infrastructure, applying automated code migration to production software still requires expert human review.",
+  "headline": "OpenAI releases evaluations for coding in low-resource languages",
+  "summary": "OpenAI has introduced two new evaluations, MultiLangBench and a COBOL migration evaluation, to test model capabilities in maintaining and modernizing software written in low-resource programming languages like COBOL, Fortran, and Visual Basic. The company's newer models, including GPT-6 Astra and GPT-6.1 Sol, showed significant performance gains on these benchmarks compared to older versions. OpenAI also released the MultiLangBench evaluation setup and test suite on GitHub for developer inspection.",
+  "why_it_matters": "While improved model accuracy on legacy codebases helps organizations maintain critical infrastructure, applying AI-generated code migration to production software still requires expert review and rigorous testing against business rules.",
   "quotes": [
     {
-      "text": "Our latest model advances bring stronger capabilities for building and migrating software in low-resource programming languages such as COBOL, Fortran, and Visual Basic.",
+      "text": "To measure progress, we developed two evaluations. MultiLangBench tests whether a model can build a SQLite-compatible database engine from scratch across 20 different programming languages. Our COBOL migration evaluation tests whether a model can migrate existing programs to another language while preserving their behavior.",
       "supports": "summary"
     },
     {
@@ -27,14 +27,17 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Releases new developer models and evaluation benchmarks for legacy programming languages, offering performance and cost data but no direct regulatory change.",
+    "significance_reason": "Releases new evaluation benchmarks and model capability metrics for legacy programming languages, relevant to technical assurance and engineering risk management.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "44d3e18a1e3ec1f4f9f1d937848b341db58d1f803b2e88e05e0c80b056894ada",
-    "textChars": 6803,
+    "promptVersion": 5,
+    "sourceSha256": "ed4b61cb88b4d8297c3b76151b022a62c3b724a1ad776632cabe6a72ca374994",
+    "textChars": 6677,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:33:44.821Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:15:15.627Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

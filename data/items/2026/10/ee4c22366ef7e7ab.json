@@ -11,15 +11,15 @@
   "fetchedAt": "2026-12-01T09:08:54.363Z",
   "status": "summarised",
   "headline": "Scaling OpenAI's Global Storage Platform for ChatGPT Infrastructure",
-  "summary": "OpenAI details the architectural evolution of Habitat, its globally distributed online storage platform backed by Azure Cosmos DB that serves over one billion ChatGPT users across 40 geographic regions. The piece outlines the challenges of transitioning between single-tenant and multi-tenant database designs, managing noisy neighbors, handling regional cloud outages through co-engineering, and implementing a layered read-performance and caching strategy. Through deep collaboration with Azure, OpenAI mitigated infrastructure bottlenecks and scaling failures that arose as they operated cloud services at unprecedented volumes.",
-  "why_it_matters": "As AI systems scale to serve billions of global users, engineering teams face critical infrastructure and operational reliability risks that require deep co-management and joint failure-mode testing across organizational boundaries.",
+  "summary": "OpenAI details the engineering and architectural evolution of its global online storage platform, Habitat, which supports over one billion ChatGPT users across 40 geographic regions using Azure Cosmos DB. The two-part initiative addresses massive data scaling challenges, multi-tenancy trade-offs, noisy-neighbor issues, and multi-region low-latency performance optimization. To maintain reliability at unprecedented scale, OpenAI established deep operational integration and co-engineering partnerships with Azure.",
+  "why_it_matters": "As AI systems scale to serve hundreds of millions of users, foundational infrastructure reliability and deep co-engineering partnerships with cloud providers become critical for preventing major service outages.",
   "quotes": [
     {
-      "text": "OpenAI products require fast, reliable access to data, provided by our storage platform, Habitat. It has to respond in milliseconds to over 1 billion users across 40 geographic regions.",
+      "text": "All OpenAI products require fast, reliable access to data, provided by our storage platform, Habitat. It has to respond in milliseconds to over 1 billion users across 40 geographic regions.",
       "supports": "summary"
     },
     {
-      "text": "At scale, managed services become less managed and require deep integrations with the service provider at all levels from design to operations.",
+      "text": "As OpenAI became one of the largest users of Azure Cosmos DB, operating it successfully required a different model: shared tests, shared dashboards, direct engineering channels, and joint ownership of failure modes that only appear at our scale.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,16 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "practitioners"
     ],
-    "au_relevance": 0,
-    "significance": 3,
-    "significance_reason": "Provides deep operational and infrastructure insights into scaling massive AI backend systems and managing cloud provider dependencies, though it lacks direct regulatory or policy mandates.",
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides deep technical insights into scaling large AI infrastructure and cloud platform reliability, but lacks direct regulatory or governance compliance focus.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "c7f8391afd5331a8656e5787676b2ef39c5b447d0ce3012ea81f0149b703c3e3",
-    "textChars": 19991,
+    "promptVersion": 5,
+    "sourceSha256": "a98006224a6e86117f85ebe5eb87737de91a76ba89c7955a7bdb723d054eb805",
+    "textChars": 20001,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:16:06.580Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:12:35.583Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

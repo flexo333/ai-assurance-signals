@@ -10,23 +10,26 @@
   "publishedAt": "2026-10-27T00:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:53.302Z",
   "status": "summarised",
-  "headline": "Anthropic expands GSA partnership to offer government agencies Claude discounts",
-  "summary": "Anthropic expanded its partnership with the US General Services Administration through an agreement providing government entities a 40% discount on Claude Enterprise, Claude for Government, and the Claude API. The arrangement applies to federal, state, local, tribal, and territorial governments without requiring a minimum spend commitment. The initiative also introduces dedicated support programs to assist public sector agencies with implementation and best practices.",
-  "why_it_matters": "Public sector adoption of AI tools under strict security frameworks like FedRAMP High demonstrates how government agencies are scaling deployment for sensitive unclassified work, code modernization, and cybersecurity defense.",
+  "headline": "Anthropic expands GSA partnership to offer Claude discounts to US government",
+  "summary": "Anthropic has announced an expanded partnership with the US General Services Administration, offering a 40% discount on Claude products across federal, state, local, tribal, and territorial governments. The agreement removes minimum spend commitments and introduces a dedicated implementation program. The text also highlights use cases including legacy code modernization, cybersecurity defense, and FedRAMP High security authorizations.",
+  "why_it_matters": "Public sector procurement agreements incorporating FedRAMP High security authorizations and structured deployment support set important precedents for how government agencies safely adopt commercial AI tools. Agencies can use Claude for their most sensitive unclassified work.",
   "quotes": [
     {
       "text": "We are expanding our partnership with the General Services Administration (GSA) through a new agreement that gives government partners a 40% discount on Claude Enterprise, Claude for Government, and the Claude API.",
       "supports": "summary"
     },
     {
-      "text": "Claude for Government, which delivers Claude's coding and agentic work capabilities and provides near-feature parity with commercial offerings at a FedRAMP High authorization level, was made generally available on September 30.",
+      "text": "Agencies can use Claude for their most sensitive unclassified work. Claude for Government, which delivers Claude's coding and agentic work capabilities and provides near-feature parity with commercial offerings at a FedRAMP High authorization level, was made generally available on September 30.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
     "theme": "public-sector",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 0,
     "significance": 2,
-    "significance_reason": "A major vendor expanding public sector procurement and discount frameworks, though primarily a commercial and product distribution development rather than a new regulatory mandate.",
+    "significance_reason": "Demonstrates scaled public-sector procurement, security authorization levels (FedRAMP High), and operational use cases for frontier models in government, though primarily focused on the US market.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +49,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "9d54a8293aa216f829ed84dc10fdfc3b14eeb32c9de5c2c30f222b318c51118e",
     "textChars": 3967,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:20:45.099Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:11:31.486Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

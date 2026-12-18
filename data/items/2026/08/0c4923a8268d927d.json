@@ -1,0 +1,61 @@
+{
+  "id": "0c4923a8268d927d",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/openai-and-apa-partner-to-advance-responsible-ai",
+  "title": "Working with the American Psychological Association on youth mental health and AI",
+  "publishedAt": "2026-08-06T06:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:12.878Z",
+  "status": "summarised",
+  "headline": "OpenAI and American Psychological Association partner on youth mental health",
+  "summary": "OpenAI is partnering with the American Psychological Association to integrate psychological science into the responsible development and use of AI for young people. The collaboration focuses on creating family and clinician resources, understanding AI usage patterns, and informing safeguards for youth. It builds on OpenAI's existing measures for sensitive moments and younger users.",
+  "why_it_matters": "Organisations deploying consumer AI products must incorporate evidence-grounded psychological research and practical safeguards to protect young users from unhealthy overreliance and address gaps in support.",
+  "quotes": [
+    {
+      "text": "That’s why we’re working with the American Psychological Association (APA) to bring psychological science into how we think about responsible AI development and use among young people.",
+      "supports": "summary"
+    },
+    {
+      "text": "By working with the APA and other leading experts, we’re continuing to ground our approach in evidence and develop practical safeguards that put teens’ well-being first.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights industry collaboration on youth safety policies and safeguards, though limited to a specific partnership initiative.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "02cf3c6e9adaf526a46ba2f87d126b6e682749765c7fcc23213ff16dab871012",
+    "textChars": 4634,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:18:56.802Z",
+    "attempts": 1
+  }
+}

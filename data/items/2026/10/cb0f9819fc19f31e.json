@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-20T12:28:03.424Z",
   "fetchedAt": "2026-12-06T01:17:53.302Z",
   "status": "summarised",
-  "headline": "EU Digital Fairness Act proposal set for November release",
-  "summary": "The European Commission is preparing to introduce the Digital Fairness Act on 11 November to address legislative gaps in consumer rights and protection online. The proposal aims to tackle issues such as dark patterns, influencer marketing, addictive design, and problematic personalization exploiting consumer vulnerabilities. Organizations face potential regulatory overlap and complexity as the DFA interacts with existing frameworks like the Artificial Intelligence Act and Digital Services Act.",
-  "why_it_matters": "Organisations deploying AI systems in consumer-facing roles must monitor the Digital Fairness Act for potential overlaps and friction with existing obligations under the EU Artificial Intelligence Act and Digital Services Act.",
+  "headline": "EU Digital Fairness Act set for November introduction",
+  "summary": "The European Commission is expected to formally introduce the Digital Fairness Act on 11 November to address legislative gaps in online consumer rights and protection. The proposal targets dark patterns, influencer marketing, addictive design, and problematic personalization exploiting vulnerabilities, while overlapping with existing frameworks like the Artificial Intelligence Act. Co-legislators will face complex negotiations regarding jurisdiction, definitions of vulnerability, and regulatory consistency across existing EU digital laws.",
+  "why_it_matters": "Organisations operating in scope must monitor how the Digital Fairness Act intersects with existing obligations under the EU Artificial Intelligence Act and other digital rules to avoid regulatory friction.",
   "quotes": [
     {
       "text": "The Digital Fairness Act, expected 11 Nov., could shake up digital governance for many organizations across sectors.",
@@ -25,8 +25,11 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "legislation",
+    "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -35,11 +38,11 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The upcoming EU Digital Fairness Act introduces broad digital governance requirements that will intersect with existing AI and consumer protection laws.",
+    "significance_reason": "The forthcoming EU Digital Fairness Act introduces broad consumer protection and digital governance requirements that interact with existing AI and digital laws, creating potential compliance overlaps for global organisations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "4.3",
+      "1.1",
       "5.2",
       "6.5"
     ],
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "b3ed796a24f508b62fa175005f9d9b9600fce222235b8edff9d3a3d50efe4858",
     "textChars": 3744,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:21:17.159Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:14:52.308Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

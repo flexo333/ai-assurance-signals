@@ -14,6 +14,10 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -22,19 +26,18 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Establishes a notable security coordination framework for handling frontier AI-discovered vulnerabilities in critical software packages.",
+    "significance_reason": "Demonstrates the practical use of frontier AI in discovering critical infrastructure vulnerabilities at scale, prompting new cross-sector responsible disclosure frameworks.",
     "is_consultation": true,
     "closing_date": null,
     "risks": [
       "2.2",
       "4.2",
-      "6.4"
+      "6.5"
     ]
   },
   "grounding": [
     {
-      "found": false,
-      "reason": "not-in-source",
+      "found": true,
       "supports": "summary"
     },
     {
@@ -45,12 +48,13 @@
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "4fbf373beaf988afbb340491adb58e2c68ac4da9e8e9973c0a07165fb85258c6",
-    "textChars": 12586,
+    "promptVersion": 5,
+    "sourceSha256": "9c63f0f336ab6ecbb7359219a856f6270984969c986086dc9f68efb0e484c723",
+    "textChars": 12483,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:57:43.908Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:14:03.357Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

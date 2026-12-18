@@ -1,0 +1,61 @@
+{
+  "id": "97e92714d577da88",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/circles",
+  "title": "Circles powers telco personalization with OpenAI technology",
+  "publishedAt": "2026-08-03T00:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:15.157Z",
+  "status": "summarised",
+  "headline": "Circles deploys AI-native telco stack using OpenAI for customer support and operations",
+  "summary": "Circles has developed an AI-native telco platform, CareX, which uses a multi-agent architecture to automate customer support and personalization. The system integrates customer data to provide proactive, context-aware engagement and has achieved a 65% autonomous resolution rate for support queries. Additionally, the company utilizes AI for internal engineering tasks and has implemented specific data privacy and operational controls for its deployments.",
+  "why_it_matters": "The implementation of scoped data access, automated PII encryption, and human-in-the-loop escalation paths provides a practical model for organisations managing AI-driven customer service and internal engineering workflows.",
+  "quotes": [
+    {
+      "text": "CareX, the multi-agent architecture behind the AI Concierge, now delivers a 65% autonomous resolution rate for customer support.",
+      "supports": "summary"
+    },
+    {
+      "text": "Circles applies automated controls before customer information reaches the model layer, including identifying and encrypting personally identifiable information before it is passed to LLMs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "SG",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a concrete case study of multi-agent AI deployment in a high-volume service sector, including specific operational risk controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ecefe7b6ad2daab8a2ae369df205e3583404dfe98e77903380a28da18b2bbffb",
+    "textChars": 6020,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:19:29.261Z",
+    "attempts": 1
+  }
+}

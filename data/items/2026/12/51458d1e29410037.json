@@ -1,0 +1,60 @@
+{
+  "id": "51458d1e29410037",
+  "sourceId": "afr-financial-services",
+  "sourceName": "Australian Financial Review (Banking & Finance)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": true,
+  "url": "https://afr.com/companies/financial-services/cba-to-double-cyber-spending-as-comyn-warns-of-relentless-attacks-20261218-p61msl",
+  "title": "CBA to double cyber spending as Comyn warns of ‘relentless’ attacks",
+  "publishedAt": "2026-12-18T06:52:40.000Z",
+  "fetchedAt": "2026-12-18T23:07:05.931Z",
+  "status": "summarised",
+  "headline": "CBA CEO calls for frontier model slowdown amid cyber threats",
+  "summary": "The chief executive of the Commonwealth Bank of Australia stated that a slowdown in frontier artificial intelligence models would be helpful. This call comes as banks race to defend their systems against relentless cyberattacks.",
+  "why_it_matters": "Financial institutions must balance the operational deployment of advanced AI capabilities with emerging cyber defense and system security risks.",
+  "quotes": [
+    {
+      "text": "The chief executive of the country’s largest bank says a slowdown in frontier models “would be helpful” as banks race to defend their systems from cyberattacks.",
+      "supports": "summary"
+    },
+    {
+      "text": "as banks race to defend their systems from cyberattacks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights executive commentary from a major Australian bank on AI scaling and cyber risk, but lacks deep operational detail on governance controls.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ded4a05a962e7cef6f7c11f69bc5ad04b9cb7bceb0e181de21ad97e726ea9e35",
+    "textChars": 160,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-18T23:17:53.669Z",
+    "attempts": 1
+  }
+}

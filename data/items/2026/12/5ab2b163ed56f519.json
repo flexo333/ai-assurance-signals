@@ -1,0 +1,62 @@
+{
+  "id": "5ab2b163ed56f519",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/mistral-5-arrives-with-nvidias-fingerprints-all-over-it-one-open-ai-model-fits-on-a-single-gpu-and-theres-a-us-1-billion-catch",
+  "title": "Mistral 5 arrives with NVIDIA's fingerprints all over it: one open AI model fits on a single GPU, and there's a US$1 billion catch",
+  "publishedAt": "2026-12-18T11:30:22.607Z",
+  "fetchedAt": "2026-12-18T23:07:06.153Z",
+  "status": "summarised",
+  "headline": "Mistral releases Mistral 5 open-weight models with revenue limits",
+  "summary": "Mistral has released previews of two open-weight AI models, Nano and Flash, built with NVIDIA's Nemotron 4 family. Both models offer large context windows and strong performance on independent intelligence and cyber defence indices. However, their open-weight licence requires organisations with global affiliate turnover exceeding US$1 billion to secure a separate commercial licence before use.",
+  "why_it_matters": "Large Australian enterprises exceeding US$1 billion in annual revenue must review Mistral 5's licence terms before deploying the models internally, even if the deployment does not generate direct revenue.",
+  "quotes": [
+    {
+      "text": "Mistral has released previews of two open-weight AI models, and the smaller one runs on a single data centre GPU while beating the company's own trillion-parameter flagship from October on a key independent intelligence test.",
+      "supports": "summary"
+    },
+    {
+      "text": "If your organisation and its affiliates turn over more than US$1 billion in any 12 months, you need a separate commercial licence before using the weights for any purpose. It makes no difference whether the model earns you a cent.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Introduces high-performing open-weight models with significant licensing conditions affecting large Australian enterprises and sovereign cloud providers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7ff92d7185294e0b5422041fbdfed86df46c4e92e670c2ca9d60bbe64eec15ed",
+    "textChars": 14894,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:30.895Z",
+    "attempts": 1
+  }
+}

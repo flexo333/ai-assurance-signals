@@ -10,24 +10,28 @@
   "publishedAt": "2026-10-30T00:13:08.472Z",
   "fetchedAt": "2026-12-06T01:17:53.522Z",
   "status": "summarised",
-  "headline": "APAC Research Shows 95% of Deployed AI Agents Operate Unsupervised",
-  "summary": "New research from SailPoint indicates that autonomous AI agents are operating without supervision in 95% of APAC organisations that have deployed them. While 85% of APAC enterprises run AI agents in production, only 5% use purpose-built security tools to govern agent access, with 68% relying on manual or ad hoc management processes.",
-  "why_it_matters": "Organisations must treat agent ownership and oversight as a mandatory condition of deployment to meet tightening regulatory expectations under Australian Privacy Act reforms and APRA CPS 234.",
+  "headline": "Research highlights lack of governance for autonomous AI agents in APAC organisations",
+  "summary": "New research indicates that 95% of APAC organisations deploying autonomous AI agents operate them without supervision. While 85% of enterprises have AI agents in production, only 5% use purpose-built security tools to govern agent access and behaviour. Many organisations continue to rely on manual or ad hoc processes for managing non-human identities.",
+  "why_it_matters": "The lack of oversight for AI agents creates significant operational and compliance risks, particularly as Australian regulatory expectations under the Privacy Act and APRA CPS 234 continue to tighten.",
   "quotes": [
     {
-      "text": "New findings from the SailPoint Horizons of Identity Security Report reveal that a new class of semi-autonomous, highly capable but largely ungoverned non-human identities is now operating across Asia Pacific, making decisions, accessing data and holding credentials with no one watching.",
+      "text": "New research reveals autonomous AI agents are operating without supervision in 95% of APAC organisations that have deployed them.",
       "supports": "summary"
     },
     {
-      "text": "ANZ enterprises need to treat agent ownership and oversight as a condition of deployment, not something to sort out afterwards. Organisations must discover every agent in their environment, automate its identity lifecycle and grant permissions only when required.",
+      "text": "Across the region, 68% of organisations report still relying on manual or ad hoc processes to manage non-human and AI agent identities, even as regulatory expectations under frameworks like Australia’s Privacy Act reforms and APRA CPS 234 continue to tighten.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,24 +39,25 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Highlights widespread lack of AI agent governance and non-human identity controls across APAC enterprises, directly intersecting with Australian regulatory frameworks like APRA CPS 234.",
+    "significance_reason": "Highlights a critical gap in AI governance and identity security for organisations subject to Australian regulatory frameworks like APRA CPS 234.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
       "2.2",
-      "6.5"
+      "6.5",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "adaa4e5ba3fd76942e81f12d80a54d6e8d9572d97ede6d446706e310cbfd6388",
-    "textChars": 2238,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8f400ec58e08797c20c89180bc06549a2135e19f52602474285b1cdf92b87ffc",
+    "textChars": 2411,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:20:17.327Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:09:08.299Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

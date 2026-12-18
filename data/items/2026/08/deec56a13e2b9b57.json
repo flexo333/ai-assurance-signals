@@ -1,0 +1,58 @@
+{
+  "id": "deec56a13e2b9b57",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live",
+  "title": "How we built a realtime system for responsive voice AI in six months",
+  "publishedAt": "2026-08-03T07:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:16.931Z",
+  "status": "summarised",
+  "headline": "OpenAI details engineering architecture for GPT-Live responsive voice AI",
+  "summary": "OpenAI has released technical details on the architecture of GPT-Live, a full-duplex voice system designed to eliminate turn-based latency. The system separates the real-time media path from application logic and asynchronous delegation to frontier models like GPT-5.5. This approach ensures continuous audio flow while managing stateful inference and context compaction without interrupting the user experience.",
+  "why_it_matters": "For organisations deploying real-time AI, this architecture demonstrates how separating media processing from application logic and asynchronous delegation is critical for maintaining system responsiveness and operational stability at scale.",
+  "quotes": [
+    {
+      "text": "GPT‑Live puts the voice model in control of the conversation: audio flows in and out of the model, while deeper reasoning and tool use happen asynchronously.",
+      "supports": "summary"
+    },
+    {
+      "text": "An early decision we made was to specifically separate media flow from application and business logic. Audio moves between the client and the voice model on a dedicated fast path.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides technical insight into low-latency AI architecture and operational testing, relevant for practitioners building or assuring real-time AI systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "213e434ced77714cd7068c5f0038eb5d1c749e12af096ccb8de7f2a04c66f2f8",
+    "textChars": 17132,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:19:24.594Z",
+    "attempts": 1
+  }
+}

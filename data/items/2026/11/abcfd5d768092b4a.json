@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-02T06:07:05.845Z",
   "fetchedAt": "2026-12-06T01:17:51.785Z",
   "status": "summarised",
-  "headline": "AI data centre growth drives need for scalable environmental monitoring",
-  "summary": "The rapid expansion of AI workloads and higher computing density in data centres are increasing the demand for accurate environmental measurement and cooling efficiency. According to industry commentary referencing Australian government guidance, operators must move beyond single-sensor management to system-level monitoring networks that integrate with building management systems. This approach ensures infrastructure can scale reliably while managing energy and environmental impacts.",
-  "why_it_matters": "Australian data centre operators must adopt coordinated system-level environmental monitoring to manage the thermal and energy demands of growing AI workloads efficiently.",
+  "headline": "AI-driven data centre growth requires scalable environmental monitoring systems",
+  "summary": "The rapid expansion of AI infrastructure is increasing computing density and heat generation in data centres, necessitating more sophisticated environmental monitoring. Operators are advised to move beyond individual sensor management toward a coordinated, system-level approach integrated with building management systems. This shift is essential for maintaining operational reliability and managing the energy efficiency of critical infrastructure.",
+  "why_it_matters": "As Australian data centres scale to support AI workloads, adopting integrated environmental monitoring is critical for meeting energy efficiency standards and ensuring the reliability of infrastructure under higher thermal loads.",
   "quotes": [
     {
-      "text": "AI infrastructure growth is changing how operators approach environmental monitoring. AI is accelerating data centre growth at a pace that is changing how supporting infrastructure is deployed, managed and scaled.",
+      "text": "AI is accelerating data centre growth at a pace that is changing how supporting infrastructure is deployed, managed and scaled.",
       "supports": "summary"
     },
     {
-      "text": "As AI changes the scale and density of data centres, operators need to reconsider how they manage environmental monitoring. Beyond simply installing more sensors, the priority should be accurate measurements, consistent deployment, simpler maintenance and infrastructure that can expand with the facility.",
+      "text": "This is particularly relevant as Australia considers how to accommodate data centre growth while managing its environmental effects.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,15 +27,17 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 3,
-    "significance": 1,
-    "significance_reason": "This is an expert commentary piece highlighting operational and environmental infrastructure challenges for Australian AI data centres, referencing existing government guidance without introducing new regulatory mandates.",
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights operational and environmental governance requirements for physical AI infrastructure in the Australian context.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +46,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "700f2dfb95691f928ca7856c76389fd43eec3c80ef4aa6192047073b762d9672",
     "textChars": 4529,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:19:31.232Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:08:22.449Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

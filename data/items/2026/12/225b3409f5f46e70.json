@@ -1,0 +1,60 @@
+{
+  "id": "225b3409f5f46e70",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/introducing-gemini-helium",
+  "title": "Introducing Gemini Helium",
+  "publishedAt": "2026-12-08T14:20:38.000Z",
+  "fetchedAt": "2026-12-18T23:07:14.378Z",
+  "status": "summarised",
+  "headline": "Google DeepMind releases Gemini Helium with safety and execution controls",
+  "summary": "Google DeepMind has introduced Gemini Helium, a frontier model designed for high-volume workflows, parallel subagents, and multi-step tasks. The release includes safety and security measures such as alignment training, out-of-model safeguards, and live monitoring to mitigate misuse and misalignment risks.",
+  "why_it_matters": "Organisations deploying frontier models for multi-step agentic workflows must account for enhanced autonomous execution capabilities alongside updated safety evaluations and prompt injection defenses.",
+  "quotes": [
+    {
+      "text": "Gemini Helium, available to everyone today\nToday, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.",
+      "supports": "summary"
+    },
+    {
+      "text": "To match these new capabilities, Helium builds on improvements from our Gemini model safety and security stack , combining safety & alignment training with real-time out-of-model safeguards to help mitigate both misalignment and misuse risks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Releases of frontier models with specific safety stacks, alignment evaluations, and prompt injection testing set technical baselines for assurance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4e34c571224b86687de160af3117fff5097a99157c658ba651757fa268ee65b9",
+    "textChars": 12815,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:18:31.642Z",
+    "attempts": 2
+  }
+}

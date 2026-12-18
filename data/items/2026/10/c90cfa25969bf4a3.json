@@ -10,23 +10,26 @@
   "publishedAt": "2026-10-28T22:23:06.771Z",
   "fetchedAt": "2026-12-07T01:31:44.607Z",
   "status": "summarised",
-  "headline": "Retailers urged to improve product data quality for AI-driven shopping recommendations",
-  "summary": "A survey by Blue Yonder indicates that 32% of Australian consumers have purchased products based on AI recommendations, with 45% of that group reporting a return within the past year. The findings highlight a potential mismatch between product data designed for search engines and the descriptive requirements of AI assistants. Retailers are encouraged to review product information to ensure it supports accurate purchasing decisions and reduces return rates.",
-  "why_it_matters": "Retailers must ensure the integrity and quality of underlying product data to mitigate the risk of AI-driven consumer dissatisfaction and operational inefficiencies caused by inaccurate recommendations.",
+  "headline": "AI shopping recommendations highlight the need for accurate product data",
+  "summary": "A survey by Blue Yonder reveals that nearly a third of Australian consumers have bought products recommended by AI tools, with many subsequently returning items. The findings suggest that retailers need to review their product descriptions to ensure AI assistants provide accurate information that helps shoppers make suitable choices. The research also highlights generational differences in adoption and conditional consumer trust in AI sizing advice.",
+  "why_it_matters": "Retailers deploying or relying on AI shopping recommendations must ensure their underlying product data is accurate and comprehensive to prevent customer misrepresentation and high return rates.",
   "quotes": [
     {
-      "text": "An AI assistant is only as good as the product information it can find, and most product data was written for a search bar, not for a machine suggesting products for someone",
+      "text": "Nearly a third of Australian respondents, 32%, told Blue Yonder’s 2026 Consumer Retail Returns Survey they had purchased a product following a recommendation from an AI tool or assistant, such as a consumer chatbot.",
       "supports": "summary"
     },
     {
-      "text": "Consumers are being asked to rely on a recommendation, but the retailer remains responsible for describing its merchandise accurately and delivering the purchase experience it promises.",
+      "text": "For retailers, the implication is that product information needs to do more than help an item appear in search results. It needs to support a purchasing decision.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "other",
+    "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
@@ -34,23 +37,24 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Highlights operational risks and data quality requirements for businesses deploying AI in customer-facing retail applications.",
+    "significance_reason": "Provides survey insights into consumer behavior and product data quality for AI retail tools, without establishing new regulatory or compliance mandates.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "3.1",
-      "7.3"
+      "1.1",
+      "3.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6ebb12a148633208bf2617e1d8cb9c15c0bc8b6f3067b1314c2ef338f8535149",
     "textChars": 3764,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:34:34.720Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:10:24.155Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-28T20:09:55.677Z",
   "fetchedAt": "2026-12-07T01:31:45.110Z",
   "status": "summarised",
-  "headline": "Comparing AI Agent Platforms for Enterprise Workflow Automation and Governance",
-  "summary": "This article evaluates three AI agent platforms—Zenzap, Lindy, and Viktor—based on their ability to automate recurring enterprise workflows. It assesses each tool against criteria including workflow integration, multi-agent collaboration, autonomous scheduling, and administrative control. The analysis highlights the importance of granular access permissions, approval workflows, and data security policies when deploying AI agents in a corporate environment.",
-  "why_it_matters": "For organisations, selecting AI agent platforms requires balancing operational utility with robust governance controls, specifically regarding data ownership, model training policies, and the ability to enforce approval hierarchies for automated actions.",
+  "headline": "Comparing Workplace AI Agents: Zenzap, Lindy, and Viktor",
+  "summary": "The article compares three workplace AI agent tools—Zenzap, Lindy, and Viktor—across five key criteria: automating diverse work, providing separate AI agents for different jobs, multi-agent and human collaboration, autonomous execution, and administrative control. Zenzap is presented as a multi-agent platform with robust access controls and compliance frameworks, Lindy as a personal productivity assistant for meetings and email, and Viktor as a single shared coworker inside chat platforms. It evaluates how each tool handles workflow automation, permissions, and security.",
+  "why_it_matters": "Organisations deploying AI agents must evaluate platforms based on admin control, data privacy guarantees, and approval mechanisms to ensure corporate data remains secure and unshared with public model training sets.",
   "quotes": [
     {
-      "text": "The best AI agents for work handle whole workflows, give each job its own AI agent, work with people and other AI agents, start work on their own, and stay under company control.",
+      "text": "We checked how a company keeps AI agents on track with approvals and access rules, because the more work AI agents take on, the more that control matters.",
       "supports": "summary"
     },
     {
@@ -25,33 +25,37 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "product",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides a framework for evaluating the governance and security features of AI agent platforms, which is relevant for risk professionals assessing third-party AI tools.",
+    "significance": 1,
+    "significance_reason": "A vendor product comparison and opinion piece discussing feature sets and controls of workplace AI agents without changing regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
-      "5.2",
+      "6.5",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "5bf06265807055813efed421f2b68ed3a5d9b9f47b4b3edb62906c3f32d033f0",
     "textChars": 10166,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:34:39.074Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:10:32.457Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-16T19:36:04.971Z",
   "fetchedAt": "2026-12-06T01:17:53.302Z",
   "status": "summarised",
-  "headline": "Biometric litigation highlights data governance controls for AI voice data",
-  "summary": "Recent class-action lawsuits in Illinois allege that publicly available recordings were used to derive voiceprints and develop AI systems without required statutory notice, consent, retention policies, or safeguards. The litigation highlights the need for organizations to implement system-level tracking showing how voice data enters, moves through, and leaves their systems. Compliance teams should shift from static consent to issue-informed, active life cycle governance to manage long-tailed risks.",
-  "why_it_matters": "Organisations utilizing voice recordings for AI development must implement rigorous provenance and life cycle governance controls to manage biometric regulatory risks and prevent unauthorized model repurposing.",
+  "headline": "Voiceprint litigation and data governance controls for AI training",
+  "summary": "Recent class-action lawsuits in Illinois allege that publicly available voice recordings were used to derive voiceprints and develop generative artificial intelligence systems without required statutory notice, consent, or safeguards. The litigation highlights the need for organizations to implement system-level governance controls that track how biometric voice data enters, moves through, and leaves their systems.",
+  "why_it_matters": "Compliance teams managing AI development must move beyond static consent to active lifecycle governance to mitigate long-tailed risks associated with repurposing voice recordings.",
   "quotes": [
     {
       "text": "In May 2026, Illinois voice professionals filed nine related putative class-action lawsuits alleging that publicly available recordings were used to derive voiceprints and develop voice-enabled or generative artificial intelligence systems without notice, written release, retention policies or safeguards required by the Illinois Biometric Information Privacy Act.",
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,7 +39,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Discusses international litigation trends regarding biometric data use in AI development, providing general lessons for data governance rather than establishing a direct Australian legal obligation.",
+    "significance_reason": "Discusses emerging legal risks and data governance controls for voice data used in AI training, primarily framed around US BIPA litigation.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "8956452f69cebe8bb7fa009ccc9454a99fb04e80b86047a635511c3a9928d5dd",
     "textChars": 1703,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:21:31.106Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:15:26.185Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

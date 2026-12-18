@@ -1,0 +1,68 @@
+{
+  "id": "7347f06e7c916544",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/hsp-gruppe",
+  "title": "How HSP GRUPPE builds AI capabilities for tax advisory",
+  "publishedAt": "2026-08-07T09:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:11.793Z",
+  "status": "summarised",
+  "headline": "HSP GRUPPE implements ChatGPT Enterprise for tax and legal advisory",
+  "summary": "Tax advisory network HSP GRUPPE embedded ChatGPT Enterprise across tax, legal and financial analysis workflows, achieving high weekly active usage and significant time savings. The deployment combines centralized security features and internal data protection requirements with professional human review. Leadership is now piloting agentic AI platforms to redesign end-to-end operational processes rather than merely automating isolated tasks.",
+  "why_it_matters": "Organisations adopting professional services AI can maintain rigorous standards by combining enterprise technical controls and internal data protection requirements with mandatory human review and professional responsibility.",
+  "quotes": [
+    {
+      "text": "That vision led HSP to embed ChatGPT Enterprise into tax advisory, legal research, client communication, financial analysis, and knowledge sharing across the firm network.",
+      "supports": "summary"
+    },
+    {
+      "text": "ChatGPT Enterprise’s security features provide an important technical foundation, while the use of client-related information is governed by HSP’s internal data protection, confidentiality, and governance requirements. Professional review and final responsibility always remain with the relevant tax, legal, or accounting professional.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-02-01",
+      "what": "Start of the evaluated usage period",
+      "quote": "Achieved 84% weekly active usage, with 755 weekly active users and 913 unique users over six months (February 1 to July 14, 2026)."
+    },
+    {
+      "date": "2026-07-14",
+      "what": "End of the evaluated usage period",
+      "quote": "Achieved 84% weekly active usage, with 755 weekly active users and 913 unique users over six months (February 1 to July 14, 2026)."
+    }
+  ],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "OTHER"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A detailed case study of professional services AI deployment and governance, showing operational integration and human-in-the-loop controls without broader regulatory impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6b779efaa037afb1c8475e348a45533c7fc168763d64de12b60f4bab8989e344",
+    "textChars": 9173,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:18:40.652Z",
+    "attempts": 1
+  }
+}

@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-21T15:02:33.120Z",
   "fetchedAt": "2026-12-01T09:08:51.760Z",
   "status": "summarised",
-  "headline": "California AI Transparency Laws: SB 53 and TDTA Compliance",
-  "summary": "California enacted Senate Bill 53, the Transparency in Frontier Artificial Intelligence Act, and Assembly Bill 2013, the Generative Artificial Intelligence Training Data Transparency Act, both taking effect on 1 January 2026. SB 53 focuses on safety and oversight for a small number of frontier developers exceeding specific computational and revenue thresholds. Conversely, the TDTA applies broadly to any developer designing, coding, producing, or substantially modifying generative AI systems for public use.",
-  "why_it_matters": "Organisations must carefully distinguish between the narrow scope of frontier safety mandates under SB 53 and the broad public-facing training data disclosure obligations under the TDTA when determining their compliance scope.",
+  "headline": "California implements AI transparency laws SB 53 and TDTA",
+  "summary": "California Governor Gavin Newsom signed Senate Bill 53, the Transparency in Frontier Artificial Intelligence Act, in September 2025 following the earlier enactment of Assembly Bill 2013, the Generative Artificial Intelligence Training Data Transparency Act. Both laws took effect on 1 January 2026. While SB 53 targets safety and oversight for a small group of frontier developers exceeding specific computational and revenue thresholds, the TDTA applies broadly to any developer designing or modifying public-facing AI systems.",
+  "why_it_matters": "Organisations must distinguish between SB 53's narrow focus on frontier model safety and the TDTA's broad requirements for generative training data transparency when mapping compliance obligations for systems deployed in California.",
   "quotes": [
     {
-      "text": "SB 53 was not the only AI transparency law California had enacted, though. A year earlier, Newsom signed Assembly Bill 2013, the Generative Artificial Intelligence Training Data Transparency Act . Both laws took effect 1 Jan. 2026.",
+      "text": "Both laws took effect 1 Jan. 2026. Both are transparency statutes.",
       "supports": "summary"
     },
     {
@@ -26,13 +26,16 @@
   "dates_mentioned": [
     {
       "date": "2026-01-01",
-      "what": "Both SB 53 and AB 2013 (TDTA) took effect",
+      "what": "Effective date for Senate Bill 53 and Assembly Bill 2013",
       "quote": "Both laws took effect 1 Jan. 2026."
     }
   ],
   "classification": {
     "item_kind": "legislation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -41,23 +44,24 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Details major state-level AI transparency and safety legislation that sets global compliance benchmarks for frontier developers and generative AI providers.",
+    "significance_reason": "Introduces significant new statutory transparency and compliance obligations for frontier developers and general AI developers operating in California.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.5",
-      "7.4"
+      "7.4",
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "a8f6a3111cb6cb08afe623788c75b1f0f1dcc86229b5e011f9ab7ea367b14470",
     "textChars": 1910,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:16:10.630Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:13:49.277Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,23 +10,26 @@
   "publishedAt": "2026-10-26T18:00:00.000Z",
   "fetchedAt": "2026-12-01T09:08:49.683Z",
   "status": "summarised",
-  "headline": "OpenAI releases GPT-6.1 Terra with safety and benchmark details",
-  "summary": "OpenAI has introduced GPT-6.1 Terra, a frontier model focused on visual reasoning, computer use, and cost efficiency. The release includes evaluations on benchmarks such as Agents' Last Exam, OSWorld 2.1, and MMMU-Pro, alongside improved performance in coding and reduced hallucination rates. The model meets the Critical threshold in cybersecurity under OpenAI's Preparedness Framework and includes alignment improvements.",
-  "why_it_matters": "Organisations deploying frontier models must review safety frameworks, system cards, and alignment evaluations to ensure proper risk management for high-volume automated workflows.",
+  "headline": "OpenAI announces GPT-6.1 Terra with computer-use and safety evaluations",
+  "summary": "OpenAI has introduced GPT-6.1 Terra, a model featuring detailed visual reasoning and precise computer-use capabilities at a lower cost than previous versions. The model meets the Critical threshold in cybersecurity under OpenAI's Preparedness Framework and includes alignment improvements. It is now available via API and in ChatGPT Work and Codex.",
+  "why_it_matters": "Organisations adopting high-efficiency frontier models with computer-use capabilities must review safety evaluations, cybersecurity thresholds, and system cards to ensure robust operational risk controls.",
   "quotes": [
     {
-      "text": "GPT-6.1 Terra meets the Critical threshold in cybersecurity under our Preparedness Framework, and maintains the protections developed for GPT‑6 Astra.",
+      "text": "We’re introducing GPT-6.1 Terra , a fast, efficient model that combines detailed visual reasoning and precise computer use alongside clearer, more natural writing.",
       "supports": "summary"
     },
     {
-      "text": "As we make powerful AI more efficient and accessible, we continue training, testing, and refining our safeguards.",
+      "text": "GPT‑6.1 Terra meets the Critical threshold in cybersecurity under our Preparedness Framework, and maintains the protections developed for GPT‑6 Astra.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -34,25 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Major frontier model release with explicit safety evaluations, cybersecurity threshold reporting, and preparedness framework disclosures.",
+    "significance": 2,
+    "significance_reason": "Announces a new frontier model release and its safety evaluation thresholds, but primarily represents a commercial product update rather than a new regulatory standard or binding governance mandate.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "7.3",
-      "7.4"
+      "4.2",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "c0fb79e41609b7004adadd3af44fcddce15c82932a8223c454152d61f9118c4f",
-    "textChars": 4534,
+    "promptVersion": 5,
+    "sourceSha256": "9dd6523b844c5f86e0b88e95c25f1cab7ae07fc239c029575a95539c1c4fe299",
+    "textChars": 4584,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:15:34.410Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:11:59.761Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

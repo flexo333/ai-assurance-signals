@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-26T13:45:00.000Z",
   "fetchedAt": "2026-12-01T09:08:52.644Z",
   "status": "summarised",
-  "headline": "CodeRabbit uses GPT-6.1 Sol for security agent reviews and exploit verification",
-  "summary": "CodeRabbit is using OpenAI's GPT-6.1 Sol as the primary model in its security agent to review pull requests and investigate risks across complex codebases. The system connects behavior across files and repositories to flag security issues, attempts exploit verification in an isolated sandbox, and drafts proposed fixes. Human reviewers maintain responsibility for approving and shipping any changes.",
-  "why_it_matters": "Organisations adopting AI code security agents must ensure rigorous human oversight and isolated sandbox testing are maintained while automating vulnerability detection and remediation across complex codebases.",
+  "headline": "CodeRabbit deploys GPT-6.1 Sol for codebase security and pull-request verification",
+  "summary": "CodeRabbit is utilising OpenAI's GPT-6.1 Sol model within its security agent to review code changes and identify security vulnerabilities across complex codebases. The system connects behavior across files and dependencies to surface risks, attempt exploit verification in an isolated sandbox, and draft pull requests for human review. Human reviewers remain responsible for final decisions on which changes to implement.",
+  "why_it_matters": "Organisations adopting AI-assisted software engineering can use frontier reasoning models to automate vulnerability detection across repositories, provided that human-in-the-loop review and secure sandboxing are maintained.",
   "quotes": [
     {
       "text": "CodeRabbit is using GPT‑6.1 Sol as the primary model in its security agent to extend review beyond individual changes and help developers understand risks across complex codebases.",
@@ -25,32 +25,36 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
-    "au_relevance": 0,
-    "significance": 1,
-    "significance_reason": "This is a vendor product marketing announcement detailing a commercial integration, with limited direct regulatory or governance implications.",
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates vendor implementation of a frontier model for code security and automated remediation, but lacks detailed operational risk metrics or regulatory context.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2"
+      "5.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "cab167d35ea23aef49654d5df45f0eb40c7e247dbba96ac3667f67001e6471f3",
     "textChars": 1996,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:15:47.468Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:12:24.093Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

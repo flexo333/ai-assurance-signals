@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-20T00:00:00.000Z",
   "fetchedAt": "2026-12-01T09:08:51.760Z",
   "status": "summarised",
-  "headline": "Anthropic reports Claude-designed protein binders against scorpion neurotoxins",
-  "summary": "Anthropic researchers used an internal research model operating within Claude Science to design protein minibinders against scorpion neurotoxins over a 64-hour autonomous campaign. Partner contract research organizations lab-tested 211 designs, finding that 17 met the criteria for binding to target neurotoxins. Anthropic is releasing all 211 designs and their experimental data as an open resource.",
-  "why_it_matters": "Demonstrating that frontier AI models can autonomously drive multi-day scientific design campaigns highlights rapid capability advancements in dual-use biological applications that require robust oversight and evaluation frameworks.",
+  "headline": "Claude designs protein binders against scorpion neurotoxins",
+  "summary": "Anthropic researchers used an internal model to design protein minibinders targeting scorpion neurotoxins, collaborating with Citrini Research. Operating mostly autonomously over 64 hours, the model generated 211 designs that were subsequently lab-tested by external organizations. Seventeen designs met the criteria for binding to a single toxin, demonstrating AI-accelerated therapeutic discovery.",
+  "why_it_matters": "Autonomous AI design campaigns can rapidly produce credible binders against hard-to-target toxins, potentially accelerating discovery for neglected diseases if safety and accessibility challenges are met.",
   "quotes": [
     {
-      "text": "As part of our work experimenting with how Claude can help accelerate drug discovery, we asked an internal research model to design minibinders (small proteins that attach tightly to a target) against scorpion neurotoxins.",
+      "text": "Claude’s design campaign produced 17 protein binders that each bind to one of four scorpion neurotoxins that are known to be dangerous to humans.",
       "supports": "summary"
     },
     {
-      "text": "Designing credible binders against five toxins in parallel, in a matter of days, is a great showcase of the AI-driven paradigm shift we are seeing in therapeutic discovery.",
+      "text": "If AI can now design credible binders against several hard-to-target toxins in days and they can be confirmed in the lab within weeks, this could, in theory, speed up discovery for envenomation and other neglected diseases.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,30 +27,35 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Showcases advanced frontier model autonomy and biological design capabilities that inform dual-use AI safety and biosecurity governance discussions.",
+    "significance_reason": "Demonstrates advanced autonomous AI capability in drug discovery and biological target design, highlighting both dual-use research potential and methodological acceleration.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "4.2",
-      "7.2"
+      "7.2",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "c076fc47ec277b1292ddb46db6bc9806085e319c1a504737dbf462ffb8e046e8",
     "textChars": 14702,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:16:15.441Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:14:58.423Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

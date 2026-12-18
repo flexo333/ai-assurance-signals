@@ -1,0 +1,58 @@
+{
+  "id": "129511f54188e7df",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/learn-teach-chatgpt-work-codex",
+  "title": "New ways to learn and teach with ChatGPT Work and Codex",
+  "publishedAt": "2026-08-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:16.115Z",
+  "status": "summarised",
+  "headline": "OpenAI introduces education plugins and managed deployment updates for ChatGPT",
+  "summary": "OpenAI is launching three new education plugins for ChatGPT Work and Codex targeted at college students, K-12 educators, and college educators. These plugins are deployed within institutional environments such as ChatGPT Edu and ChatGPT for Teachers to provide managed workspaces with security and privacy controls. The release aims to address the global capability overhang in educational settings while keeping institutions in control of permissions and pedagogical decisions.",
+  "why_it_matters": "Educational institutions deploying AI must balance advanced agentic capabilities with institutional control, enterprise-level privacy, and secure managed environments.",
+  "quotes": [
+    {
+      "text": "As students and educators return to classrooms and campuses this fall, we’re introducing three new education plugins for ChatGPT Work and Codex, specifically designed to help students and educators leverage agentic capabilities using the course materials and context they choose.",
+      "supports": "summary"
+    },
+    {
+      "text": "Frontier technology needs to be paired with education-specific workspaces, training, peer-led programs, rigorous research, and trusted partners to build the confidence to leverage new capabilities responsibly.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "The release represents a product and deployment update for educational sector AI tools, featuring enterprise controls but lacking broad regulatory or binding governance implications for Australian practice.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b8791e3f078a8af7864fcf62c9fed6b497a1827c38664520bc1cbaef872e4793",
+    "textChars": 8859,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:19:09.132Z",
+    "attempts": 1
+  }
+}

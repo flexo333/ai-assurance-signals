@@ -11,9 +11,9 @@
   "publishedAt": "2026-10-23T00:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:41.326Z",
   "status": "summarised",
-  "headline": "ASIC Outlines Regulatory Focus on Artificial Intelligence in Financial Services",
-  "summary": "The Australian Securities and Investments Commission has highlighted artificial intelligence as a key regulatory focus, examining its use across financial services and markets. ASIC emphasises that regulated firms remain fully accountable for their legal obligations regardless of the technology they deploy. The regulator will closely examine banks' deployment of AI in customer-facing services and decision-making, as well as AI-facilitated market manipulation.",
-  "why_it_matters": "Financial institutions and regulated entities must ensure that their deployment of artificial intelligence maintains robust operational and cyber controls, effective human oversight, and full compliance with existing legal obligations.",
+  "headline": "ASIC outlines AI regulatory priorities for financial services",
+  "summary": "The Australian Securities and Investments Commission has stated that artificial intelligence is a key focus area as it reshapes financial services and markets. ASIC will examine how banks deploy AI in customer-facing services and decision-making, while also monitoring the risk of AI-facilitated market manipulation including deepfakes and misinformation. The regulator emphasised that regulated firms remain fully accountable for their legal obligations regardless of the technology used.",
+  "why_it_matters": "Financial institutions deploying artificial intelligence must ensure robust operational controls, effective human oversight, and accountability, as ASIC scrutinises both customer-facing applications and potential market manipulation.",
   "quotes": [
     {
       "text": "Artificial intelligence is already reshaping operations across financial services and markets. Its capacity to improve efficiency and improve risk detection is significant, but without adequate governance, we are concerned it may expose consumers and our markets to new forms of harm.",
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,24 +39,25 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "ASIC sets clear regulatory expectations for financial institutions deploying AI, reinforcing that legal accountability remains with firms and signaling upcoming surveillance of AI in customer-facing services and market manipulation.",
+    "significance_reason": "It sets out clear regulatory expectations and upcoming supervisory priorities regarding AI deployment and accountability from Australia's corporate and financial conduct regulator.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "3.1",
-      "5.2",
-      "7.3"
+      "6.5",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "5741aa30d39f35a0975e163a5f341d2b2825f82a220c918837e56db45d74e7e6",
     "textChars": 13294,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:56:44.046Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:13:03.718Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

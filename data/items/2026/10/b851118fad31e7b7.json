@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-28T22:41:19.731Z",
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
-  "headline": "Dell Technologies expands cybersecurity and resilience services for AI environments",
-  "summary": "Dell Technologies has introduced new services and capabilities aimed at securing AI infrastructure, including security hardening and resilience operations for AI workloads. The offerings include a conversational AI assistant for managing cyber resilience and expert-led assessments to identify configuration risks in AI environments. These tools are designed to help organisations protect critical AI applications and maintain operational continuity.",
-  "why_it_matters": "As AI environments concentrate sensitive data and introduce unique attack surfaces, organisations require specialised resilience strategies to manage the specific security risks associated with AI deployments.",
+  "headline": "Dell expands cybersecurity and resilience services for enterprise AI environments",
+  "summary": "Dell Technologies has announced new cybersecurity and resilience services aimed at protecting AI environments, identity systems and infrastructure. The additions include security hardening and resilience operations for AI deployments, as well as AI assistant capabilities with human-in-the-loop workflows for managing cyber recovery. The portfolio also features quantum-safe encryption capabilities and identity threat detection tools.",
+  "why_it_matters": "AI environments have become high-value targets that concentrate sensitive data while introducing novel attack surfaces that traditional cybersecurity strategies are not built to address.",
   "quotes": [
     {
       "text": "Dell is expanding its Services portfolio and PowerProtect capabilities to strengthen cybersecurity for AI environments and simplify cyber resilience operations.",
@@ -23,35 +23,45 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-10-27",
+      "what": "Announcement date in Sydney, Australia",
+      "quote": "Sydney, Australia — October 27, 2026 — Dell Technologies (NYSE: DELL) expands its cybersecurity and resilience portfolio across the AI environments"
+    }
+  ],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 2,
-    "significance": 2,
-    "significance_reason": "This is a product announcement providing security tooling for AI infrastructure, which assists in operational risk management but does not constitute a regulatory or policy shift.",
+    "significance": 1,
+    "significance_reason": "Vendor product release offering security and resilience services for AI environments, without regulatory or legal change.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "7.3",
-      "7.4"
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "49e2b7b08e2c73308a4873516459f7dac7ca08c9a07fa4cf8f2b8cd1af8209ce",
     "textChars": 7390,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:34:22.991Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:10:17.191Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

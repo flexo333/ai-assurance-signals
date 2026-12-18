@@ -10,49 +10,51 @@
   "publishedAt": "2026-11-05T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:46.505Z",
   "status": "summarised",
-  "headline": "Anthropic study on AI in science highlights productivity and oversight risks",
-  "summary": "Using privacy-preserving methods, Anthropic researchers analysed over 207,000 Claude and Claude Code sessions to examine how scientists use AI across various research tasks. The study found that AI use is concentrated in formal sciences and computational subfields, primarily for data analysis and writing, while physical and lab-based sciences see less adoption due to physical bottlenecks. The report models potential scenarios where AI significantly accelerates scientific output, but notes that less human oversight could lead to the pursuit of dangerous or unethical research.",
-  "why_it_matters": "Organisations governing and assuring AI in scientific and research settings must account for the risks of reduced human oversight, which could lead to the pursuit of dangerous or unethical research.",
+  "headline": "Anthropic research report on AI usage patterns in scientific discovery",
+  "summary": "Anthropic analyzed over 200,000 research sessions to understand how scientists use AI tools like Claude and Claude Code. The study found that usage is highest in formal sciences and for tasks like data analysis and writing, while physical and lab-based tasks see lower adoption. The report suggests that while AI can significantly accelerate research output, it also introduces risks regarding human oversight and the potential for unethical research.",
+  "why_it_matters": "Understanding the gap between current AI adoption and scientific needs helps organisations anticipate how AI-driven research might shift operational risks, including the potential for reduced human oversight in critical discovery processes.",
   "quotes": [
+    {
+      "text": "While faster scientific discovery could bring substantial benefits to humanity, AI-driven research also carries risks and uncertainties. Less human oversight could lead to the pursuit of dangerous or unethical research.",
+      "supports": "why_it_matters"
+    },
     {
       "text": "Using privacy-preserving methods, we study 207,000 Claude and Claude Code research sessions to understand how Claude is used across scientific fields and research tasks.",
       "supports": "summary"
-    },
-    {
-      "text": "Less human oversight could lead to the pursuit of dangerous or unethical research.",
-      "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Provides empirical data on AI usage patterns, productivity impacts, and governance risks in scientific research from a leading frontier lab.",
+    "significance": 2,
+    "significance_reason": "Provides empirical data on AI adoption in research, highlighting emerging risks related to human oversight and autonomy in scientific workflows.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "5.2",
-      "6.5",
-      "7.1"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "770166a80be5367060d90e17ebb7a1bb07ff84ae9ff83e6bd77754287eb303f6",
     "textChars": 20001,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:12:57.591Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:07:45.751Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

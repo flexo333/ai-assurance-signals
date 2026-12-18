@@ -10,16 +10,16 @@
   "publishedAt": "2026-11-01T23:06:59.958Z",
   "fetchedAt": "2026-12-06T01:17:52.140Z",
   "status": "summarised",
-  "headline": "F5 and Oracle announce MOU for AI runtime defence on OCI",
-  "summary": "F5 and Oracle have signed a non-binding MOU to integrate F5's web application and API protection technology into Oracle Cloud Infrastructure. The collaboration aims to provide AI runtime defence and virtual patching to help organisations protect critical applications against sophisticated cyber threats. The partnership intends to simplify security operations and reduce reliance on specialised security expertise.",
-  "why_it_matters": "Organisations deploying applications in cloud environments can leverage automated AI runtime defence to mitigate vulnerabilities, reducing exposure to rapid AI-powered cyber attacks.",
+  "headline": "F5 and Oracle announce collaboration for AI-powered application security",
+  "summary": "F5 and Oracle have signed a non-binding memorandum of understanding to integrate F5's web application and API protection technology into Oracle Cloud Infrastructure. The collaboration aims to provide AI-driven runtime defence to shield systems from vulnerabilities and simplify security operations for cloud teams. The initiative is intended to help organisations mitigate advanced threats without requiring specialised security expertise.",
+  "why_it_matters": "This collaboration highlights the industry shift toward automated, AI-powered runtime defence as a critical control for managing the increased speed and sophistication of AI-enabled cyberattacks on enterprise infrastructure.",
   "quotes": [
     {
-      "text": "F5 (NASDAQ: FFIV), the global leader in delivering and securing every app and API, and Oracle have announced a planned collaboration intended to bring next-generation web application and API protection (WAAP) to customers running applications on Oracle Cloud Infrastructure (OCI).",
+      "text": "Oracle and F5 see AI runtime defence as the answer for cloud teams, allowing for virtual patching that shields exposed systems while teams catch up on remediation",
       "supports": "summary"
     },
     {
-      "text": "Through the planned integration of F5’s application security technology into OCI, we intend to provide security, application, and platform teams with a proven, straightforward way to help protect their critical workloads with next-generation solutions powered by F5 – without adding operational friction.",
+      "text": "AI-powered attacks can find and exploit vulnerabilities faster than enterprises can patch them.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,17 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 1,
-    "significance_reason": "A vendor partnership announcement and non-binding MOU detailing cloud security integrations without specific Australian regulatory or governance obligations.",
+    "significance": 2,
+    "significance_reason": "This is a vendor product collaboration announcement; while it addresses AI-driven security risks, it does not represent a change in regulatory or governance obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "7537d04c6c80030bce20d13050c13df98d93735315246760f2e38dc200d0c6e1",
-    "textChars": 2379,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2e7ba205766b6c4dc5cfe0a0a141ce47fcd95d302acf63e577bc161ac5997e21",
+    "textChars": 2552,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:19:49.570Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:08:36.130Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

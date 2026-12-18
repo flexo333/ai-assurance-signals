@@ -1,0 +1,61 @@
+{
+  "id": "05b8bf0277e2d5d0",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-can-help-humanity-but-not-without-the-humanities-295536",
+  "title": "AI can help humanity – but not without the humanities",
+  "publishedAt": "2026-12-18T13:31:36.000Z",
+  "fetchedAt": "2026-12-18T23:07:07.018Z",
+  "status": "summarised",
+  "headline": "Why the humanities remain essential for guiding AI development",
+  "summary": "An analysis piece argues that while artificial intelligence offers technological solutions to major challenges like climate change and disease, it cannot replace the humanistic and ethical capacities required to guide its use. Drawing on the ideas of Cicero, the author emphasizes that critical thinking, ethics, and civic duty are vital to address issues such as disinformation and the risks posed by AI. Ultimately, technology alone is insufficient without the moral and political judgment fostered by the liberal arts.",
+  "why_it_matters": "Organisations must recognize that addressing AI-related risks like disinformation and ensuring responsible deployment requires robust ethical and governance frameworks rather than technical solutions alone.",
+  "quotes": [
+    {
+      "text": "As Cicero wrote in his treatise “De Officiis ,” “the duties prescribed by justice,” such as obligations toward other people, “must be given precedence over the pursuit of knowledge.”",
+      "supports": "summary"
+    },
+    {
+      "text": "From disinformation to authoritarianism , or the dangers of AI itself, those challenges require human responses.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "General opinion commentary on the role of the humanities in AI governance, offering no new binding standards, laws, or operational procedures.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4073812ecb80f601fd677bb97972a38fe539f526a69f13c4e2be72edc750aa11",
+    "textChars": 7564,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:26.406Z",
+    "attempts": 1
+  }
+}

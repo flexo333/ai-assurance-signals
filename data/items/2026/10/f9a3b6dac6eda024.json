@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-26T15:54:35.628Z",
   "fetchedAt": "2026-12-02T15:50:41.168Z",
   "status": "summarised",
-  "headline": "Italy establishes national AI Act framework via Legislative Decree No. 179/2026",
-  "summary": "Italy's Legislative Decree No. 179 entered into force, establishing the national framework for the EU Artificial Intelligence Act. The decree designates the Agency for Digital Italy (AgID) as the notifying authority and the National Cybersecurity Agency (ACN) as the primary market surveillance authority. It assigns specific supervisory, investigative, and enforcement roles to these bodies to manage compliance and high-risk AI systems.",
-  "why_it_matters": "Organisations operating under the framework must navigate specific national supervisory authorities, conformity assessment procedures, and market surveillance powers such as unannounced inspections.",
+  "headline": "Italy enacts Legislative Decree No. 179/2026 to shape national AI Act framework",
+  "summary": "Italy has advanced its national framework for the EU Artificial Intelligence Act with the entry into force of Legislative Decree No. 179. The decree follows Law No. 132/2025 and designates national authorities, establishing AgID as the notifying authority and the National Cybersecurity Agency as the main market surveillance authority. These bodies are assigned specific supervisory, investigative, and enforcement powers regarding AI systems.",
+  "why_it_matters": "Organisations operating within Italy must navigate these newly defined national enforcement and supervisory structures, which operationalise compliance gaps left open by the EU AI Act.",
   "quotes": [
     {
       "text": "Italy's national framework for the EU Artificial Intelligence Act took a decisive step forward 23 Oct., as Legislative Decree No. 179 entered into force.",
       "supports": "summary"
     },
     {
-      "text": "ACN is the main market surveillance authority for AI systems and the single point of contact with EU institutions. It holds investigative and enforcement powers, including the power to inspect testing in real-world conditions, also without prior notice.",
+      "text": "How Italy has filled those gaps will shape day-to-day compliance, and in at least two areas, Italy has made choices of its own that deserve attention.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,15 +27,18 @@
   "classification": {
     "item_kind": "legislation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 0,
     "significance": 3,
-    "significance_reason": "Details national implementation of the EU AI Act, establishing important precedents for competent authorities and market surveillance powers in Europe.",
+    "significance_reason": "It establishes concrete national enforcement bodies, supervisory roles, and market surveillance powers for a major EU member state implementing the EU AI Act.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "fcf6fb899075445b38f3dfda1fd3ce0f84d4cb538562dba41ec5c8837173679d",
     "textChars": 1900,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:56:30.116Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:12:06.169Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

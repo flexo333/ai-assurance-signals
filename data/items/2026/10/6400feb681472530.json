@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-22T06:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:44.804Z",
   "status": "summarised",
-  "headline": "OpenAI outlines Forward-Deployed Engineering approach for enterprise AI",
-  "summary": "OpenAI's Forward-Deployed Engineering team works directly with enterprise customers in agriculture, semiconductors, life sciences, and accounting to close the deployment gap between model capabilities and production requirements. The team embeds with customers to build custom harnesses, test evaluations, and address capability limits alongside research teams. Successful deployments have informed core product offerings such as OpenAI Presence and the Agents API.",
-  "why_it_matters": "Organisations deploying frontier AI models in production must establish rigorous evaluation frameworks and custom harnesses to bridge the gap between benchmark capabilities and reliable real-world performance.",
+  "headline": "OpenAI outlines Forward Deployed Engineering approach for production AI",
+  "summary": "OpenAI details how its Forward Deployed Engineering team collaborates with enterprise customers across sectors like agriculture, hardware verification, and tax accounting to bridge the deployment gap. The team works to solve complex operational challenges, build reliable production systems, and feed real-world performance limitations back into core model research. Through these engagements, custom architectures are refined into scalable platform building blocks and products like OpenAI Presence.",
+  "why_it_matters": "Organisations deploying frontier AI models can look to structured deployment frameworks and custom harness creation as practical methods to address real-world capability gaps and achieve production-grade reliability.",
   "quotes": [
     {
       "text": "I founded the team in early 2025 to close what we call “the deployment gap”: the distance between what models appear capable of and what people can reliably use to do their work.",
@@ -27,15 +27,18 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
+      "practitioners",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides operational insight into frontier model deployment methods and enterprise integration practices, though without direct regulatory or Australian legal obligation.",
+    "significance_reason": "Provides valuable methodological insights into enterprise AI deployment and closing the gap between lab capabilities and production reality, though it remains a lab blog post rather than binding regulatory guidance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "a406403f062ece4cfff31b7234c501f1fc356fa06fb8cbe8842db7da5c5f1b39",
-    "textChars": 11823,
+    "promptVersion": 5,
+    "sourceSha256": "3867bcc69dac679184b198cc5729d687006e478b8f105a31619f99006df2f1c6",
+    "textChars": 11705,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:57:11.469Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:13:16.459Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

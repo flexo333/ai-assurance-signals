@@ -9,11 +9,27 @@
   "title": "Thought for the week: Preparing for AI incidents",
   "publishedAt": "2026-10-19T14:16:52.697Z",
   "fetchedAt": "2026-12-06T01:17:53.302Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "Preparing incident response playbooks for AI-specific failures",
+  "summary": "Organizations often have mature cybersecurity incident response plans but lack playbooks tailored to artificial intelligence incidents. Drawing on the Coalition for Secure AI's Incident Response Framework, organizations should adapt existing response structures to cover AI-specific threats like data poisoning, algorithmic bias, and prompt injection. Integrating these procedures into existing frameworks helps businesses prepare for risks associated with agentic AI deployment.",
+  "why_it_matters": "Risk and compliance professionals should integrate AI-specific threat scenarios into existing incident response playbooks rather than building standalone processes, ensuring legal, security, and board readiness as agentic AI deployments scale.",
+  "quotes": [
+    {
+      "text": "Not many organizations, however, have already updated their playbook to handle artificial intelligence incidents.",
+      "supports": "summary"
+    },
+    {
+      "text": "In a large enterprise, establishing a new, standalone process for AI incident response could create unnecessary burden and confusion.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -21,35 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides practical guidance and framework references for updating corporate incident response plans to address AI-specific risks, though it is primarily commentary and analysis.",
+    "significance": 3,
+    "significance_reason": "Provides a practical, framework-backed guide for extending enterprise incident response playbooks to cover AI-specific failure modes.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "1.1",
-      "2.2",
-      "7.3"
-    ]
+      "2.1",
+      "2.2"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    },
-    {
-      "found": true,
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "5cda09c5ce19c848e56f4347ec310f42fcd5d93e1fce174921a0d918cc109eca",
     "textChars": 6871,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:21:21.579Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:15:08.540Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-02T09:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:03.739Z",
   "status": "summarised",
-  "headline": "OpenAI introduces LifeVal evaluation suite for everyday agentic tasks",
-  "summary": "OpenAI has developed a new evaluation framework called LifeVal to measure and drive improvements in model performance on practical, everyday tasks. The evaluation is based on time-use studies and a representative survey identifying areas where people want AI assistance, such as caregiving, health, and household administration. OpenAI states that tracking these capabilities helps transition ChatGPT from a conversational tool into an agentic personal assistant capable of taking real-world actions.",
-  "why_it_matters": "Organisations building or deploying agentic AI systems can use evaluation frameworks like LifeVal to measure model performance and safety on complex, multi-step real-world workflows rather than relying solely on academic knowledge benchmarks.",
+  "headline": "OpenAI releases LifeVal to measure model performance on everyday tasks",
+  "summary": "OpenAI has introduced LifeVal, an evaluation framework designed to measure how effectively AI models perform practical, everyday tasks such as household administration, caregiving, and financial management. The framework was developed using data from time-use studies and a representative survey of 3,995 respondents to identify areas where users most value AI assistance. OpenAI uses these metrics to track model improvements in agentic capabilities, including browser and computer use, to transition ChatGPT from a chat tool to a personal assistant.",
+  "why_it_matters": "By shifting focus from academic benchmarks to real-world task performance, this framework provides a model for how organisations can evaluate the reliability and utility of agentic AI systems in practical, high-stakes scenarios.",
   "quotes": [
     {
       "text": "To measure model performance over time on everyday tasks, we built an evaluation of tasks covering areas where users wanted the most help from AI and personal agents.",
@@ -27,30 +27,32 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Introduces a proprietary model evaluation benchmark for agentic task performance, but lacks operational detail on independent auditing or governance controls.",
+    "significance": 3,
+    "significance_reason": "Introduces a new methodology for evaluating agentic AI performance on practical tasks, which is relevant for assessing the reliability of AI assistants.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.2",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "2a416e344b694f91cd4d2c5f9f6f4518c9295645a81f2a14006b1ae2143bea68",
-    "textChars": 4244,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "480f8ae8e3708a3fa55d48fa111feda154c29e1114f7b7505428402bf0a4b505",
+    "textChars": 4233,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:44:20.401Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:08:19.136Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

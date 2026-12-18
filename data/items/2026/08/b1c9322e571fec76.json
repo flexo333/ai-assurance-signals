@@ -1,0 +1,59 @@
+{
+  "id": "b1c9322e571fec76",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
+  "title": "Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users",
+  "publishedAt": "2026-08-06T10:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:12.331Z",
+  "status": "summarised",
+  "headline": "OpenAI updates ChatGPT models with youth safety measures and reasoning controls",
+  "summary": "OpenAI has introduced updates to ChatGPT featuring new models GPT-5.6 Sol and GPT-5.6 Luna, along with user-controlled reasoning sliders and a Think button for higher-effort responses. The release includes safety training and evaluations outlined in a system card, specifically implementing protections for users under 18. These guardrails restrict romantic roleplay, age-restricted challenges, and certain sensitive topics while encouraging connection with trusted people.",
+  "why_it_matters": "Organisations deploying consumer-facing AI models must incorporate targeted safety training and age-appropriate content boundaries to protect vulnerable users such as minors.",
+  "quotes": [
+    {
+      "text": "For Plus and Pro users, we’re updating GPT‑5.6 Sol in Chat to be more reliable with facts and provide more focused answers.",
+      "supports": "summary"
+    },
+    {
+      "text": "In addition, we applied age-appropriate boundaries around sexual content, eating disorders and body-image risks, age-restricted goods, dangerous activities, and graphic violence.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Product release introducing model updates and safety mitigations for minors, but primarily represents a commercial product launch rather than a novel governance framework.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "465935c2e837bc6c19268c748be9c2ba64eebd93dadd7a35d84c65c9fa8a6fde",
+    "textChars": 5101,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:18:49.004Z",
+    "attempts": 2
+  }
+}

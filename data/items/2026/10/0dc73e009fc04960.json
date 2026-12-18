@@ -10,44 +10,48 @@
   "publishedAt": "2026-10-22T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:49.684Z",
   "status": "summarised",
-  "headline": "Anthropic opens applications for guest life sciences investigators",
-  "summary": "Anthropic is inviting principal investigators from academic institutions, nonprofits, and government labs to apply as guest investigators to work with Anthropic researchers using Claude. Over an 8 to 12-week period, participants will collaborate on projects in areas such as causal human biology, drug discovery, and clinical science. Selected researchers will receive free access to Anthropic models and harnesses to produce open-source data, code, and analyses.",
-  "why_it_matters": "Organisations examining frontier AI applications in sensitive sectors like the life sciences can leverage structured research collaborations and verification programs to assess model utility and safety.",
+  "headline": "Anthropic launches guest investigator program for life sciences research",
+  "summary": "Anthropic has opened applications for principal investigators in the life sciences to collaborate on projects using Claude. Selected researchers will work with Anthropic over an 8 to 12 week period to investigate questions in fields such as drug discovery and structural biology. The program involves running models at no cost, publishing outputs, and open-sourcing accompanying data and code.",
+  "why_it_matters": "This initiative provides external researchers with direct collaboration opportunities and model access, highlighting how frontier AI labs are partnering with academic and public institutions to evaluate and apply models in scientific domains.",
   "quotes": [
     {
       "text": "Today, we’re inviting members of the life sciences community to apply to work with us on special projects.",
       "supports": "summary"
     },
     {
-      "text": "Scientists who would like direct access to our most capable publicly available models for biology can apply to join our Life Sciences Verification Program .",
+      "text": "This program is one of several initiatives Anthropic is pursuing to invest more heavily in the life sciences and the broader scientific research community.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "other",
+    "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "It offers structured collaborative access to frontier models for life sciences research, but has limited direct regulatory or governance impact.",
+    "significance": 1,
+    "significance_reason": "A research collaboration program that offers model access and project support to external life sciences investigators.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6a394e863492902059f49eb03e65653d49bc227d161ca6ffd745cf69aef3182c",
     "textChars": 2750,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:32:43.248Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:13:26.274Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

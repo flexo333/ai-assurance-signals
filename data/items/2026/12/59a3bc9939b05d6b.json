@@ -1,0 +1,59 @@
+{
+  "id": "59a3bc9939b05d6b",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "publishedAt": "2026-12-18T08:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:07.851Z",
+  "status": "summarised",
+  "headline": "OpenAI releases GPT-Live-1.2 with full-duplex video and safety training",
+  "summary": "OpenAI has introduced GPT-Live-1.2, a voice and video model featuring native support for full-duplex video, screen sharing, and expanded multi-language capabilities. The model is rolling out as the default voice model across multiple ChatGPT tiers and is available via the OpenAI API. Alongside its release, the developer has expanded its audio safety evaluations and introduced new video-input safety training.",
+  "why_it_matters": "Organisations deploying multimodal real-time AI models must account for expanded safety evaluations and new video-input safeguards designed to handle sensitive topics and live visual data.",
+  "quotes": [
+    {
+      "text": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+      "supports": "summary"
+    },
+    {
+      "text": "GPT‑Live‑1.2 builds on the safety training and safeguards of our previous voice models and introduces additional protections designed specifically for live video.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "A major product release from a frontier lab introducing multimodal live video capabilities and associated safety evaluations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "63f0f32bebf60a461617ff19528c962d69d00ac2575f273cee48bde992c0c4f4",
+    "textChars": 9226,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:52.123Z",
+    "attempts": 1
+  }
+}

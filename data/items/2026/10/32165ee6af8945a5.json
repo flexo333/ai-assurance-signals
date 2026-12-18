@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-15T19:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:52.109Z",
   "status": "summarised",
-  "headline": "OpenAI launches Rosalind Academic Plan with trusted-access safety framework",
-  "summary": "OpenAI has introduced the Rosalind Academic Plan, providing academic labs with access to its specialized life sciences model, GPT-Rosalind. The program includes a mandatory trusted-access approval process that involves verifying institutional legitimacy, researcher background, and intended research use. OpenAI maintains ongoing monitoring and enforcement of safety checks for high-sensitivity use cases to prevent misuse.",
-  "why_it_matters": "The implementation of a mandatory trusted-access and safety-monitoring framework for scientific AI models highlights the growing necessity for labs to balance research flexibility with rigorous oversight of dual-use biological risks.",
+  "headline": "OpenAI launches Rosalind Academic Plan for life sciences research",
+  "summary": "OpenAI has introduced the Rosalind Academic Plan to provide eligible academic laboratories with up to 30 Business Standard seats and access to the GPT-Rosalind life sciences model. The plan includes trusted-access approval processes, verification requirements, and safety monitoring to manage sensitive scientific applications like drug and protein design. Research data shared through the plan is not used for default model training.",
+  "why_it_matters": "Organisations providing or utilising frontier life sciences AI models must implement rigorous trusted-access verification, lab lead accountability, and safety monitoring to balance scientific advancement with dual-use biosecurity risks.",
   "quotes": [
     {
-      "text": "Through trusted access, approved researchers can use it to investigate sensitive scientific questions within safeguards designed for legitimate research.",
+      "text": "Eligible labs can receive up to 30 Business Standard seats at no cost for up to 12 months, with access to GPT‑Rosalind subject to trusted-access approval.",
       "supports": "summary"
     },
     {
-      "text": "Safeguards continue after activation through monitoring and enforcement. For registered high-sensitivity use cases, our safety checks account for the approved research context.",
+      "text": "Before activating access, we: Verify the institution’s legitimacy and the PI or lab lead’s identity Review the lead’s professional background, institutional appointment, and authority to oversee lab access Assess the lab’s institutional affiliation, research activities, and intended use Establish clear responsibilities for the lab lead and a designated institutional safety contact",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -34,24 +38,23 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Establishes a model for managing dual-use AI risks in scientific research through institutional verification and ongoing safety monitoring.",
+    "significance_reason": "The announcement details specific governance, trusted-access verification, and safety monitoring frameworks applied by a major frontier lab for life sciences AI models.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "4.2",
-      "7.2",
-      "7.4"
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "44c276a67b00fe23cc3440f322dd86e5c6d81ef2cc49fdd002e5ccd35a0800f9",
-    "textChars": 6286,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "366d84d51aa698843f9201361b56237a47bd4f50d1f5dcca037d748a5a9ac0fb",
+    "textChars": 6024,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:13:42.756Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:16:52.449Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

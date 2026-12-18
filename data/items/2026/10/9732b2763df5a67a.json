@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-16T19:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:48.428Z",
   "status": "summarised",
-  "headline": "Itaú builds IARA governance and orchestration platform for AI deployment",
-  "summary": "Brazilian bank Itaú has developed a governance and orchestration platform named IARA to manage AI model access, cost control, and responsible AI policy enforcement across its operations. The platform supports internal legal document processing and a customer-facing conversational AI, ia.i, which integrates financial context for 70 million customers. The bank uses a multi-model approach to balance latency, cost, and reasoning requirements while maintaining regulatory compliance.",
-  "why_it_matters": "The implementation of a centralized orchestration layer demonstrates how highly regulated financial institutions can scale AI deployments while maintaining oversight, observability, and adherence to internal responsible AI policies.",
+  "headline": "Itaú deploys generative AI platform for 70 million customers under governance controls",
+  "summary": "Brazilian bank Itaú has launched ia.i, a conversational layer backed by OpenAI models for its approximately 70 million customers, alongside an internal governance and orchestration platform called IARA. The architecture manages model access, token costs, observability, and responsible AI policies across customer-facing assistants and internal legal operations processing millions of documents. The bank implemented these controls to maintain regulatory compliance and cultural alignment while scaling AI across its operations.",
+  "why_it_matters": "For financial institutions, building a centralised governance and orchestration platform like IARA is essential to maintain regulatory compliance, manage token costs, and enforce responsible AI policies when deploying frontier models at scale.",
   "quotes": [
     {
-      "text": "IARA — a governance and orchestration platform that gives teams controlled access to different models in line with internal policies.",
+      "text": "Behind the visible experiences is an architectural decision. To operate AI at the scale of a bank, Itaú built IARA — a governance and orchestration platform that gives teams controlled access to different models in line with internal policies.",
       "supports": "summary"
     },
     {
-      "text": "IARA is a fundamental platform, because it ensures we can have governance and observability in a highly regulated environment.",
+      "text": "“IARA is a fundamental platform, because it ensures we can have governance and observability in a highly regulated environment.”",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,36 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "OTHER"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
-    "significance": 4,
-    "significance_reason": "Provides a concrete, large-scale operational case study of AI governance and orchestration in a highly regulated financial services environment.",
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a detailed enterprise case study of bank-scale AI deployment, orchestration platform architecture, and responsible AI governance in a highly regulated financial institution.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.5",
+      "1.1",
+      "2.1",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "b35fc2304a4766a162a2f03b830e8dfa5abe0be6fd0b0cc0aa0a466968979a5a",
-    "textChars": 8594,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "92a981246401f8bac608af1979512ede9b568c8e633f37565836eebfad5643e6",
+    "textChars": 8374,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:13:19.949Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:15:27.906Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-30T09:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:08.131Z",
   "status": "summarised",
-  "headline": "OpenAI announces safety report, teen protections and violence prevention rules",
-  "summary": "OpenAI has announced a new Community Safety Report commitment, alongside tighter content restrictions on past mass attacks, automated chat termination for violent fixations, and enhanced weapons-related limits for teenage users. The first safety report is scheduled for early 2027 covering the second half of 2026. The company also uses behavioural age prediction signals and parental control linkages to enforce these protections.",
-  "why_it_matters": "Frontier AI developers are expanding proactive behavioural monitoring, automated safety interventions, and age-based access limits to mitigate real-world physical harms and violence risks.",
+  "headline": "OpenAI announces new community safety reporting and teen protection measures",
+  "summary": "OpenAI is introducing a biannual Community Safety Report to detail its violence prevention safeguards and the effectiveness of its systems. The company is also implementing stricter restrictions on ChatGPT responses regarding mass attacks and weapons-related information, particularly for users under 18. These measures include automated chat termination for users fixating on violence and enhanced age prediction capabilities.",
+  "why_it_matters": "The commitment to transparent reporting on safety system effectiveness and the integration of automated, risk-based intervention protocols represent a significant shift in how AI labs manage and disclose operational safety risks.",
   "quotes": [
     {
       "text": "We’re committing to launch the Community Safety Report on violence prevention and other community safety issues, and the effectiveness of our safeguards.",
       "supports": "summary"
     },
     {
-      "text": "Developing effective violence safeguards in AI systems requires solving novel problems in recognizing risk and responding appropriately, and we will continue to invest in, iterate, and share learnings on how best to implement the protections we’re pursuing.",
+      "text": "We want to give people a clear picture of our approach, how our models identify and respond to harmful behavior, the risks we see in practice, and the steps we take to address them.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,35 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Announces proactive safety interventions and reporting commitments from a major frontier lab, affecting global users.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Establishes a new industry transparency standard for AI safety reporting and operational intervention protocols.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "1.2",
-      "4.3",
-      "7.3"
+      "4.2",
+      "5.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "bc67ad2a65a2a37f85a4b523ca5612c98ff6792a9ce18a0690da0f89ea61147d",
-    "textChars": 7334,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e558f5a43542264c099fd14c662f3ad97e3e5eee9810f7050b928e032952a46c",
+    "textChars": 7191,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:44:43.720Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:08:54.718Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

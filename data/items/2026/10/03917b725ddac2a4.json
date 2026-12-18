@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-27T00:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:53.302Z",
   "status": "summarised",
-  "headline": "Anthropic research model discovers critical real-world software exploits",
-  "summary": "Anthropic researchers used an unreleased internal AI model to find and exploit critical vulnerabilities in widely used software, including Chrome, Safari, Android, Windows, and Linux. The model successfully created sophisticated, multi-step exploit chains leading to remote code execution, denial of service, and lock screen bypasses with little to no user interaction. All discovered vulnerabilities were reported to the affected vendors under coordinated vulnerability disclosure.",
-  "why_it_matters": "Frontier models can now autonomously discover and combine multiple vulnerabilities into working exploits, making advanced cyber capabilities accessible with little human involvement and highlighting the urgent need for organisations to enhance their defensive code scanning.",
+  "headline": "Anthropic research model discovers critical vulnerabilities in software",
+  "summary": "Anthropic reports that an unreleased internal research model discovered critical vulnerabilities and multi-step exploit chains across major operating systems, browsers, and software packages. The model successfully found vulnerabilities such as remote code execution, sandbox escapes, and lock screen bypasses in Chrome, Safari, Android, Windows, and Linux. All discovered issues were disclosed to the affected vendors under coordinated vulnerability disclosure timelines.",
+  "why_it_matters": "Frontier models can now autonomously discover and chain multiple complex vulnerabilities into working exploits with minimal human intervention, making proactive code scanning essential for defenders.",
   "quotes": [
     {
       "text": "Over the past few months, we’ve used an unreleased, internal research model to find critical vulnerabilities in some of the world’s most widely used software, such as browsers and operating systems.",
       "supports": "summary"
     },
     {
-      "text": "Frontier models have the ability to discover and combine multiple vulnerabilities into a working exploit. These skills have historically been the domain of few specialist teams with expertise in these targets.",
+      "text": "Frontier models have the ability to discover and combine multiple vulnerabilities into a working exploit.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 4,
-    "significance_reason": "Demonstrates advanced frontier model cyber capabilities and dual-use risks involving real-world vulnerability discovery and exploit generation.",
+    "significance_reason": "Demonstrates advanced frontier model cyber capabilities and dual-use vulnerability discovery at scale, carrying significant implications for global software security and AI safety frameworks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
       "4.2",
-      "7.2"
+      "6.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "d72102e6e511ecf847736fa82c90c6ae4e39aff19860bd140788952216bfb2c4",
     "textChars": 11882,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:20:40.394Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:11:26.539Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

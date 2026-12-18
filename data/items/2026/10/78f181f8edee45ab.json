@@ -11,9 +11,9 @@
   "publishedAt": "2026-10-19T00:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:46.186Z",
   "status": "summarised",
-  "headline": "ASIC annual report highlights cybersecurity enforcement and frontier AI risk",
-  "summary": "ASIC's annual report for 2025-26 outlines its regulatory and enforcement achievements, including taking action against market participants with inadequate cyber security. The report notes ASIC's call for an urgent uplift in risk management to address the proliferation of frontier AI.",
-  "why_it_matters": "Australian financial market participants must treat ASIC's warnings on frontier AI and cyber security as active regulatory expectations for their risk management practices.",
+  "headline": "ASIC annual report highlights cyber security enforcement and AI risk calls",
+  "summary": "The Australian Securities and Investments Commission has released its 2025-26 annual report, detailing regulatory enforcement outcomes, consumer remediation, and market integrity actions. The report notes that ASIC took action against market participants for inadequate cyber security protection while calling for urgent risk management uplifts in response to the proliferation of frontier AI.",
+  "why_it_matters": "Australian financial institutions must heed ASIC's warnings on frontier AI and cyber risk as the regulator actively targets inadequate risk management and market participant controls.",
   "quotes": [
     {
       "text": "took action against market participants that had inadequate cyber security protection, while calling for urgent uplift in risk management amid proliferation of frontier AI",
@@ -28,31 +28,34 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "ASIC explicitly highlights frontier AI risks and cyber security expectations in its annual report, signaling regulatory scrutiny for financial entities.",
+    "significance_reason": "ASIC's annual report explicitly signals regulatory focus on frontier AI risk management and cyber security for Australian financial market participants.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.5"
+      "6.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "d8fc127b0a6a11bf5419f3e72e9cb405df644d0a1b430284281d5e0dc16377e5",
     "textChars": 3186,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:58:11.491Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:15:17.222Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

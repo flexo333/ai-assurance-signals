@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-29T17:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:07.853Z",
   "status": "summarised",
-  "headline": "OpenAI updates Model Spec around five core values and new guidance",
-  "summary": "OpenAI has updated its public Model Spec to reorganize its behavioral guidance around five core values: faithfulness to human intent, harm minimization, honesty and transparency, human agency, and care. The revision adds new guidance on context, oversight, and agency, adjusts behavioral defaults, and retires much of the detailed style guidance. The update aims to help models exercise better judgment in situations not explicitly covered by direct instructions.",
-  "why_it_matters": "Organisations examining frontier model behavior can review OpenAI's updated value-based alignment framework to benchmark their own internal safety and governance policies.",
+  "headline": "OpenAI updates Model Spec to align AI behavior with five core values",
+  "summary": "OpenAI has updated its Model Spec, a public description of desired model behavior, to organize guidance around five core values: faithfulness to human intent, harm minimization, honesty and transparency, human agency, and care. The revision introduces clearer explanations of principles, adds guidance on context and oversight, and retires detailed style instructions. This update aims to help models apply human values in unfamiliar situations while remaining faithful to user intent.",
+  "why_it_matters": "This framework provides a structured approach for organisations to understand how frontier models are being aligned to human values, which is essential for assessing the reliability and safety of AI systems in professional and public applications.",
   "quotes": [
     {
-      "text": "Today we’re updating the Model Spec ⁠ (opens in a new window) , our public description of how we want our models to behave. The update reorganizes its guidance around five underlying values: faithfulness to human intent , harm minimization , honesty and transparency , human agency , and care .",
+      "text": "The update reorganizes its guidance around five underlying values: faithfulness to human intent , harm minimization , honesty and transparency , human agency , and care .",
       "supports": "summary"
     },
     {
-      "text": "This update is a first step in making the values and reasoning behind the Spec more explicit as models become more capable. The Model Spec describes the behavior we are working toward; our models do not yet fully reflect it.",
+      "text": "The Spec turns these values into practical guidance, with firm boundaries where needed to protect people and society, and otherwise mostly takes the form of defaults that users and developers can override.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Major frontier lab updates to behavioral safety specifications set de facto industry standards for alignment and governance.",
+    "significance_reason": "The Model Spec serves as a foundational document for how a major frontier model developer defines and implements safety and alignment, influencing industry-wide expectations for AI behavior.",
     "is_consultation": true,
     "closing_date": null,
     "risks": [
       "5.2",
-      "6.5",
-      "7.1"
+      "7.1",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "1f8f4beb18cea48c2a9182ef65a720f8654a323a3743cde9336b04a9c518cf82",
-    "textChars": 7784,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "43e7214fb862ad84b0377a904fa26a366d60c79a5a2cf7839e07d9b79454d3c1",
+    "textChars": 7704,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:44:57.567Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:09:31.492Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

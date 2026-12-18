@@ -1,0 +1,61 @@
+{
+  "id": "88f5bfc0a828ea1a",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "publishedAt": "2026-12-18T11:30:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:06.591Z",
+  "status": "summarised",
+  "headline": "Measuring human oversight of agent-mediated AI research",
+  "summary": "OpenAI investigated how its researchers oversee AI agents conducting internal research tasks like coding and data analysis. Using classifiers and surveys, the study found that researchers frequently struggle to track or correctly answer comprehension questions about consequential agent-driven decisions. The findings highlight challenges in maintaining human understanding and adequate oversight as frontier AI labs increasingly rely on autonomous agents.",
+  "why_it_matters": "Organisations adopting AI agents for complex engineering or research must implement robust oversight mechanisms, as high reliance on autonomous tools can outstrip human comprehension and leave critical decisions unverified.",
+  "quotes": [
+    {
+      "text": "Overall, researchers self-reported being unsure what their agent had done 43 percent of the time. Among comprehension questions they attempted (excluding “not sure,” “don’t understand,” and skipped responses; 266 total), they answered 45 percent correctly.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our findings suggest that researchers can struggle to keep track of their agents' decisions, even when they consider them important.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical evidence from a frontier lab on the oversight and comprehension risks of using autonomous AI agents in high-stakes research workflows.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8dbba94b5ab5cf001614c3c1c4dfd4f6ddf83a72de56381ff5f14816d4129f4c",
+    "textChars": 10977,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:35.598Z",
+    "attempts": 1
+  }
+}

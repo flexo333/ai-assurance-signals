@@ -1,0 +1,66 @@
+{
+  "id": "15058ebbe8323eff",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/notes-from-the-iapp-canada-new-lawful-access-act-sparks-concerns-over-rejected-safeguards",
+  "title": "Notes from the IAPP Canada: New Lawful Access Act sparks concerns over rejected safeguards",
+  "publishedAt": "2026-12-18T13:46:07.946Z",
+  "fetchedAt": "2026-12-18T23:07:05.032Z",
+  "status": "summarised",
+  "headline": "Canada passes Lawful Access Act amid AI threat concerns",
+  "summary": "Canada's Bill C-22, the Lawful Access Act, has received Royal Assent, granting police and intelligence services new powers to demand subscriber information and metadata retention. The legislation was passed against a backdrop of heightened digital disruption fears and warnings that AI has transformed the speed and scale of cyberattacks. Parliament rejected proposed amendments that would have required proportionality tests for each regulatory obligation and added clearer oversight safeguards.",
+  "why_it_matters": "The rise of AI-driven cyber threats increases pressure on governments to expand surveillance and data retention powers, complicating corporate compliance and data governance obligations.",
+  "quotes": [
+    {
+      "text": "The act gives police a new court order for subscriber information, available on a lower evidentiary standard than the one that has traditionally applied to this kind of demand.",
+      "supports": "summary"
+    },
+    {
+      "text": "He notes, rightly, that AI has transformed the business of hacking, that attacks which once took days now take minutes and that the margin for error on defense is close to zero.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-16",
+      "what": "Bill C-22 received Royal Assent",
+      "quote": "Bill C-22 , the Lawful Access Act, 2026, received Royal Assent 16 Dec."
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "New national lawful access and mandatory data retention legislation alters compliance obligations and privacy standards for digital service providers operating in the jurisdiction.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2fe20fc459c2e45d2ae3454b7477e6c0b22b37164e849bb6c27f72f2a2c25aea",
+    "textChars": 17737,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:24.654Z",
+    "attempts": 1
+  }
+}

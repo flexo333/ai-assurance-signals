@@ -1,0 +1,64 @@
+{
+  "id": "821fbf709851968b",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/fortinet-introduces-fortiagent-to-unify-network-and-security-operations-across-the-security-fabric",
+  "title": "Fortinet introduces FortiAgent to unify network and security operations across the security fabric",
+  "publishedAt": "2026-12-17T23:13:12.126Z",
+  "fetchedAt": "2026-12-18T23:07:08.332Z",
+  "status": "summarised",
+  "headline": "Fortinet introduces FortiAgent agentic AI workspace for security",
+  "summary": "Fortinet has launched FortiAgent, an agentic AI workspace designed to unify network and security operations across its Security Fabric. The tool investigates issues, recommends troubleshooting steps, and executes approved configuration changes using human-in-the-loop oversight. It also includes data-masking features to protect sensitive information before sending it to hosted AI inference services.",
+  "why_it_matters": "For security professionals assuring AI deployments, human-in-the-loop approval workflows and data-masking controls provide practical mechanisms to maintain operational oversight and protect sensitive information when adopting agentic AI tools.",
+  "quotes": [
+    {
+      "text": "Fortinet® (NASDAQ: FTNT), a global cybersecurity leader driving the convergence of networking and security, has introduced FortiAgent, an agentic AI workspace that brings network and security operations together across the Fortinet AI-Native Security Fabric.",
+      "supports": "summary"
+    },
+    {
+      "text": "The administrator reviews the findings and approves any proposed change before FortiAgent acts.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "FortiAgent masks sensitive data before sending it to FortiAI Inference, Fortinet’s hosted inference service.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor product launch introducing agentic AI workflows with human-in-the-loop and data masking controls for security operations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9b42cc2a7ace4255fe2dcb674bfbf790712b03e10e2b23b7be79f072c70dff80",
+    "textChars": 7622,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:18:22.224Z",
+    "attempts": 1
+  }
+}

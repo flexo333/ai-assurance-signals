@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-23T00:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:43.547Z",
   "status": "summarised",
-  "headline": "OpenAI and Poland's NASK partner on AI safety and security",
-  "summary": "OpenAI and Poland's NASK National Research Institute have signed an agreement to collaborate on AI safety, security, and technical research. The partnership involves NASK's AI Safety Research Center working with OpenAI to evaluate frontier AI systems, identify vulnerabilities, and strengthen safeguards. It also builds on prior work where CERT Polska used OpenAI models to discover software vulnerabilities.",
-  "why_it_matters": "International partnerships between AI developers and national safety institutes help establish common approaches to evaluating frontier capabilities and testing safeguards.",
+  "headline": "OpenAI and Poland's NASK partner on AI safety and security research",
+  "summary": "OpenAI and Poland's NASK National Research Institute have signed an agreement to collaborate on AI safety, security, and technical research. The partnership involves NASK's AI Safety Research Center working with OpenAI to evaluate increasingly capable AI systems, identify vulnerabilities, and strengthen safeguards. The agreement builds on prior cooperation where CERT Polska used OpenAI models to discover vulnerabilities in router software.",
+  "why_it_matters": "Collaborations between frontier labs and national research institutes help align global AI safety standards with local operational realities and operationalise cross-border risk management.",
   "quotes": [
     {
       "text": "OpenAI and Poland’s NASK National Research Institute have signed an agreement to explore collaboration on AI safety, security and technical research.",
       "supports": "summary"
     },
     {
-      "text": "The collaboration with NASK reflects the value of bringing national expertise into this wider effort.",
+      "text": "Without national partners like NASK, global AI safety standards may remain detached from the realities in which AI is actually used.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "This is a bilateral research and safety partnership between an AI developer and a national research institute, expanding collaborative evaluation efforts without establishing new binding regulations.",
+    "significance_reason": "It represents an international research and safety partnership between a frontier lab and a national AI safety institute, contributing to global safety standards without creating immediate regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2",
-      "7.3"
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "d489b32b79b200f50cb25c1519e87a67561205f11eafdb3b9aa670905fa74af1",
     "textChars": 2480,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:56:52.931Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:12:56.242Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

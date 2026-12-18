@@ -9,11 +9,27 @@
   "title": "Broad access through consistent standards",
   "publishedAt": "2026-10-21T21:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:46.186Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "OpenAI updates usage policies and aligns partner safety standards",
+  "summary": "OpenAI has updated its Usage Policies and aligned safety standards across direct services, hosting partners, and resellers. The updates introduce requirements for model routers and AI gateways to obtain review and approval before offering access, alongside new mechanisms like SafetyIDs for misuse investigations.",
+  "why_it_matters": "Organisations building or deploying through third-party providers must ensure their infrastructure meets consistent safety requirements and upcoming policy changes.",
+  "quotes": [
+    {
+      "text": "We’re also updating our Usage Policies to make those requirements clearer and easier for developers to follow.",
+      "supports": "summary"
+    },
+    {
+      "text": "These policies require partners that provide access to OpenAI models to maintain safeguards consistent with our own, investigate potential violations, and take appropriate action when concerns are identified.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -22,34 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Updates usage policies and partner safety requirements for frontier model access, affecting developer ecosystems globally.",
+    "significance_reason": "Sets new compliance and partner safety requirements for organisations accessing models through intermediaries, affecting governance and risk management.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
+      "2.2",
       "4.2",
       "6.5"
-    ]
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "c65d291049303a36d63199260953aad5e25a09d31a41ac22f54f141e51b12afc",
-    "textChars": 4106,
+    "promptVersion": 5,
+    "sourceSha256": "fcd988e3dcc8f612c8a7f14e487fdae84d9f7f98e2054ef3733cf2e505bb2590",
+    "textChars": 3996,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:57:20.814Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:13:42.926Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

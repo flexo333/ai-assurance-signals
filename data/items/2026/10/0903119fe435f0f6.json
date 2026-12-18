@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-21T19:46:52.272Z",
   "fetchedAt": "2026-12-06T01:17:53.302Z",
   "status": "summarised",
-  "headline": "India advances AI governance consultation, advertising guidelines and telecom rules",
-  "summary": "Recent developments in India span AI governance consultation plans, the Advertising Standards Council of India's risk-based synthetic content guidelines, and telecom regulations leveraging AI to detect spam. Additionally, the Supreme Court is engaging with deepfake litigation, and automated decision-making in electoral processes is facing judicial scrutiny.",
-  "why_it_matters": "Organisations deploying AI in India face an expanding patchwork of risk-based advertising rules, upcoming regulatory consultations, and heightened judicial scrutiny of automated decision-making systems.",
+  "headline": "India advances AI governance, advertising rules and deepfake oversight",
+  "summary": "Recent developments in India's digital policy landscape include plans for an upcoming AI governance consultation paper focusing on safety and deepfakes. The Advertising Standards Council of India released risk-based guidelines for labeling synthetically generated content in advertising. Additionally, telecommunications rules were amended to integrate AI-driven detection of spam communications, while courts addressed deepfake litigation and automated decision-making in electoral processes.",
+  "why_it_matters": "Organisations operating in or targeting India must navigate an expanding patchwork of AI-related mandates spanning advertising disclosures, telecom spam detection and upcoming national AI regulations.",
   "quotes": [
     {
       "text": "Union Minister for Electronics and Information Technology Ashwini Vaishnaw said 8 Oct. that the government planned to release a consultation paper on AI regulation within a month.",
@@ -21,38 +21,46 @@
     {
       "text": "The guidelines are interesting because they frame AI disclosure in terms of consumer impact rather than treating every use of AI as equivalent.",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "The paper would focus on AI safety, its human impact and the risks arising from deepfakes.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "regulation",
+    "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "IN"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Multiple significant developments in Indian AI policy, advertising guidelines, and judicial scrutiny of automated systems.",
+    "significance_reason": "Multiple significant Indian policy developments including forthcoming AI regulations, mandatory synthetic advertising labels, and telecom AI mandates.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "3.1",
       "4.3",
-      "5.2"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "04aa4ab3f8519d08e1a24375c3cd00ba9f722fc3544bf29e1f70d1d4a2005e70",
     "textChars": 10040,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:20:59.197Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:13:45.522Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

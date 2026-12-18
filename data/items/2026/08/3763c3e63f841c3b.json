@@ -1,0 +1,56 @@
+{
+  "id": "3763c3e63f841c3b",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/how-the-world-is-putting-chatgpt-to-work",
+  "title": "From asking to doing: How the world is putting ChatGPT to work",
+  "publishedAt": "2026-08-06T00:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:13.510Z",
+  "status": "summarised",
+  "headline": "OpenAI publishes global usage data showing shift toward work tasks",
+  "summary": "OpenAI has released country-by-country data examining how individuals worldwide use ChatGPT, noting a shift from information-seeking to task execution, particularly at work. The findings indicate that adoption is spreading to new geographic regions, including parts of Latin America, Africa, and Oceania, and growing among older demographic cohorts. The dataset covers accounts managed by individuals rather than organizations, providing metrics on multimedia usage and regional adoption rankings.",
+  "why_it_matters": "Policymakers and researchers can use these global adoption metrics and demographic shifts to better understand how individuals deploy consumer AI tools in professional and personal contexts.",
+  "quotes": [
+    {
+      "text": "For the first time, OpenAI is publishing country-by-country data showing how people around the world use ChatGPT. The findings reveal a technology that is moving beyond answers and into action, spreading beyond early adopters, and becoming useful to more people in more ways",
+      "supports": "summary"
+    },
+    {
+      "text": "These country-level statistics will help people, including policymakers and researchers around the world, better understand how more than 1 billion people are putting ChatGPT to work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "It provides descriptive usage analytics and adoption trends from a major frontier lab, which is informative for macro-level market trends but imposes no direct governance or compliance requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "92a2308cb9736cf7a9a4a2316ed6f643be2c2e3be9c821e5efcace4504c233a7",
+    "textChars": 6608,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:19:00.241Z",
+    "attempts": 1
+  }
+}

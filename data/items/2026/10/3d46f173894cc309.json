@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-21T13:57:33.363Z",
   "fetchedAt": "2026-12-06T01:17:53.302Z",
   "status": "summarised",
-  "headline": "São Paulo Bar Association sues AI legal tech platform Enter",
-  "summary": "The São Paulo Bar Association filed a public civil action against AI legal platform Enter, alleging that its mass litigation software performs acts reserved exclusively for registered lawyers. The platform reads case files, assesses claims, suggests strategy and drafts pleadings, while Enter maintains its software assists rather than replaces human attorneys. The case highlights core questions about whether human lawyers exercise independent judgment or merely rubber-stamp machine-generated outputs in automated workflows.",
-  "why_it_matters": "Organisations deploying AI tools that automate professional services must ensure human oversight involves genuine independent judgment rather than rubber-stamping, to avoid regulatory and legal challenges regarding reserved professional activities.",
+  "headline": "Brazil Bar Association sues AI legal tech startup Enter",
+  "summary": "The São Paulo Bar Association filed a public civil action against legal AI startup Enter, challenging automated platforms that read case files, assess claims, and draft pleadings. The lawsuit tests whether AI-assisted legal software infringes on reserved legal practices and whether human lawyers retain genuine independent judgment in automated workflows.",
+  "why_it_matters": "Organisations deploying AI in regulated professional services must ensure human oversight involves genuine independent judgment rather than passive sign-offs on machine-generated outputs.",
   "quotes": [
     {
       "text": "On 7 Oct. 2026, the São Paulo Bar Association filed a public civil action against Talisman AI Ltda., better known as Enter, Latin America's first \"artificial intelligence unicorn.\"",
@@ -26,22 +26,25 @@
   "dates_mentioned": [
     {
       "date": "2026-10-07",
-      "what": "São Paulo Bar Association filed a public civil action against Talisman AI Ltda",
+      "what": "São Paulo Bar Association filed a public civil action against Talisman AI Ltda.",
       "quote": "On 7 Oct. 2026, the São Paulo Bar Association filed a public civil action against Talisman AI Ltda., better known as Enter, Latin America's first \"artificial intelligence unicorn.\""
     }
   ],
   "classification": {
     "item_kind": "enforcement",
     "is_financial_services": false,
-    "theme": "policy-legislation",
+    "jurisdictions": [
+      "OTHER"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 0,
     "significance": 3,
-    "significance_reason": "Illustrates legal and professional body challenges against AI systems performing reserved professional tasks, highlighting accountability and human oversight risks.",
+    "significance_reason": "Highlights a major legal challenge by a professional body against generative AI deployment in professional services, testing the boundaries of human oversight.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -52,12 +55,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "70643e590436fc9ac3fcac66aa6bc37d01cf109cfbeb7ccb4218125d5b0dcc5b",
     "textChars": 1791,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:21:08.016Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:13:53.963Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

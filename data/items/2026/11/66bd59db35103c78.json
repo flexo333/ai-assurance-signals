@@ -10,48 +10,54 @@
   "publishedAt": "2026-11-05T00:50:54.283Z",
   "fetchedAt": "2026-12-05T02:07:47.092Z",
   "status": "summarised",
-  "headline": "Snowflake introduces autonomous data engineering and real-time analytics for AI agents",
-  "summary": "Snowflake has announced new autonomous data engineering tools, including CoCo Cloud Agents and Automations, designed to automate the maintenance and repair of data pipelines. These tools allow engineers to set guidelines and guardrails for AI agents that monitor pipeline health and propose fixes. Additionally, the platform provides real-time analytics capabilities to ensure AI agents operate on live, governed data.",
-  "why_it_matters": "By integrating governance policies directly into autonomous data engineering workflows, organisations can reduce the risk of AI agents acting on stale or unverified data while maintaining human oversight of production changes.",
+  "headline": "Snowflake announces autonomous data engineering and real-time analytics features",
+  "summary": "Snowflake has announced new autonomous data engineering tools and real-time analytics capabilities designed to maintain data pipelines, automate recurring tasks, and power AI agents with governed data. The features include cloud-based coding agents like CoCo Cloud Agents and CoCo Automations, which allow engineers to set guidelines and review fixes before changes enter production. Enterprises such as auxmoney, New American Funding, and Cboe Global Markets are utilising the platform to modernise data pipelines and support AI initiatives.",
+  "why_it_matters": "Organisations deploying AI agents require robust data governance and automated pipeline maintenance to prevent agents from operating on broken or outdated information.",
   "quotes": [
     {
       "text": "Autonomous data engineering puts AI agents to work on the recurring tasks of building, running, and fixing data pipelines, with engineers deciding what goes into production.",
       "supports": "summary"
     },
     {
-      "text": "Because it runs inside Snowflake, it works with an organisation's lineage, catalog, and governance policies, giving it the context that a general-purpose coding assistant doesn't have.",
+      "text": "As companies hand more decisions to AI agents, the need for trusted data powering those agents matters more than ever. If an agent works with yesterday's numbers or with a pipeline that is broken, it will act on the wrong information.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "deployment",
-    "is_financial_services": true,
-    "theme": "financial-services",
-    "audiences": [
-      "risk-compliance",
-      "practitioners"
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "EU",
+      "INTL"
     ],
-    "au_relevance": 2,
-    "significance": 3,
-    "significance_reason": "The platform provides specific operational controls for managing AI agent pipelines and data governance, which are critical for financial institutions managing high-volume, regulated data.",
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces enterprise product updates for autonomous data engineering and AI support, with operational implications for data governance but no direct regulatory mandate.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "6.5",
+      "5.2",
       "7.3",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ec90fe85d7870106737c6bd3091c10dc8bf337387fd6a1a8ffffa5855bd6af82",
     "textChars": 12784,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:12:51.850Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:07:24.454Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

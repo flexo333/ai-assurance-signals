@@ -10,47 +10,50 @@
   "publishedAt": "2026-10-28T23:53:56.335Z",
   "fetchedAt": "2026-12-07T01:31:43.866Z",
   "status": "summarised",
-  "headline": "Dayforce and Deloitte Partner on AI-Enabled HCM Platform and Compliance Controls",
-  "summary": "Dayforce and Deloitte have formed a strategic alliance to co-develop solutions on the Dayforce Agentic HCM Platform. The partnership includes the creation of a payroll controls application designed to automate SOX 404 reviews and audit trails directly within the AI-enabled platform.",
-  "why_it_matters": "Integrating compliance controls directly into AI-enabled HCM platforms can reduce manual evidence gathering and audit risk for organisations managing complex payroll and financial reporting requirements.",
+  "headline": "Dayforce and Deloitte form alliance for AI-driven HR and payroll platform",
+  "summary": "Dayforce and Deloitte have expanded their strategic alliance to co-develop solutions on the Dayforce Agentic HCM Platform. The collaboration includes building native applications for payroll controls, variance reviews, and audit trails directly into the AI-enabled platform. The partnership aims to help organisations modernise HR and payroll operations while addressing regulatory complexity and auditability.",
+  "why_it_matters": "Organisations deploying agentic AI platforms for critical functions like payroll must ensure robust governance, compliance, and audit trails are embedded directly into the workflow to manage operational and regulatory risk.",
   "quotes": [
     {
-      "text": "Deloitte is one of the first collaborators building on Dayforce Build, a conversational new way for Dayforce customers and partners to create apps, bots, and documents – all within Agentic Dayforce HCM.",
+      "text": "Dayforce unveiled its Agentic HCM Platform — weaving native AI across a more open, connected platform so organizations can get answers, take action, complete work, and build what's next for their businesses.",
       "supports": "summary"
     },
     {
-      "text": "Deloitte’s first application is designed to help organisations manage SOX 404 payroll controls, variance reviews, and sign-offs directly in Dayforce, with a full audit trail to reduce the manual evidence gathered by payroll and finance teams during every audit cycle.",
+      "text": "Payroll is also subject to critical financial controls, making accuracy, compliance, and auditability priorities for HR and finance leaders alike.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "deployment",
+    "item_kind": "business",
     "is_financial_services": true,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "The item describes a specific operational deployment of AI-assisted compliance tooling within a major HCM platform, relevant to audit and risk management.",
+    "significance_reason": "A vendor and consultancy partnership announcement detailing enterprise platform features and compliance controls, which has moderate operational relevance for practitioners.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "6.5",
-      "7.4"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "909aa26cc55a4c586337a1c65977319d5a592bb760a889de0f9e2ba6e53cf758",
     "textChars": 5138,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:34:01.757Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:10:01.565Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

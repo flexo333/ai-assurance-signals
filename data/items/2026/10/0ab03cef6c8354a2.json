@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-29T23:46:33.608Z",
   "fetchedAt": "2026-12-06T01:17:53.643Z",
   "status": "summarised",
-  "headline": "New Relic Integrates Observability and Telemetry into GitHub Copilot",
-  "summary": "New Relic has announced a suite of integrations for GitHub Copilot that bring continuous telemetry directly into developer workflows. The tools link AI-generated code deployments to production performance, connect an SRE agent to GitHub using the Model Context Protocol, and provide visibility into coding agent efficiency.",
-  "why_it_matters": "Engineering teams can use real-time telemetry and pre-merge checks to address production incidents associated with AI-generated code.",
+  "headline": "New Relic Integrates Observability Tools with GitHub Copilot for AI-Assisted Deployments",
+  "summary": "New Relic has launched a suite of integrations for GitHub Copilot designed to provide continuous telemetry and observability directly within developer workflows. These tools aim to link AI-generated code deployments to production performance, enabling automated regression detection and incident response. The platform seeks to address the gap between high-quality code reviews and post-deployment performance incidents by providing real-time operational context to engineers and AI agents.",
+  "why_it_matters": "By embedding observability directly into AI-assisted coding workflows, these tools provide a mechanism for organisations to manage the operational risks and performance regressions associated with the rapid deployment of AI-generated code.",
   "quotes": [
     {
-      "text": "New Relic’s 2026 State of AI Coding found that while 94% of leaders rated AI-generated code as higher quality at review time, 78% reported more incidents after deployment.",
+      "text": "New Relic Change Tracking for GitHub Copilot solves this by connecting production telemetry directly with developers’ deployment workflows to minimise manual triage and speed up review cycles",
       "supports": "summary"
     },
     {
-      "text": "New Relic Change Tracking for GitHub Copilot solves this by connecting production telemetry directly with developers’ deployment workflows to minimise manual triage and speed up review cycles, helping engineers stay focused on their work.",
+      "text": "New Relic Change Tracking and New Relic Autopilot extend visibility into deployment and incident response, helping teams maintain quality as AI accelerates development.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,17 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "A vendor product release introducing observability and telemetry tooling for AI coding assistants.",
+    "significance_reason": "Provides a technical control for managing operational risks associated with AI-assisted software development, though it is a vendor product announcement.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -43,13 +46,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6fcdd5d677f75db281b8c2014d2b85febcdde75617ca0ddba6ea55d0ed4259d2",
     "textChars": 4598,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:20:26.242Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:09:17.615Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

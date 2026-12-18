@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-01T22:53:36.403Z",
   "fetchedAt": "2026-12-06T01:17:52.540Z",
   "status": "summarised",
-  "headline": "Open source AI agents and MCP servers in cybersecurity defense",
-  "summary": "Open source AI agents, Model Context Protocol servers, and reusable skills are helping cybersecurity teams standardize connections across disparate security tools. Projects demonstrated at Black Hat USA 2026 highlight how modular components can be shared and adapted rather than built from scratch. However, security teams must still evaluate provenance, apply least privilege, and enforce human approval for high-impact actions.",
-  "why_it_matters": "Before deploying multi-component AI agents, organisations must implement strict access controls, logging, and human-in-the-loop approvals to manage the risks introduced by combining third-party code and integrations.",
+  "headline": "Managing Security Risks in Open Source AI Agent Deployments",
+  "summary": "The adoption of open source AI agents, Model Context Protocol (MCP) servers, and reusable skills is enabling cybersecurity teams to standardize integrations and automate workflows. However, these modular components introduce complex security considerations regarding permissions, dependencies, and access control. Organizations must implement rigorous assessment, least privilege access, and logging to safely integrate these tools into their environments.",
+  "why_it_matters": "For Australian organisations, adopting modular AI agent components necessitates robust internal governance, including clear approval workflows for high-impact actions and thorough provenance checks to mitigate the risks of third-party code.",
   "quotes": [
     {
       "text": "Before deploying an agent, teams need to understand where it came from, what it can access, and what actions it is allowed to perform.",
@@ -27,32 +27,36 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "AU",
+      "US"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides practical analysis on securing and governing open-source AI agents and MCP servers in cybersecurity operations.",
+    "significance_reason": "Provides practical guidance on the governance and security risks associated with the emerging use of open source AI agents and modular integration protocols in cybersecurity.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
       "5.2",
-      "7.3"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "80cfdae6ae0c904f93fc8735c5f3ac38d84bbd9a41d3d2b42a43bf16766820af",
     "textChars": 7966,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:19:54.372Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:08:41.547Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

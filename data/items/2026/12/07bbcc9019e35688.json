@@ -1,0 +1,59 @@
+{
+  "id": "07bbcc9019e35688",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-industry-news/deals/rapid7-collaborates-with-nvidia-to-bring-ai-security-testing-capability-to-metasploit",
+  "title": "Rapid7 Collaborates with NVIDIA to Bring AI Security Testing Capability to Metasploit",
+  "publishedAt": "2026-12-17T23:43:02.619Z",
+  "fetchedAt": "2026-12-18T23:07:08.172Z",
+  "status": "summarised",
+  "headline": "Rapid7 integrates NVIDIA garak into Metasploit for AI security testing",
+  "summary": "Rapid7 has announced a collaboration with NVIDIA to integrate the NVIDIA garak open-source LLM vulnerability scanner into the Metasploit Framework. This allows security practitioners to discover AI services, assess models and applications for vulnerabilities like prompt injection and data leakage, and retain test results within an established offensive security workflow.",
+  "why_it_matters": "Integrating AI vulnerability scanning into existing penetration testing frameworks helps practitioners continuously validate AI systems against emerging attacks rather than relying on point-in-time assessments.",
+  "quotes": [
+    {
+      "text": "The new capability integrates NVIDIA garak (Generative AI Red-teaming & Assessment Kit), an open-source LLM vulnerability scanner, helping practitioners discover AI services, assess supported models and applications, and retain findings alongside their broader security engagements.",
+      "supports": "summary"
+    },
+    {
+      "text": "Making NVIDIA garak available in Metasploit brings AI security testing into an offensive workflow the open community already knows. The principle is simple: offence should make defence stronger.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Introduces technical tooling for AI red-teaming and vulnerability assessment, but represents a vendor product integration rather than a regulatory mandate.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "54b21d4acbb2ffab7ebf238c34164fbca38583c3a5cee2daf352007e6ad9127b",
+    "textChars": 3639,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:18:15.747Z",
+    "attempts": 1
+  }
+}

@@ -14,21 +14,23 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
+      "practitioners",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides a detailed case study of enterprise AI deployment in software engineering and security operations, demonstrating operational integration with human oversight.",
+    "significance_reason": "Provides a practical enterprise case study on integrating generative AI into vulnerability discovery and engineering workflows with human-in-the-loop controls.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2",
-      "7.3"
+      "4.2"
     ]
   },
   "grounding": [
@@ -43,13 +45,14 @@
     }
   ],
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 4,
-    "sourceSha256": "8eaa1a560dc4c342e9e4b198c6f12fece15ae15eddb2ca582d4544d0463498b3",
-    "textChars": 4295,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e6e0e533a6c7dbb299ba163a0258a3b182d8b3b1769e326ec5060f0d4fc36b90",
+    "textChars": 4162,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:33:10.798Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:14:32.987Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

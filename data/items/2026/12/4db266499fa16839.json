@@ -1,0 +1,60 @@
+{
+  "id": "4db266499fa16839",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/the-rise-of-ai-powered-financial-technology-transforming-investment-research-and-portfolio-management",
+  "title": "The Rise of AI-Powered Financial Technology: Transforming Investment Research and Portfolio Management",
+  "publishedAt": "2026-12-18T21:12:49.885Z",
+  "fetchedAt": "2026-12-18T23:07:05.931Z",
+  "status": "summarised",
+  "headline": "AI-Powered Financial Technology in Investment Research and Portfolio Management",
+  "summary": "Artificial intelligence tools built on large language models are increasingly being used in everyday investing to translate plain-English queries into investment research and synthesize financial data. These technologies enable a hybrid 'quantamental' approach by merging quantitative screening with fundamental analysis of company reports. Additionally, AI portfolio management tools assist investors in monitoring holdings, spotting sector concentration, and identifying hidden overlaps across accounts.",
+  "why_it_matters": "While conversational AI tools lower barriers to investment research and portfolio oversight, professionals and everyday investors must verify AI outputs against underlying source documents to address the 'black box' problem and maintain human oversight.",
+  "quotes": [
+    {
+      "text": "With one conversational AI research assistant, you can ask questions in plain English rather than investment jargon, and its AI translates your everyday questions into proper investment searches, per WallStreetZen .",
+      "supports": "summary"
+    },
+    {
+      "text": "The 'black box' problem arises when a tool supplies a recommendation without showing its reasoning. Check what information supports a proposed change and whether you can trace it to the relevant holdings.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "General commentary on the application of AI tools in investment research and portfolio management, offering useful context for financial practitioners without introducing binding regulatory mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3b1061520ef401fe11c8516c451ec757b33673514f296b3e0df66adc50299530",
+    "textChars": 6852,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:00.450Z",
+    "attempts": 1
+  }
+}

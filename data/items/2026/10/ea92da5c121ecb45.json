@@ -14,19 +14,21 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
-      "risk-compliance",
-      "boards"
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides detailed technical architecture and risk mitigation strategies for conversational AI advertising systems, though it is a proprietary vendor implementation detail rather than a formal standard or regulation.",
+    "significance_reason": "Provides valuable technical insight into architectural separation and stateful session management for conversational AI platforms, though it represents a product deployment rather than a new governance standard or regulation.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
+      "3.1",
       "7.4"
     ]
   },
@@ -43,12 +45,13 @@
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "0618c3ae2e8290880ca8dc5d9110daeee05cb05cffcce52c73b07fb68ed37e7d",
-    "textChars": 19032,
+    "promptVersion": 5,
+    "sourceSha256": "d5eda5a75d2df3071c3769c6f1ce907527018a78759102b97aa307405c5c1c58",
+    "textChars": 18551,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:57:52.739Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:14:12.906Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

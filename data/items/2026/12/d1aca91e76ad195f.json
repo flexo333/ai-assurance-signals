@@ -1,0 +1,63 @@
+{
+  "id": "d1aca91e76ad195f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/ai-armageddon-phase-one",
+  "title": "AI Armageddon, phase one?",
+  "publishedAt": "2026-12-18T04:03:59.479Z",
+  "fetchedAt": "2026-12-18T23:07:07.352Z",
+  "status": "summarised",
+  "headline": "Editorial examines AI's role in recent Australian cyber incidents",
+  "summary": "An iTWire editorial reviews a wave of recent cyber incidents, data breaches, and IT outages affecting major Australian organisations like Woolworths, NAB, and Australia Post. It questions the extent to which artificial intelligence tools were involved in these attacks versus traditional criminal methods, noting that while some breaches involved automated AI tools or AI agents, many public statements remain unclear. The piece highlights operational vulnerabilities and calls for boards to rigorously test business continuity plans against system outages.",
+  "why_it_matters": "Organisations must ensure their business continuity and incident response plans account for systemic supply chain disruptions and the complex security challenges introduced by automated AI tools.",
+  "quotes": [
+    {
+      "text": "Woolworths’ public statements don’t tell me which part of either attack, if any, involved AI. There’s a considerable difference between a criminal using an AI tool and an AI system going off and doing something its developers hadn’t asked it to do.",
+      "supports": "summary"
+    },
+    {
+      "text": "I’d like to see those questions answered before we sign off on the business continuity plan.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "NZ",
+      "SG"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "An industry commentary highlighting operational risks, supply chain dependencies, and AI security incidents across multiple major Australian organisations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ecde20ee258ce0992949cf5381764c54f6646f31b54c69a996c2b01871eda7ea",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:59.102Z",
+    "attempts": 1
+  }
+}

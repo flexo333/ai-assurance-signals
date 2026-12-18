@@ -1,0 +1,56 @@
+{
+  "id": "4a9b73e77846b899",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/apple-is-getting-this-wrong",
+  "title": "Apple is getting this wrong",
+  "publishedAt": "2026-08-03T22:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:15.696Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "A dispute between commercial labs regarding employment transitions and trade secrets, with limited direct regulatory or assurance implications for general AI governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": []
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4e4ecbc821c8358fc22deb8da1fcadcdf79b30ebb47af586ce3bb7855df56b71",
+    "textChars": 16123,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:19:14.125Z",
+    "attempts": 2
+  }
+}

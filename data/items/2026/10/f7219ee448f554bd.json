@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-28T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:49.684Z",
   "status": "summarised",
-  "headline": "Anthropic expands AI for Science program to global institutions",
-  "summary": "Anthropic has expanded its AI for Science program by partnering with 20 international scientific foundations, research institutions, and funding bodies, providing free Claude credits and collaborative resources. The initiative includes joint projects such as developing the Model Hardware Standard for safely operating lab instruments with AI agents. Australian organizations like the Centre for Population Genomics are among the supported research initiatives.",
-  "why_it_matters": "Collaborations establishing shared standards like the Model Hardware Standard provide critical safety specifications for AI agents operating physical laboratory equipment.",
+  "headline": "Anthropic expands AI for Science program with foundations and institutions",
+  "summary": "Anthropic is expanding its AI for Science program by partnering with 20 scientific foundations, research groups, and institutions worldwide to provide free Claude credits. Notable partners include the US National Science Foundation, Wellcome Sanger Institute, and Australia's Centre for Population Genomics. The initiative supports projects across biology, climate science, and mathematics, and has previously collaborated to develop open standards like the Model Hardware Standard for lab instruments.",
+  "why_it_matters": "Collaborative research initiatives and open standards like the Model Hardware Standard help establish safety frameworks for operating AI agents in high-impact scientific environments.",
   "quotes": [
     {
       "text": "We’re highlighting 20 scientific foundations, institutions, and research groups from around the world that we’ve partnered with in an expansion of our AI for Science program , which gives free Claude credits to researchers working on high-impact scientific projects.",
@@ -27,6 +27,11 @@
   "classification": {
     "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US",
+      "AU"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -34,23 +39,21 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Expands access and collaborative safety standards for scientific AI agents, including Australian research bodies, but represents a corporate philanthropic and partnership announcement rather than a binding regulatory change.",
+    "significance_reason": "Expands access to frontier AI models for major scientific institutions, including Australian genomics research, though it is primarily a philanthropic and partnership announcement rather than a mandatory standard or regulation.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "2.2",
-      "7.3"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-2.5-flash",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "50e2fc3b8ed1b6451547befc33031e60acf81239bc0037474475a44f44777635",
     "textChars": 8130,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:32:29.580Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:11:12.628Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

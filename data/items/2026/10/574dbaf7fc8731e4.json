@@ -10,32 +10,35 @@
   "publishedAt": "2026-10-30T00:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:08.935Z",
   "status": "summarised",
-  "headline": "OpenAI Publishes Amicus Briefs Defending Fair Use in AI Training",
-  "summary": "OpenAI has compiled and published excerpts from various amicus curiae briefs filed in support of fair use in ongoing litigation with The New York Times. The submissions argue that training large language models on copyrighted works is transformative, does not act as a market substitute, and aligns with historical copyright principles. Contributors span legal scholars, industry associations, computer scientists, creators, and the United States Government.",
-  "why_it_matters": "The legal outcome of this litigation regarding fair use and generative AI training will significantly shape the operational and compliance landscape for organizations building or deploying foundation models.",
+  "headline": "OpenAI publishes amicus briefs supporting fair use in AI model training",
+  "summary": "OpenAI has published a collection of amicus curiae briefs filed in the ongoing litigation with The New York Times. These submissions argue that training generative AI models on copyrighted works constitutes fair use under US law. The contributors contend that such training is transformative and essential for technological innovation and public benefit.",
+  "why_it_matters": "The outcome of this litigation will establish a critical legal precedent for AI developers and organisations regarding the permissibility of using copyrighted data for model training, directly impacting AI risk management and data governance strategies.",
   "quotes": [
     {
-      "text": "The New York Times’ lawsuit , meanwhile, asks everyone to ignore a half century of legal history and progress, and toss aside the longstanding principle of fair use in their own narrow pursuit of an undeserved payday.",
+      "text": "Settled fair use principles therefore compel the conclusion that generative AI training is fair use.",
       "supports": "summary"
     },
     {
-      "text": "Constraining LLM development under a misunderstanding of fair use doctrine would thwart such creative and scientific progress while hindering American prosperity and economic mobility.",
+      "text": "The freedom of American scientists, companies, and entrepreneurs to train AI is of paramount economic and strategic importance.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "other",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Curated vendor commentary and excerpts from legal briefs relating to US litigation, interesting for context but does not alter local legal or regulatory obligations directly.",
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "This litigation is a landmark case for AI copyright law, with global implications for how AI developers source and govern training data.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "7f0d8dfb2f6f22cbe21ff2a8e2d33e6ccadc414feb7d981c8e2eaf242f53dd07",
     "textChars": 16582,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:44:52.499Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:09:12.859Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

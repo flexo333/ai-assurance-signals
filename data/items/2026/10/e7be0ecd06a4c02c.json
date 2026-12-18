@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-16T00:00:00.000Z",
   "fetchedAt": "2026-12-09T04:20:53.366Z",
   "status": "summarised",
-  "headline": "Claude designs more efficient quantum circuits",
-  "summary": "Anthropic tested whether the Claude AI model could optimize quantum algorithms by using plain-language descriptions of required computations. Working in a closed loop with an external evaluator program, Claude Mythos 5 discovered novel designs using fewer qubits and gates across eight computational primitives. The improvements resulted from uncovering new structural and mathematical insights rather than fine-tuning existing designs.",
-  "why_it_matters": "These results demonstrate that frontier AI models can accelerate scientific circuit design by automating complex algorithmic optimizations, potentially bringing practical quantum computing capabilities closer to reality.",
+  "headline": "Anthropic researchers use Claude to design efficient quantum circuits",
+  "summary": "Researchers at Anthropic tested whether Claude could optimize quantum circuits for quantum computing algorithms. Operating in a closed loop with an external evaluator program, Claude discovered novel circuit designs that used fewer qubits and gates across eight computational primitives. The improvements resulted from mathematical and structural insights rather than fine-tuning existing designs.",
+  "why_it_matters": "These results demonstrate that AI can assist in complex scientific and algorithmic design tasks, potentially accelerating the development of practical quantum computing applications.",
   "quotes": [
     {
-      "text": "We found that Claude Mythos 5 could successfully work in a closed loop, proposing a circuit design, receiving feedback and a score from the evaluator program, and using that feedback to improve its next attempt, with no human input between rounds",
+      "text": "Across eight computational primitives—the basic routines that larger quantum algorithms are built from—for chemistry, optimization, quantum simulation, number theory, and numerical computing, Claude discovered novel designs that used both fewer qubits and fewer gates than the best previously published algorithms",
       "supports": "summary"
     },
     {
-      "text": "Our results suggest that AI can support the work of circuit design, producing implementations that bring useful quantum computations closer to the capabilities of real hardware.",
+      "text": "These results suggest that AI can now help redesign quantum circuits, a key step in making quantum algorithms faster and easier to run.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,16 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Shows advanced frontier model capabilities in automated scientific discovery and algorithmic optimization, though primarily an R&D demonstration.",
+    "significance": 2,
+    "significance_reason": "Demonstrates advanced scientific application and reasoning capabilities of frontier models in closed loops, but does not alter regulatory or compliance obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [],
@@ -42,12 +44,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "2c4d995b2baca257e831b189fb813b3cb7e62694c58ea5b5487bf907f3bbc11f",
     "textChars": 20001,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:24:52.237Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:16:43.382Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

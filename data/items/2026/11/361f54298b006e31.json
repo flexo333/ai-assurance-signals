@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-04T10:54:09.000Z",
   "fetchedAt": "2026-11-30T01:41:03.412Z",
   "status": "summarised",
-  "headline": "UK government commits over A$1 billion to AI projects and safety institute",
-  "summary": "The UK government announced an investment of over A$1 billion into artificial intelligence initiatives in its recent budget. The funding will be used to bolster the country's AI safety institute, establish a biosecurity lab, and support industry programs and venture capital funds.",
-  "why_it_matters": "This significant public investment highlights the growing divergence between international sovereign AI funding strategies and Australia's more limited public sector expenditure.",
+  "headline": "UK government announces A$1 billion investment in AI safety and infrastructure",
+  "summary": "The UK government has committed over A$1 billion to artificial intelligence initiatives in its latest budget. The funding package includes support for the UK's AI safety institute, the establishment of a biosecurity lab, and additional capital for industry programs and venture capital funds.",
+  "why_it_matters": "The significant public investment in AI safety and infrastructure by the UK highlights a potential divergence in national approaches to AI sovereignty and risk management compared to Australia's current funding levels.",
   "quotes": [
     {
       "text": "The UK government will invest more than A$1 billion more into artificial intelligence projects, including bolstering its safety institute, opening a biosecurity lab and topping up its flagship industry program and VC fund.",
@@ -27,7 +27,11 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "UK",
+      "AU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,20 +39,23 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "Provides comparative context on international sovereign AI funding and safety institute investment, though it does not change direct Australian regulatory or compliance obligations.",
+    "significance_reason": "Highlights international policy trends in AI safety funding and sovereignty that may influence Australian policy discourse.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "19de5e7a827142b3c580c56305d987d8f51ef8d76ad16462963ead6ead8bea4e",
     "textChars": 676,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:44:06.510Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:07:54.672Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

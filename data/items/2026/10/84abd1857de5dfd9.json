@@ -9,42 +9,51 @@
   "title": "Making it easier for websites to express AI training preferences",
   "publishedAt": "2026-10-30T09:30:00.000Z",
   "fetchedAt": "2026-11-30T01:41:07.580Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "OpenAI to adopt shared robots.txt signal for AI training preferences",
+  "summary": "OpenAI has announced it will honour a common signal in robots.txt files to allow website operators to express preferences regarding the use of their content for AI training. This initiative aims to simplify the process for publishers by enabling them to communicate preferences to multiple AI providers simultaneously. The implementation draws on ongoing work by the Internet Engineering Task Force’s AI Preferences working group.",
+  "why_it_matters": "This development provides a standardised mechanism for website owners to manage data scraping for AI training, reducing the operational burden of maintaining individual crawler rules.",
+  "quotes": [
+    {
+      "text": "OpenAI will honor a common signal ⁠ (opens in a new window) in robots.txt, the file that lets websites express their preferences about the use of their content for foundational generative AI training.",
+      "supports": "summary"
+    },
+    {
+      "text": "Having a shared signal across multiple providers reduces that work for operators.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "standard",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "A voluntary industry move to adopt shared web standards for AI training preferences, reducing operational overhead for publishers.",
+    "significance_reason": "Adoption of a common technical standard for AI training preferences simplifies data governance for web publishers.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": []
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "summary"
-    },
-    {
-      "found": true,
-      "supports": "why_it_matters"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "bb2d89f307fa7f0c1a64675060afea3fa1d5cba88559cf291a3458d528e542a7",
     "textChars": 1724,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:44:34.454Z",
-    "attempts": 2
+    "analysedAt": "2026-12-18T23:08:49.696Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,12 +10,12 @@
   "publishedAt": "2026-11-04T00:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:51.523Z",
   "status": "summarised",
-  "headline": "Anthropic reports biology research accelerated by Claude AI assistant",
-  "summary": "Anthropic researchers used Claude to assist in identifying, isolating, and mapping the structure of vault particles from prokaryotic cells and bacteriophages. The AI tool searched databases, designed DNA constructs, optimized separation methods, and processed cryo-electron microscopy data. The project demonstrated how frontier AI models can accelerate biological discovery while highlighting areas where the model made errors requiring human correction.",
-  "why_it_matters": "Organisations adopting AI for automated scientific research and laboratory workflows must implement rigorous human oversight to catch model errors and incorrect protocols that can derail physical experiments.",
+  "headline": "Anthropic reports on using Claude to accelerate biological research and structure mapping",
+  "summary": "Anthropic researchers used Claude to identify and map the 3D structure of vault particles in prokaryotic cells. The AI assisted in searching protein databases, designing DNA constructs, optimizing isolation methods, and processing microscopy data. This workflow significantly reduced the time required for structural modeling compared to conventional manual methods.",
+  "why_it_matters": "The project demonstrates how AI-assisted research workflows can accelerate scientific discovery while highlighting the need for human oversight to identify and correct AI-generated errors in experimental protocols.",
   "quotes": [
     {
-      "text": "Under our direction, Claude searched protein databases, designed the DNA constructs, optimized the isolation method, and processed the microscopy data.",
+      "text": "This work also demonstrates our team’s wider aim: to speed up research in fundamental biology by building Claude into every step of the process.",
       "supports": "summary"
     },
     {
@@ -27,29 +27,33 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Demonstrates frontier AI capabilities and failure modes in biological research, relevant to AI safety and autonomous scientific agent oversight.",
+    "significance_reason": "Demonstrates practical application of AI in scientific research and the associated risks of AI-generated errors in technical workflows.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "4ff28d607e47531f4bfb557160a991d7375bf41be49f92c0059643113cf7ec4f",
     "textChars": 14737,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:19:26.696Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:07:59.297Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

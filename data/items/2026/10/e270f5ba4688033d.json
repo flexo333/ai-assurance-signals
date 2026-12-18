@@ -11,15 +11,15 @@
   "fetchedAt": "2026-12-03T20:21:52.125Z",
   "status": "summarised",
   "headline": "OpenAI publishes cybersecurity blueprint for frontier AI governance",
-  "summary": "OpenAI has released a blueprint outlining concrete proposals for governments and industry to empower cyber defenders and secure frontier AI models. The framework focuses on three main areas: strengthening safety and security for advanced AI, modernizing cybersecurity for the intelligence age, and building resilient public institutions. It emphasizes the need for clearer responsibilities, shutdown controls, and independent technical assessments.",
-  "why_it_matters": "Organisations building or deploying frontier AI systems must prepare for rising expectations around model security, incident reporting, and reliable shutdown controls.",
+  "summary": "OpenAI has released a blueprint proposing concrete actions for governments and industry to manage cybersecurity risks in the era of advanced AI. The framework calls for strengthening safety controls in frontier models, modernising cybersecurity tools for defenders, and building resilient public institutions through independent technical assessments and incident reporting.",
+  "why_it_matters": "For risk and compliance professionals, the proposals signal incoming expectations around mandatory incident reporting, independent model evaluations, and robust safety controls for frontier systems.",
   "quotes": [
     {
       "text": "Today, we’re publishing a blueprint for empowering cyber defenders, building on our earlier cybersecurity action plan and frontier safety blueprint",
       "supports": "summary"
     },
     {
-      "text": "Establish clearer responsibilities for securing frontier models and agents, detecting dangerous behavior, and maintaining reliable shutdown controls for operations under each organization’s control.",
+      "text": "We encourage policymakers to act now—establishing safeguards, learning from experience, and strengthening requirements as the technology evolves.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -34,8 +37,8 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "It offers industry-level proposals and safety frameworks from a major lab, influencing international governance expectations.",
+    "significance": 3,
+    "significance_reason": "Outlines policy proposals and governance expectations for frontier AI safety and cybersecurity from a major lab.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "d0133c6931f5670d560a5e8d3336c8e9cd73929f04acfa6c0044b39896a49c03",
     "textChars": 2031,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:33:26.432Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:14:41.858Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,67 @@
+{
+  "id": "58cf0d080505de06",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325",
+  "title": "Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks",
+  "publishedAt": "2026-12-18T18:14:29.000Z",
+  "fetchedAt": "2026-12-18T23:07:05.570Z",
+  "status": "summarised",
+  "headline": "Streaming platforms implement AI music bans amidst catalog influx",
+  "summary": "Streaming service Tidal implemented a ban on entirely AI-generated music, expecting to remove millions of tracks and block thousands daily. Research indicates that while listeners often express a preference for human-created music, they rate actual AI-generated songs favorably when hearing them. Platforms like Deezer and Bandcamp are also taking restrictive approaches or labelling AI-generated content to manage volume and fraudulent streaming activity.",
+  "why_it_matters": "Platform policies restricting generative AI content create operational and compliance challenges for creators and distributors attempting to distinguish between fully AI-generated tracks and AI-assisted human musicianship.",
+  "quotes": [
+    {
+      "text": "The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million tracks from its existing catalog and turn away another 80,000 to 85,000 songs each day.",
+      "supports": "summary"
+    },
+    {
+      "text": "To identify entirely AI-generated recordings, the company uses audio detection technology, alongside information supplied by music distributors.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-09",
+      "what": "Tidal's AI music ban policy took effect",
+      "quote": "The policy took effect on Dec. 9, 2026, and Tidal has said it expects to remove approximately 29 million tracks from its existing catalog and turn away another 80,000 to 85,000 songs each day."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Discusses industry-wide platform policies and consumer psychology regarding generative AI, but lacks direct regulatory or legal mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "4.3",
+      "6.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "bc40e57440db415768aee23577fa27076def5049c73d9a8e5fc2f894f3cb963c",
+    "textChars": 7889,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:17:02.307Z",
+    "attempts": 1
+  }
+}

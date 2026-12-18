@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-29T21:51:32.073Z",
   "fetchedAt": "2026-12-07T01:31:43.008Z",
   "status": "summarised",
-  "headline": "GitHub introduces AI agent controls for code review and automated merging",
-  "summary": "GitHub has introduced new AI agent orchestration capabilities, including automated code merging and independent review agents, to its Copilot platform. The features allow organisations to configure autonomous workflows while maintaining control over file path restrictions and review effort. GitHub executives emphasise that these tools require organisations to define governance frameworks based on their specific risk appetite and the potential impact of code changes.",
-  "why_it_matters": "Organisations must establish clear internal policies to determine which software changes are suitable for AI-driven automation versus those requiring human oversight to manage operational and security risks.",
+  "headline": "GitHub introduces AI agent orchestration and automated code review controls",
+  "summary": "GitHub has launched new AI agent orchestration tools, including Copilot Fusion and automated code review capabilities, allowing developers to automate code changes and testing. The platform provides repository administrators with controls to restrict file paths for AI-approved changes and introduces 'Max review effort' to reconcile findings from multiple AI models. These features aim to help organisations manage the balance between AI autonomy and human oversight in software development.",
+  "why_it_matters": "Organisations must establish clear governance frameworks to determine which code changes are suitable for AI-driven automation versus those requiring human scrutiny based on risk appetite and potential impact.",
   "quotes": [
     {
-      "text": "Fedorov also highlighted the importance of distinguishing changes by their potential impact and thus deciding some changes are ok to hand over to AI to evaluate and merge, while others may require human approval, based on your organisational requirements, governance, and risk appetite.",
+      "text": "GitHub's latest code-review capabilities make that discussion concrete. The standalone GitHub Copilot app was announced and made available this week, and with it, Copilot Fusion and Copilot Projects",
       "supports": "summary"
     },
     {
-      "text": "these controls mean organisations must think about how much autonomy suits their software and its risks.",
+      "text": "Fedorov also highlighted the importance of distinguishing changes by their potential impact and thus deciding some changes are ok to hand over to AI to evaluate and merge, while others may require human approval, based on your organisational requirements, governance, and risk appetite.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "The item describes new product features for AI-assisted software development that require organisations to implement internal governance and risk management controls.",
+    "significance_reason": "The release provides new technical controls for managing AI-driven software development, which is relevant for organisations implementing AI-assisted engineering workflows.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "8f2289771145bc30cc0d976353dad96613d28d89e77a515c56f012f441b6bcfd",
     "textChars": 7588,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:33:48.721Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:09:26.865Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -11,16 +11,16 @@
   "publishedAt": "2026-10-29T00:00:00.000Z",
   "fetchedAt": "2026-12-01T09:08:48.098Z",
   "status": "summarised",
-  "headline": "ASIC Financial Markets Roundtable Discusses Practical AI and Digital Infrastructure",
-  "summary": "The Australian Securities and Investments Commission hosted its second Financial Markets and Innovation Roundtable, focusing on market access, efficiency, and resilience. Discussions highlighted a shift in artificial intelligence from future possibilities to practical applications aimed at reducing friction. Stakeholders also emphasised the importance of operational resilience, cyber preparedness, and managing concentration risks amid increasing technology dependence.",
-  "why_it_matters": "Financial market participants must focus on practical AI applications that lift productivity and strengthen operational resilience while managing infrastructure dependencies and concentration risks.",
+  "headline": "ASIC speech on capital markets innovation, AI applications and resilience",
+  "summary": "The Australian Securities and Investments Commission hosted its second Financial Markets and Innovation Roundtable, discussing capital market access, efficiency, and resilience. The discussion highlighted a shift in artificial intelligence from future possibilities to practical applications aimed at reducing friction and supporting efficient markets. ASIC emphasised that innovation must prioritise productivity, risk management, and system strength without unnecessary regulation.",
+  "why_it_matters": "Financial market participants and regulated entities must focus on practical AI applications that drive operational efficiencies and resilience while maintaining trust and risk management standards.",
   "quotes": [
     {
-      "text": "Since then, the focus appears to have shifted from future possibilities to practical applications, including how technology can reduce friction and support more efficient and resilient markets that continue to meet the needs of investors and businesses.",
+      "text": "When we met in June, much of the discussion focused on the potential of AI and digital market infrastructure. Since then, the focus appears to have shifted from future possibilities to practical applications, including how technology can reduce friction and support more efficient and resilient markets that continue to meet the needs of investors and businesses.",
       "supports": "summary"
     },
     {
-      "text": "Stakeholders continue to highlight operational resilience, cyber preparedness, infrastructure dependencies and concentration risk as key areas of focus.",
+      "text": "We need to prioritise changes that lift productivity, reduce friction, widen access, strengthen risk management and ultimately improve the strength of our financial system.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,22 +39,21 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "ASIC speech discussing market-wide themes including practical AI adoption and operational resilience in Australian capital markets.",
+    "significance_reason": "It signals ASIC's ongoing focus on practical AI adoption and operational resilience within Australian financial markets, though it is a speech rather than new binding guidance.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "7.3"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "aad70078d47c50c2dd6a327725308419a616e94b6faf04d6772c443997787854",
     "textChars": 7698,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:14:56.665Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:09:52.562Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-16T00:00:00.000Z",
   "fetchedAt": "2026-12-08T06:35:59.358Z",
   "status": "summarised",
-  "headline": "Employment and work organization shifts under high AI adoption at Anthropic",
-  "summary": "An internal study at Anthropic examines how extensive AI agent deployment has reshaped work organization, hiring patterns, and productivity. The report finds that interactive AI agent hours outnumber human hours six to one, while hiring for junior technical positions has slowed. Productivity has increased across both technical and non-technical roles, turning human attention and oversight into key operational bottlenecks.",
-  "why_it_matters": "Organisations adopting advanced AI agents must prepare for significant shifts in workforce composition, where human roles increasingly pivot from direct execution to oversight, process design, and internal governance.",
+  "headline": "Employment and work restructuring at Anthropic from AI agents",
+  "summary": "An internal study at Anthropic found that interactive AI agent hours outnumbered employee hours six to one by August, accompanied by a slowdown in junior technical hiring and a shift toward agent supervision. Productivity metrics rose across both engineering and non-technical functions following the adoption of coding and assistant agents. Employees increasingly spent time on meta-work such as building visibility tools, writing standing instructions, and monitoring agent pipelines.",
+  "why_it_matters": "Frontier AI adoption can rapidly alter internal labor demand, shift hiring criteria toward judgment over implementation, and create intense management bottlenecks that require new organizational oversight and redeployment strategies.",
   "quotes": [
     {
       "text": "By August interactive AI agent hours outnumbered employees’ six to one.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,24 +38,23 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides empirical frontier evidence on how advanced AI agents alter employment structures, productivity, and human oversight bottlenecks.",
+    "significance_reason": "Provides rare empirical internal data from a frontier lab on how heavy AI deployment restructures work organisation, productivity, and labor demand.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "5.2",
-      "6.2",
-      "6.5"
+      "6.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "91cd44b54ce16621b649bf1fc674fc44f22d8eec7d541c76c508c117d8629871",
     "textChars": 19996,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:41:47.678Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:15:59.761Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

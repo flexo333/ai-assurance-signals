@@ -1,0 +1,58 @@
+{
+  "id": "e299630b866e2d7e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/ten-advances-in-mathematics",
+  "title": "Ten advances in mathematics and theoretical computer science",
+  "publishedAt": "2026-08-01T00:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:17.313Z",
+  "status": "summarised",
+  "headline": "OpenAI reports AI-driven mathematical research breakthroughs and formal verification",
+  "summary": "OpenAI has demonstrated the use of an internal model, Astra, to solve ten long-standing open problems in mathematics and theoretical computer science. The process involved the model generating mathematical arguments, which were then prepared into manuscripts by humans and formalized using Lean certificates. The company has released the model's narration of its thinking process for each solution.",
+  "why_it_matters": "The use of AI to generate complex mathematical proofs necessitates new standards for transparency and attribution to prevent the misrepresentation of AI-generated work as human-authored.",
+  "quotes": [
+    {
+      "text": "The results were achieved by an internal version of Astra, our next major model. The total number of tokens needed to find solutions to these problems would cost roughly $2,000 at Sol API rates.",
+      "supports": "summary"
+    },
+    {
+      "text": "We believe attribution should honestly reflect how a result was produced: claiming human authorship for a proof generated entirely by an AI system would misrepresent both the system’s contribution and the nature of genuine human intellectual work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates advanced AI reasoning capabilities and formal verification methods, highlighting emerging norms for AI research integrity.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c5c3edcb14d4fa615171d3f461aee913a13646dcdb9859b7d586475a09c374bc",
+    "textChars": 4371,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:19:33.682Z",
+    "attempts": 1
+  }
+}

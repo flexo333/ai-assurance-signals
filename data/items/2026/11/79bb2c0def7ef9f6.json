@@ -10,9 +10,9 @@
   "publishedAt": "2026-11-04T21:37:29.543Z",
   "fetchedAt": "2026-12-06T01:17:52.958Z",
   "status": "summarised",
-  "headline": "Assessing SAP and Workday's agentic AI governance and oversight models",
-  "summary": "Analyst review compares enterprise AI architectures from SAP and Workday, evaluating their claims of autonomous operation against human oversight mechanisms. While Workday criticises autonomous enterprise visions as cold, SAP's documentation and keynotes outline embedded deterministic workflows, risk tiers, and human-in-the-loop controls. Both vendors face challenges in ensuring transparency, workforce redeployment, and cross-vendor security governance.",
-  "why_it_matters": "Australian organisations adopting agentic AI must evaluate governance layers against emerging Privacy Act transparency rules and human oversight requirements, particularly for employment decisions.",
+  "headline": "SAP's autonomous enterprise strategy and agentic AI governance frameworks",
+  "summary": "SAP has outlined its strategy for 'autonomous enterprise' using agentic AI, emphasizing human-in-the-loop oversight and deterministic workflows. The approach relies on internal governance mechanisms, such as the SAP AI Agent Hub and Enterprise AI Gateway, to manage agent access, auditability, and risk classification. While critics argue the 'autonomous' branding risks appearing impersonal, SAP maintains that its architecture ensures human command and accountability within defined business boundaries.",
+  "why_it_matters": "Australian organisations deploying agentic AI must ensure their governance frameworks address both technical security controls and the transparency requirements for AI-assisted employment decisions mandated by upcoming Privacy Act updates.",
   "quotes": [
     {
       "text": "Every SAP keynote described agents that follow someone else's laws: the customer's business rules, approval chains and authorisations.",
@@ -26,39 +26,44 @@
   "dates_mentioned": [
     {
       "date": "2026-12-10",
-      "what": "Privacy Act transparency rules start",
-      "quote": "As I noted in part 1 , Privacy Act transparency rules starting on 10 December 2026 cover decisions substantially assisted by computer programs, and the OAIC's guidance puts employment squarely in scope."
+      "what": "Privacy Act transparency rules commencement",
+      "quote": "Privacy Act transparency rules starting on 10 December 2026 cover decisions substantially assisted by computer programs"
     }
   ],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Detailed comparative analysis of enterprise agentic AI governance models, control tiers, and compliance requirements under Australian privacy law.",
+    "significance_reason": "The article highlights critical governance considerations for Australian organisations regarding the intersection of agentic AI deployment and upcoming Privacy Act transparency obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "5.2",
-      "6.2",
+      "6.5",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "0aea3026b4902db7b24fac4211cb061998672d9a7bb49f45ad0b68ee73f4e14a",
     "textChars": 19998,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:19:22.278Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:07:50.406Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

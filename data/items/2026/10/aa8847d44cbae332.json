@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-20T07:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:52.598Z",
   "status": "summarised",
-  "headline": "Terminal X deploys OpenAI models for auditable investment memory",
-  "summary": "Investment technology provider Terminal X uses OpenAI models, including GPT-6.1 Sol, to power agentic workflows that capture and audit private equity and credit investment reasoning. Its Capital Memory operating system encodes firm-specific investment standards into agents operating within private data rooms. An Eval Agent checks outputs against a 54-criterion rubric to grade investment recommendations and prevent mandate drift.",
-  "why_it_matters": "Financial institutions deploying agentic AI for automated decision-making must implement rigorous evaluation frameworks and audit trails to ensure outputs align with institutional risk mandates and house views.",
+  "headline": "Terminal X deploys OpenAI models for auditable investment workflows",
+  "summary": "Terminal X has integrated OpenAI's GPT-6.1 Sol and GPT-6 Luna models into its Capital Memory operating system to automate and evaluate investment decisions for financial firms. The platform uses custom agents operating within private data rooms, supported by an Eval Agent to grade outputs against firm standards. Terminal X reports that its Eval Agent powered by GPT-6.1 Sol agreed with senior human reviewers 88.6% of the time across 500 scored judgments.",
+  "why_it_matters": "Financial institutions deploying automated agents for investment decisions can use evaluation pipelines and auditable workflow trails to ensure AI outputs align with fund mandates and internal standards.",
   "quotes": [
     {
-      "text": "The company’s forward-deployed engineers, former finance and investment professionals at JPMorgan and Blackstone, sit with each customer’s investment teams, design the firm’s agentic architecture, and encode how the firm invests into agents the firm owns, deployed on-premise or in its own cloud.",
+      "text": "GPT-6.1 Sol’s long-context reasoning and token efficiency allow us to build deeper evaluation pipelines. This helps our Eval Agents make investment judgment measurable and auditable.",
       "supports": "summary"
     },
     {
-      "text": "GPT-6.1 Sol’s long-context reasoning and token efficiency allow us to build deeper evaluation pipelines. This helps our Eval Agents make investment judgment measurable and auditable.",
+      "text": "Every answer gets eval’d, and whatever the analyst corrects teaches the system a little more about how that firm works",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -34,25 +37,25 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Provides a detailed deployment case study of agentic AI workflows and automated evaluation agents in investment management, highlighting practical risk and audit controls.",
+    "significance": 2,
+    "significance_reason": "Details a vendor deployment and evaluation benchmark in private equity investment workflows, offering practical insights into model auditing and quality control.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
-      "5.2",
+      "7.3",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "2376bec6927c8820de05ee7294564b061c7fa793e92c79b1f563d91f14eea2c7",
-    "textChars": 5925,
+    "promptVersion": 5,
+    "sourceSha256": "9a67507676ec72d1e4b8dc94727b7f211f7fad07f39da2e99ef17e9a99563e52",
+    "textChars": 5732,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:33:35.994Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:14:54.097Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

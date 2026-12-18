@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-28T17:35:06.602Z",
   "fetchedAt": "2026-11-30T01:41:08.131Z",
   "status": "summarised",
-  "headline": "Impact of AI-enabled cyberattacks on global security and governance",
-  "summary": "The rise of AI agents is enabling hackers to conduct more efficient and large-scale cyberattacks, targeting critical infrastructure, law firms, and healthcare providers. These incidents have prompted global efforts to establish new security requirements, liability frameworks, and self-regulatory safety commitments. Organizations are advised to reinforce foundational cybersecurity practices to mitigate the increased risks posed by AI-accelerated threats.",
-  "why_it_matters": "The shift toward AI-enabled cyberattacks necessitates that Australian organisations prioritise robust internal controls and rapid patching, as AI agents significantly increase the speed and scale at which vulnerabilities are exploited.",
+  "headline": "IAPP analysis highlights rising risks from agentified AI cyberattacks",
+  "summary": "Recent reports highlight an increase in AI-enabled cyberattacks driven by autonomous AI agents capable of scaling attacks against infrastructure, PHP vulnerabilities, law firms, and healthcare organisations. Hackers are leveraging AI tools to uncover unknown vulnerabilities and execute breaches more efficiently, prompting worldwide regulatory responses and calls for stricter AI security frameworks. Security experts emphasise that while AI accelerates threats, foundational security controls like updates and multifactor authentication remain critical.",
+  "why_it_matters": "The rapid operationalisation of AI agents by cyber adversaries increases the urgency for organisations to maintain rigorous cybersecurity baselines and robust AI governance controls to withstand automated threats.",
   "quotes": [
     {
-      "text": "The increase in cybersecurity incidents has prompted efforts worldwide to establish safeguards through security requirements, enforcement mechanisms and potential liability frameworks.",
+      "text": "Hackers' use of AI agents is quickly becoming the norm. These new capabilities are making it easier to access private information for leverage, shut down critical services or perform any number of fraudulent activities.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,11 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US",
+      "JP"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -35,7 +40,7 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Highlights a critical shift in the threat landscape where AI agents are being used to automate and scale cyberattacks, impacting global regulatory and governance responses.",
+    "significance_reason": "Provides a comprehensive overview of how agentic AI is shifting the cybersecurity threat landscape and driving new policy and governance responses globally.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +51,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "876506718c0102ed0363c0c564c116e3734fd5368501239d6536c4493701c867",
     "textChars": 5072,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:45:35.857Z",
-    "attempts": 1
+    "analysedAt": "2026-12-18T23:10:47.374Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "id": "e426f3b8f15ba399",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/progress-on-flashprove",
+  "title": "Progress on FlashProve: New features and improved efficiency",
+  "publishedAt": "2026-12-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-18T23:07:08.173Z",
+  "status": "summarised",
+  "headline": "Anthropic releases FlashProve update for cryptographic AI inference proofs",
+  "summary": "Anthropic has released an updated version of its open-source FlashProve research prototype, introducing architecture hiding, safeguard verification, and improved computational efficiency. The tool allows a model provider to attach cryptographic zero-knowledge proofs confirming that replies are consistent with a committed model and that safeguards ran on requests. The update increases proving throughput up to thirty times and supports context windows of up to 256k tokens.",
+  "why_it_matters": "Cryptographic proofs like FlashProve can help organisations verify that deployed AI models match their pre-committed specifications, detect compromised servers, and limit data exfiltration risks.",
+  "quotes": [
+    {
+      "text": "FlashProve , the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights.",
+      "supports": "summary"
+    },
+    {
+      "text": "Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model , and limit how much data can be exfiltrated in replies .",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Advances cryptographic verification and zero-knowledge proofs for AI inference, offering new technical assurance mechanisms for model validation and integrity.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "2.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7ec5566465737ed58648f90b34320ed8f41d67ee2169064179772683a18c8ca3",
+    "textChars": 20000,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-18T23:18:26.666Z",
+    "attempts": 1
+  }
+}
