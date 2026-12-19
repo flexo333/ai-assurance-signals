@@ -10,31 +10,40 @@
   "publishedAt": "2026-10-05T15:56:48.616Z",
   "fetchedAt": "2026-12-08T06:35:59.358Z",
   "status": "summarised",
-  "headline": "Canada introduces AI for All strategy and proposed privacy reforms",
-  "summary": "The Canadian government has launched its AI for All strategy, which focuses on economic growth, digital sovereignty, and trust and safety. Additionally, the government introduced Bill C-36 to reform national privacy laws and restructure the existing enforcement framework.",
-  "why_it_matters": "The introduction of a national AI strategy alongside significant privacy law reform highlights the global trend of integrating AI governance with broader digital and data protection frameworks.",
+  "headline": "Canada introduces AI for All strategy and proposed digital reforms",
+  "summary": "The Canadian government introduced its AI for All strategy in early June to drive economic growth, bolster digital sovereignty, and enhance trust and safety. Alongside this, the government released Bill C-34, the Safe Social Media Act, and Bill C-36 to reform privacy laws and restructure the enforcement framework.",
+  "why_it_matters": "Organisations operating in Canada must monitor these converging policy developments, as the new AI strategy and proposed privacy and safety legislative reforms will significantly reshape digital compliance and enforcement.",
   "quotes": [
     {
       "text": "In early June, the Canadian government introduced its AI for All strategy, aimed at driving economic growth, bolstering digital sovereignty and increasing trust and safety.",
       "supports": "summary"
     },
     {
-      "text": "Bill C-36, which would reform the nation's privacy laws, including a restructure of its enforcement framework.",
+      "text": "The government also released Bill C-34, the Safe Social Media Act, which would ban children under age 16 from accessing certain social media platforms, and Bill C-36, which would reform the nation's privacy laws, including a restructure of its enforcement framework.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-06-25",
+      "what": "Publication date of the podcast episode",
+      "quote": "Published 25 June 2026"
+    }
+  ],
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "CA"
+    ],
     "theme": "policy-legislation",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "boards",
+      "risk-compliance"
     ],
-    "au_relevance": 1,
+    "au_relevance": 0,
     "significance": 3,
-    "significance_reason": "Represents a major national policy development in AI governance and privacy reform that may influence international standards.",
+    "significance_reason": "The announcement outlines major national legislative and strategic policy developments for Canada's digital and AI governance landscape.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -43,13 +52,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "e0f957757eedfe352e752d5856e2bae33b5b3f8333de0bab8a6f87e965f65cb5",
     "textChars": 1296,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:44:22.468Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:39:43.651Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

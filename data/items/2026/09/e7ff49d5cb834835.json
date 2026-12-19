@@ -10,12 +10,12 @@
   "publishedAt": "2026-09-29T00:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:47.870Z",
   "status": "summarised",
-  "headline": "Anthropic Public Consultation on AI Societal Impacts and Public Feedback Study",
-  "summary": "Anthropic has launched a public interview study inviting Claude users to share experiences, positive and negative impacts, and expectations for AI development. Participants can choose to make their complete, unedited interview publicly available to inform global researchers, policymakers, and future public records. The study runs from September 29 to October 6, 2026, building upon a previous December 2025 consultation.",
-  "why_it_matters": "Gathering public feedback directly informs frontier AI lab research agendas and helps policymakers understand societal impacts, though organizations must weigh privacy risks when participating in public AI data sharing.",
+  "headline": "Anthropic Launches Public Consultation Study on AI Impacts and Public Expectations",
+  "summary": "Anthropic has launched a public interview study inviting users to share their experiences with AI, desired societal changes, and expectations of AI developers. Participants can choose to make their complete interviews public to help researchers, policymakers, and the public study AI impacts. The study runs from September 29 to October 6, 2026, and builds upon a previous 2025 consultation.",
+  "why_it_matters": "Opening user interviews and public expectations to broader research and policymaking creates a public record that can influence how labs and regulators govern AI development.",
   "quotes": [
     {
-      "text": "This study will run from September 29 to October 6, 2026, and is open to Free, Pro, and Max users on Claude and Claude Code whose accounts are at least two weeks old.",
+      "text": "This project builds on a similar study conducted last December, in which 81,000 people told us their hopes and worries about AI.",
       "supports": "summary"
     },
     {
@@ -26,7 +26,7 @@
   "dates_mentioned": [
     {
       "date": "2026-09-29",
-      "what": "Study opening date",
+      "what": "Study start date",
       "quote": "This study will run from September 29 to October 6, 2026, and is open to Free, Pro, and Max users on Claude and Claude Code whose accounts are at least two weeks old."
     },
     {
@@ -38,30 +38,31 @@
   "classification": {
     "item_kind": "consultation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides public input gathering methodology for frontier AI impacts, but is limited to Claude users rather than being a formal regulatory or binding framework.",
+    "significance_reason": "Provides public sentiment data for AI governance and lab research, though it is voluntary and non-binding.",
     "is_consultation": true,
     "closing_date": "2026-10-06",
-    "risks": [
-      "2.1"
-    ],
+    "risks": [],
     "closing_date_quote": "This study will run from September 29 to October 6, 2026, and is open to Free, Pro, and Max users on Claude and Claude Code whose accounts are at least two weeks old."
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "db4c97ae85fe556e7267f271b3389f59f94486db2cd4083ca9c1ae83c0d571d1",
     "textChars": 8553,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:37:42.354Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:41:48.113Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

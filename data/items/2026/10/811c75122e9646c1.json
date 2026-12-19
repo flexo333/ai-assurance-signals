@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-05T16:14:31.462Z",
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
-  "headline": "U.S. 2024 Presidential Election: Candidate Positions on Privacy and AI",
-  "summary": "A podcast from the International Association of Privacy Professionals examines the potential privacy and artificial intelligence governance policy positions of Vice President Kamala Harris and former president Donald Trump. The discussion explores insights on each campaign's approach to the administrative state, international data transfers, and related regulatory issues.",
-  "why_it_matters": "Understanding potential shifts in U.S. federal policy and administrative priorities helps international organisations anticipate changes in cross-border data flows and AI governance standards.",
+  "headline": "US Presidential Election 2024: Candidate AI Governance Positions",
+  "summary": "An IAPP podcast episode analyses the potential policy positions of Kamala Harris and Donald Trump regarding privacy and artificial intelligence governance as the 2024 election cycle enters its final stage. Editorial Director Jedidiah Bracy and Managing Director Cobun Zweifel-Keegan discussed insights on each campaign's approach to the administrative state, international data transfers, and AI policy.",
+  "why_it_matters": "Organisations tracking US regulatory directions must monitor how potential shifts in presidential administrations could impact federal oversight, privacy standards, and AI governance frameworks.",
   "quotes": [
     {
       "text": "we decided to take a look at the possible policy positions of each campaign with regard to privacy and artificial intelligence governance.",
       "supports": "summary"
     },
     {
-      "text": "to gain his insight on each camp's policy positions, from the administrative state to international data transfers and beyond.",
+      "text": "gain his insight on each camp's policy positions, from the administrative state to international data transfers and beyond.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,18 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 0,
     "significance": 1,
-    "significance_reason": "General election commentary providing broad policy analysis without specific regulatory requirements or operational standards.",
+    "significance_reason": "Provides general political commentary on campaign positions rather than concrete regulatory or legal developments.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "72ce6a8e717e014509e9b3363991b4770507e1a2dab5142cd68d40d6e5d62e03",
     "textChars": 769,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:36:05.283Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:38:34.449Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

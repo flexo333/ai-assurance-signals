@@ -10,16 +10,16 @@
   "publishedAt": "2026-09-30T13:33:52.827Z",
   "fetchedAt": "2026-12-09T04:20:53.366Z",
   "status": "summarised",
-  "headline": "IAPP Releases AI Governance Skills Framework for Workforce Definition",
-  "summary": "The IAPP has published its new AI Governance Skills Framework (AIGSF) to define and classify the AI governance workforce, drawing on survey data, job profiles, and expert input. The framework categorises AI governance work into eight types across executive functions and professional profiles. It aims to provide a common language and classification system to support education, training, and best practice exchange across organisations.",
-  "why_it_matters": "Having a common framework to describe AI governance roles can help organisations structure their teams, avoid siloed efforts, and adapt current roles to better support AI adoption.",
+  "headline": "IAPP releases AI Governance Skills Framework to define roles and skills",
+  "summary": "The International Association of Privacy Professionals has published its AI Governance Skills Framework to help define the evolving AI governance workforce. Based on multi-year survey data and public job profiles, the framework categorises AI governance work into executive functions and professional profiles across eight distinct types. It aims to provide organisations with a common terminology and shared understanding to structure their internal AI governance teams and training efforts.",
+  "why_it_matters": "Establishing a standard classification for AI governance roles helps organisations structure responsibilities across legal, technical, and risk teams to avoid siloed and redundant work.",
   "quotes": [
     {
       "text": "The outcome is our new AI Governance Skills Framework. The AIGSF is our way to define and document the AI governance workforce.",
       "supports": "summary"
     },
     {
-      "text": "having a common framework to describe AI governance roles can help organizations build an AI governance team or adapt current roles to better support AI adoption.",
+      "text": "Product, legal, engineering, and policy teams all play a role in AI governance, but without clear delineations of roles and responsibilities, siloed efforts can lead to redundant and misaligned work.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,15 +27,18 @@
   "classification": {
     "item_kind": "standard",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides a useful professional classification and skills framework for AI governance practitioners and organisations, though it does not set binding legal or regulatory obligations.",
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides a structured baseline and common taxonomy for defining AI governance roles and workforce requirements globally, which is directly applicable to Australian organisations building internal compliance teams.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "5b1f2596c465ae3904ee99eda2a5370d657a36aa5daef674ef378df85b575f96",
     "textChars": 9525,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:25:56.449Z",
-    "attempts": 2
+    "analysedAt": "2026-12-19T22:40:57.302Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

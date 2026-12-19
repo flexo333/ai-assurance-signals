@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-05T16:15:22.644Z",
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
-  "headline": "EU reaches political agreement on comprehensive AI regulation",
-  "summary": "The European Union has reached a political agreement on the EU AI Act, marking the world's first comprehensive regulation for artificial intelligence. The legislation adopts a risk-based, horizontal approach that establishes significant requirements for organisations involved in the design, deployment, or use of AI systems.",
-  "why_it_matters": "The EU AI Act sets a global regulatory benchmark that will likely influence international compliance standards and impact Australian organisations operating within the European market.",
+  "headline": "Podcast discusses EU AI Act political deal and next steps",
+  "summary": "This podcast episode discusses the European Union's political agreement on the EU AI Act following a grueling trilogue process. The legislation will establish a risk-based, horizontal regulation governing organizations that use, design, or deploy AI systems.",
+  "why_it_matters": "Organizations deploying AI into the EU market must prepare for a comprehensive, risk-based regulatory framework that carries far-reaching compliance obligations.",
   "quotes": [
     {
       "text": "the European Union finally came to a political agreement 8 Dec. on what will be the world's first comprehensive regulation of artificial intelligence.",
@@ -25,8 +25,11 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "legislation",
+    "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -34,8 +37,8 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 5,
-    "significance_reason": "The EU AI Act is the first comprehensive, horizontal AI law globally and serves as a primary reference point for international AI governance and compliance frameworks.",
+    "significance": 2,
+    "significance_reason": "Provides commentary on the political agreement of the EU AI Act, serving as a general informational resource rather than direct regulatory guidance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "ba3548e9266bdf9aad1ebbcc27055bee9b77650f9090902a35609cd87c3a4dc2",
     "textChars": 1294,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:35:36.011Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:38:02.235Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

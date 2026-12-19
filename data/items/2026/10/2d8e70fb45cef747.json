@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-05T10:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:46.648Z",
   "status": "summarised",
-  "headline": "OpenAI Expands ChatGPT Ads, Measurement Tools, and Brand Suitability Evals",
-  "summary": "OpenAI is introducing a visual ad format in ChatGPT, expanding measurement integrations, and developing brand suitability evaluation pilots with DoubleVerify and Integral Ad Science. The placement guardrails and automated reviews are designed to keep ads out of unsuitable contexts while preserving user privacy.",
-  "why_it_matters": "Organisations deploying or interacting with AI platforms must navigate emerging advertising ecosystems that incorporate automated review, human oversight, and independent brand suitability evaluations.",
+  "headline": "OpenAI Expands ChatGPT Advertising, Measurement and Brand Suitability Controls",
+  "summary": "OpenAI is introducing a visual ad format in ChatGPT, expanding its measurement tools and partner integrations, and developing brand suitability evaluation pilots with DoubleVerify and Integral Ad Science. The placement guardrails and automated reviews are designed to keep ads out of sensitive contexts while protecting user privacy. Testing for the new visual format begins in the US later this month for Free and Go plan users.",
+  "why_it_matters": "Independent evaluation pilots and placement guardrails provide advertisers with greater transparency into AI ad environments while attempting to maintain user conversation privacy.",
   "quotes": [
     {
-      "text": "OpenAI’s advertising policies and guardrails are designed to protect users, preserve trust, and give brands confidence in their ad placements.",
+      "text": "OpenAI’s advertising policies and guardrails are designed to protect users, preserve trust, and give brands confidence in their ad placements. Our placement guardrails assess whether a conversation is appropriate for advertising, helping keep ads out of emotionally vulnerable, sensitive, or otherwise unsuitable contexts.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -34,7 +38,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Introduces ad formats and third-party brand suitability evaluations for a major AI platform, with limited direct regulatory or governance impact beyond standard platform policies.",
+    "significance_reason": "Introduces commercial ad features and third-party brand suitability pilots for a major AI platform, with limited broader governance implications beyond advertising safety controls.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [],
@@ -42,12 +46,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "b8793b2f8f5551f33ab40707a49c43f9bfc5c510bfa0b3dded7fbc17ade677ce",
-    "textChars": 6514,
+    "promptVersion": 5,
+    "sourceSha256": "11f72ce316dc98bf8e5fc6a7c1acb2d2f7be595c8ca9bb2913cd9308ae25ff68",
+    "textChars": 6320,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:36:42.078Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:40:06.493Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

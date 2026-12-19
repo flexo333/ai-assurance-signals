@@ -11,8 +11,8 @@
   "fetchedAt": "2026-12-05T02:07:52.109Z",
   "status": "summarised",
   "headline": "Rethinking traditional notice and consent models for AI and data privacy",
-  "summary": "The podcast episode examines the limitations of traditional notice-and-consent models in the context of modern technology. Jennifer King, a fellow at the Stanford Institute for Human-Centered Artificial Intelligence, argues that the current paradigm is ineffective and requires a fundamental overhaul. The discussion highlights the need for a shift in both legal frameworks and human-technology interaction design.",
-  "why_it_matters": "Organisations must move beyond simple compliance-based notice models to ensure users can make genuinely informed decisions about AI-driven data processing.",
+  "summary": "The current notice-and-consent model for data protection is increasingly viewed as ineffective for modern human-technology interactions. Jennifer King, a fellow at the Stanford Institute for Human-Centered AI, argues that the existing paradigm is a farce requiring a fundamental overhaul. The discussion explores the need for a shift in how privacy notices are designed to better support informed decision-making.",
+  "why_it_matters": "Organisations must move beyond legacy compliance-based notice models to address the complexities of AI-driven data processing and ensure meaningful transparency for users.",
   "quotes": [
     {
       "text": "the notice-and-consent paradigm as it currently stands is a “farce” that needs an overhaul — not just from a legal standpoint, but also from a human-technology interaction perspective.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Highlights a critical shift in privacy governance philosophy relevant to AI-driven data practices.",
+    "significance_reason": "Highlights a critical shift in privacy governance philosophy relevant to AI transparency, though it is a commentary piece rather than a regulatory change.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "1f0a73766429abbf80f4588394dd1e35c9e40527db3e218282c362c50f68e042",
     "textChars": 1209,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:14:38.990Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:37:23.665Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

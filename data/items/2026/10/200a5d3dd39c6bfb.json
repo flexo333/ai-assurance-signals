@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-14T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:53.688Z",
   "status": "summarised",
-  "headline": "OpenAI report on agentic AI adoption trends across European Union businesses",
-  "summary": "OpenAI's economic research report indicates that agentic AI usage now accounts for over half of output tokens among its EU enterprise customers. The data shows an eightfold increase in weekly active users of agentic tools among EU small and medium businesses since May 2026. The report highlights significant disparities in AI adoption intensity between EU member states and a productivity gap compared to global frontier firms.",
-  "why_it_matters": "The shift toward agentic AI workflows requires organisations to reassess their operational risk frameworks as AI systems move from passive information retrieval to autonomous task execution.",
+  "headline": "OpenAI research highlights growing agentic AI adoption across EU businesses",
+  "summary": "OpenAI Economic Research released a report examining the growth of agentic AI usage among enterprise and small business customers across the European Union. The findings show that agentic tools like Codex and ChatGPT Work represent more than half of output tokens for EU ChatGPT Enterprise customers. However, adoption intensity varies significantly across member states and EU frontier firms trail global counterparts in token generation per active user.",
+  "why_it_matters": "Organisations and compliance professionals must note that while EU business adoption of agentic AI is expanding rapidly, the region lags behind global frontier firms in usage intensity, highlighting the need to accelerate deployment beyond basic experimentation.",
   "quotes": [
     {
-      "text": "More than half of the AI use among our EU enterprise and business customers now involves these tools, and the number of small business users has grown 8x across the region.",
+      "text": "Across the EU, businesses are expanding how they use AI through agentic tools. People are moving beyond asking questions to using agents to carry out tasks from planning through completion.",
       "supports": "summary"
     },
     {
-      "text": "People are moving beyond asking questions to using agents to carry out tasks from planning through completion.",
+      "text": "The takeaway is that EU frontier firms use AI much more intensively than typical EU firms, but still trail firms at the global frontier.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +27,33 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides empirical data on the shift toward agentic AI workflows, which has implications for how organisations govern autonomous system risks.",
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "A vendor research report highlighting usage trends and adoption gaps in another jurisdiction without direct regulatory or compliance impact.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "5.2",
-      "7.2"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "91f6911500156ee92a672c6c7093a068d569d224e8bdd716a11c5a1e1ad21c48",
     "textChars": 3036,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:14:20.634Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:35:04.895Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

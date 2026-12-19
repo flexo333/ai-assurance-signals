@@ -10,48 +10,51 @@
   "publishedAt": "2026-10-08T00:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:46.186Z",
   "status": "summarised",
-  "headline": "Anthropic Launches Cyber Mission for Critical Infrastructure and OSS Security",
-  "summary": "Anthropic has launched the Anthropic Cyber Mission, a long-term initiative providing defensive tools, research, and frontier AI models to secure critical infrastructure and open-source software. The effort includes the Critical Infrastructure Defense Program (CIDP) partnering with major security and technology providers, and the OSS Scanner service offering free model-generated security scans to open-source projects. These programs build upon lessons from Project Glasswing to help defenders verify, prioritize, and fix software vulnerabilities.",
-  "why_it_matters": "Organisations managing critical infrastructure and open-source supply chains can leverage frontier AI models and specialized programs to accelerate vulnerability scanning and patching, helping defenders address severe resource shortages and counter sophisticated cyber threats.",
+  "headline": "Anthropic launches Cyber Mission to support critical infrastructure and open-source security",
+  "summary": "Anthropic has introduced the Cyber Mission, an initiative providing frontier AI models, engineering support, and threat research to defenders of critical infrastructure and open-source software. The program includes the Critical Infrastructure Defense Program, which partners with security providers to secure operational technology, and the OSS Scanner, which provides automated vulnerability scanning for open-source projects. These efforts aim to address resource shortages in security teams and accelerate the identification and remediation of software vulnerabilities.",
+  "why_it_matters": "This initiative provides a model for how AI labs can integrate frontier models into defensive security workflows, offering a framework for organisations to leverage AI for vulnerability management and operational technology protection.",
   "quotes": [
     {
       "text": "Today we’re launching the Anthropic Cyber Mission, a long-term commitment to securing the systems everyone depends on. The Cyber Mission is a new effort to support defenders with tools, research, and resources to secure their software and systems.",
       "supports": "summary"
     },
     {
-      "text": "The Cyber Mission is a new effort to support defenders with tools, research, and resources to secure their software and systems.",
+      "text": "Critical infrastructure is hard to defend in many ways that AI cannot fix, but we believe that frontier models can help find and repair weaknesses before those weaknesses are used to cut off power or make water unsafe.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "other",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Major frontier lab initiative deploying advanced models and engineering support for critical infrastructure and open-source cyber defense, establishing new operational safety frameworks.",
+    "significance_reason": "The initiative represents a significant shift in how AI labs are actively participating in the cybersecurity ecosystem by providing direct access to models for defensive purposes.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
-      "4.2"
+      "4.2",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "25f0afb7ec40c00c2571569cc5a14211e60a93e72f6d4adb60c12b7eb82b161a",
     "textChars": 10102,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:58:16.069Z",
-    "attempts": 2
+    "analysedAt": "2026-12-19T22:36:33.313Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

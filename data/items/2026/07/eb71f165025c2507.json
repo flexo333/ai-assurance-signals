@@ -1,0 +1,59 @@
+{
+  "id": "eb71f165025c2507",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency",
+  "title": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
+  "publishedAt": "2026-07-29T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:27.308Z",
+  "status": "summarised",
+  "headline": "OpenAI details GPT-5.6 inference and agentic harness efficiency optimizations",
+  "summary": "OpenAI has released the GPT-5.6 model family, focusing on balancing intelligence with computational efficiency. The company utilized its own models, specifically GPT-5.6 Sol and the Codex agentic harness, to autonomously optimize production kernels, load balancing, and inference configurations. These technical improvements aim to reduce serving costs and latency while maintaining model performance.",
+  "why_it_matters": "The use of AI to autonomously rewrite and optimize production-critical code, such as GPU kernels, necessitates robust verification tooling to ensure system reliability and correctness in high-stakes environments.",
+  "quotes": [
+    {
+      "text": "We achieved our greatest intelligence-per-token efficiency yet through GPT‑5.6, which is trained to achieve more work per token . In training, we optimize for both task success and efficiency, shaping the model to take a more direct path through a task.",
+      "supports": "summary"
+    },
+    {
+      "text": "We’ve also heavily invested in verification tooling, such as the open-source tool FpSan ⁠ (opens in a new window) (Floating-Point Sanitizer), to help validate the correctness of the kernels written by GPT‑5.6 Sol.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Describes technical advancements in AI inference and agentic orchestration, including the use of AI for autonomous code optimization, which is relevant for AI engineering and assurance practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e973fe8afc405c559f852bf0139e9d831f60e096cd5c5872fa9250353bf399dc",
+    "textChars": 10405,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:44:34.658Z",
+    "attempts": 1
+  }
+}

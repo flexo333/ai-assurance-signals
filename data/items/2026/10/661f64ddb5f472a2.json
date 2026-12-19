@@ -10,21 +10,17 @@
   "publishedAt": "2026-10-07T12:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:56.322Z",
   "status": "summarised",
-  "headline": "OpenAI updates ChatGPT for Teens with College Planner and safety-focused research",
-  "summary": "OpenAI has expanded its 'ChatGPT for Teens' platform with a new College Planner tool for US students and enhanced study features like automated flashcards and quizzes. The company is also partnering with Boston Children’s Hospital’s Digital Wellness Lab to establish a Student Advisory Council. This council will provide feedback on AI safety defaults, parental controls, and AI literacy to inform future product and model decisions.",
-  "why_it_matters": "The initiative demonstrates a proactive approach to integrating youth-specific safety guardrails and user-feedback loops into AI product design, setting a precedent for how developers might govern AI interactions for minors.",
+  "headline": "OpenAI expands ChatGPT for Teens features and safety-focused advisory initiatives",
+  "summary": "OpenAI has introduced a 'College Planner' tool for US-based ChatGPT for Teens users to assist with application management and financial aid tracking. The company is also supporting the Boston Children’s Hospital’s Digital Wellness Lab to establish a Student Advisory Council that will provide feedback on safety defaults, parental controls, and AI literacy. These initiatives are part of an ongoing effort to evaluate and refine AI experiences for younger users.",
+  "why_it_matters": "The integration of student advisory boards into product development and the implementation of specific safety defaults for minors represent a growing industry standard for managing the operational and ethical risks associated with deploying AI to vulnerable populations.",
   "quotes": [
     {
       "text": "We expect to seek feedback on teen safety defaults, parental controls and notifications and AI literacy.",
       "supports": "summary"
     },
     {
-      "text": "Our aim is to bring those recommendations into product and model decisions early and to report back to students on what we change and why.",
+      "text": "Teens should play a central role in developing the tools that will shape their future. Teens will test tools and develop recommendations for the people building them.",
       "supports": "why_it_matters"
-    },
-    {
-      "text": "We’ll keep learning from teens, families and educators, checking how protections work in practice and sharing what we learn as ChatGPT for Teens evolves.",
-      "supports": "summary"
     }
   ],
   "dates_mentioned": [
@@ -37,6 +33,10 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -44,24 +44,24 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "The item details product-level safety and governance features for minors, which is a growing area of regulatory interest, though it is currently US-focused.",
+    "significance_reason": "The item details product-level safety and governance features for minors, reflecting broader industry trends in AI safety design.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "5.1",
-      "5.2",
       "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "ca5119ce644043d2ae5bb6923ef24a8414426e4a1b5f25e10305b2c91c5c0db8",
-    "textChars": 7771,
+    "promptVersion": 5,
+    "sourceSha256": "09fc5041cec3d7a4e43fc2d2e1cd3ee341655fdb9ab9f032cddeeff9512c160a",
+    "textChars": 7569,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:22:28.470Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:36:38.090Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

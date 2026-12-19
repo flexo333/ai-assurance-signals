@@ -1,0 +1,58 @@
+{
+  "id": "082c4173c70b0451",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community",
+  "title": "Building AI infrastructure with the Effingham County community",
+  "publishedAt": "2026-07-22T13:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:29.129Z",
+  "status": "summarised",
+  "headline": "OpenAI outlines community commitments for Project Camellia data center in Georgia",
+  "summary": "OpenAI has announced Project Camellia, a long-term data center development in Effingham County, Georgia, supported by a 3.2 gigawatt power contract. The company has established a framework of commitments covering electricity rates, water usage, community investment, and local job creation. To ensure accountability, OpenAI has pledged to conduct and publish an annual independent audit of these commitments.",
+  "why_it_matters": "The commitment to independent annual audits for infrastructure projects provides a transparency model for AI labs managing the significant environmental and social impacts of large-scale compute facilities.",
+  "quotes": [
+    {
+      "text": "To help ensure the project meets these commitments, an annual publicly available audit by an independent firm will be conducted and released.",
+      "supports": "summary"
+    },
+    {
+      "text": "To help ensure the project meets these commitments, an annual publicly available audit by an independent firm will be conducted and released.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Sets a transparency precedent for AI infrastructure development, though it is specific to a US local project.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "470f33882f1303d838ef168c4dfb21f2304c9ba1bfa5042ff0179e60ea22de93",
+    "textChars": 5833,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:44:57.848Z",
+    "attempts": 1
+  }
+}

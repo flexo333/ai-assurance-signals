@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-14T07:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:54.046Z",
   "status": "summarised",
-  "headline": "Third Moment Research deploys autonomous agents for quantitative finance research",
-  "summary": "Third Moment Research uses OpenAI models and the Codex harness to run 10,000 autonomous agents for multi-day quantitative finance research. The system automates code optimization, strategy backtesting, and security penetration testing within isolated environments. The company plans to scale to hundreds of thousands of collaborating agents to automate complex research and operational tasks.",
-  "why_it_matters": "The use of autonomous agents to perform self-directed research and security penetration testing in production environments highlights the need for robust sandbox controls and oversight mechanisms to manage risks associated with agentic autonomy.",
+  "headline": "Third Moment Research runs 10,000 autonomous agents for quantitative research",
+  "summary": "Third Moment Research uses OpenAI models and the Codex harness to run up to 10,000 autonomous agents concurrently on multi-day quantitative finance research tasks. The system uses automated self-improvement loops, synthetic scenario generation, and cybersecurity testing via Daybreak to secure agent environments. The company's models analyze simulation trajectories, identify bottlenecks, optimize code, and explore research directions in parallel.",
+  "why_it_matters": "Autonomous multi-agent architectures running thousands of parallel investigations require rigorous environment sandboxing, automated security penetration testing, and human escalation harnesses to maintain control over complex operational workflows.",
   "quotes": [
     {
-      "text": "Codex, GPT‑6 Astra, GPT‑6 Sol, and GPT‑6.1 Sol support the system’s research and computational work, enabling Third Moment to run 10,000 agents at once on investigations lasting 36-48 hours.",
+      "text": "The company is building a self-improving AI system around that idea, using OpenAI’s latest models to understand agent behavior, identify recurring weaknesses, and automatically create thousands of synthetic scenarios around those problems.",
       "supports": "summary"
     },
     {
@@ -27,14 +27,17 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 4,
-    "significance_reason": "Demonstrates a high-scale, autonomous agentic deployment in a sensitive financial domain, including automated security testing and self-improving code optimization.",
+    "significance": 3,
+    "significance_reason": "Demonstrates large-scale autonomous multi-agent deployments with concrete technical controls and security testing, relevant to high-stakes quantitative and computational environments.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +48,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "8d94f1d0ddc38edef92f5ffd116b88a998e99793bbe033d3d49771b4628fe5e3",
-    "textChars": 7450,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5d26cc207d3d7c667ed3262cab643aed8d1e6938a502cc926f8069ea28c1a81e",
+    "textChars": 7203,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:14:10.321Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:35:00.259Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

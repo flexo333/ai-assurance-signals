@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-06T16:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:58.338Z",
   "status": "summarised",
-  "headline": "Atlassian and OpenAI expand partnership to integrate frontier models into enterprise tools",
-  "summary": "Atlassian is expanding its partnership with OpenAI to integrate GPT-6 family models into its platform, including the Rovo agentic tool. The integration leverages Atlassian’s Teamwork Graph to ground AI models in enterprise-specific context, such as Jira tickets and Confluence documents. The companies are also exploring integrations with Atlassian’s developer productivity platform to monitor AI impact on engineering performance.",
-  "why_it_matters": "The integration of frontier models with enterprise-specific data layers highlights the importance of robust permissioning and human-in-the-loop controls when deploying agentic AI in sensitive corporate environments.",
+  "headline": "Atlassian and OpenAI expand partnership for enterprise AI agent integration",
+  "summary": "Atlassian and OpenAI have expanded their partnership to integrate GPT-6 family models into the Atlassian platform, including the Rovo agentic tool. The integration leverages Atlassian’s Teamwork Graph to provide enterprise context for AI agents, enabling tasks such as project tracking and software development support. The companies are also exploring integrations with Atlassian's developer productivity platform to measure AI impact on engineering performance.",
+  "why_it_matters": "The integration of frontier models with enterprise-specific data layers like the Teamwork Graph highlights the increasing reliance on AI agents for critical business workflows, necessitating robust permissioning and human-in-the-loop oversight for automated decision-making.",
   "quotes": [
     {
-      "text": "Under a new agreement, OpenAI frontier models will power agents across Atlassian’s platform and Rovo.",
+      "text": "OpenAI frontier models will power agents across Atlassian’s platform and Rovo.",
       "supports": "summary"
     },
     {
-      "text": "The collaboration also extends beyond Atlassian’s own products. Through the Atlassian and Teamwork Graph CLI plugins for ChatGPT and Codex, customers can connect ChatGPT and Codex to their existing workflows, giving AI access to relevant project information, documentation, and development context, subject to appropriate permissions.",
+      "text": "these capabilities could help engineering leaders measure AI’s impact on development speed, cycle time, and developer experience while keeping humans in control.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,10 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "AU"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,11 +39,10 @@
     ],
     "au_relevance": 2,
     "significance": 2,
-    "significance_reason": "This represents a significant enterprise deployment of agentic AI, though it is a vendor-led partnership announcement rather than a new regulatory or governance standard.",
+    "significance_reason": "This is a significant enterprise deployment of frontier models, though it functions primarily as a product partnership announcement rather than a new regulatory or safety framework.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
       "5.2",
       "7.4"
     ],
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "8835901fc86d78ce4940053d49aa4053fae2e6b7cc8442de15c8176feb60cc96",
-    "textChars": 4150,
+    "promptVersion": 5,
+    "sourceSha256": "e3f18b57e1570b502089fdfc77e1f37c221187747ce9e715d68189f5b27c4b80",
+    "textChars": 4040,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:22:40.816Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:36:51.827Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

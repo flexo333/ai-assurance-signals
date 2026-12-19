@@ -1,0 +1,62 @@
+{
+  "id": "4cbe27118717f94f",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/position-open-weights-models",
+  "title": "Our position on open-weights models",
+  "publishedAt": "2026-07-27T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:26.463Z",
+  "status": "summarised",
+  "headline": "Anthropic position on open-weights models and national security",
+  "summary": "Anthropic clarifies it does not support a ban on open-weights AI models, arguing that such measures would not address primary national security risks. Instead, the company advocates for restricting access to advanced chips for authoritarian regimes, curbing industrial-scale model distillation, and implementing mandatory safety testing for all sufficiently capable models. The company emphasizes that safety concerns regarding open-weights models should be empirically addressed through rigorous pre-release testing.",
+  "why_it_matters": "The proposal for mandatory safety testing for all sufficiently capable models, regardless of whether they are open or closed, signals a shift toward a risk-based regulatory framework that could influence future Australian AI safety standards and compliance requirements.",
+  "quotes": [
+    {
+      "text": "To summarize my and Anthropic’s position, we have not and are not advocating for a ban on open-weights models as a category.",
+      "supports": "summary"
+    },
+    {
+      "text": "All sufficiently capable models, open and closed, should go through mandatory safety testing.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Outlines a major frontier lab's policy stance on open-weights models and mandatory safety testing, which informs global AI governance debates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d141bf93054331135f8bdd98d0639780a276fcb97cba7b7aca83ad76b9a553e6",
+    "textChars": 7250,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:44:51.081Z",
+    "attempts": 1
+  }
+}

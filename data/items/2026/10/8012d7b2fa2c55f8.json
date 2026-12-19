@@ -10,54 +10,52 @@
   "publishedAt": "2026-10-05T16:14:24.699Z",
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
-  "headline": "AI red teaming strategy and risk assessments with Brenda Leong",
-  "summary": "In an IAPP Privacy Advisor Podcast episode, Luminos Law Partner Brenda Leong discusses how organisations should approach AI red teaming to assess risks before deploying AI systems. The discussion covers the growing practice of red teaming borrowed from cybersecurity and how regulators are increasingly taking notice. The podcast serves as professional guidance for risk management in AI and data governance.",
-  "why_it_matters": "Organisations must incorporate pre-deployment risk assessment techniques like AI red teaming into their governance frameworks as regulatory scrutiny over artificial intelligence systems increases.",
+  "headline": "Podcast discusses AI red teaming strategy and risk assessments prior to deployment",
+  "summary": "This podcast episode features Luminos Law Partner Brenda Leong discussing how organisations can utilise AI red teaming to assess risks before deploying systems like large language models and generative AI. The discussion highlights that the practice of AI red teaming is growing as regulators increasingly take notice. It explores key considerations for global businesses managing AI and data risks.",
+  "why_it_matters": "Organisations deploying generative AI must incorporate pre-deployment risk assessment techniques like red teaming to meet growing regulatory expectations and manage evolving AI risks.",
   "quotes": [
     {
       "text": "For organizations looking to leverage AI systems such as large language models and generative AI, assessing risk prior to deployment is a must. One technique that's been borrowed from the security space is red teaming.",
       "supports": "summary"
     },
     {
-      "text": "The practice is growing, and regulators are taking notice. Luminos Law Partner Brenda Leong, AIGP, CIPP/US, helps global businesses manage their AI and data risks.",
+      "text": "The practice is growing, and regulators are taking notice.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2024-11-13",
-      "what": "Publication date of the podcast episode",
-      "quote": "Published 13 Nov. 2024"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
+      "boards",
       "risk-compliance",
-      "practitioners",
-      "boards"
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 1,
-    "significance_reason": "Provides general commentary and discussion on AI red teaming strategy and risk assessments prior to deployment, without introducing new mandatory standards or regulatory requirements.",
+    "significance_reason": "An introductory podcast discussion on AI red teaming strategy and pre-deployment risk assessments, offering general commentary rather than new binding standards or regulatory mandates.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "7.3"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "41715bf483f77ab971afe02bf4894792620fd2cb621346e96f1ead4134014b9c",
     "textChars": 1212,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:36:10.055Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:38:39.314Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "c5ae6e2f371b091c",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/find-a-media-release/2026-releases/26-195mr-asic-warns-scammers-are-using-ai-to-spin-vast-webs-of-deception",
+  "title": "26-195MR ASIC warns scammers are using AI to spin vast webs of deception",
+  "publishedAt": "2026-08-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:22.446Z",
+  "status": "summarised",
+  "headline": "ASIC warns scammers use generative AI for deepfake investment scams",
+  "summary": "The Australian Securities and Investments Commission has issued a warning regarding criminals using generative AI to create deepfake videos, fake websites, and fabricated endorsements. ASIC removed over 19,400 online scams in FY26, highlighting that traditional online searches are no longer sufficient to verify the legitimacy of investment opportunities.",
+  "why_it_matters": "Financial institutions and compliance professionals must account for sophisticated generative AI threats that manipulate digital verification channels and impersonate public figures to target consumers.",
+  "quotes": [
+    {
+      "text": "ASIC is warning Australians that a quick online search is not enough to verify investment opportunities as scammers use generative AI to create vast networks of deepfake websites and endorsements to lure victims.",
+      "supports": "summary"
+    },
+    {
+      "text": "‘AI is making investment scams more convincing and harder to detect. A simple online search is not enough to verify whether an opportunity is legitimate.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Major regulatory warning from ASIC highlighting a sharp rise in generative AI-enabled financial scams and outlining mandatory verification expectations for financial services.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3",
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0433d9129f80193892fe3e8538379e5fe3a968a4664e283abe05a3067794c440",
+    "textChars": 6734,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:43:47.378Z",
+    "attempts": 1
+  }
+}

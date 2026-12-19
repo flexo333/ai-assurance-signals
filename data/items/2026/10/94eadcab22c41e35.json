@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-15T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:50.945Z",
   "status": "summarised",
-  "headline": "Sullivan & Cromwell deploys AI-based agreement review tool",
-  "summary": "Sullivan & Cromwell has developed 'Agreement Analyzer,' an AI tool that integrates firm precedents, negotiating playbooks, and ChatGPT Enterprise to assist lawyers in reviewing complex legal agreements. The tool uses an adversarial multi-agent process to identify potential issues, market deviations, and risk allocation, providing lawyers with a memorandum and proposed tracked changes. The system is designed to maintain human oversight, requiring lawyers to inspect, adapt, or reject the AI-generated findings.",
-  "why_it_matters": "The implementation of an adversarial multi-agent review process highlights a practical approach to managing AI reliability and transparency in high-stakes professional services by requiring verifiable sources for AI-generated claims.",
+  "headline": "Sullivan & Cromwell deploys Agreement Analyzer built with OpenAI",
+  "summary": "Law firm Sullivan & Cromwell developed Agreement Analyzer, an internal tool built with OpenAI technology that integrates firm precedents, negotiating playbooks, and ChatGPT Enterprise. The tool performs multi-perspective review cycles to analyze complex agreements, synthesize outputs, and generate proposed tracked changes and memoranda for lawyers to inspect. Partner John Savva emphasizes that trustworthiness relies on transparency, utilizing an adversarial multi-agent process to challenge findings and provide verifiable sources.",
+  "why_it_matters": "Demonstrates how professional services firms can implement multi-agent legal review workflows while maintaining human oversight and explainability for high-stakes advisory work.",
   "quotes": [
     {
-      "text": "The results distinguish findings supported after challenge by other agents, dismissed findings, and unverified issues retained with qualifications.",
+      "text": "Agreement Analyzer integrates Sullivan & Cromwell’s workflows, curated firm precedents, negotiating playbooks and ChatGPT Enterprise.",
       "supports": "summary"
     },
     {
@@ -27,14 +27,18 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "This is a specific firm-level deployment of an AI tool for legal review, demonstrating an operational approach to AI transparency and human-in-the-loop verification.",
+    "significance_reason": "Provides a concrete enterprise deployment case study of multi-agent review workflows in professional services, though it is vendor-published content.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -43,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "0beaa949392b83b2b4769e8c94dcdca0fa886fff95a11eb353f19662ad723e47",
-    "textChars": 3577,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e5d7c60e51e944dfaa05ded8457421010744b0feb08bc30be4eb45508ff43549",
+    "textChars": 3480,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:13:50.884Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:34:37.175Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

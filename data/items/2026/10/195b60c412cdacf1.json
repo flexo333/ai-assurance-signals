@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-05T16:14:56.873Z",
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
-  "headline": "Inside the EU AI Act negotiations: Policy insights from Laura Caroli",
-  "summary": "An interview with Laura Caroli, lead technical negotiator and policy advisor for the EU AI Act, explores the policy philosophy, negotiations, and obstacles encountered during the creation of the legislation. The discussion covers individual AI-specific rights, future-proofing strategies for rapid technological development, and how the act differs from the GDPR.",
-  "why_it_matters": "Understanding the policy philosophy and negotiation history of the EU AI Act provides crucial context for compliance professionals navigating the world's first major comprehensive AI legislation.",
+  "headline": "Inside EU AI Act negotiations with lead negotiator Laura Caroli",
+  "summary": "An interview with lead technical negotiator Laura Caroli explores the complex negotiations behind the EU AI Act. The discussion covers the policymaking approach, obstacles faced, criticisms addressed, and how the act differs from the GDPR.",
+  "why_it_matters": "Understanding the policy philosophy and negotiation history of the EU AI Act helps compliance professionals interpret the intent behind the world's first major AI legislation.",
   "quotes": [
     {
       "text": "As the lead technical negotiator and policy advisor to AI Act co-rapporteur and MEP Brando Benifei, Caroli was immersed in high-stakes negotiations for the world's first major AI legislation.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides background commentary and practitioner insight into the EU AI Act negotiations, but does not introduce new regulatory obligations or text.",
+    "significance_reason": "Provides background and insight from a lead negotiator on the design and intent of the EU AI Act, useful for comparative compliance but primarily commentary.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "1e86d8d3b3612d85da3b8495ed4552167dff8ddbd03947c829e3e8b95d251e7e",
     "textChars": 975,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:35:51.417Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:38:21.806Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

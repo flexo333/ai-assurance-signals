@@ -10,16 +10,16 @@
   "publishedAt": "2026-10-05T16:14:09.041Z",
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
-  "headline": "US state-level AI and privacy legislation expected to proliferate in 2025",
-  "summary": "With federal artificial intelligence governance and safety legislation unlikely under a divided Congress and a deregulatory administration, state-level bills are expected to proliferate in 2025. Connecticut state Senator James Maroney, who helped craft his state's privacy law, is currently working on new AI legislation and participating in the Future of Privacy Forum's Multistate AI Policymaker Working Group. The working group brings together bipartisan state lawmakers to foster a shared understanding of emerging technologies and policy issues.",
-  "why_it_matters": "As subnational jurisdictions increasingly step into the regulatory vacuum left by federal inaction, compliance and risk professionals operating across multiple regions must prepare for a fragmented patchwork of state-level AI and privacy mandates.",
+  "headline": "US state-level AI legislation set to proliferate in 2025",
+  "summary": "With federal artificial intelligence governance and safety legislation unlikely under a divided Congress and a deregulatory administration, state-level AI bills are expected to proliferate in 2025. Connecticut state Senator James Maroney is currently working on new AI legislation and participates in the Future of Privacy Forum's Multistate AI Policymaker Working Group. The working group brings together over 200 bipartisan state lawmakers to foster a shared understanding of emerging technologies and policy issues.",
+  "why_it_matters": "As federal gridlock leaves AI regulation to individual states, organisations operating across multiple US jurisdictions must prepare for a fragmented compliance landscape.",
   "quotes": [
     {
-      "text": "That means state-level privacy and AI bills will proliferate in 2025. Connecticut was the fifth U.S. state to pass a comprehensive privacy law, and Connecticut state Sen. James Maroney, D-Conn., played a large role in crafting his state's bill.",
+      "text": "That means state-level privacy and AI bills will proliferate in 2025.",
       "supports": "summary"
     },
     {
-      "text": "The same likely goes for federal artificial intelligence governance and safety legislation with a divided Congress and executive branch that promotes a deregulatory posture.",
+      "text": "Maroney is now working on AI legislation and takes part in the Future of Privacy Forum's Multistate AI Policymaker Working Group, which comprises more than 200 bipartisan state lawmakers and other government officials",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,17 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
     "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance"
     ],
     "au_relevance": 0,
-    "significance": 1,
-    "significance_reason": "Discusses legislative trends in US state jurisdictions with no direct connection to Australian practice.",
+    "significance": 2,
+    "significance_reason": "Highlights the shift toward state-level US AI legislative fragmentation, which is relevant for multinationals but does not establish new binding standards directly.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "4c280b932aaac28912d4a936499a2e9b78dabce9e74a9cdb7e6b586dbfb63e07",
     "textChars": 1145,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:36:19.224Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:38:48.535Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

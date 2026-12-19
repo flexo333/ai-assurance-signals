@@ -1,0 +1,63 @@
+{
+  "id": "824b5ba22f1e74f5",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/scientific-computing-agentic-ai",
+  "title": "Scientific computing in the age of agentic AI",
+  "publishedAt": "2026-07-28T17:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:28.528Z",
+  "status": "summarised",
+  "headline": "OpenAI report on agent-assisted scientific software development and stewardship",
+  "summary": "OpenAI released a field report detailing eight case studies where AI agents were used to assist in scientific computing projects, primarily in the life sciences. The report highlights that agents can accelerate software development, maintenance, and optimization by reducing engineering constraints. However, it notes that human oversight remains critical for verifying scientific validity and ensuring long-term stewardship of the resulting tools.",
+  "why_it_matters": "For organisations deploying AI-assisted coding tools, the report underscores that human verification and clear long-term maintenance plans are essential to prevent the creation of unreliable or abandoned scientific infrastructure.",
+  "quotes": [
+    {
+      "text": "The report brings together case studies written by the teams behind each project and identifies recurring themes.",
+      "supports": "summary"
+    },
+    {
+      "text": "Now, the bottleneck is validating an AI agent’s output, which still depends on human judgement.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Their long-term scientific value still depends on human decisions around what to build, how to verify it, and who will maintain it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides practical insights into the operational risks and human-in-the-loop requirements for using AI agents in technical software development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5e017fbb70c9f180eccfadbacb3cd433877ba7af8fbf92c2cf4d608ceebe938b",
+    "textChars": 6442,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:44:39.004Z",
+    "attempts": 1
+  }
+}

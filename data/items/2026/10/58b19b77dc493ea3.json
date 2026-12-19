@@ -11,8 +11,8 @@
   "fetchedAt": "2026-12-05T02:07:52.109Z",
   "status": "summarised",
   "headline": "IEEE P7014 Working Group developing global ethics standard for empathic technology",
-  "summary": "The IEEE P7014 Working Group is currently developing a global standard to address the ethical implications of empathic technology, including emotion-detection systems. This field faces significant scrutiny regarding the subjectivity of emotional assessment and the associated privacy and fairness risks. The technology is experiencing rapid development and is projected to reach a market valuation of $56 billion by 2024.",
-  "why_it_matters": "As global standards for empathic AI emerge, Australian organisations deploying emotion-detection systems must prepare for increased scrutiny regarding the fairness and privacy implications of subjective emotional analysis.",
+  "summary": "The IEEE P7014 Working Group is currently developing a global standard to address the ethical implications of empathic technology, including emotion-detection systems. This field faces significant scrutiny due to the subjective nature of interpreting human emotional states and the associated privacy and fairness risks. The initiative aims to establish a framework for the responsible development and use of these rapidly evolving AI technologies.",
+  "why_it_matters": "Organisations deploying emotion-detection AI must prepare for emerging global standards that will likely mandate stricter ethical oversight and transparency regarding the subjective interpretation of human emotions.",
   "quotes": [
     {
       "text": "Ben Bland has worked in the empathic technology space in recent years and now chairs the Institute of Electrical and Electronics Engineers P7014 Working Group to develop a global standard for the ethics of empathic technology.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "standard",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The development of a global IEEE standard for empathic technology will likely become a benchmark for ethical AI governance and compliance frameworks internationally.",
+    "significance_reason": "The development of a global IEEE standard for empathic technology will likely influence future international benchmarks and regulatory expectations for AI ethics.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +49,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "82ebc50ab096c81ff329ed5adb66a90335c642008290814cc04185d77fa2d5c2",
     "textChars": 1238,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:14:32.526Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:37:19.213Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

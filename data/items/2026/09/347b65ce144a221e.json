@@ -10,12 +10,12 @@
   "publishedAt": "2026-09-23T12:00:00.000Z",
   "fetchedAt": "2026-12-08T06:36:05.097Z",
   "status": "summarised",
-  "headline": "Sam Altman Addresses UN Security Council on AI Governance and Standards",
-  "summary": "OpenAI CEO Sam Altman addressed the United Nations Security Council, discussing artificial intelligence's dual potential for benefit and risk. He called for international cooperation, complementary national and international frontier AI standards, and strong evidence that systems remain under human control. Altman emphasised that AI labs must not substitute for democratic processes.",
-  "why_it_matters": "Organisations must prepare for potential global standards, incident reporting protocols, and frameworks requiring strong evidence that advanced AI systems remain under human control.",
+  "headline": "OpenAI CEO Sam Altman addresses UN Security Council on AI governance",
+  "summary": "OpenAI CEO Sam Altman addressed the United Nations Security Council regarding the rapid progress of artificial intelligence and the associated risks. He emphasized the necessity of international cooperation, maintaining human control over advanced systems, and avoiding extreme outcomes like the loss of control or the concentration of power. He also called for complementary national and international frontier AI standards, incident reporting protocols, and secure channels for sharing vulnerabilities.",
+  "why_it_matters": "The development of international standards and incident reporting protocols underscores the growing push for globally aligned governance mechanisms to manage frontier AI risks.",
   "quotes": [
     {
-      "text": "Rapid model progress has made the timeline feel more compressed, the upside more tangible, but also the stakes and the risks more immediate.",
+      "text": "OpenAI CEO Sam Altman addressed the United Nations Security Council on artificial intelligence. He discussed AI’s potential to expand opportunity, the importance of keeping powerful systems under human control, and the need for international cooperation on AI safety.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "international",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "High-level policy positioning at the UN Security Council by a major frontier lab CEO calling for international standards and governance mechanisms.",
+    "significance_reason": "High-profile policy intervention by a major lab executive at the UN Security Council advocating for international standards and oversight frameworks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "5.2",
       "6.1",
-      "6.4"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "1799e85f5d6a3ccfed9bcae0e9f829387da89c4159b463db0dfef4e06d0f8d5e",
-    "textChars": 10285,
+    "promptVersion": 5,
+    "sourceSha256": "c90499796f7bae0ed44d070efd5ca8282ba6d7d6e1cbdf7739513ed8e2b98cf7",
+    "textChars": 10264,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:46:48.835Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:42:24.463Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "6223b59e449bf1ea",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://asic.gov.au/about-asic/news-centre/news-items/scam-alert-scammers-impersonating-asic-in-email-spear-phishing-scam",
+  "title": "Scam Alert: Scammers impersonating ASIC in email spear phishing scam",
+  "publishedAt": "2026-08-17T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:22.446Z",
+  "status": "summarised",
+  "headline": "ASIC warns financial sector of AI-enabled spear phishing scams",
+  "summary": "The Australian Securities and Investments Commission has warned financial service businesses and market operators about email spear phishing scams impersonating ASIC staff. The regulator notes that artificial intelligence and other technologies are enabling scammers to personalise scams at scale. Financial firms are advised to verify sender addresses and report suspicious communications.",
+  "why_it_matters": "Financial institutions must update their threat detection and employee training to counter AI-driven spear phishing techniques targeting business systems and confidential data.",
+  "quotes": [
+    {
+      "text": "Because spear phishing emails are personalised, they can be highly convincing. AI and other technologies are making it easier for scammers to personalise scams at scale.",
+      "supports": "summary"
+    },
+    {
+      "text": "Spear phishing is a targeted phishing scam that uses personalised communications to deceive recipients. Scammers may target employees to gain confidential business information or access to business systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Direct warning from the financial regulator regarding AI-enabled phishing targeting regulated entities, requiring operational and security vigilance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "d28ac49a43fd6b32b11b1115caef896a9b916cd58bb8fc3827a5bb4846b51bae",
+    "textChars": 4336,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:43:42.618Z",
+    "attempts": 1
+  }
+}

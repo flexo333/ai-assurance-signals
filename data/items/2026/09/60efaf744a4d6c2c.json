@@ -10,16 +10,16 @@
   "publishedAt": "2026-09-22T00:00:00.000Z",
   "fetchedAt": "2026-12-09T04:20:57.462Z",
   "status": "summarised",
-  "headline": "OpenAI Publishes Priorities and Principles for Third-Party AI Assessments",
-  "summary": "OpenAI has published its framework of priorities and principles for conducting independent third-party technical safety assessments of frontier AI models. The document outlines four core priority areas: independent assessment of safety cases, evaluation of critical safeguards, assessment of capability evaluations, and independent investigation of critical misalignment incidents. It also establishes seven governing principles covering scoped claims, proportionate access, transparent methodology, expertise, security, actionable findings, and responsible publication.",
-  "why_it_matters": "Organisations governing frontier AI development must establish rigorous, independent third-party assessment mechanisms with shared international standards to validate safety claims and test safeguards under realistic conditions.",
+  "headline": "OpenAI outlines priorities and principles for third-party safety assessments",
+  "summary": "OpenAI has published its priorities and principles for independent third-party safety assessments of frontier AI models. The framework focuses on four core areas: independent safety case assessment, critical safeguard evaluation, capability and alignment testing, and investigations into critical misalignment incidents. It also sets out operational principles covering scoped claims, proportionate access, transparent methodologies, expertise, security, and responsible publication.",
+  "why_it_matters": "Establishing rigorous standards for independent third-party audits helps organizations validate AI safety claims and hold developers accountable to safety thresholds.",
   "quotes": [
     {
-      "text": "Frontier AI labs carry an immense responsibility in training, evaluating, and deploying models safely. Third party assessments are a critical part of balancing that responsibility, expanding opportunities for input on AI safety, keeping the world informed, and keeping labs accountable to clear and independently supported safety claims.",
+      "text": "The priorities and principles shared here focus on our engagement with independent assessment organizations in the private and non-profit sector on technical safety assessments.",
       "supports": "summary"
     },
     {
-      "text": "Making these assessments effective requires strong independence mechanisms, scientific rigor, robust security practices, and clear responsibilities. Labs have a responsibility to enable meaningful scrutiny while protecting sensitive information.",
+      "text": "Third party assessments are most useful when they address specific, consequential questions: Does the evidence support a lab’s safety case and safety claims? Do evaluations adequately test the risks they are intended to measure? Do safeguards work under realistic conditions?",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Sets out a structured governance approach for independent third-party safety assessments of frontier AI models, influencing emerging international standards for AI accountability.",
+    "significance_reason": "Sets out detailed operational principles for independent AI safety audits and third-party assessments by a major frontier lab.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "7.1",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "6974cf07ab5774a0e95a9340dcfe68bc4aee303585926f83fb7fe4a3879c1714",
-    "textChars": 13697,
+    "promptVersion": 5,
+    "sourceSha256": "e1ddd1d0823f2aefc9da78717ae556d097487d8b88bd358ff171efcbd67f92bb",
+    "textChars": 13615,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:26:49.602Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:42:52.472Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

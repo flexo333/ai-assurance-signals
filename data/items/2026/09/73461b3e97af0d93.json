@@ -48,8 +48,13 @@
     "significance_reason": "Release of new AI models with cost reductions and performance updates, but no direct change to legal or regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
-    "closing_date_quote": null
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null,
+    "jurisdictions": [
+      "INTL"
+    ]
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
@@ -60,5 +65,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-12-09T04:26:40.697Z",
     "attempts": 1
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-19T22:42:47.971Z"
   }
 }

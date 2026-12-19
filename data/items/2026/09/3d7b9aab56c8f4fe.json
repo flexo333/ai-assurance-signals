@@ -10,54 +10,52 @@
   "publishedAt": "2026-09-23T10:00:00.000Z",
   "fetchedAt": "2026-12-08T06:36:07.095Z",
   "status": "summarised",
-  "headline": "OpenAI Introduces MentalHealthBench Open Evaluation Benchmark",
-  "summary": "OpenAI has released MentalHealthBench, a new open benchmark co-created with over 80 licensed mental health experts from 22 countries to evaluate how AI systems respond in realistic mental health conversations. The benchmark assesses models across non-acute, high-acuity, and emergency scenarios using expert-derived rubrics and automated graders. Results show the performance of various frontier models on these mental health behaviors.",
-  "why_it_matters": "The release of expert-informed evaluation benchmarks provides AI developers and researchers with standardized tools to measure model safety and alignment in sensitive mental health applications.",
+  "headline": "OpenAI Releases MentalHealthBench Open Benchmark for AI Safety",
+  "summary": "OpenAI has introduced MentalHealthBench, a new open evaluation benchmark co-created with over 80 licensed mental health experts across 22 countries to measure how AI systems respond in realistic mental health conversations. The benchmark evaluates model capabilities across safety, seeking context, preserving user agency, and providing actionable guidance across non-acute, high-acuity, and emergency scenarios. OpenAI evaluated frontier models using an automated grader based on expert-written rubric criteria.",
+  "why_it_matters": "Open benchmarks and expert-designed rubrics provide organisations and developers with standardized methods to evaluate safety and clinical alignment in sensitive AI deployment domains.",
   "quotes": [
     {
-      "text": "We’re introducing MentalHealthBench, a new open benchmark for measuring how AI systems respond in realistic mental health conversations. MentalHealthBench was co-created with a global cohort of more than 80 licensed mental health experts from 22 countries.",
+      "text": "We’re introducing MentalHealthBench, a new open benchmark for measuring how AI systems respond in realistic mental health conversations.",
       "supports": "summary"
     },
     {
-      "text": "MentalHealthBench gives experts, researchers, and developers a shared tool for evaluating safe, useful AI support across mental health situations. By releasing it openly, we invite the community to examine its methods, identify gaps in existing models, and work towards improving future models.",
+      "text": "MentalHealthBench gives experts, researchers, and developers a shared tool for evaluating safe, useful AI support across mental health situations.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-09-23",
-      "what": "Newest evaluated model from each provider",
-      "quote": "Recent frontier models on MentalHealthBench. Error bars show 95% confidence intervals. *Newest evaluated model from each provider (as of September 23, 2026)."
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Introduction of a prominent multi-country expert-backed open evaluation benchmark for sensitive AI use cases.",
+    "significance_reason": "Introduction of a prominent multi-jurisdictional open benchmark for evaluating frontier AI models in sensitive mental health and safety-critical conversational contexts.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "1.2",
       "3.1",
-      "7.3",
-      "7.4"
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "b20ce7acdc4f8b936af90f56517acb2ed43746955dea84522086daabc82d851a",
-    "textChars": 10253,
+    "promptVersion": 5,
+    "sourceSha256": "97b7a223b105aa7d61af33a4588008612080c62ff3dc2becd52562d25f3330f2",
+    "textChars": 10146,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:46:53.904Z",
-    "attempts": 2
+    "analysedAt": "2026-12-19T22:42:33.949Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

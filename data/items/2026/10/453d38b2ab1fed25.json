@@ -10,32 +10,38 @@
   "publishedAt": "2026-10-08T20:26:05.752Z",
   "fetchedAt": "2026-12-09T04:20:53.366Z",
   "status": "summarised",
-  "headline": "OECD report examines neural data governance and AI intersection",
-  "summary": "A new OECD paper explores governance strategies for neurodata as advanced artificial intelligence supercharges neurotechnology applications. The report highlights that neurodata classification varies across companies, creating distinct privacy risks and mismatched regulatory engagement, particularly between medical device regulators and data protection authorities. It outlines five overarching policy recommendations for countries to implement safeguards, emphasizing context-specific and risk-based frameworks.",
-  "why_it_matters": "Organisations and practitioners working at the intersection of AI and neurotechnology must navigate regulatory uncertainty between medical device, AI and data privacy frameworks, as a one-size-fits-all approach to neurodata governance is ineffective.",
+  "headline": "OECD report examines governance strategies for neurodata integrated with AI",
+  "summary": "The OECD has released a paper exploring governance strategies for neurodata, which is increasingly being processed by AI models to infer sensitive information about individuals. The report highlights that a one-size-fits-all regulatory approach is insufficient due to the diverse ways neurodata is collected and used across clinical and commercial sectors. It recommends that countries adopt risk-based, context-specific frameworks that clarify data controller responsibilities and improve international cooperation.",
+  "why_it_matters": "Organisations integrating AI with emerging neurotechnologies must prepare for evolving, context-specific data governance requirements as regulators begin to classify neural data and its AI-generated inferences as highly sensitive.",
   "quotes": [
     {
-      "text": "The paper features a study that engaged 16 firms that develop neurotechnologies for various applications located across six OECD countries.",
+      "text": "But as the industry expands and (integrates) with AI and other technologies, understanding how new data are generated and used becomes increasingly important for effective governance.",
       "supports": "summary"
     },
     {
-      "text": "Most companies did identify ongoing uncertainty around neurodata classification and interaction between medical device, AI and privacy frameworks as areas where greater clarity is needed.",
+      "text": "Because your data is collected, processed and monetized in such different ways, a one-size-fits-all approach isn't likely to be effective",
       "supports": "why_it_matters"
+    },
+    {
+      "text": "Most companies did identify ongoing uncertainty around neurodata classification and interaction between medical device, AI and privacy frameworks as areas where greater clarity is needed.",
+      "supports": "summary"
     }
   ],
   "dates_mentioned": [],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides international research and policy recommendations on emerging neurodata and AI governance issues, but lacks direct binding legal effect for Australian entities.",
+    "significance": 3,
+    "significance_reason": "The report provides a foundational framework for governing the intersection of AI and neurotechnology, which is an emerging area of high-sensitivity data risk.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +51,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "40b47afd24f4b9a538741e25de1a96904372359dc3dee2b4c9b575fbe578c17b",
     "textChars": 6351,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:25:19.860Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:36:01.395Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

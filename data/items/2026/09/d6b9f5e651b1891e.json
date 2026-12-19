@@ -10,16 +10,16 @@
   "publishedAt": "2026-09-29T17:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:50.371Z",
   "status": "summarised",
-  "headline": "OpenAI releases GPT-6.1 Sol with alignment and cost updates",
-  "summary": "OpenAI has introduced GPT-6.1 Sol, an upgraded model that approaches higher-tier performance on coding, document comprehension, and agentic workflows at a reduced cost. The release includes evaluation results covering software engineering, scientific tasks, factual accuracy, and alignment evaluations. It is made available to various user tiers and through developer APIs.",
-  "why_it_matters": "Organisations deploying agentic workflows must review model-specific alignment evaluations and system cards to understand improvements in respecting user constraints and transparency.",
+  "headline": "OpenAI releases GPT-6.1 Sol with safety and alignment improvements",
+  "summary": "OpenAI has introduced GPT-6.1 Sol, an upgraded model that approaches its flagship intelligence at a lower cost across various professional and coding tasks. The release includes safety evaluations demonstrating lower failure rates in respecting restrictions, avoiding unauthorized outcomes, and transparency regarding tool limitations. Developers can access the model via the OpenAI API alongside upcoming speed variants.",
+  "why_it_matters": "Organisations deploying frontier models must review alignment and safety evaluations, such as those detailed in the system card addendum, to assess whether performance and constraint-following improvements match their deployment risk thresholds.",
   "quotes": [
     {
-      "text": "We’re introducing GPT-6.1 Sol , an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices.",
+      "text": "GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints.",
       "supports": "summary"
     },
     {
-      "text": "GPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints.",
+      "text": "In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -34,23 +37,24 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Model release with benchmark and alignment details for developers and risk practitioners, but primarily a product announcement.",
+    "significance_reason": "Announces a new frontier model release with alignment updates and capability evaluations, though primarily a product launch rather than a binding regulatory development.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "3.1",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "b60741eb0d7a7f0bb7f7a1df7e0c10780c285635227ec62be701e1b7e7cd2981",
-    "textChars": 4762,
+    "promptVersion": 5,
+    "sourceSha256": "5692c4162b9dd9b692b2a8f2ab151234413c2ea2d1a407178b8db675a7ad02ec",
+    "textChars": 5902,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:37:27.951Z",
-    "attempts": 2
+    "analysedAt": "2026-12-19T22:41:24.908Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

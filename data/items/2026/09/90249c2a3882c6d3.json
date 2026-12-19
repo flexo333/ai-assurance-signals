@@ -10,9 +10,9 @@
   "publishedAt": "2026-09-30T10:30:00.000Z",
   "fetchedAt": "2026-12-07T01:31:48.608Z",
   "status": "summarised",
-  "headline": "OpenAI disrupts coordinated adversarial model-distillation campaign",
-  "summary": "OpenAI identified and disrupted a coordinated campaign that attempted to extract protected reasoning from its models using adversarial distillation techniques. The malicious activity involved manipulating model interactions to reproduce hidden reasoning, with a core cluster attributed to individuals associated with Moonshot AI. OpenAI implemented account bans, technical controls, and shared threat intelligence with industry partners via the Frontier Model Forum.",
-  "why_it_matters": "Adversarial distillation creates national security and safety risks by allowing actors to bypass safeguards and rapidly replicate advanced dual-use capabilities without investing in safety.",
+  "headline": "OpenAI disrupts coordinated model-distillation campaign targeting reasoning",
+  "summary": "OpenAI identified and disrupted a coordinated campaign to extract protected reasoning from its models via adversarial distillation, attributing a core cluster of activity to individuals associated with Moonshot AI. The operators manipulated model interactions to reveal hidden reasoning without breaking encryption or accessing databases. OpenAI deployed technical mitigations, enforced account restrictions, and shared threat intelligence with industry partners through the Frontier Model Forum.",
+  "why_it_matters": "Adversarial distillation allows actors to accelerate the transfer of advanced capabilities and train models without the safety guardrails applied to original outputs, posing significant security and dual-use risks across the AI ecosystem.",
   "quotes": [
     {
       "text": "We recently identified and disrupted a coordinated campaign designed to extract protected reasoning from our models, with the earliest observed activity occurring in the first week of July.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "incident",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Highlights sophisticated model-distillation threats and the cross-industry threat sharing needed to protect frontier AI systems from safety-bypass extraction attacks.",
+    "significance_reason": "Highlights a novel, scaled exploitation method against frontier model reasoning capabilities, demonstrating security risks around model distillation and capability transfer.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "6334baf0d332e2f9dd70b9d0374089c03ba2865d46d9feaefa146e3a18dd0b2f",
-    "textChars": 5469,
+    "promptVersion": 5,
+    "sourceSha256": "c34f425d9ca5647c437f9013a39555b2c6482913e9bfacd64fc1a20331d95ba2",
+    "textChars": 5372,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:37:14.727Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:41:02.490Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

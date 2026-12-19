@@ -11,11 +11,11 @@
   "fetchedAt": "2026-12-09T04:20:53.366Z",
   "status": "summarised",
   "headline": "A decision-rights register for AI agents in private capital firms",
-  "summary": "Private capital firms face a governance gap between high-level AI policies and operational accountability when deploying autonomous agentic AI tools. Policies demanding human oversight often fail to specify who owns a decision, where they sit in the workflow, or what they must check. Agentic tools widen this gap because they choose actions within a defined scope rather than simply following rigid instructions.",
-  "why_it_matters": "Organisations deploying agentic AI must operationalise high-level governance policies by defining clear human decision-rights and audit records to answer partner, investor, and regulator scrutiny.",
+  "summary": "Private capital firms face a governance gap when AI agents produce outputs or investment memos because high-level AI policies often fail to specify human ownership or verification workflows. Agentic AI tools widen this accountability gap further by making choices within a defined scope rather than merely executing direct commands. Consequently, privacy teams and firms struggle to answer specific operational questions from limited partners or regulators about who signed off on AI-generated decisions.",
+  "why_it_matters": "Organisations deploying agentic AI must operationalise high-level governance policies into concrete decision-rights registers that record named human ownership and specific verification workflows for every automated output.",
   "quotes": [
     {
-      "text": "The policy on the shelf does not settle that.",
+      "text": "The artificial intelligence policy came next, setting out the expected principles on human oversight and accountability. A while later an agent does its work, and a question lands that the policy cannot answer.",
       "supports": "summary"
     },
     {
@@ -27,18 +27,22 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Highlights a practical operational governance challenge for private capital and financial institutions deploying agentic AI, bridging high-level policy and workflow accountability.",
+    "significance_reason": "Offers practical analytical commentary on operationalising AI governance and accountability in private capital firms, but does not introduce new binding regulations or standards.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "5.2",
       "6.5",
       "7.4"
     ],
@@ -46,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "4aac1f5095209c9fb612ce7c54152d8f80421686d1cadabf201390e1b06b353e",
     "textChars": 1589,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:25:51.956Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:40:52.701Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

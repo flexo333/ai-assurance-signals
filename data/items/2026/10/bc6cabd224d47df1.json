@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-05T16:11:13.695Z",
   "fetchedAt": "2026-12-08T06:35:59.358Z",
   "status": "summarised",
-  "headline": "Former EU AI Act negotiator discusses proposed Digital Omnibus changes",
-  "summary": "Former EU AI Act lead negotiator Laura Caroli examines the European Commission's proposed Digital Omnibus package on the AI Act. The package, unveiled on 19 November, proposes significant changes including a potential delay to the regulation of high-risk AI systems.",
-  "why_it_matters": "Proposed delays and modifications to high-risk AI rules in major jurisdictions like the EU directly influence global compliance baselines and strategic planning for organisations deploying automated systems.",
+  "headline": "Laura Caroli examines proposed EU Digital Omnibus changes to the AI Act",
+  "summary": "Former EU AI Act negotiator Laura Caroli discusses the European Commission's proposed Digital Omnibus package unveiled on 19 Nov. The package proposes significant changes to the EU AI Act, including a potential delay to the regulation of high-risk AI systems.",
+  "why_it_matters": "Changes to compliance timelines and rules for high-risk AI systems in the EU regulatory framework can alter compliance burdens and strategies for organisations operating internationally.",
   "quotes": [
     {
-      "text": "the other proposes significant changes to the recently minted EU AI Act, including a proposed delay to the regulation of so-called high-risk AI systems.",
+      "text": "One package proposes several changes to the EU General Data Protection Regulation, while the other proposes significant changes to the recently minted EU AI Act, including a proposed delay to the regulation of so-called high-risk AI systems.",
       "supports": "summary"
     },
     {
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,7 +38,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides expert commentary on proposed legislative amendments to a major international AI regulation, though it is a podcast discussion rather than a binding regulatory change.",
+    "significance_reason": "Provides expert analysis on proposed legislative amendments to the EU AI Act, but is commentary rather than a binding legal text or final regulatory decision.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "6e5b9260805d97857f71e4294b7012cfd4b5d5a7dc1490aace4efd925b9f3942",
     "textChars": 1514,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:43:46.322Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:39:16.009Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

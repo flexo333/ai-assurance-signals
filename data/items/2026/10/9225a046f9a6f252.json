@@ -11,15 +11,19 @@
   "fetchedAt": "2026-12-05T02:07:52.109Z",
   "status": "summarised",
   "headline": "Privacy and fairness risks in the emerging voice intelligence industry",
-  "summary": "The voice intelligence industry is increasingly using AI to enable personalized marketing and consumer profiling through voice analysis. This technology is being deployed in consumer products and call centres, raising significant concerns regarding privacy, safety, and fairness. Experts are calling for policy makers and privacy professionals to critically evaluate the implications of these developments.",
-  "why_it_matters": "Organisations deploying voice-based AI must proactively address the privacy and fairness risks inherent in using voice analysis for profiling and marketing to ensure compliance and maintain consumer trust.",
+  "summary": "The voice intelligence industry is expanding through the use of advanced AI in voice-activated products and call centre technologies. This growth enables new forms of personalized marketing and consumer profiling based on voice analysis. These developments present significant challenges regarding privacy, safety, and fairness that require careful consideration by policy makers and professionals.",
+  "why_it_matters": "Organisations deploying voice-based AI must address the privacy and fairness risks inherent in using voice analysis for consumer profiling and marketing.",
   "quotes": [
+    {
+      "text": "The technology could lead to plenty of innovation, but the potential privacy, safety and fairness issues will need some thinking.",
+      "supports": "summary"
+    },
     {
       "text": "Joseph Turow describes what he calls the “voice intelligence industry” and how artificial intelligence is enabling personalized marketing and profiling through voice analysis.",
       "supports": "summary"
     },
     {
-      "text": "the potential privacy, safety and fairness issues will need some thinking.",
+      "text": "discuss the potential privacy issues and what privacy professionals and policy makers should be thinking about with the rise of this burgeoning industry.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +31,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
@@ -34,7 +41,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Highlights emerging privacy and fairness risks associated with voice-based AI profiling that are relevant to broader AI governance discussions.",
+    "significance_reason": "Highlights emerging privacy and fairness risks associated with voice-based AI profiling, relevant to compliance professionals.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +52,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "406a222af951f50fec1f13ec085d15a43600ff5f7dc196d837208d68306efd33",
     "textChars": 1386,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:14:42.993Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:37:28.487Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

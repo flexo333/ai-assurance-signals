@@ -9,51 +9,52 @@
   "title": "Don't count COPPA out: From privacy statute to safety tool",
   "publishedAt": "2026-10-08T19:35:13.233Z",
   "fetchedAt": "2026-12-06T01:17:53.643Z",
-  "status": "headline-only",
-  "reason": "grounding-failed",
+  "status": "summarised",
+  "headline": "FTC and State Attorneys General Repurpose COPPA for AI-Driven Child Safety Oversight",
+  "summary": "The U.S. Federal Trade Commission and state attorneys general are increasingly using the Children's Online Privacy Protection Act (COPPA) as a foundational tool for broader digital safety regulation. By pairing COPPA with unfair and deceptive trade practices laws, regulators are challenging design features like recommender systems and algorithmic optimization that impact children. Recent settlements, including with Meta, demonstrate how COPPA's data privacy requirements are being used to mandate age-assurance technologies and restrict the use of data in engagement-maximizing AI models.",
+  "why_it_matters": "Organisations must recognise that regulators are leveraging existing privacy statutes to enforce safety standards on AI-driven product features, meaning compliance strategies for AI must now integrate age-assurance and data-minimisation controls alongside traditional privacy obligations.",
+  "quotes": [
+    {
+      "text": "The emerging framework keeps COPPA as a key tool for data privacy violations while UDAP laws and age-appropriate design codes provide the lever to challenge design choices that may put children at risk, especially features that leverage personal data, like recommender systems and push notifications.",
+      "supports": "summary"
+    },
+    {
+      "text": "It still prohibits them from using age information for other purposes like advertising, marketing and algorithmic optimization and requires strict data minimization and retention limits for such information.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "regulator-guidance",
     "is_financial_services": false,
-    "theme": "policy-legislation",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "regulator-guidance",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
-    "significance": 3,
-    "significance_reason": "Highlights a major strategic shift in how US regulators repurpose foundational privacy legislation to govern AI-driven age estimation and recommender systems.",
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Demonstrates a significant shift in how established privacy laws are being applied to regulate AI-driven product design and algorithmic safety.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
-      "4.3",
       "7.4"
-    ]
+    ],
+    "closing_date_quote": null
   },
-  "grounding": [
-    {
-      "found": true,
-      "supports": "summary"
-    },
-    {
-      "found": false,
-      "reason": "not-in-source",
-      "supports": "why_it_matters"
-    },
-    {
-      "found": true,
-      "supports": "summary"
-    }
-  ],
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "4bf320ee0e325741cd13bd348bd2ca982d369850f01358abe857b571ac323cdc",
     "textChars": 9938,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:21:58.755Z",
-    "attempts": 2
+    "analysedAt": "2026-12-19T22:36:06.083Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

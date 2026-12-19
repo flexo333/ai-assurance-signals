@@ -10,9 +10,9 @@
   "publishedAt": "2026-09-23T13:00:00.000Z",
   "fetchedAt": "2026-12-08T06:36:04.335Z",
   "status": "summarised",
-  "headline": "OpenAI grants Ukraine access to Daybreak program for cyber defense",
-  "summary": "OpenAI has announced it will provide the Government of Ukraine access to its Daybreak program, partnering with the Ministry of Digital Transformation to support civilian infrastructure cyber defense. The program supplies cyber defenders with advanced AI tools to identify software vulnerabilities, review code, and test fixes. OpenAI noted that European bodies such as ENISA and Poland's CERT Polska have previously used these cyber models to locate and patch vulnerabilities.",
-  "why_it_matters": "The deployment demonstrates how frontier labs are providing specialized AI capabilities for defensive cybersecurity and vulnerability management in critical infrastructure settings.",
+  "headline": "OpenAI extends Daybreak cyber defense program to Ukraine",
+  "summary": "OpenAI has announced it will provide the Government of Ukraine with access to its Daybreak program to assist in securing civilian infrastructure against cyber attacks. Working alongside the Ministry of Digital Transformation, Ukrainian teams will use OpenAI models to identify software vulnerabilities and test fixes. The initiative follows similar deployments in European nations and with EU agency ENISA.",
+  "why_it_matters": "Organisations can leverage specialised AI tools to scale authorized security work, such as reviewing legacy code and validating vulnerabilities before emerging threats materialize.",
   "quotes": [
     {
       "text": "OpenAI today announced it will offer the Government of Ukraine access to its Daybreak program to support the cyber defense of civilian infrastructure.",
@@ -25,8 +25,13 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US",
+      "EU"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -34,22 +39,24 @@
     ],
     "au_relevance": 0,
     "significance": 2,
-    "significance_reason": "Announcement of tool access for government cyber defense demonstrates lab policy and security tooling, but has minimal direct impact on Australian compliance obligations.",
+    "significance_reason": "A notable deployment of AI security tools for national cyber defense, but primarily operational rather than establishing new governance frameworks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2"
+      "2.2",
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.6-flash",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "62e26e0880ef8a98ce9f17d03c2d982ab7e2fa2d671e309dcf6cc2b695b2e707",
     "textChars": 2671,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:46:20.713Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:42:19.894Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

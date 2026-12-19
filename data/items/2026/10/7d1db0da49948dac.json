@@ -10,32 +10,34 @@
   "publishedAt": "2026-10-05T16:15:42.684Z",
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
-  "headline": "EU AI Act negotiations face challenges over foundation model regulation",
-  "summary": "Negotiations for the EU AI Act have encountered significant delays due to disagreements between EU member states regarding the regulation of foundation models. The Spanish Presidency is currently working to reconcile these differences with the European Parliament's position. Despite these obstacles, discussions continue as stakeholders aim to reach an agreement before upcoming parliamentary elections.",
-  "why_it_matters": "The ongoing debate over foundation model regulation highlights the complexity of establishing harmonised AI governance standards that satisfy both member state interests and parliamentary requirements.",
+  "headline": "EU AI Act negotiations face obstacles over foundation model regulation",
+  "summary": "Negotiations for the EU AI Act have encountered a significant roadblock due to disagreements between EU Council member states regarding the regulation of foundation models. France and Germany have pushed back against the European Parliament's draft position, leading to a temporary stalemate. The Spanish Presidency is currently working to reconcile these differences to reach a consensus.",
+  "why_it_matters": "The ongoing uncertainty regarding the regulation of foundation models highlights the complex political challenges in finalising comprehensive AI governance frameworks that will likely set global compliance benchmarks.",
   "quotes": [
     {
       "text": "The EU Artificial Intelligence Act negotiations recently hit a major roadblock after EU Council member states France and Germany unexpectedly pushed back on the European Parliament's draft position on regulating foundation models.",
       "supports": "summary"
     },
     {
-      "text": "To get the inside scoop, IAPP Editorial Director Jedidiah Bracy caught up with EU AI Act co-rapportuer Dragoș Tudorache and Kai Zenner, head of staff for German MEP Axel Voss, to discuss the negotiations, the obstacles and whether there will be an agreement before next year's parliamentary elections.",
+      "text": "To be sure, the foundation model issue is not the only sticking point remaining in the trilogue negotiations.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "legislation",
+    "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "EU"
+    ],
     "theme": "policy-legislation",
     "audiences": [
-      "boards",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
-    "significance": 4,
-    "significance_reason": "The EU AI Act is a global benchmark for AI regulation, and its progress directly influences international compliance standards for organisations operating in the EU.",
+    "significance": 3,
+    "significance_reason": "The EU AI Act is a landmark piece of legislation that will influence global AI regulatory standards and compliance requirements.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "e4d9a32e02abd82bff706c44f1b4b33e4b03acd6461b7233934893f3d431ab0c",
-    "textChars": 1048,
+    "promptVersion": 5,
+    "sourceSha256": "01a9aef4cb4d0da72e4395fe787058021e146a8c35beb5c28b44c48813208cea",
+    "textChars": 1594,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:35:30.976Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:38:00.681Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "e9e0d9de70383f20",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/9-best-influencer-marketing-mcp-servers-in-2027-compared-on-data-actions-and-price",
+  "title": "9 Best influencer marketing MCP servers in 2027, compared on data, actions and price",
+  "publishedAt": "2026-12-19T11:18:09.533Z",
+  "fetchedAt": "2026-12-19T22:34:22.943Z",
+  "status": "summarised",
+  "headline": "Comparison of Nine Influencer Marketing MCP Servers for AI Assistants",
+  "summary": "By December 2026, most major influencer marketing platforms shipped Model Context Protocol (MCP) servers allowing AI assistants like Claude and ChatGPT to access creator data and execute actions. Nine MCP servers are compared based on whether they read stored databases or live posts, what actions the AI is permitted to perform, access methods, and pricing. Key differentiators include read-only research capabilities versus active workflow execution such as outreach, gifting, and payouts.",
+  "why_it_matters": "Before connecting AI assistants to influencer marketing platforms via MCP servers, organisations must verify which steps require human approval and whether the AI can independently spend credits or money.",
+  "quotes": [
+    {
+      "text": "By December 2026, most of the big influencer tools had shipped an MCP, and they differ more than their landing pages suggest.",
+      "supports": "summary"
+    },
+    {
+      "text": "Before you connect any server that can act, check three things: which steps need your approval, whether it can spend credits or money on its own, and whether the connection URL contains a secret key that shouldn't be shared.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 1,
+    "significance_reason": "A vendor product comparison and market overview of MCP servers for marketing use cases, with limited direct impact on enterprise AI governance or compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "cd81f7031d6ab12f13574e4f467bf6b35d6ec9434423244f51d63204828d2234",
+    "textChars": 17095,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:43:10.915Z",
+    "attempts": 1
+  }
+}

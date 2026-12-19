@@ -47,7 +47,10 @@
       "4.2",
       "7.2"
     ],
-    "closing_date_quote": null
+    "closing_date_quote": null,
+    "jurisdictions": [
+      "INTL"
+    ]
   },
   "provenance": {
     "model": "models/gemini-flash-lite-latest",
@@ -58,5 +61,10 @@
     "extractMethod": "readability",
     "analysedAt": "2026-12-08T06:42:16.146Z",
     "attempts": 2
+  },
+  "recheck": {
+    "promptVersion": 5,
+    "keptOver": "headline-only",
+    "at": "2026-12-19T22:35:41.819Z"
   }
 }

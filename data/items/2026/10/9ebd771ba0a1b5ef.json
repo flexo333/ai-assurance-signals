@@ -11,8 +11,8 @@
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
   "headline": "Overview of the White House Blueprint for an AI Bill of Rights",
-  "summary": "The White House released a Blueprint for an AI Bill of Rights to address the integration of automated systems into modern life. The document outlines five core principles and provides real-world examples of potential AI harms and benefits. It serves as a foundational resource for professionals navigating the evolving landscape of AI governance and privacy.",
-  "why_it_matters": "The Blueprint provides a rights-based framework that informs how organisations should evaluate the ethical implications and potential societal impacts of their AI deployments.",
+  "summary": "The White House Blueprint for an AI Bill of Rights establishes five core principles to guide the development and deployment of automated systems. It provides real-world examples of potential AI harms and benefits to assist professionals in navigating AI governance. The document serves as a foundational rights-based framework for those working in the AI policy and privacy sectors.",
+  "why_it_matters": "The Blueprint provides a critical reference point for Australian organisations seeking to align their internal AI governance frameworks with international rights-based standards.",
   "quotes": [
     {
       "text": "Comprising five main principles, as well as what should be expected of automated systems, while offering a slate of real-world examples of the potential harms and benefits of artificial intelligence, the Blueprint is a must-read for AI governance and privacy professionals working in the space.",
@@ -25,16 +25,19 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "other",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "The Blueprint is a foundational policy document that influences global AI governance standards and risk management expectations.",
+    "significance": 2,
+    "significance_reason": "The Blueprint is a foundational policy document that informs global AI governance discourse, though it is not binding legislation.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "8c90eeb59af363a7c17d8fa029d44b75665238a8e23ef7836c4f6b7556280305",
-    "textChars": 1038,
+    "promptVersion": 5,
+    "sourceSha256": "79de51674abbe96e9e2905df26ccb47400e8161fa2b4db1b3ff555c7d125a8e1",
+    "textChars": 1557,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:35:27.420Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:37:56.214Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

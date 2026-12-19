@@ -1,0 +1,61 @@
+{
+  "id": "c682aa497b42880a",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/expanding-safeguards-ai-research",
+  "title": "Expanding our safeguards on AI research",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:22.446Z",
+  "status": "summarised",
+  "headline": "Anthropic expands safeguards to limit Claude model contributions to AI R&D",
+  "summary": "Anthropic is implementing new safety measures to block and limit its Claude models from assisting with large language model pretraining and AI research and development. The changes include blocking certain pretraining research tasks in upcoming Opus models and applying training changes to slow how quickly new models improve at LLM research. The developer states these measures aim to reduce the risks of accelerating AI development, preventing uncontrolled intelligence loops and rapid capability spread.",
+  "why_it_matters": "Frontier AI developers must balance commercial capabilities with safety restrictions designed to prevent models from autonomously accelerating AI research and development.",
+  "quotes": [
+    {
+      "text": "Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs).",
+      "supports": "summary"
+    },
+    {
+      "text": "Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Sets a precedent for frontier AI labs implementing self-imposed functional restrictions on models to limit autonomous AI research capabilities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "10626c4a61f814ff0f235f56176055cc0dc883baa8cf1ed8d247ad677056113b",
+    "textChars": 10045,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:43:19.844Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "cafa28babd98a68f",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/qodo",
+  "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+  "publishedAt": "2026-12-18T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:25.131Z",
+  "status": "summarised",
+  "headline": "Qodo builds AI code review and governance platform using OpenAI models",
+  "summary": "AI code review platform Qodo has evolved into an enterprise governance tool that uses OpenAI models, including the GPT-6 family, to inspect code pull requests for bugs and rule violations. The company uses continuous benchmarking, zero-data-retention terms, and a multi-agent orchestration architecture to help enterprises maintain coding standards.",
+  "why_it_matters": "Organisations adopting AI-driven software engineering must implement robust verification, context engines, and independent review layers to ensure generated code complies with internal standards before reaching production.",
+  "quotes": [
+    {
+      "text": "Four years later, Qodo has grown into a governance platform that helps enterprises adopt AI-driven development with confidence.",
+      "supports": "summary"
+    },
+    {
+      "text": "It aims to provide the independent review and governance layer between those agents and production, with shared context, engineering standards, and quality controls that determine what can proceed autonomously and what needs human review.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Demonstrates enterprise-scale operational use of foundation models for automated code governance and review, highlighting tooling patterns for AI assurance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "72ad35f0679c77a6df9baf025fccbce9cd7a9c7b9e0e6a7f985ce30acf36e379",
+    "textChars": 6545,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:43:33.686Z",
+    "attempts": 2
+  }
+}

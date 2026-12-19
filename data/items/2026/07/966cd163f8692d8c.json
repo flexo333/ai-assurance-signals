@@ -1,0 +1,57 @@
+{
+  "id": "966cd163f8692d8c",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/building-abundant-intelligence",
+  "title": "Building abundant intelligence",
+  "publishedAt": "2026-07-31T15:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:25.427Z",
+  "status": "summarised",
+  "headline": "OpenAI outlines scaling, pricing, and infrastructure efficiency strategy",
+  "summary": "OpenAI details its strategic approach to AI infrastructure, model pricing reductions, and engineering efficiency. The company describes how model capability gains, routing, and context management improve overall system performance and reduce serving costs. It also highlights enterprise adoption trends and the reliance on commercial and technical milestones to guide investment decisions.",
+  "why_it_matters": "Organisations evaluating AI adoption must balance model capability, speed, and cost against the total expenditure required for successful operational outcomes, including necessary human oversight and error correction.",
+  "quotes": [
+    {
+      "text": "Customers do not buy tokens for their own sake. They want the support issue resolved, the software shipped, the contract reviewed, or the scientific question answered. The right measure is the cost of a successful outcome, including the time, retries, oversight, and errors required to get there.",
+      "supports": "summary"
+    },
+    {
+      "text": "The right question is not which model belongs to which task. It is how much intelligence the outcome demands for the required result, how quickly the intelligence is needed, and what the intelligence should cost to achieve.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides insight into frontier lab pricing, compute scaling philosophy, and efficiency practices, but lacks direct regulatory or compliance mandates.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1418a93ac110b59a4fd993405689455b8fce947211285c9073343dae39d0d9df",
+    "textChars": 7369,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:43:56.656Z",
+    "attempts": 1
+  }
+}

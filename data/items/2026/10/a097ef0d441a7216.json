@@ -11,15 +11,15 @@
   "fetchedAt": "2026-12-06T01:17:59.381Z",
   "status": "summarised",
   "headline": "OpenAI releases GPT-6 with Intelligent UI and updated safety training",
-  "summary": "OpenAI has launched GPT-6 for ChatGPT, introducing 'Intelligent UI' which allows the model to generate interactive components like forms, charts, and tools directly within conversations. The update also features improved reasoning capabilities that allow the model to interleave thinking with answering to reduce latency. OpenAI states that GPT-6 includes updated safety training to better resist adversarial attacks and mitigate risks related to cyberattacks and biological threats.",
-  "why_it_matters": "The integration of dynamic, model-generated user interfaces and agentic reasoning capabilities increases the complexity of AI safety monitoring and requires organisations to evaluate the risks of automated, interactive content generation in their own AI deployments.",
+  "summary": "OpenAI has launched GPT-6 for ChatGPT, introducing an 'Intelligent UI' capability that generates interactive elements like charts, forms, and tools in real-time. The model also features an interleaved thinking process, allowing it to provide partial responses while continuing to process complex queries. OpenAI states that safety training has been updated to improve resistance to multi-turn adversarial attacks and to better identify risks in high-stakes scenarios.",
+  "why_it_matters": "The integration of generative UI and interleaved reasoning requires organisations to update their AI risk frameworks to account for new attack vectors and the potential for increased user overreliance on dynamically generated, agentic tools.",
   "quotes": [
     {
       "text": "We updated its safety training based on lessons from real-world use to strengthen protections against high-risk misuse involving cyberattacks, biological threats, and violence.",
       "supports": "summary"
     },
     {
-      "text": "Instead of fitting every question into the same conversational format, ChatGPT can combine UI, data, and actions to create entirely new ways for people to explore, understand, and interact with information.",
+      "text": "GPT-6 makes progress in each of these areas, building on several of Astra’s safety advances to better resist attempts to bypass its safety training, follow safeguards, and be clearer about what it can and can’t do",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -34,24 +37,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "This is a product release of a frontier model; while it includes safety updates, it does not constitute a new regulatory or governance framework.",
+    "significance_reason": "While a product release, the update includes significant safety training advancements and new agentic capabilities that impact AI risk management.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
       "4.2",
-      "7.4"
+      "5.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "44c0f4b0fcaab6524d656bb03ff2795e58912aeeac6b09873205b5e7fc08ba6f",
-    "textChars": 7302,
+    "promptVersion": 5,
+    "sourceSha256": "3ab58b1f7975790bfe99b9fb7937a32a9b1193e38df14545968e403c0d40af36",
+    "textChars": 7028,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:22:37.845Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:36:42.897Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

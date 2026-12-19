@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-14T12:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:52.407Z",
   "status": "summarised",
-  "headline": "SentinelOne uses OpenAI Daybreak for automated malware reverse engineering",
-  "summary": "SentinelOne has integrated OpenAI's Daybreak model to automate the reverse engineering of malware, reducing analysis time from weeks to approximately eight hours. This deployment allows the security team to investigate a higher volume of samples and identify connections between threats more effectively. The company maintains human oversight for critical architectural decisions while automating routine analysis tasks.",
-  "why_it_matters": "The deployment demonstrates a practical model for balancing AI-driven efficiency in cybersecurity operations with human accountability for high-stakes architectural changes.",
+  "headline": "SentinelOne uses OpenAI Daybreak to accelerate malware reverse engineering",
+  "summary": "SentinelOne has integrated OpenAI Daybreak to reduce the time required for malware reverse engineering from weeks to hours. The tool enables security researchers to examine a greater volume of software samples, connect findings across threats, and broaden security work across development teams. SentinelOne emphasises that human oversight remains critical, particularly for architectural decisions where accountability cannot be automated.",
+  "why_it_matters": "Accelerating malware analysis with frontier AI models increases defender capacity and enables more proactive threat detection, highlighting the operational shift towards automated cyber-defence and the corresponding need to maintain strict human accountability for system changes.",
   "quotes": [
     {
       "text": "Something that would’ve taken a top-flight researcher four or six weeks to do, AI is now doing at human-level output in something like eight hours.",
@@ -27,30 +27,36 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
-    "theme": "news-commentary",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
     "audiences": [
+      "practitioners",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "This is a specific vendor-customer deployment case study demonstrating operational efficiency gains in cybersecurity, rather than a broad governance or regulatory development.",
+    "significance_reason": "Provides a concrete vendor case study of deploying frontier AI for high-speed malware analysis and cyber-defence, illustrating operational efficiency and human-in-the-loop accountability controls.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "4.2",
-      "5.2"
+      "5.2",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "0474052e5683c0d4d8a4a4811c208cbf154e484fe9d77bd5757439dd44ce972e",
-    "textChars": 3507,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c16392e99d2d03cd6162bb524202372d862c5e652a3dc23bb6c1ad82de2d414b",
+    "textChars": 3384,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:14:07.017Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:34:51.021Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

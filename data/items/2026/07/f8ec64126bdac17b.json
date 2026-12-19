@@ -1,0 +1,62 @@
+{
+  "id": "f8ec64126bdac17b",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/advancing-responsible-ai-across-europe",
+  "title": "Advancing responsible AI across Europe",
+  "publishedAt": "2026-07-31T15:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:26.126Z",
+  "status": "summarised",
+  "headline": "OpenAI aligns responsible AI practices with EU AI Act frameworks",
+  "summary": "OpenAI has detailed how its safety, security, transparency and provenance approaches align with the EU AI Act's General-Purpose AI and Transparency Codes of Practice. The lab highlights its internal governance, such as the Preparedness Framework and Frontier Governance Framework, alongside external collaborations like safety research and cyber defense initiatives. It also outlines resources provided to help customers and developers meet upcoming transparency and compliance obligations.",
+  "why_it_matters": "Organisations building or deploying frontier AI models must adapt their internal governance, transparency measures, and risk assessment frameworks to align with emerging regulatory obligations such as the EU AI Act.",
+  "quotes": [
+    {
+      "text": "As the EU AI Act enters its next phase, we’re sharing how we have strengthened our approach to safety, security, transparency and provenance in line with the EU framework—and how we will continue to evolve our practices as AI advances.",
+      "supports": "summary"
+    },
+    {
+      "text": "Our Frontier Governance Framework builds on that foundation and explains how our safety and security practices align with emerging legal requirements, including the EU AI Act’s GPAI Code.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines how a major frontier lab maps its internal governance, preparedness frameworks, and provenance tooling to compliance requirements under the EU AI Act.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "3.1",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7e68017ec1bc903e8623f3b98563aa8bf9934ba6b312797f41dec784ccebc640",
+    "textChars": 6260,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:43:52.370Z",
+    "attempts": 1
+  }
+}

@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-08T15:14:09.515Z",
   "fetchedAt": "2026-12-08T06:35:59.358Z",
   "status": "summarised",
-  "headline": "U.S. states pass chatbot laws amid federal inaction",
-  "summary": "Thirty-seven U.S. states introduced bills to establish rules for AI chatbots in 2026, focusing on disclosure obligations, mental health safeguards, and restrictions for underage users. Lawmakers highlighted the creation of a state regulatory patchwork and discussed enforcement mechanisms ranging from state attorney general powers to private rights of action. Discussions also centred on how conversational AI features, personalisation, and emotional attachment impact consumer mental health.",
-  "why_it_matters": "The rise of state-level chatbot legislation demonstrates how regional jurisdictions are establishing mandatory guardrails and liability for conversational AI in the absence of federal rules, creating complex compliance patchworks for developers.",
+  "headline": "US state lawmakers advance chatbot safety legislation amid federal policy gap",
+  "summary": "US state legislators are increasingly enacting laws to regulate AI chatbots, focusing on disclosure obligations, mental health safeguards, and protections for minors. These legislative efforts, which vary by state, often include provisions for attorney general enforcement or private rights of action for users. Lawmakers view these state-level actions as testing grounds that may eventually inform or be preempted by future federal AI legislation.",
+  "why_it_matters": "The emergence of a fragmented US state-level regulatory landscape for AI chatbots creates complex compliance challenges for organisations operating across multiple jurisdictions, highlighting the need for flexible AI governance frameworks.",
   "quotes": [
     {
       "text": "Thirty-seven states introduced bills to establish chatbot rules in 2026, according to the Future of Privacy Forum, which also produced a report highlighting the common threads and trends among the proposals.",
@@ -26,39 +26,42 @@
   "dates_mentioned": [
     {
       "date": "2027-07-01",
-      "what": "Conversational AI Chatbot Safety Act in Iowa becomes enforceable",
+      "what": "Enforcement date for Iowa's Conversational AI Chatbot Safety Act",
       "quote": "The law, which becomes enforceable 1 July 2027, aims to prevent potentially harmful interactions with chatbots while still allowing companies to expand their AI use."
     }
   ],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "legislation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
     "theme": "policy-legislation",
     "audiences": [
-      "boards",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "It highlights emerging legislative approaches and liability models for conversational AI across multiple jurisdictions, illustrating regulatory trends relevant to AI governance globally.",
+    "significance_reason": "Reflects a significant trend in sub-national AI regulation that impacts the compliance obligations of global technology providers.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "3.1",
       "5.1",
-      "6.5",
-      "7.4"
+      "6.5"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "73769a617f981d539e9958425b15d2573dd757850fc2fa6c0aa038fafc1ac2ec",
     "textChars": 6142,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:42:37.324Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:36:10.363Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

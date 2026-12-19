@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-05T15:58:53.231Z",
   "fetchedAt": "2026-12-09T04:20:53.366Z",
   "status": "summarised",
-  "headline": "IAPP Podcast discusses social media and AI impact on children",
-  "summary": "An IAPP podcast interview with mental health advocate Alyson Stoner explores the effects of social media and emerging AI systems on children's neurological development and online safety. The discussion highlights growing international legislative actions, such as Australia's age-based restrictions on social media platforms, alongside legal shifts in platform accountability.",
-  "why_it_matters": "Organisations deploying consumer-facing AI and social media platforms must monitor tightening global legislative restrictions and rising legal liabilities regarding children's online safety and wellbeing.",
+  "headline": "IAPP podcast discusses social media and AI impacts on children's neurological development",
+  "summary": "The IAPP published a podcast and interview discussing the safety and privacy of children online in relation to emerging AI systems and social media. The piece touches on legislative age-based restrictions, including Australia's framework for social media access, and legal accountability for platform design. It features mental health advocate Alyson Stoner discussing parallels between child stardom and the impacts of digital platforms on youth.",
+  "why_it_matters": "Organisations designing and deploying consumer-facing AI and digital platforms face escalating regulatory scrutiny and litigation regarding youth safety and addiction risks.",
   "quotes": [
     {
-      "text": "As artificial intelligence marches its steady pace into our day-to-day lives, the safety and privacy of children online continues to be a major concern for several governments and legislatures around the world.",
+      "text": "Australia became the first country that requires platforms to take reasonable steps to prevent children under age 16 from accessing social media platforms; nearly a dozen nations have since considered similar age-based restrictions.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,11 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "AU",
+      "US"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "boards",
@@ -34,7 +39,7 @@
     ],
     "au_relevance": 2,
     "significance": 1,
-    "significance_reason": "General discussion and commentary on child safety trends rather than a new regulatory binding instrument or technical assurance standard.",
+    "significance_reason": "General commentary and podcast overview on children's safety and digital platform impacts, offering no new regulatory or compliance mandates.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [],
@@ -42,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "87781f9b4cbbe3de1989ef872ae30c29e6fcfef7b6086009a689d7ef4b1167e2",
     "textChars": 1619,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:25:28.731Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:39:38.875Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

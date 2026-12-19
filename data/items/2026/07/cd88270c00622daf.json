@@ -1,0 +1,61 @@
+{
+  "id": "cd88270c00622daf",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/unive",
+  "title": "Univé builds an AI-ready workforce",
+  "publishedAt": "2026-07-31T07:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:24.246Z",
+  "status": "summarised",
+  "headline": "Dutch insurer Univé deploys ChatGPT Enterprise with embedded AI governance",
+  "summary": "Dutch cooperative insurer Univé rolled out ChatGPT Enterprise across its workforce to support knowledge work in claims, underwriting, and other functions, embedding governance measures from day one. The deployment includes enterprise authentication, permission inheritance, privacy assessments, and continuous monitoring to ensure responsible usage. Employees have created roughly 1,500 custom GPTs and use Workspace Agents to prepare workflows, while human professionals retain full accountability for final decisions.",
+  "why_it_matters": "The case demonstrates how financial institutions can scale AI adoption safely by embedding governance into the rollout from the beginning to give employees the confidence to experiment responsibly within strict guardrails.",
+  "quotes": [
+    {
+      "text": "Univé’s transformation began with leadership. Instead of treating AI as an IT initiative, the company brought its entire management community together for dedicated AI leadership sessions.",
+      "supports": "summary"
+    },
+    {
+      "text": "By establishing strong guardrails early, Univé was able to encourage experimentation with explicit safeguards for security, privacy, and accountability. Governance became an accelerator for innovation, not a barrier to it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "EU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a detailed enterprise deployment blueprint for insurance and financial services firms integrating LLMs and agentic workflows under strict governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "dcc4365e544fea8f2adf768f389efafb6ff0e057246ca09a18ef5ffee08ed42f",
+    "textChars": 8057,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:44:01.311Z",
+    "attempts": 1
+  }
+}

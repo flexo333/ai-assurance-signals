@@ -10,12 +10,12 @@
   "publishedAt": "2026-10-09T07:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:55.642Z",
   "status": "summarised",
-  "headline": "Sophos integrates OpenAI Daybreak for automated threat investigation",
-  "summary": "Sophos has integrated OpenAI's Daybreak programme into its Sophos Fusion cyber defence system to automate threat investigation and response workflows. Using investigation and planning agents, the company reduced its average case response time from 38 minutes to 89 seconds while automating roughly half of its Managed Detection and Response cases. The system incorporates three operating modes—Notify, Collaborate, and Authorise—to maintain human oversight over potentially destructive security actions.",
-  "why_it_matters": "Organisations deploying high-autonomy security agents must establish strict operational boundaries and human-in-the-loop controls to ensure potentially destructive automated actions receive appropriate oversight.",
+  "headline": "Sophos integrates OpenAI Daybreak agents for cyber threat response",
+  "summary": "Cybersecurity firm Sophos has deployed AI agents built through OpenAI Daybreak to help process security operations cases. The agents automate the gathering of context, planning of investigations, and execution of responses, reducing average case response times from 38 minutes to 89 seconds. Sophos implemented customer control through three operating modes (Notify, Collaborate, and Authorise) to maintain human oversight over potentially destructive actions.",
+  "why_it_matters": "Organisations deploying autonomous agents in critical security workflows must establish clear operational boundaries and human-in-the-loop controls to manage risk.",
   "quotes": [
     {
-      "text": "An investigation agent gathers the customer context, detections, indicators of compromise (IoCs) and relevant threat intelligence for each case.",
+      "text": "Now, because of the agents we’ve been able to build through the Daybreak programme, the average response time for cases using those agents has fallen to about 89 seconds. About half of the cases we handle are now being automated by agents we developed using the Daybreak models.",
       "supports": "summary"
     },
     {
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -34,8 +37,8 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Demonstrates a large-scale operational security deployment using agentic AI with human oversight controls, but functions primarily as a vendor case study.",
+    "significance": 3,
+    "significance_reason": "Demonstrates large-scale production deployment of autonomous security agents with operational controls, but lacks specific governance framework details.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "6d2d556e27a0ccc65a7823d7da592729913842c855bc05232e412118779392c5",
-    "textChars": 5009,
+    "promptVersion": 5,
+    "sourceSha256": "e622ece892e696bc1c6a0a943d20fd4d4d8edf4004b50713dcac3ab051a2a2f3",
+    "textChars": 4879,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:21:53.873Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:35:51.062Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

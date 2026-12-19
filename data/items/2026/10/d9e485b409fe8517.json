@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-08T00:00:00.000Z",
   "fetchedAt": "2026-12-06T01:17:58.058Z",
   "status": "summarised",
-  "headline": "OpenAI reports disruption of AI-enabled false-front influence operations",
-  "summary": "OpenAI has banned two covert influence operations from Russia and Iran that used its models to support sophisticated false-front entities. The operations leveraged AI for linguistic fluency, drafting internal reports, and creating content to launder geopolitical messaging into mainstream media. One Russian-origin campaign, dubbed 'Dark Clark,' successfully co-opted unwitting individuals in Latin America to operate a fake think tank.",
-  "why_it_matters": "Organisations must recognise that threat actors are increasingly using AI to enhance the credibility and scale of influence operations, necessitating robust verification processes for external content and research partnerships.",
+  "headline": "OpenAI reports disruption of AI-enabled influence operations from Russia and Iran",
+  "summary": "OpenAI has banned two covert influence operations originating from Russia and Iran that leveraged its models to support 'false front' entities. These operations used AI to draft internal reports, generate social media content, and create fake documents to influence geopolitical narratives. The report highlights that these actors are increasingly using AI to enhance the efficiency and linguistic fluency of traditional influence tactics.",
+  "why_it_matters": "Organisations must recognise that AI-enhanced influence operations can successfully co-opt unwitting individuals and penetrate mainstream media, necessitating robust verification and due diligence processes to defend against sophisticated disinformation.",
   "quotes": [
     {
       "text": "We recently banned two IO—one from Russia and one from Iran—that used our models in combination with more traditional techniques and technologies to support sophisticated “false front” entities.",
@@ -23,10 +23,19 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-04-08",
+      "what": "TikTok video posted with faked audio.",
+      "quote": "TikTok video posted on April 8, 2026, with the faked audio claimed by this operation and attributed to the Ukrainian Consul."
+    }
+  ],
   "classification": {
-    "item_kind": "incident",
+    "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
@@ -34,7 +43,7 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "The report highlights evolving tactics in AI-enabled influence operations, providing critical intelligence for risk management and threat detection.",
+    "significance_reason": "The report provides actionable intelligence on how threat actors use AI to scale influence operations, which is critical for risk management and threat intelligence teams.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +55,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "4ab7fb4c1a18d2af8f05d1bb99d457141cbea9cd685463a1be1991e922527ed3",
-    "textChars": 19996,
+    "promptVersion": 5,
+    "sourceSha256": "8f30ee465083f97eab818ceaef5941073f1ae121c5f01dc975ef0b1288c91858",
+    "textChars": 19997,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:22:22.521Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:36:29.239Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

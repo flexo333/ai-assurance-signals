@@ -11,29 +11,32 @@
   "publishedAt": "2026-10-12T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:52.109Z",
   "status": "summarised",
-  "headline": "ASIC Annual Forum 2026 to address AI and market transformation",
-  "summary": "The Australian Securities and Investments Commission (ASIC) has announced the program for its 2026 Annual Forum, scheduled for 17 and 18 November in Sydney. The event will feature a dedicated session on how AI, digital assets, and increased market interconnection are reshaping financial operations. The forum aims to explore strategies for maintaining financial system integrity and consumer confidence amidst rapid technological innovation.",
-  "why_it_matters": "The inclusion of AI in the forum's core agenda signals that ASIC is prioritising the oversight of AI-driven market changes, which will likely inform future regulatory expectations for financial institutions.",
+  "headline": "ASIC Annual Forum 2026 to examine AI and digital assets in financial markets",
+  "summary": "The Australian Securities And Investments Commission has released the program for its Annual Forum 2026, scheduled for 17 and 18 November in Sydney. The event will examine how rapid technological innovation and global change are reshaping financial systems, featuring a specific session on how artificial intelligence and digital assets are altering market operations.",
+  "why_it_matters": "Financial services organisations must prepare for increased regulatory scrutiny on how they deploy emerging technologies like AI as market regulators set their forward-looking priorities.",
   "quotes": [
     {
-      "text": "A session examining how digital assets, retail participation, AI and the growing interconnection of Australian and global markets are changing the way markets operate",
+      "text": "A session examining how digital assets, retail participation, AI and the growing interconnection of Australian and global markets are changing the way markets operate, with ASIC Commissioner Simone Constant, ASX CEO Anthony Attia, UBS’s Nick Hughes and Betashares CEO Alex Vynokur",
       "supports": "summary"
     },
     {
-      "text": "Economic pressures, geopolitical uncertainty, and rapid technological innovation are reshaping our financial system and our markets.",
+      "text": "ASIC’s Annual Forum is an important opportunity to consider how we navigate these changes together. It is also where ASIC will outline its enforcement priorities for the year ahead, helping ensure Australia’s financial system remains resilient in the face of ongoing disruption.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-11-18",
-      "what": "ASIC Annual Forum 2026 end date",
+      "what": "ASIC Annual Forum 2026 conclusion",
       "quote": "The ASIC Annual Forum 2026 will be held on 17 and 18 November at ICC Sydney."
     }
   ],
   "classification": {
-    "item_kind": "other",
+    "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -42,22 +45,21 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "The forum is a key venue for the regulator to signal its focus on AI, though the announcement itself is an event program rather than new guidance.",
+    "significance_reason": "An annual regulatory forum highlighting AI on the agenda and setting upcoming enforcement priorities, though it is an event announcement rather than direct binding guidance.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "6.5"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "68ffa26ecff610f9e022c7bedda50e8451b8d2219dff8d324a7243c7140ac02c",
     "textChars": 3382,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:14:25.084Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:35:32.550Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

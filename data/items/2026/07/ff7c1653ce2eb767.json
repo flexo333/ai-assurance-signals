@@ -1,0 +1,58 @@
+{
+  "id": "ff7c1653ce2eb767",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation",
+  "title": "Disrupting a Cambodia-based criminal scam operation",
+  "publishedAt": "2026-07-31T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:24.565Z",
+  "status": "summarised",
+  "headline": "OpenAI disrupts Cambodia-based scam network using ChatGPT for fraud and trafficking",
+  "summary": "OpenAI identified and banned a coordinated network of ChatGPT accounts based in Cambodia that were used to facilitate various fraudulent schemes, including investment, romance, and impersonation scams. The operation also used AI to manage internal administrative tasks, including documentation related to human trafficking and forced labour. OpenAI shared threat intelligence with industry partners and authorities to assist in broader disruption efforts.",
+  "why_it_matters": "This incident highlights that AI platforms are increasingly targeted by sophisticated criminal syndicates to scale operations, necessitating robust threat monitoring and cross-industry information sharing to mitigate risks of fraud and human exploitation.",
+  "quotes": [
+    {
+      "text": "We banned a coordinated network of ChatGPT accounts that very likely originated in Cambodia, and was likely operating in or around Poipet",
+      "supports": "summary"
+    },
+    {
+      "text": "Effective disruption therefore requires targeting not just the victim-facing scam activity, but also the criminal organizations that orchestrate and profit from it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates the operational use of AI by organized crime for large-scale fraud and human exploitation, highlighting the need for proactive safety monitoring.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "653a531014746f19eb8a6e3c9aaad8cbb5e991d9d5be27a9af6ef4ab09950f3e",
+    "textChars": 6845,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:44:06.108Z",
+    "attempts": 2
+  }
+}

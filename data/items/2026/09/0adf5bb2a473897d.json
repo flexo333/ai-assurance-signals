@@ -10,16 +10,16 @@
   "publishedAt": "2026-09-28T07:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:50.948Z",
   "status": "summarised",
-  "headline": "Lenfest Institute expands AI fellowship program with OpenAI support",
-  "summary": "The Lenfest Institute for Journalism announced the next phase of its AI Collaborative and Fellowship Program, backed by a $5 million commitment and additional software credits and engineering support from OpenAI. The program embeds full-time AI technologists into news organizations to drive business and editorial innovation while developing responsible AI guardrails and policies. The expansion aims to scale successful projects into reusable tools and frameworks for the broader news industry.",
-  "why_it_matters": "Organisations adopting AI can look to embedded engineering models and collaborative peer networks as practical ways to build internal trust, establish safety guardrails, and develop reusable governance resources.",
+  "headline": "Lenfest Institute expands AI journalism fellowship with OpenAI support",
+  "summary": "The Lenfest Institute for Journalism announced the expansion of its AI Collaborative and Fellowship Program, backed by a $5 million commitment and additional software credits from OpenAI. The program embeds full-time AI engineers into local news organizations to develop practical tools while establishing responsible use policies and governance guardrails. Over the next phase, the initiative aims to scale these learnings into reusable resources for hundreds of newsrooms.",
+  "why_it_matters": "Embedding AI technologists inside operational environments helps organisations develop practical governance guardrails and maintain human oversight while adopting emerging technology.",
   "quotes": [
     {
-      "text": "The program will expand with a new $5 million commitment from OpenAI, along with up to $5 million in software credits and engineering support.",
+      "text": "The program will expand with a new $5 million commitment from OpenAI, along with up to $5 million in software credits and engineering support. OpenAI has doubled its previous support of the program.",
       "supports": "summary"
     },
     {
-      "text": "The next phase of the Collaborative and Fellowship Program is an opportunity for more news enterprises to intentionally experiment with AI under the highest editorial standards and with human news judgment at the forefront.",
+      "text": "AI engineering fellows work alongside newsroom leaders, reporters, product teams, revenue staff, and executives to identify organization-specific challenges and build practical AI engineering solutions, along with safe, transparent, and ethical policies.",
       "supports": "why_it_matters"
     }
   ],
@@ -33,14 +33,17 @@
   "classification": {
     "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Expands a notable grant and fellowship model for embedding AI technologists and developing shared safety practices within journalism, but does not alter regulatory or legal obligations.",
+    "significance_reason": "Expands a notable philanthropic and industry deployment model for responsible AI integration in media, though its direct regulatory impact is limited.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [],
@@ -48,12 +51,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "169e4701df3d2e5fde5e7be17b64ee534aa5695f2001d29c36ca43a22f7c8c24",
-    "textChars": 9514,
+    "promptVersion": 5,
+    "sourceSha256": "643ea43ac8dadb04236a944006cc9a4740ea05f22e6645b1949b1513875bdbc2",
+    "textChars": 9425,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:38:00.627Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:42:01.634Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

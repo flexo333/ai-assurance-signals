@@ -10,29 +10,37 @@
   "publishedAt": "2026-09-29T00:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:49.326Z",
   "status": "summarised",
-  "headline": "OpenAI introduces 'dots' autonomous AI agents with safety and access controls",
-  "summary": "OpenAI has announced the rollout of 'dots', always-on autonomous AI agents powered by frontier models like GPT-6 Astra and GPT-6.1 Terra. These agents operate via their own cloud computers and connected applications to perform background tasks, manage workflows, and integrate with enterprise systems. The release includes built-in security safeguards, monitoring systems, user permission controls, and auto-review features to manage risks associated with autonomous execution.",
-  "why_it_matters": "Organisations deploying autonomous AI agents must establish robust access controls, continuous monitoring, and clear human-in-the-loop approval mechanisms to manage operational and security risks.",
+  "headline": "OpenAI introduces autonomous AI agents with enterprise controls",
+  "summary": "OpenAI has announced the global rollout of \"dots\", autonomous AI agents powered by frontier models including GPT-6.1 Terra and GPT-6 Astra, designed to work 24/7 across connected apps and cloud computers. The release includes security safeguards such as sandboxed cloud environments, password protection, read-only background research tools, auto-review systems, and custom rules for human approval. OpenAI is also offering specialist dots for enterprise deployments with integrations into governance controls such as Microsoft Agent 365.",
+  "why_it_matters": "Organisations adopting autonomous AI agents must establish robust permission boundaries, custom rules, and monitoring systems to govern background tasks and ensure human oversight for consequential actions.",
   "quotes": [
     {
-      "text": "Security safeguards built into dots help defend against malicious instructions and monitor for potentially harmful behavior. If our monitoring system detects a safety concern, it can pause or stop the dot’s work.",
+      "text": "Dots build on ChatGPT’s protections with additional safety and privacy safeguards for the work they can do. You can set boundaries, follow progress, and stay involved in decisions that need you.",
       "supports": "summary"
     },
     {
-      "text": "You choose which apps dots can access and can manage their permissions through your existing ChatGPT app controls.",
+      "text": "Dots start with built-in rules for when to act independently and when to ask for approval. Custom Rules let you allow specific actions, require approval, or block them.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
+      "date": "2026-12-14",
+      "what": "Dots available globally on ChatGPT Plus, Pro, and all Business plans, and on by default in ChatGPT Enterprise workspaces",
+      "quote": "Update on December 14, 2026: Dots are now available globally on ChatGPT Plus, Pro, and all Business plans, including in the European Economic Area, the UK, and Switzerland. They’re also on by default in ChatGPT Enterprise workspaces."
+    },
+    {
       "date": "2026-11-03",
-      "what": "Update expanding family of frontier models powering dots to include GPT-6.1 Terra",
+      "what": "Expansion of family of frontier models powering dots to include GPT-6.1 Terra",
       "quote": "Update on November 3, 2026: We’re expanding the family of frontier models that power dots to include GPT‑6.1 Terra."
     }
   ],
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -41,24 +49,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Introduction of autonomous AI agent products with new security controls and enterprise deployment options, though primarily a vendor product release.",
+    "significance_reason": "Introduction of autonomous AI agent products with enterprise controls and safety features, which are relevant to organizational AI governance but remain vendor product offerings.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "2.1",
       "2.2",
-      "5.2",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "f1bcd662494ab78d2b810b688d943125047cf6546956a415713b8f9eb40d1979",
-    "textChars": 8698,
+    "promptVersion": 5,
+    "sourceSha256": "d20f03007f90514d9a730c8b9a26bd525bd093e867c68d119749b51b6e8dc4ff",
+    "textChars": 9344,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:37:46.700Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:41:39.162Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

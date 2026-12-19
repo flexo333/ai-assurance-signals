@@ -11,15 +11,15 @@
   "fetchedAt": "2026-12-07T01:31:51.308Z",
   "status": "summarised",
   "headline": "OpenAI Proposes Safety Case Framework for Frontier AI Training",
-  "summary": "OpenAI has published initial guidelines for structured safety documentation before conducting frontier reinforcement learning training runs. The proposed framework covers technical safeguards across alignment training, containment, and monitoring, as well as operational guidelines and incident investigation practices. The organization shares these practices to make its thinking transparent and invite community feedback.",
-  "why_it_matters": "Organisations developing or governing frontier AI systems should review these guidelines to establish structured, evidence-based safety cases and rigorous technical safeguards before initiating high-risk training runs.",
+  "summary": "OpenAI has published initial guidelines for structured safety documentation, termed safety cases, to be required before frontier reinforcement learning training runs. The framework covers three core technical pillars: alignment training, containment, and monitoring. It also outlines operational best practices including pre-mortem dissents, executive approvals, accountability measures, and incident investigation protocols.",
+  "why_it_matters": "Adopting structured safety cases provides organisations developing frontier models with a rigorous, evidence-based framework for managing catastrophic risks across alignment, containment, and monitoring before training runs proceed.",
   "quotes": [
     {
-      "text": "We believe we are entering a new era in which structured safety documentation should be required before continuing any frontier reinforcement learning training run.",
+      "text": "We believe we are entering a new era in which structured safety documentation should be required before continuing any frontier reinforcement learning training run. Ideally, such documentation would rise to the level of “safety cases”—comprehensive, structured, evidence-based arguments about risk which are used in other safety-critical industries.",
       "supports": "summary"
     },
     {
-      "text": "Safety cases should cover three aspects of the technical stack: alignment training, containment, and monitoring.",
+      "text": "Safety cases should cover three aspects of the technical stack: alignment training, containment, and monitoring. These safeguards help ensure that the model does not try to take misaligned actions, and that even if it did, that it would be hard to break containment, and that monitoring would catch it before harm could occur.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Sets out detailed expectations for frontier AI safety cases and technical safeguards from a major lab, influencing industry risk management standards.",
+    "significance_reason": "Sets a detailed benchmark for frontier AI safety cases, containment, and monitoring practices that influences global lab governance standards.",
     "is_consultation": true,
     "closing_date": null,
     "risks": [
       "2.2",
-      "6.4",
-      "7.3"
+      "6.5",
+      "7.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "18199103cec84ce8dd75a293b3ab7a5d332f617e1c7766c4f5b46438612ce399",
-    "textChars": 10477,
+    "promptVersion": 5,
+    "sourceSha256": "4a23c8d31e0ab7d1e54d9a342f748a6c2097bf5f6204fb781e83b2a4bcb05279",
+    "textChars": 10383,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:37:55.750Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:41:52.455Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

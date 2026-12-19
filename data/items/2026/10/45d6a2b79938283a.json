@@ -11,8 +11,8 @@
   "fetchedAt": "2026-12-06T01:17:56.661Z",
   "status": "summarised",
   "headline": "LegalOn Technologies implements AI governance framework for model selection and cost",
-  "summary": "LegalOn Technologies established an AI-powered Development Centre of Excellence to manage the operational costs and model selection of its AI-assisted engineering processes. The company introduced tiered model usage guidelines, department-level budget caps, and administrative controls to balance development speed with resource efficiency. It is now developing metrics to link AI investment costs directly to customer value delivered through feature releases.",
-  "why_it_matters": "The case study demonstrates how organisations can implement structured governance, such as model-task matching and budget controls, to maintain AI development velocity while managing operational expenditure and risk.",
+  "summary": "LegalOn Technologies established an AI-powered Development CoE to manage the operational and financial risks of widespread AI adoption. The company introduced model selection guidelines, system-level usage controls, and department-specific budget caps to balance development speed with cost efficiency. These measures allow engineers to select appropriate models based on task complexity while maintaining oversight through centralized monitoring.",
+  "why_it_matters": "The case study demonstrates how organisations can implement tiered AI governance and budget controls to manage operational risks and costs without stifling the productivity gains of AI-native development.",
   "quotes": [
     {
       "text": "To support governance, the company also introduced system controls through administrator settings, with monthly usage limits for departments and individuals.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "risk-compliance",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides a practical example of internal AI governance and cost-management frameworks for engineering teams.",
+    "significance_reason": "Provides a practical example of internal AI governance and cost-control frameworks for engineering teams.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "8d8c8cb98fe593022a24a74597546dd11f35ced979c782f641a819bf268abc72",
-    "textChars": 7920,
+    "promptVersion": 5,
+    "sourceSha256": "3e208ae32fe02e79c0a96e1a02579bb815146177c77ef98ccea72a687f48da1e",
+    "textChars": 7668,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-06T01:22:17.612Z",
-    "attempts": 1
+    "analysedAt": "2026-12-19T22:36:14.847Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

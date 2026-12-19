@@ -10,9 +10,9 @@
   "publishedAt": "2026-10-05T16:15:05.329Z",
   "fetchedAt": "2026-12-07T01:31:44.366Z",
   "status": "summarised",
-  "headline": "Regulating AI in the UK: A conversation with Lord Holmes",
-  "summary": "Lord Holmes introduced a private members' bill in the UK Parliament proposing the regulation of artificial intelligence. The bill received its second reading in the House of Lords on 22 March following the UK's previous AI Safety Summit and context-based regulatory approach.",
-  "why_it_matters": "Compliance professionals must monitor how jurisdictions like the UK develop alternative private members' bills and context-based frameworks alongside comprehensive statutes like the EU AI Act.",
+  "headline": "U.K. Parliament considers private members' Artificial Intelligence (Regulation) Bill",
+  "summary": "Lord Holmes introduced a private members' bill in the U.K. Parliament late in 2023 proposing the regulation of artificial intelligence. The bill subsequently received a second reading in the House of Lords on 22 March.",
+  "why_it_matters": "The legislative initiative highlights how lawmakers in the U.K. are attempting to establish formal statutory frameworks alongside broader governmental context-based approaches.",
   "quotes": [
     {
       "text": "Lord Holmes, a member of the influential House of Lords Select Committee on Science and Technology, introduced a private members' bill late in 2023 that proposes the regulation of AI, which also received a second reading in the House of Lords 22 March.",
@@ -25,17 +25,19 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "legislation",
     "is_financial_services": false,
-    "theme": "international",
+    "jurisdictions": [
+      "UK"
+    ],
+    "theme": "policy-legislation",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Discusses legislative developments and regulatory approaches in the UK but is a podcast interview and overview rather than a binding enactment.",
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Outlines legislative developments for AI regulation in the U.K. Parliament.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "c069fa66c0484bb78b9fa041fb632b1c90c739b69c8c7b31410e9b3aaea296c8",
     "textChars": 1199,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:35:42.300Z",
-    "attempts": 2
+    "analysedAt": "2026-12-19T22:38:11.589Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

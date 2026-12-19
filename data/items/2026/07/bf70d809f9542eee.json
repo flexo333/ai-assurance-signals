@@ -1,0 +1,61 @@
+{
+  "id": "bf70d809f9542eee",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/health-in-chatgpt",
+  "title": "Launching Health in ChatGPT",
+  "publishedAt": "2026-07-23T00:00:00.000Z",
+  "fetchedAt": "2026-12-19T22:34:28.889Z",
+  "status": "summarised",
+  "headline": "OpenAI Launches Health Integration for ChatGPT with Privacy and Safety Safeguards",
+  "summary": "OpenAI has launched a feature allowing U.S. users to connect Apple Health and medical records to ChatGPT to provide context for health-related queries. The system includes specific privacy controls, such as not using connected health data for model training or ad targeting, and requires user permission for data access. OpenAI uses physician-led evaluations and red-teaming to assess model performance, safety, and accuracy in health-related reasoning.",
+  "why_it_matters": "The deployment demonstrates a model for integrating sensitive personal health data into AI systems through explicit user permissions, data-specific encryption, and dedicated safety evaluations, providing a reference for organisations managing high-risk AI applications.",
+  "quotes": [
+    {
+      "text": "Connected medical records and Apple Health information, and conversations that use it, are not used to train our foundation models or target ads.",
+      "supports": "summary"
+    },
+    {
+      "text": "We continue to test these safeguards through dedicated red-team exercises focused on connected information in Health and use the findings to strengthen our protections.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "This represents a significant deployment of AI in a sensitive domain (health), highlighting advanced approaches to data privacy, user control, and safety evaluation frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c8c19954307d1f766f19016e9f2726bc3acec652c28410476fc8f7873dfb15c4",
+    "textChars": 9903,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-19T22:44:53.135Z",
+    "attempts": 1
+  }
+}
