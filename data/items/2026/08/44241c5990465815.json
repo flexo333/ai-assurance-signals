@@ -11,16 +11,16 @@
   "publishedAt": "2026-08-26T00:00:00.000Z",
   "fetchedAt": "2026-12-09T04:20:58.066Z",
   "status": "summarised",
-  "headline": "ASIC Chair outlines regulatory approach including AI and capital competition",
-  "summary": "The new Chair of the Australian Securities and Investments Commission delivered a speech outlining the regulator's strategic pillars to support growth and productivity while maintaining enforcement. The address noted that climate change and artificial intelligence are likely to bring further economic disruption. It also stated that ASIC welcomes the opportunity to work with the government in making sure artificial intelligence works in Australians' interests.",
-  "why_it_matters": "Financial regulators in Australia are actively positioning themselves to oversee the economic disruption and consumer impacts associated with artificial intelligence adoption.",
+  "headline": "ASIC outlines regulatory approach to artificial intelligence and economic growth",
+  "summary": "The Australian Securities and Investments Commission has released its new corporate plan and statement of expectations, outlining how it intends to balance regulatory burden with market oversight. As part of its strategy to support productivity and capital formation, ASIC aims to assist companies competing for capital in areas such as artificial intelligence technology. The regulator also noted that active prevention of harm must extend to ensuring Australians can benefit from new innovations while remaining protected.",
+  "why_it_matters": "Australian financial institutions and regulated entities deploying or investing in artificial intelligence must navigate ASIC's evolving risk-based expectations and proactive intelligence strategies as the regulator balances innovation support with market protection.",
   "quotes": [
     {
       "text": "Climate change and artificial intelligence are also likely to bring further economic disruption, at a time when many people are already feeling left behind.",
       "supports": "summary"
     },
     {
-      "text": "And we welcome the opportunity to work with the government in making sure artificial intelligence works in Australians' interests.",
+      "text": "We’re also looking at how we make it easier for companies looking to commit capital in Australia in response to intense global competition for capital for everything from AI technology to the climate transition.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,7 +39,7 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Outlines ASIC's strategic posture on emerging economic risks including artificial intelligence and regulatory expectations for Australian financial services.",
+    "significance_reason": "Sets out the Australian financial regulator's strategic approach and expectations regarding artificial intelligence adoption, capital raising, and risk management.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +49,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "98e1451714f65d7e36c8b9ced24e7511fea96dfe01d0d54588cbbcc75414ddee",
     "textChars": 19939,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:27:55.734Z",
-    "attempts": 2
+    "analysedAt": "2026-12-20T22:54:24.825Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

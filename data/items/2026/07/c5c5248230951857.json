@@ -1,0 +1,61 @@
+{
+  "id": "c5c5248230951857",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/a-scorecard-for-the-ai-age",
+  "title": "A scorecard for the AI age",
+  "publishedAt": "2026-07-17T10:00:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:14.791Z",
+  "status": "summarised",
+  "headline": "OpenAI proposes 'Useful Intelligence per Dollar' framework for AI ROI and governance",
+  "summary": "OpenAI has introduced a framework for measuring AI value based on 'Useful Intelligence per Dollar' rather than traditional software metrics like token costs. The approach focuses on four key areas: the volume of work completed, the cost per successful task, the dependability of results, and the scalability of economic returns. It emphasises that organisations should define clear boundaries for AI access, data usage, and human oversight to ensure AI systems are dependable and secure.",
+  "why_it_matters": "This framework provides a structured approach for Australian organisations to move beyond superficial AI cost metrics and implement governance controls that link operational dependability, security, and human-in-the-loop requirements to business value.",
+  "quotes": [
+    {
+      "text": "The ultimate scorecard for the age of AI could be looked at as “Useful Intelligence per Dollar.” This metric answers four key questions: Is AI completing work that matters? What does each successful task cost? Can people depend on the result? Does each AI dollar produce more value as usage grows?",
+      "supports": "summary"
+    },
+    {
+      "text": "Dependability also requires clear boundaries. Before AI moves from drafting to taking action, organizations should define: What data the system can access. What systems it can use or change. When a person should review or approve an action.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides a conceptual framework for AI ROI and operational governance, though it is vendor-specific guidance rather than a regulatory requirement.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5c70170989312a869e899d70f61d78fc563d6cfb8c2d2c8092f86477487fab65",
+    "textChars": 9447,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:01:50.032Z",
+    "attempts": 1
+  }
+}

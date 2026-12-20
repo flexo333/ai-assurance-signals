@@ -10,9 +10,9 @@
   "publishedAt": "2026-07-28T00:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:49.565Z",
   "status": "summarised",
-  "headline": "Anthropic AI discovers cryptographic vulnerabilities in test ciphers",
-  "summary": "Researchers at Anthropic used the Claude Mythos Preview model to discover improved mathematical attacks against the HAWK post-quantum digital signature scheme and a reduced-round version of AES. The model operated largely autonomously or with agentic harnesses over periods of days or weeks to generate the findings. Anthropic confirmed that neither discovery affects current production systems and followed responsible disclosure procedures. The lab also released a benchmark called CryptanalysisBench in partnership with academic institutions.",
-  "why_it_matters": "Frontier AI models demonstrated the capability to perform expert-level cryptanalysis and discover algorithmic flaws, highlighting the need for organizations to stress-test their cryptographic standards and security architectures against advanced AI capabilities.",
+  "headline": "Anthropic researchers use Claude to find cryptographic vulnerabilities",
+  "summary": "Researchers at Anthropic used the Claude Mythos Preview model to autonomously discover improved attacks against cryptographic algorithms, including the post-quantum signature scheme HAWK and a reduced-round version of the Advanced Encryption Standard (AES). While these findings do not currently impact any production systems, they demonstrate the capability of frontier AI models to uncover mathematical flaws in core digital security components. To facilitate further study, Anthropic partnered with academic institutions to build a benchmark called CryptanalysisBench.",
+  "why_it_matters": "Demonstrating that frontier models can discover novel cryptographic vulnerabilities underscores the growing need for organisations to stress-test their security posture against advanced AI capabilities.",
   "quotes": [
     {
       "text": "Using Claude Mythos Preview, researchers at Anthropic have discovered improved ways to attack cryptographic algorithms (the mathematical methods used to keep online data private).",
@@ -27,32 +27,34 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Demonstrates frontier AI capability in discovering advanced cryptographic vulnerabilities autonomously, signaling a shift in security risk profiles for cryptographic systems.",
+    "significance_reason": "Highlights frontier AI model capabilities in cryptanalysis and mathematical reasoning, signaling evolving security risks for cryptographic systems.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "7.2",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "de0e54bcb8d5f80f50dd69f71f1ebd649720dd99fa06d3b258bea167373a87af",
     "textChars": 19995,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:38:23.519Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:57:42.144Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

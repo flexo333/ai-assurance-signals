@@ -10,16 +10,16 @@
   "publishedAt": "2026-08-12T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:52.110Z",
   "status": "summarised",
-  "headline": "Review of evidence on worker retraining programs for AI labor market disruption",
-  "summary": "Anthropic has published a meta-analysis of 56 randomized studies on worker retraining programs to assess their effectiveness in mitigating AI-driven labor market disruption. The research finds that while average programs yield modest employment and earnings gains, they are unlikely to be sufficient if AI displaces workers at scale. The authors recommend prioritizing the demonstration and rigorous evaluation of high-performing sector-based training models.",
-  "why_it_matters": "For Australian policymakers and organisations managing workforce transitions, this evidence suggests that generic retraining initiatives may underperform, necessitating a focus on high-impact, employer-partnered sector programs.",
+  "headline": "Anthropic and independent researchers publish meta-analysis on AI worker retraining",
+  "summary": "Anthropic's Economic Research team and independent researcher David Roodman published a review of 56 randomized US studies and European evidence on worker retraining programs. The analysis finds that while standard training programs produce modest employment and earnings gains, they would likely fall short if AI displaces workers at scale. The authors recommend investing now in demonstrating, evaluating, and scaling the most promising sector-focused programs.",
+  "why_it_matters": "Organisations and policymakers relying on worker retraining to mitigate large-scale AI labor market disruption must look beyond standard programs and invest in rigorous evaluation and scaling of proven sector-specific models.",
   "quotes": [
     {
-      "text": "The authors conclude that if AI displaces workers at scale, existing retraining programs would likely fall short.",
+      "text": "The review draws on 56 randomized US studies, combined in a new meta-analysis, along with experimental evidence from Europe. On average, job training programs produce positive but modest effects: for each person offered a training slot, employment rises by two to three percentage points and earnings by roughly $1,000 a year, against a cost of about $13,000.",
       "supports": "summary"
     },
     {
-      "text": "Their central recommendation is to invest now in demonstrating, evaluating, and scaling the most promising programs",
+      "text": "Their central recommendation is to invest now in demonstrating, evaluating, and scaling the most promising programs, including through an effort to rapidly expand a leading program for a specific group of workers and rigorously measure the results.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,14 +27,18 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "policy-legislation",
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides empirical evidence on the efficacy of a primary policy response to AI-driven job displacement, relevant for long-term workforce planning.",
+    "significance_reason": "Provides a useful empirical evaluation of a key macroeconomic policy response to AI labor displacement, though it remains a research publication without direct regulatory or compliance mandates.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -43,13 +47,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "849bbee1c5b798a90792ab66e20fadc316352280509302eccdd950f45205568a",
     "textChars": 2128,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:15:01.273Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:56:12.297Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

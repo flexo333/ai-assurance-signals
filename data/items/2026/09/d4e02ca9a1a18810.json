@@ -10,49 +10,54 @@
   "publishedAt": "2026-09-01T00:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:46.186Z",
   "status": "summarised",
-  "headline": "Anthropic launches Enterprise Frontier Safeguards for customer-controlled data storage",
-  "summary": "Anthropic has announced Enterprise Frontier Safeguards (EFS), a solution combining zero data retention privacy with misuse detection capabilities. EFS allows enterprise customers in regulated industries to store monitoring data on their own cloud infrastructure using their own encryption keys. The system uses automated safety monitoring to detect serious misuse without requiring human review by Anthropic employees.",
-  "why_it_matters": "Regulated organisations using frontier AI models can maintain strict data sovereignty and compliance by storing monitoring data in their own cloud infrastructure while retaining automated misuse detection.",
+  "headline": "Anthropic introduces Enterprise Frontier Safeguards for customer-controlled data storage",
+  "summary": "Anthropic has announced Enterprise Frontier Safeguards (EFS), a security solution that allows enterprise customers to store monitoring data in their own cloud infrastructure while maintaining safety controls. Developed with over 100 customers and major cloud providers, EFS enables customer-controlled encryption keys, audit logging, and local data storage in environments such as Amazon S3, Azure Blob Storage, or Google Cloud Storage. The system uses automated safety monitoring to detect serious misuse without requiring human review by Anthropic employees.",
+  "why_it_matters": "Regulated organisations using frontier AI models can leverage customer-controlled storage and automated monitoring to satisfy strict data governance, privacy, and compliance requirements without sacrificing security.",
   "quotes": [
     {
       "text": "Today we’re announcing Enterprise Frontier Safeguards (EFS), a solution that combines the privacy of zero data retention (ZDR) with state-of-the-art safeguards for detecting misuse.",
       "supports": "summary"
     },
     {
-      "text": "In EFS, customers can control their data storage and management. Customers want the ability to have their data live in infrastructure they control, under their own encryption keys, access policies, and audit logging.",
+      "text": "EFS has automated safety monitoring, no Anthropic human review required.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "safety-framework",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides enterprise and regulated customers with customer-controlled infrastructure options for monitoring frontier AI misuse and managing data retention.",
+    "significance_reason": "Provides a major technical architecture update addressing enterprise data retention and security concerns for frontier AI deployment in regulated sectors.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
       "2.2",
-      "4.3"
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "b8b78e240f75fccbf3fedf6aa244b2820948a25dd702852dee8e16746314c787",
     "textChars": 6955,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:58:29.571Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:53:00.701Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "281cdd11b4a587b7",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/329243-2026-in-review-qa-with-julian-bajkowski",
+  "title": "2026 in Review: Q&A with Julian Bajkowski",
+  "publishedAt": "2026-12-20T18:45:29.000Z",
+  "fetchedAt": "2026-12-20T22:52:14.331Z",
+  "status": "summarised",
+  "headline": "Julian Bajkowski on AI-fuelled cyber threats and critical infrastructure",
+  "summary": "In an end-of-year interview, senior journalist Julian Bajkowski discusses ongoing AI-fuelled cyber-hacking affecting Australian public sector agencies like the ATO. He warns that AI- and quantum-fuelled security challenges will intensify, threatening the economic viability of critical infrastructure as protection costs mount.",
+  "why_it_matters": "Australian organisations face relentless AI-fuelled cyber threats that threaten critical infrastructure viability and demand escalating investments in security protection.",
+  "quotes": [
+    {
+      "text": "most recently, the AI-fuelled cyber-hacking in Australia — which is ongoing as we head into summer.",
+      "supports": "summary"
+    },
+    {
+      "text": "It will be relentless and increase to a point where the viability of large sections of critical infrastructure becomes tenuous because there comes a point where the cost of protection and security erodes returns.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides expert commentary on the operational impact of AI-fuelled cyber threats on Australian critical infrastructure and public sector agencies, though it does not establish new regulatory or compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "450583e87c66fdf4ee5583c323b213cf45cea729559dc548153ccbefff37ecc2",
+    "textChars": 1135,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:00:48.285Z",
+    "attempts": 1
+  }
+}

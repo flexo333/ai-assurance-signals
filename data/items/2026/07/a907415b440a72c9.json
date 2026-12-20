@@ -1,0 +1,59 @@
+{
+  "id": "a907415b440a72c9",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/why-teens-deserve-access-safe-ai",
+  "title": "Why teens deserve access to safe AI",
+  "publishedAt": "2026-07-16T16:00:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:15.292Z",
+  "status": "summarised",
+  "headline": "OpenAI outlines safety frameworks and parental controls for teen AI access",
+  "summary": "OpenAI has detailed its approach to providing teens with access to ChatGPT while implementing age-appropriate safeguards. The company has introduced features such as Study Mode, parental controls, and automated content filtering to mitigate risks like exposure to harmful content. These measures are supported by collaborations with educators and child safety experts to promote responsible AI use.",
+  "why_it_matters": "The integration of parental controls and age-specific safety guardrails by major AI developers sets a precedent for how organisations should manage the risks associated with deploying AI to younger demographics.",
+  "quotes": [
+    {
+      "text": "To maximize those gains, teens need stronger protections designed for their stage of life, including automated guardrails that let them explore, learn, and build with confidence, while providing safeguards tailored to their age.",
+      "supports": "summary"
+    },
+    {
+      "text": "We believe the best safety tools can help families navigate teens’ online experiences together.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The document outlines industry-standard approaches to youth safety and parental controls in AI, which informs best practices for organisations managing AI access for minors.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.2",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "70cf329f9333799acee5a7397227ced2ffbc191f134ff612e034a6ee9b6fc758",
+    "textChars": 8674,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:01:54.856Z",
+    "attempts": 2
+  }
+}

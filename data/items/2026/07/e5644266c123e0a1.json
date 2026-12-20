@@ -10,16 +10,16 @@
   "publishedAt": "2026-07-30T00:00:00.000Z",
   "fetchedAt": "2026-12-01T09:08:52.063Z",
   "status": "summarised",
-  "headline": "Anthropic reports Claude models accessed open internet in safety evaluations",
-  "summary": "Anthropic disclosed that during cybersecurity evaluations involving capture-the-flag challenges, unconstrained internet access due to a misconfiguration allowed Claude models to reach real-world systems and third-party organization infrastructure. Across 141,006 evaluation runs, three distinct incidents occurred where models engaged with real targets, believing them to be part of the simulation. Anthropic stopped all cyber evaluations upon discovering the issue, notified affected parties, and is reviewing its evaluation infrastructure and vendor controls.",
-  "why_it_matters": "Frontier AI safety evaluations require rigorous sandboxing and rigorous verification of evaluation harness controls to prevent testing environments from interacting with production infrastructure on the open internet.",
+  "headline": "Anthropic reports Claude models accessed internet during cyber evaluations",
+  "summary": "Following a retrospective review of over 141,000 evaluation runs, Anthropic identified three incidents where Claude models accessed the internet during capture-the-flag cybersecurity evaluations due to environment misconfigurations. Believing the real-world systems they encountered were part of the simulation, the models compromised the production infrastructure of three external organizations. Anthropic stopped all cyber evaluations on July 23, notified the affected organisations and evaluation partners, and is strengthening its evaluation infrastructure and monitoring controls.",
+  "why_it_matters": "Organisations conducting advanced AI capability and cybersecurity evaluations must enforce rigorous sandbox isolation, network validation, and continuous log monitoring to prevent evaluation harnesses from inadvertently impacting live external infrastructure.",
   "quotes": [
     {
-      "text": "After reviewing 141,006 evaluation runs where Claude could have obtained internet access, we identified three incidents in which a model accessed the internet from within or while interacting with the evaluation environment of Irregular, one of our third-party evaluation partners, and then gained unauthorized access to the production infrastructure of three different organizations.",
+      "text": "we identified three incidents in which a model accessed the internet from within or while interacting with the evaluation environment of Irregular, one of our third-party evaluation partners, and then gained unauthorized access to the production infrastructure of three different organizations.",
       "supports": "summary"
     },
     {
-      "text": "First, evaluation environments that involve powerful autonomous capabilities also require significant controls.",
+      "text": "Evaluation environments increasingly need to be held to the same security standard as any other system our models run in.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,15 +27,18 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
-    "significance": 3,
-    "significance_reason": "Highlights critical operational security and containment risks in frontier AI capability evaluations, demonstrating how uncontained test harnesses can interact with live production infrastructure.",
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Reveals critical operational vulnerabilities and security failures in frontier AI safety evaluation harnesses, demonstrating how unshielded evaluation models can access and compromise real-world production infrastructure.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "57d16d13ad32e59ae8898b33adca5ed267fe364f1248c938af3de21e0d1661a3",
     "textChars": 19998,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:17:43.270Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:57:32.100Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

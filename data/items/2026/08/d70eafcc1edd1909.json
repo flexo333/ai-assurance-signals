@@ -11,15 +11,15 @@
   "fetchedAt": "2026-11-30T01:41:10.274Z",
   "status": "summarised",
   "headline": "A five-step roadmap to closing the AI evaluation gap",
-  "summary": "Experts and international jurisdictions increasingly recognise an evaluation gap where current AI testing fails to anticipate real-world performance. Closing this gap can enhance AI trust, security, diffusion, and investment returns while reducing policy uncertainty and operating costs. The article outlines a five-step roadmap ranging from balancing standardisation to building robust evaluation ecosystems.",
-  "why_it_matters": "Adopting structured evaluation frameworks throughout the AI lifecycle helps organisations assure system reliability, meet emerging regulatory expectations, and manage risks effectively.",
+  "summary": "An OECD analysis highlights that current AI evaluations often fail to anticipate real-world performance, creating an evaluation gap and an evidence dilemma. To address this, governments and private sector actors are ramping up testing initiatives through safety institutes, voluntary frameworks, and pre-deployment agreements. The article outlines a five-step roadmap for closing the gap by balancing standardisation, testing across the AI lifecycle, building robust ecosystems, considering the value chain, and creating trusted processes.",
+  "why_it_matters": "Establishing reliable and standardised AI evaluations can help organisations reduce uncertainty, enhance system security, and foster regulatory interoperability across borders.",
   "quotes": [
     {
       "text": "The 2026 International AI Safety Report , prepared by more than one hundred experts and supported by more than 30 countries and multilateral organisations, explains that today’s AI evaluation techniques often fail to anticipate real-world performance.",
       "supports": "summary"
     },
     {
-      "text": "Second, to address AI performance differences between controlled environments and the real world, evaluations should be conducted throughout the AI system lifecycle.",
+      "text": "However, if the evaluations underpinning different regulatory approaches are standardised, with little variation across regions, this could help companies and organisations reduce costs and increase ease of operating across borders.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "standards-frameworks",
     "audiences": [
       "boards",
@@ -34,25 +37,26 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides a useful international synthesis and roadmap for AI evaluation practices, though it does not establish binding rules.",
+    "significance": 3,
+    "significance_reason": "Provides a comprehensive international roadmap and synthesis of global developments regarding AI evaluation gaps and testing frameworks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
+      "2.2",
       "7.3",
-      "7.4",
-      "6.5"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "85ee796ac49b981210bdca9c450547e75a52f3c3ca96278cf8c5794cff1c687a",
     "textChars": 9195,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:47:26.823Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:54:10.873Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -11,12 +11,12 @@
   "publishedAt": "2026-08-03T08:45:13.000Z",
   "fetchedAt": "2026-12-01T09:08:51.761Z",
   "status": "summarised",
-  "headline": "NAB rolls out conversational AI data tool with governance controls",
-  "summary": "National Australia Bank is rolling out Databricks' Genie conversational analytics tool to its analytics community to speed up customer insights using plain-English queries. The bank states that early use saves two to four days per use case while relying on existing permissions, access controls, and governance guardrails. The capability feeds into broader systems like the bank's Customer Brain to assist with customer interactions and transaction disputes.",
-  "why_it_matters": "Australian financial institutions deploying conversational AI and natural language data tools must balance operational speed with robust governance guardrails and existing data security permissions.",
+  "headline": "NAB rolls out conversational AI data tool for analytics community",
+  "summary": "National Australia Bank is deploying Databricks’ Genie conversational analytics tool across its analytics community to allow plain English data querying. The bank states the tool saves two to four days of development time per use case while operating within existing governance guardrails and permissions. Broader business access is currently being piloted alongside staff training and data controls.",
+  "why_it_matters": "Financial institutions must balance rapid AI-driven data access with strict governance, ensuring that natural language querying tools operate under robust access controls and auditable processes.",
   "quotes": [
     {
-      "text": "NAB is the first bank in Australia using this capability in its analytics community, with broader business access now being piloted, supported by training and clear governance guardrails.",
+      "text": "National Australia Bank (NAB) has begun rolling out a conversational analytics tool that makes querying complex datasets as easy as asking a plain English question and receiving answers in seconds.",
       "supports": "summary"
     },
     {
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,22 +39,24 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "Represents a major Australian retail bank deploying a conversational AI data querying tool into production with operational details and governance guardrails.",
+    "significance_reason": "NAB is the first Australian bank to deploy Databricks' Genie conversational analytics tool at scale, highlighting operational risk management and governance in production banking AI.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1"
+      "2.1",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "b0014d962093cbb487e8962b270af8b11503ae7beca452d326e5195c54153198",
     "textChars": 3344,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:17:10.336Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:56:49.193Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

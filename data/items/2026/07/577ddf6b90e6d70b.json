@@ -1,0 +1,58 @@
+{
+  "id": "577ddf6b90e6d70b",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/advancing-the-next-era-of-national-science",
+  "title": "Advancing the next era of national science",
+  "publishedAt": "2026-07-22T12:00:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:11.395Z",
+  "status": "summarised",
+  "headline": "OpenAI Announces Strategic AI Collaboration with U.S. Department of Energy",
+  "summary": "OpenAI has formalised a partnership with the U.S. Department of Energy’s Genesis Mission to integrate frontier AI models into national scientific research. The initiative provides researchers at National Laboratories and universities with API access, technical collaboration, and specialised capabilities for bioscience and cybersecurity. The collaboration includes large-scale scientific campaigns and the development of evaluations to assess the safety of AI systems in laboratory environments.",
+  "why_it_matters": "The initiative highlights a model for integrating frontier AI into critical national infrastructure, emphasising the need for rigorous safety evaluations and human-in-the-loop validation when deploying AI in high-stakes scientific research.",
+  "quotes": [
+    {
+      "text": "In bioscience, OpenAI and Los Alamos developed evaluations to study how multimodal AI systems can be used safely by scientists in realistic laboratory environments.",
+      "supports": "summary"
+    },
+    {
+      "text": "This work can help researchers understand both the opportunities and the risks that emerge when increasingly capable systems are incorporated into consequential scientific work.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates a large-scale, government-backed framework for integrating frontier AI into critical research infrastructure, including safety evaluation protocols.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4eb11e3043dd7c37f546dd9b1d03f61b3fd3ef6bbc01226d507a31fbedfb801b",
+    "textChars": 5701,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:01:17.604Z",
+    "attempts": 1
+  }
+}

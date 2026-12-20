@@ -10,9 +10,9 @@
   "publishedAt": "2026-07-24T00:00:00.000Z",
   "fetchedAt": "2026-12-08T06:36:05.097Z",
   "status": "summarised",
-  "headline": "Anthropic evaluates frontier AI model capabilities in autonomous drone control",
-  "summary": "Anthropic and Andon Labs developed a new benchmark, Drone-Bench, to assess frontier AI models' ability to autonomously control quad-rotor drones for locate-and-follow surveillance tasks. The evaluation decomposed the objective into five sub-tasks—reconstruct, localize, navigate, detect, and follow—tested across 15 models. Findings show that newer models are increasingly able to meet or exceed human-AI team baselines in specific sub-tasks, though consistency and complex integration remain limited.",
-  "why_it_matters": "As AI models approach capability and reliability thresholds in controlling physical hardware like drones, organisations will face commercial pressure to reduce human oversight, making deliberate governance essential in domains impacting physical security and privacy.",
+  "headline": "Anthropic and Andon Labs evaluate AI-controlled drones on Drone-Bench",
+  "summary": "Anthropic partnered with Andon Labs to test frontier AI models on their ability to autonomously control an aerial drone for locate-and-follow surveillance tasks. The evaluation used a new benchmark called Drone-Bench, decomposing the mission into five sub-tasks tested in both software simulations and physical environments. Results showed that while newer models like Claude Fable 5 approach or exceed human-AI team baselines on detection and following, they struggle with consistent multi-step spatial navigation and reconstruction.",
+  "why_it_matters": "As frontier AI models approach human-level reliability in operating physical hardware like drones, organisations will face intense economic pressure to remove human oversight, making deliberate governance frameworks essential before safety and privacy thresholds are crossed.",
   "quotes": [
     {
       "text": "Working again with our partners at Andon Labs , we developed a new series of demonstrations and evaluations that assess AI models’ ability to use a flying drone to autonomously perform a simple locate-and-follow task of the kind used in aerial surveillance, culminating in a new benchmark: Drone-Bench.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides concrete empirical evaluation data from a frontier lab on dual-use AI capabilities in physical robotics, highlighting impending oversight pressures.",
+    "significance_reason": "Provides empirical capability evaluations of frontier models controlling physical hardware, highlighting emerging risks in dual-use autonomous systems.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.1",
-      "4.3",
-      "5.2"
+      "4.1",
+      "5.2",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "379a80c983cc789d678cfa1f2d5617d8f2f29675ef6dce64f5e762392fb6f44f",
     "textChars": 11823,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:48:29.820Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:57:55.224Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

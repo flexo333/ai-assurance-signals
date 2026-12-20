@@ -1,0 +1,60 @@
+{
+  "id": "389ebd02d2834f48",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/ntt-data",
+  "title": "NTT DATA Group cuts incident analysis to 30 minutes with Codex",
+  "publishedAt": "2026-07-22T00:00:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:11.808Z",
+  "status": "summarised",
+  "headline": "NTT DATA Group implements security and governance framework for enterprise AI adoption",
+  "summary": "NTT DATA Group has deployed ChatGPT Enterprise and Codex to approximately 9,000 employees, supported by an internal OpenAI Center of Excellence. The company established security guidelines to manage data usage, network traffic, and human review requirements for AI-driven tasks. These measures aim to enable both technical and nontechnical staff to use AI tools safely and effectively for operational tasks.",
+  "why_it_matters": "Establishing a centralized governance framework, including clear security guidelines and human-in-the-loop requirements, is essential for organisations to scale agentic AI tools safely across diverse technical and nontechnical roles.",
+  "quotes": [
+    {
+      "text": "To prepare Codex for enterprise use, the OpenAI CoE has developed and rolled out security guidelines alongside practical guidance for adoption. These guidelines clarify what data can be used, which systems Codex can connect to, how network traffic is managed, which sandbox mode to apply, what level of automation is appropriate, and where human review is required.",
+      "supports": "summary"
+    },
+    {
+      "text": "Creating a secure and well governed environment is essential for employees to use Codex with confidence.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a practical case study on implementing internal governance, security guidelines, and a Center of Excellence for scaling agentic AI in a large enterprise.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1b1ed0c46053b781ee8918e0b9da12ab8a10dea0eb3e3a36b266461eee06ae6b",
+    "textChars": 8830,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:01:26.794Z",
+    "attempts": 1
+  }
+}

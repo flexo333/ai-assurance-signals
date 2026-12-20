@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-26T13:26:18.000Z",
   "fetchedAt": "2026-11-30T01:41:10.274Z",
   "status": "summarised",
-  "headline": "AI for inclusive and resilient agri-food systems: OECD and GPAI analysis",
-  "summary": "An OECD report highlights how artificial intelligence can support resilient agri-food systems while addressing challenges such as uneven adoption, data interoperability, and cybersecurity. It details discussions from the India AI Impact Summit held in February 2026, co-hosted by the Netherlands and the OECD, focusing on data sharing, farmer-led design, and scaling secure solutions. The document suggests that the OECD's Global Partnership on AI (GPAI) and related groups could undertake further comparative analysis and policy co-operation.",
-  "why_it_matters": "Organisations governing or deploying AI in agriculture must address foundational prerequisites such as cybersecurity, data interoperability, and local stakeholder engagement to ensure trustworthy and inclusive deployment.",
+  "headline": "OECD and GPAI examine AI governance and data challenges in agri-food",
+  "summary": "An OECD analysis explores how artificial intelligence can build resilient, inclusive agri-food systems while addressing adoption hurdles such as uneven digital access, data interoperability, and cybersecurity. The report highlights international collaboration efforts involving the Netherlands, India, and Indonesia to scale trustworthy and locally relevant agricultural AI tools. It emphasises the need for targeted governance frameworks and responsible business conduct guidelines to manage risks and avoid deepening existing divides.",
+  "why_it_matters": "Organisations deploying AI in agricultural supply chains must implement secure-by-design cybersecurity and risk-based due diligence to ensure trustworthy adoption and manage operational risks.",
   "quotes": [
     {
       "text": "At the same time, the lack of agri-food-specific AI governance could create regulatory uncertainty, making the case for targeted frameworks that promote the trustworthy deployment of AI while accounting for the sector’s unique characteristics.",
@@ -27,15 +27,19 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "IN",
+      "EU"
+    ],
     "theme": "international",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 2,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "The report provides valuable international analysis and policy perspectives on sector-specific AI governance, data interoperability, and cybersecurity for agri-food systems, though it does not establish binding regulations.",
+    "significance_reason": "It offers valuable international policy analysis and governance considerations for agricultural AI, but does not impose direct legal or regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +50,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a34538cfa68d322dc5a3d37e05db7fb18adefb2972962519613dc6006a9a9dac",
     "textChars": 14548,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:47:17.580Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:53:56.674Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

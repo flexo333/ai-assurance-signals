@@ -10,23 +10,26 @@
   "publishedAt": "2026-07-24T00:00:00.000Z",
   "fetchedAt": "2026-12-02T15:50:46.187Z",
   "status": "summarised",
-  "headline": "Anthropic releases Claude Opus 5 with updated safety safeguards and cyber classifiers",
-  "summary": "Anthropic has released Claude Opus 5, a new AI model offering high performance on coding, knowledge work, and scientific research tasks. The release includes safety evaluations conducted with private-sector and government partners, alongside updated cyber classifiers and a Cyber Verification Program. The model's safety architecture allows vulnerability finding in source code while blocking binary-based vulnerability scanning and exploit generation.",
-  "why_it_matters": "Organisations adopting advanced models must account for updated safeguard mechanisms, such as default fallback options to previous models when requests are flagged by safety classifiers.",
+  "headline": "Anthropic releases Claude Opus 5 with alignment and safety evaluations",
+  "summary": "Anthropic has released Claude Opus 5, a new state-of-the-art model for coding, knowledge work, and scientific research. Pre-deployment behavioral audits found it to be Anthropic's most aligned model to date, exhibiting low rates of deceptive behavior and improved safety against reckless actions. Evaluations conducted with government and private-sector partners indicate it remains behind Mythos 5 in biology and offensive cybersecurity capabilities. The release includes specific safeguards, cyber classifiers, and a Cyber Verification Program for enterprise and research users.",
+  "why_it_matters": "Organisations deploying frontier models must navigate new operational capabilities and tailored safety guardrails, such as automated fallbacks and tiered cyber classifiers designed to balance beneficial security research with restrictions on exploit generation.",
   "quotes": [
     {
-      "text": "During pre-deployment testing, our automated behavioral audit found Opus 5 to be our most aligned model to date",
+      "text": "During pre-deployment testing, our automated behavioral audit found Opus 5 to be our most aligned model to date (as shown in the graph below). It adheres to Claude’s Constitution better than Opus 4.8, Sonnet 5, or Fable 5; exhibits the lowest rates of deceptive behavior; and is the least susceptible to being tricked into misuse.",
       "supports": "summary"
     },
     {
-      "text": "In Claude.ai , Claude Code, and Claude Cowork, any flagged requests will fall back to Opus 4.8 by default.",
+      "text": "Opus 5’s cyber classifiers are proportionally less restrictive than those on Fable 5. They allow Opus 5 to find vulnerabilities in source code, but block “binary-based” vulnerability scanning (a method more likely to be associated with malicious actors), penetration testing, and exploit generation.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -34,8 +37,8 @@
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "The release of a major frontier model with specific safety classifications and verification programs, though primarily a product launch, carries governance relevance for enterprise deployment and guardrails.",
+    "significance": 3,
+    "significance_reason": "Releases of frontier models with updated alignment audits, safety evaluations, and tiered risk classifiers set important technical benchmarks for AI assurance and governance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "38c9c779cce2908aa9cc17abc80a8bf165805827de76034ebd565f7c4d291de7",
     "textChars": 8494,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:59:05.578Z",
-    "attempts": 2
+    "analysedAt": "2026-12-20T22:57:59.630Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

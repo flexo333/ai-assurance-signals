@@ -10,48 +10,52 @@
   "publishedAt": "2026-08-04T12:00:26.000Z",
   "fetchedAt": "2026-11-30T01:41:14.834Z",
   "status": "summarised",
-  "headline": "Mistral AI releases Shieldstral, an open-weights multimodal safety classifier",
-  "summary": "Mistral AI has released Shieldstral, a 3B open-weights multimodal safety classifier distributed under the Apache 2.0 license. The model introduces a policy-adaptive question-answering framework that accepts plain-language policies at inference time, allowing developers to evaluate text and images without retraining. It unifies various moderation tasks into a single interface and runs efficiently on a standard 16GB NVIDIA GPU.",
-  "why_it_matters": "Organisations deploying AI can adapt safety guardrails to specific contexts and policies at inference time using plain-language questions rather than retraining fixed-taxonomy models.",
+  "headline": "Mistral releases Shieldstral, an open 3B policy-adaptive safety classifier",
+  "summary": "Mistral AI has released Shieldstral, a 3B open-weights multimodal safety classifier that frames content moderation as a policy-adaptive question-answering task. Rather than using a fixed taxonomy that requires retraining for new contexts, it accepts plain-language policies at inference time to evaluate both text and images. Released under the Apache 2.0 license as part of the Open Secure AI Alliance, the model runs efficiently on a single 16GB NVIDIA GPU.",
+  "why_it_matters": "Organisations can deploy a policy-adaptive safety classifier that accepts plain-language rules at inference time, removing the need to retrain guardrails when adjusting content moderation policies for different deployment contexts.",
   "quotes": [
     {
       "text": "Shieldstral introduces a 3B open-weights multimodal safety classifier that outperforms models up to 7x its size by framing content moderation as a policy-adaptive question-answering task.",
       "supports": "summary"
     },
     {
-      "text": "you write the policy as a plain-language question at inference time, and the model returns a calibrated safety score.",
+      "text": "Policies are supplied as free-form queries and re-targeted at inference time, without retraining.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "safety-framework",
+    "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "risk-compliance",
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Releases an open-weights safety model with policy-adaptive evaluation, offering a practical technical tool for AI practitioners and risk teams.",
+    "significance_reason": "Release of an open-weights safety classifier and guardrail tooling, which is a useful technical artifact for AI practitioners but does not change legal or regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "1.2",
-      "2.2",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "e08b902415ea254e9c4ab97ec6b9fc682976de9fd933b313217a1c7b704150aa",
     "textChars": 6628,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:50:23.218Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:56:30.853Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

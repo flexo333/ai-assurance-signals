@@ -10,59 +10,51 @@
   "publishedAt": "2026-08-18T00:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:12.534Z",
   "status": "summarised",
-  "headline": "TGA consults on automated decision-making for listed medicine variations",
-  "summary": "The Therapeutic Goods Administration is seeking feedback on proposed changes to clarify legislative provisions, definitions, and guidance relating to automated decision-making for applications to vary listed medicines in the Australian Register of Therapeutic Goods. The consultation covers the legislative basis for ADM variation decisions, guidance on changing listed medicine information, and the scope of 'restricted ingredient' definitions. Submissions close on 30 September 2026.",
-  "why_it_matters": "Regulated entities and sponsors must engage with emerging federal agency frameworks that formalise automated decision-making processes and transparency requirements for administrative approvals.",
+  "headline": "TGA consults on automated decision-making for listed medicines",
+  "summary": "The Therapeutic Goods Administration is consulting on proposed changes to clarify legislative provisions, definitions and guidance supporting automated decision-making for applications to change listed medicines in the Australian Register of Therapeutic Goods. The consultation addresses transparency and certainty regarding automated variations and determinations. Stakeholders can submit feedback via an online survey.",
+  "why_it_matters": "Organisations interacting with federal regulators must navigate increasingly formalised frameworks for automated administrative decision-making, requiring greater clarity on regulatory pathways and transparency.",
   "quotes": [
     {
       "text": "In most circumstances, decisions on proposed variations for listed medicines are made by the TBS system via an Automated Decision Making (ADM) process [namely, decisions made under section 9D of the Act excluding subsection 9D(1)].",
       "supports": "summary"
     },
     {
-      "text": "The TGA is seeking feedback on proposed approaches to provide greater transparency and certainty regarding automated decision-making in relation to proposed variations (and other changes) for listed medicines.",
+      "text": "The TGA is requesting feedback to help ensure there is clarity, transparency and certainty regarding automated decision-making, and more broadly, the regulatory pathways, relating to applications to change information about listed medicines in the ARTG.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-09-30",
-      "what": "Consultation closing date",
-      "quote": "Closed 30 Sep 2026"
-    },
-    {
-      "date": "2026-08-18",
-      "what": "Consultation opening date",
-      "quote": "Opened 18 Aug 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "consultation",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "public-sector",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "It addresses formal federal regulator-led governance and transparency for automated decision-making systems in healthcare product regulation.",
+    "significance_reason": "It addresses federal public sector automated decision-making and regulatory transparency in therapeutic goods administration.",
     "is_consultation": true,
-    "closing_date": "2026-09-30",
+    "closing_date": null,
     "risks": [
       "6.5",
       "7.4"
     ],
-    "closing_date_quote": "Closed 30 Sep 2026"
+    "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "c3edf35d3a03bb7a637a0e12a4b749695b08fa14374586eaad2cb7e3e7f3a04d",
-    "textChars": 4065,
+    "promptVersion": 5,
+    "sourceSha256": "429cf0c524a91ff88102d613612911d86aa6e3930eeae1dd1a6c7cdb0b21e602",
+    "textChars": 4311,
     "textSource": "article",
-    "extractMethod": "citizen-space-v2.4",
-    "analysedAt": "2026-11-30T01:49:05.451Z",
-    "attempts": 1
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T22:55:35.313Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

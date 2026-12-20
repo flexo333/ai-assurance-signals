@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-21T11:59:48.000Z",
   "fetchedAt": "2026-11-30T01:41:15.377Z",
   "status": "summarised",
-  "headline": "Google DeepMind details gaming AI research partnerships and safety approach",
-  "summary": "Google DeepMind has published an overview of its 15 years of AI research using games, highlighting its SIMA generalist agents and a new research partnership with Fenris Creations for the EVE Universe. The work explores foundational capabilities like continual learning, memory, long-horizon planning, and multi-agent dynamics. DeepMind notes that its research program begins in offline sandbox environments before progressing through controlled spaces to study human-agent coexistence.",
-  "why_it_matters": "Organisations exploring complex autonomous agents can look to DeepMind's staged research methodology—progressing from offline sandboxes to open environments—as a model for testing advanced AI capabilities safely.",
+  "headline": "Google DeepMind details gaming AI research and safety approach",
+  "summary": "Google DeepMind outlines its 15-year history of using games for AI research, highlighting partnerships with studios like Fenris Creations for EVE Online. The piece details generalist agents such as SIMA and SIMA 2 powered by Gemini, and describes research into continual learning, memory, and long-horizon planning. It emphasizes a phased approach starting in safe offline sandboxes before considering live deployment.",
+  "why_it_matters": "Organisations exploring autonomous agent deployments can look to DeepMind's phased safety methodology—testing capabilities in offline sandboxes before moving to live, persistent environments—as a model for managing complex operational AI risks.",
   "quotes": [
     {
       "text": "Our longer-term research program begins with an offline instance of EVE Online, which is a safe sandbox, separate from live players.",
@@ -25,32 +25,36 @@
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
+    "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Provides insights into frontier agent development and safety testing methodologies, but relates to game research rather than direct corporate or regulatory governance obligations.",
+    "significance_reason": "Provides insight into frontier lab safety methodologies and agent development practices, but lacks direct binding regulatory or legal impact.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "7.3",
-      "7.4"
+      "7.6"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "b48436154310badb553bebc917bdf4d9e91c8cf10b84ac6dca9aa7cceee2c3da",
     "textChars": 9978,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:48:10.009Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:54:54.053Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

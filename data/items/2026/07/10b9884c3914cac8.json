@@ -10,16 +10,16 @@
   "publishedAt": "2026-07-22T19:07:57.048Z",
   "fetchedAt": "2026-12-01T09:08:53.215Z",
   "status": "summarised",
-  "headline": "Navigating data retention, data minimisation and legal holds in the AI era",
-  "summary": "Organisations face competing pressures between privacy laws demanding data minimisation and the obligation to preserve data for litigation and industry regulations. The onset of the AI agentic era exacerbates this challenge, creating difficulties in balancing data retention and deletion requirements simultaneously. A webinar by filerskeepers discusses building compliant retention programs.",
-  "why_it_matters": "Practitioners must design data governance frameworks that reconcile the conflicting legal demands of privacy minimisation and AI system record retention.",
+  "headline": "Navigating data retention, data minimization and legal holds in the AI era",
+  "summary": "Organisations face competing demands to delete data for privacy compliance while retaining it for litigation and AI training in the agentic era. Privacy laws mandate data minimisation, whereas litigation and industry rules require data preservation. A webinar discussion explores how to build unified data retention programmes that satisfy these conflicting legal, regulatory and privacy mandates simultaneously.",
+  "why_it_matters": "Practitioners governing AI systems must reconcile conflicting data minimisation mandates with the heavy data retention needs of agentic AI deployments and legal holds.",
   "quotes": [
     {
       "text": "Organizations are under increasing pressure to keep less data while simultaneously preserving more of it. And with the onset of the AI agentic era this problem is only becoming bigger.",
       "supports": "summary"
     },
     {
-      "text": "Join filerskeepers for a practical discussion on building retention programs that hold up across legal, regulatory and privacy requirements simultaneously.",
+      "text": "Privacy laws demand data minimization. Litigation requires preservation. Industry regulations impose retention obligations. The challenge isn't understanding these requirements individually; it's knowing how to satisfy all of them at the same time.",
       "supports": "why_it_matters"
     }
   ],
@@ -33,6 +33,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "news-commentary",
     "audiences": [
       "risk-compliance",
@@ -40,7 +43,7 @@
     ],
     "au_relevance": 1,
     "significance": 1,
-    "significance_reason": "An educational webinar and promotional resource highlighting general tension between data retention and AI agent requirements.",
+    "significance_reason": "Provides general commentary on data retention and minimisation challenges for AI without introducing new binding standards or regulatory guidance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -50,12 +53,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "4187227b4a955cf369532c54374d043d2c348e71194b9da894f6188e4eaa9fd9",
-    "textChars": 1178,
+    "promptVersion": 5,
+    "sourceSha256": "d0f21c3568772e219dc7691ca9a4067329c368c1bcdec38ec9ca10516a857470",
+    "textChars": 1149,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:18:24.239Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:58:26.570Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

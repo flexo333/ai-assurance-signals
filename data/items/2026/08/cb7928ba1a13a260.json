@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-24T16:02:41.000Z",
   "fetchedAt": "2026-11-30T01:41:11.957Z",
   "status": "summarised",
-  "headline": "Mistral and HUMAIN announce sovereign AI collaboration in Saudi Arabia",
-  "summary": "Mistral AI and HUMAIN have established a strategic collaboration spanning AI infrastructure, advanced model development, and regional deployment in Saudi Arabia. The partnership focuses on localization, cybersecurity, voice capabilities, and Arabic-language frontier models. It aims to support regulated industries by enabling local compute, data sovereignty, and open-weight model adaptation.",
-  "why_it_matters": "Organisations in regulated industries seeking sovereign AI can utilise local infrastructure, open weights, and customer-defined boundaries to maintain operational autonomy and compliance without ceding control of the learning loop.",
+  "headline": "Mistral AI and HUMAIN partner for sovereign AI in Saudi Arabia and the Middle East",
+  "summary": "Mistral AI and HUMAIN have announced a strategic collaboration to advance sovereign AI infrastructure, model development, and deployment in Saudi Arabia and the Middle East. The partnership will focus on localized AI models for cybersecurity and Arabic language performance, targeting regulated industries. The collaboration emphasizes data control, open weights, and operational autonomy for enterprise customers.",
+  "why_it_matters": "Organisations deploying AI in regulated sectors must balance local infrastructure requirements and data sovereignty with open, customizable model architectures.",
   "quotes": [
     {
       "text": "Mistral and HUMAIN today announced a strategic collaboration spanning AI infrastructure, advanced model development, and the deployment of AI solutions in Saudi Arabia and across the region.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "business",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -34,25 +37,22 @@
       "practitioners"
     ],
     "au_relevance": 0,
-    "significance": 2,
-    "significance_reason": "A commercial partnership announcement focused on infrastructure and regional market expansion, rather than a new governance standard or regulatory obligation.",
+    "significance": 1,
+    "significance_reason": "A commercial partnership announcement focused on infrastructure and regional market expansion rather than new governance standards or regulatory obligations.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "2.1",
-      "2.2",
-      "7.4"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "1ca92f85b7d4741df5718c1749c658ab92402095fb278896c5af745fd683e476",
     "textChars": 3119,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:47:42.085Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:54:45.768Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,9 +10,9 @@
   "publishedAt": "2026-07-16T09:30:42.000Z",
   "fetchedAt": "2026-12-02T15:50:50.125Z",
   "status": "summarised",
-  "headline": "Google DeepMind and Isomorphic Labs publish joint bioresilience safety approach",
-  "summary": "Google DeepMind and Isomorphic Labs have outlined their joint approach to biosecurity and bioresilience, detailing a four-step safety process for models like Gemini and partnerships with government and biosecurity bodies. The framework covers model misuse prevention, detection of new outbreaks using tools like AlphaEvolve and AlphaGenome, and response measures including access to drug design engines. This work aligns with their Frontier Safety Framework to manage Chemical, Biological, Radiological, and Nuclear risks.",
-  "why_it_matters": "Frontier AI developers are increasingly formalising bioresilience frameworks and safety protocols that dictate how sensitive biological models and tools are shared with trusted government and research partners.",
+  "headline": "Google DeepMind and Isomorphic Labs publish joint bioresilience approach",
+  "summary": "Google DeepMind and Isomorphic Labs released their joint bioresilience framework outlining how they secure frontier models against misuse while partnering with governments and experts. The program covers threat prevention, pathogen detection, and countermeasure response using tools like Gemini, AlphaFold, and IsoDDE. The initiative aligns with the rigorous evaluation protocols and proactive mitigations of their Frontier Safety Framework.",
+  "why_it_matters": "Frontier AI developers are establishing formal safety frameworks and government partnerships to manage CBRN risks, which sets compliance expectations for how high-capability dual-use models are assured and deployed.",
   "quotes": [
     {
       "text": "Today, Google DeepMind and Isomorphic Labs are sharing our joint approach to bioresilience .",
@@ -23,16 +23,13 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-07-16",
-      "what": "Publication date of the bioresilience approach update",
-      "quote": "July 16, 2026 Responsibility & Safety"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -41,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Details a major frontier lab's safety framework and risk mitigation strategies for biosecurity and CBRN threats.",
+    "significance_reason": "Outlines advanced safety evaluation protocols and biosecurity risk controls for frontier models, directly relevant to global AI governance standards.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
       "4.2",
-      "7.2"
+      "6.4",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "8839810237251c40a9df137a94fe38687489a3a2467cfd482cccfcc7922a5399",
     "textChars": 4547,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:59:14.500Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:58:59.808Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

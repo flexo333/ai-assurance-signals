@@ -14,6 +14,9 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -21,7 +24,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Introduces a vendor product capability for document retrieval and verification, which aids technical risk management but does not alter regulation or governance obligations.",
+    "significance_reason": "Releases technical retrieval tooling for complex document navigation, improving accuracy for enterprise RAG deployments but introducing no new regulatory mandates.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -42,12 +45,13 @@
   ],
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "520c562da0bacf6fd564d0f797145bf4aab95814b4f1a4c789558adf61652353",
     "textChars": 12646,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:48:33.082Z",
-    "attempts": 2
+    "analysedAt": "2026-12-20T22:55:12.258Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

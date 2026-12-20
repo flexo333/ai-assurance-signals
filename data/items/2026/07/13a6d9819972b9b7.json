@@ -10,52 +10,54 @@
   "publishedAt": "2026-07-13T12:37:28.000Z",
   "fetchedAt": "2026-12-02T15:50:49.847Z",
   "status": "summarised",
-  "headline": "Google DeepMind launches ATL Saathi AI educational assistant pilot in India",
-  "summary": "Google DeepMind has launched a live pilot of ATL Saathi, a Gemini-powered web application for educators across 100 schools in India. The tool acts as a 24/7 planning and training assistant, providing curriculum-aligned project generation, micro-learning content, and multilingual support. It is developed in collaboration with the Atal Innovation Mission under NITI Aayog.",
-  "why_it_matters": "The deployment demonstrates how frontier AI models are integrated into national educational infrastructure with safety guardrails and curriculum grounding, offering practical lessons for managing educational AI tools.",
+  "headline": "Google DeepMind launches ATL Saathi AI assistant pilot in India",
+  "summary": "Google DeepMind has launched a live pilot of ATL Saathi, a Gemini-powered web application designed to support educators across Atal Tinkering Labs in India. The tool provides a 24/7 planning and training assistant, curriculum-aligned project generation, and multilingual accessibility to help teachers mentor students. The initial rollout reaches 100 pilot schools across the country.",
+  "why_it_matters": "Organisations deploying educational AI tools must ensure safety guardrails and curriculum grounding are rigorously tested to support educators effectively.",
   "quotes": [
     {
-      "text": "I am happy to share that today we are launching a live pilot of ATL Saathi, a Gemini-powered web application that provides every Tinkering Lab educator with a 24/7 planning and training assistant, transforming ATLs into AI-Augmented Discovery Labs.",
+      "text": "At the AI Impact Summit in February 2026, Google DeepMind announced that it will help incorporate robotics and coding into local curricula, integrate Gemini thoughtfully into teacher workflows, and build a safely guardrailed AI assistant for students grounded in national curriculum standards that can act as an educational partner.",
       "supports": "summary"
     },
     {
-      "text": "When students bring their own problem statements, the AI provides educators with step-by-step assembly instructions, wiring diagrams, and necessary safety precautions to bring those ideas to life safely.",
+      "text": "By shifting the burden of administrative overhead and curriculum translation onto AI, we are freeing our educators to do what they do best: mentor, inspire, and guide.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [
     {
       "date": "2026-07-14",
-      "what": "Publication date of the announcement regarding ATL Saathi.",
+      "what": "Publication date of the launch announcement",
       "quote": "July 14, 2026 Responsibility & Safety"
     }
   ],
   "classification": {
-    "item_kind": "deployment",
+    "item_kind": "product",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "IN"
+    ],
+    "theme": "public-sector",
     "audiences": [
       "practitioners",
       "risk-compliance"
     ],
     "au_relevance": 0,
-    "significance": 2,
-    "significance_reason": "A localized educational AI deployment with specific safety and curriculum guardrails, though primarily operational outside Australia.",
+    "significance": 1,
+    "significance_reason": "A narrow educational product pilot without broader regulatory or systemic compliance implications.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [
-      "3.1"
-    ],
+    "risks": [],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "ceb27f4a4d821642785042d1cd7ca5b11d96e182a772db6efe2b4c1f909deaed",
     "textChars": 5257,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T16:00:09.823Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T23:00:17.413Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

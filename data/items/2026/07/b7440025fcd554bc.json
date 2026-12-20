@@ -11,16 +11,16 @@
   "publishedAt": "2026-07-13T14:05:20.000Z",
   "fetchedAt": "2026-12-05T02:07:52.110Z",
   "status": "summarised",
-  "headline": "NAB Chief Data & Analytics Officer highlights data and AI strategy",
-  "summary": "National Australia Bank's Chief Data & Analytics Officer Christian Nelissen spoke at the bank's Data & AI month about shifting data usage from basic reporting to active problem-solving and hyperpersonalisation. Mr Nelissen noted that successful generative AI relies on strong underlying data foundations, such as the bank's central data lake and Customer Brain intelligence engine. Leadership emphasized that business units are increasingly bringing forward use cases, placing data at the centre of growth, risk, and customer experience.",
-  "why_it_matters": "For Australian financial institutions, the deployment of generative AI and customer intelligence engines like NAB's Customer Brain requires robust underlying data foundations and cross-business engagement to move from insight to impact.",
+  "headline": "NAB highlights data foundations and Customer Brain deployment in Data & AI month",
+  "summary": "NAB's Chief Data & Analytics Officer Christian Nelissen highlighted the bank's progress in leveraging data and GenAI during NAB's Data & AI month. Mr Nelissen noted that GenAI success relies on strong underlying data foundations, pointing to the bank's central data lake and Customer Brain customer intelligence engine. The bank also emphasised the importance of hyperpersonalisation and exploratory problem-solving across business units.",
+  "why_it_matters": "For Australian financial institutions, the deployment demonstrates how core data platforms and customer intelligence engines underpin enterprise AI and hyperpersonalisation strategies.",
   "quotes": [
     {
       "text": "Everyone wants to jump into GenAI, but you still need good data to draw out the best insights",
       "supports": "summary"
     },
     {
-      "text": "Now, it’s front and centre of how we think about growth, risk, and customer experience.",
+      "text": "The Brain is going from strength to strength. The real transformation comes from taking the customer data we already have and deploying it directly into the channels where we engage with them every day",
       "supports": "why_it_matters"
     }
   ],
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,7 +39,7 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides an internal corporate perspective on data foundations and GenAI deployment in an Australian major bank, but lacks detailed operational risk or assurance mechanics.",
+    "significance_reason": "Provides executive commentary and operational context on a major Australian bank's internal data foundations, Customer Brain deployment, and GenAI strategy.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [],
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "45f9993c793f9be915cd4572e4dda7285de1037d17a5504b27a469d83320e721",
     "textChars": 3904,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:15:29.531Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T23:00:11.604Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

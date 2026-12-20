@@ -10,16 +10,16 @@
   "publishedAt": "2026-07-23T14:36:03.237Z",
   "fetchedAt": "2026-12-01T09:08:53.215Z",
   "status": "summarised",
-  "headline": "UK AISI Evaluates Cyber Capabilities of Leading Open Weight AI Models",
-  "summary": "The UK AI Security Institute (AISI) published its first public analysis tracking the cyber capabilities of leading open weight models compared to closed frontier models. Evaluations of models such as GLM-5.2 and DeepSeek V4-Pro found they trail the closed frontier by 4 to 7 months, a narrower gap than the 6 to 10 months measured in 2025. This narrowing capability gap poses persistent and irreversible security risks once weights are publicly released without robust safeguards.",
-  "why_it_matters": "A narrowing capability gap between open weight and closed frontier models leaves organisations with a shorter window to prepare for advanced AI-driven cyber threats before they become widely accessible without developer-controlled safeguards.",
+  "headline": "UK AISI tracks narrowing cyber capability gap in open weight models",
+  "summary": "The UK AI Security Institute has published its first public analysis tracking the cyber capabilities of leading open weight AI models compared to closed frontier models. Evaluations show that open weight models like GLM-5.2 and DeepSeek V4-Pro trail the closed frontier by 4 to 7 months, a narrowing from the 6 to 10 month gap measured in 2025. This persistent and irreversible risk of misuse arises because open weight releases preclude post-deployment safeguards and monitoring once weights are public.",
+  "why_it_matters": "A narrowing capability gap gives cyber defenders a shorter window to prepare before frontier cyber capabilities become accessible without safeguards, reinforcing the need for organisations to invest in cybersecurity baselines and AI-enhanced defences.",
   "quotes": [
     {
       "text": "Based on our evaluation methodology, recent open weight models lag frontier closed models’ cyber capabilities by 4 to 7 months – a narrower gap than the 6 to 10 months we measured internally through most of 2025.",
       "supports": "summary"
     },
     {
-      "text": "This implies cyber defenders have a short window to prepare before today’s frontier cyber capabilities may become accessible without the same safeguards.",
+      "text": "The National Cyber Security Centre has already encouraged organisations to invest in cybersecurity baselines and to leverage AI-enhanced defences; our findings underscore that message.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides empirical benchmark data on the safety and capability gap of open weight frontier models, informing global AI security risk management.",
+    "significance_reason": "Provides empirical benchmark data on the narrowing cyber capability gap between open-weight and frontier closed AI models, highlighting ongoing risks for deployment governance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
       "4.2",
+      "6.4",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "20c47cc4213bc80284a789bdb8ee21b65d8011ea87cc90001e332a29c4bba86c",
     "textChars": 9702,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:18:10.562Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:58:13.765Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

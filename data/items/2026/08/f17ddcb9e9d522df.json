@@ -11,16 +11,16 @@
   "publishedAt": "2026-08-24T07:26:02.000Z",
   "fetchedAt": "2026-11-30T01:41:11.594Z",
   "status": "summarised",
-  "headline": "NAB CEO urges faster AI adoption for productivity at Business Summit",
-  "summary": "NAB Group CEO Andrew Irvine stated at the NAB Business Summit that artificial intelligence can help drive productivity, innovation and growth. He noted that AI acts as an amplifier that accelerates productivity and trust in organisations with good governance, but warned that firms failing to adapt risk being left behind.",
-  "why_it_matters": "Organisations must ensure strong cultures, processes and governance are in place to successfully leverage AI as a productivity amplifier.",
+  "headline": "NAB CEO calls for urgent AI adoption and governance to lift Australian productivity",
+  "summary": "NAB Group CEO Andrew Irvine stated at the NAB Business Summit that artificial intelligence can drive productivity and growth, provided organisations have strong governance in place. He warned that Australia risks falling behind advanced economies without urgent reform and AI adoption, noting that AI acts as an amplifier rather than a silver bullet.",
+  "why_it_matters": "For Australian risk and compliance professionals, this highlights that successful AI adoption depends on robust organisational culture, processes and governance rather than technology alone.",
   "quotes": [
     {
-      "text": "At its best, AI will expand human capability by compressing complexity and scaling outcomes at unimaginable speed.",
+      "text": "In strong organisations with good cultures, processes and governance, it will accelerate productivity, trust and innovation.",
       "supports": "summary"
     },
     {
-      "text": "In strong organisations with good cultures, processes and governance, it will accelerate productivity, trust and innovation.",
+      "text": "At its best, AI will expand human capability by compressing complexity and scaling outcomes at unimaginable speed.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,20 +39,23 @@
     ],
     "au_relevance": 3,
     "significance": 1,
-    "significance_reason": "High-level commentary by a major bank CEO on AI adoption and governance, lacking concrete operational deployment details.",
+    "significance_reason": "General executive commentary on productivity and AI adoption at a banking summit, rather than specific regulatory guidance or a concrete operational deployment.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "b2835c82c83652a9749c8265be70f7d03d259cd8ac8d411812ca95e51849b600",
     "textChars": 2694,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:47:51.135Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:54:50.542Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

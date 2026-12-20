@@ -1,0 +1,60 @@
+{
+  "id": "f47e8f0dcf67a37e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/cars24",
+  "title": "How Cars24 scales conversations and builds faster with OpenAI",
+  "publishedAt": "2026-07-16T00:00:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:16.516Z",
+  "status": "summarised",
+  "headline": "Cars24 deploys AI agents and coding assistants across automotive operations",
+  "summary": "Cars24 has integrated OpenAI’s voice and chat agents to manage customer interactions across the vehicle buying and selling lifecycle, including financing and after-sales support. Additionally, the company has deployed ChatGPT Enterprise and Codex to approximately 600 employees to automate internal workflows in engineering, finance, and operations. These tools are used for tasks ranging from software development and bug resolution to financial analysis and purchase order verification.",
+  "why_it_matters": "The deployment demonstrates how organisations can scale AI from customer-facing agents to internal operational layers, highlighting the need for robust governance when automating financial processes like purchase order approvals and data analysis.",
+  "quotes": [
+    {
+      "text": "Cars24 used OpenAI’s technology to build voice and chat agents for buying, selling, financing, follow-up, and support.",
+      "supports": "summary"
+    },
+    {
+      "text": "Another finance workflow uses Codex to review purchase requests and purchase orders above a defined threshold. The automation checks for anomalies, flags concerns, and auto-approves requests where no issues are found.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "IN",
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "The case study provides operational detail on the integration of AI into financial workflows and customer-facing services, which is highly relevant for risk management in regulated sectors.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ce104bb3acafadc473667dfd92a07e5680838c933e3735f0ffe72b93391e9573",
+    "textChars": 6011,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:02:08.248Z",
+    "attempts": 1
+  }
+}

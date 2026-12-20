@@ -10,12 +10,12 @@
   "publishedAt": "2026-08-26T00:00:00.000Z",
   "fetchedAt": "2026-12-05T02:07:52.110Z",
   "status": "summarised",
-  "headline": "Anthropic pilots external access to Claude usage data for independent research",
-  "summary": "Anthropic has piloted a program allowing external research institutions to conduct independent studies on Claude usage data using a privacy-preserving tool called Anthropic Insights. Three research groups analyzed approximately 250,000 conversations to study human-AI collaboration, user sentiment, and productivity gains. The initiative aims to increase transparency regarding real-world AI usage while maintaining strict user privacy and research independence.",
-  "why_it_matters": "This pilot demonstrates a model for providing external researchers with access to proprietary usage data, which is essential for independent oversight and understanding the societal impacts of AI deployment.",
+  "headline": "Anthropic pilots external researcher access to Claude usage data",
+  "summary": "Anthropic ran a pilot program allowing independent research groups from Stanford, Oxford, and METR to design and execute studies on real-world Claude usage data using its privacy-preserving tool, Anthropic Insights. The external researchers examined human-AI collaboration, emotional engagement during interactions, and real-world coding productivity gains. Anthropic also publicly released aggregate data from each project following an independent privacy audit.",
+  "why_it_matters": "Expanding external access to real-world AI usage data enables independent oversight and validation of AI impacts beyond what lab-controlled research can provide, supporting better governance and risk management.",
   "quotes": [
     {
-      "text": "This spring, we piloted a program in which three external research institutions designed and ran their own studies on Claude usage data through Anthropic Insights",
+      "text": "This spring, we piloted a program in which three external research institutions designed and ran their own studies on Claude usage data through Anthropic Insights (formerly named ‘Clio’), the privacy-preserving tool our own teams use to analyze usage patterns across millions of Claude conversations.",
       "supports": "summary"
     },
     {
@@ -27,30 +27,36 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
+      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Establishes a precedent for how AI labs can provide controlled, privacy-preserving access to usage data for independent academic and safety research.",
+    "significance_reason": "Provides a precedent for frontier AI labs opening proprietary usage data to independent academic researchers using privacy-preserving aggregation tools.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.1",
+      "6.5",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "a9bbda5b8940407e52d602c36086827d878339a276aeb189cc0095b353756d85",
     "textChars": 12111,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:14:50.949Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:54:15.496Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

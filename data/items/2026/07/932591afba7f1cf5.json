@@ -1,0 +1,57 @@
+{
+  "id": "932591afba7f1cf5",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/how-news-organizations-are-using-ai",
+  "title": "How news organizations are using AI to advance their vital missions",
+  "publishedAt": "2026-07-22T13:00:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:10.649Z",
+  "status": "summarised",
+  "headline": "News organizations deploy OpenAI technology for editorial and business workflows",
+  "summary": "Various global news organizations are integrating OpenAI technology into their editorial, product, and business operations to automate tasks and enhance reader engagement. Applications include AI-assisted research, verification, content summarization, and the development of custom GPTs for internal workflows. These deployments aim to improve efficiency while maintaining human oversight of editorial judgment and business decision-making.",
+  "why_it_matters": "The widespread adoption of AI in newsrooms highlights the necessity for robust internal governance frameworks to ensure that automated tools for content verification and editorial support remain aligned with professional standards and human accountability.",
+  "quotes": [
+    {
+      "text": "The Associated Press is using OpenAI technology to help journalists strengthen reporting, verification and newsroom workflows, all while keeping journalists in control of editorial judgment.",
+      "supports": "summary"
+    },
+    {
+      "text": "While AI is an important tool, people remain at the very center of this work—from frontline journalism, to editorial direction, to critical business decisions.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides industry-specific examples of AI integration in media, demonstrating operational use cases for automation and content verification.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "fc3eb8330a3e1b335413b14b54c9a53a2ab1a33d0b0a5331b4acc1e319e00400",
+    "textChars": 12514,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:01:13.372Z",
+    "attempts": 1
+  }
+}

@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-13T17:04:18.000Z",
   "fetchedAt": "2026-11-30T01:41:14.115Z",
   "status": "summarised",
-  "headline": "Google DeepMind Releases Gemini 3.7 Flash with Safety Safeguards",
-  "summary": "Google DeepMind has introduced Gemini 3.7 Flash, an AI model designed for coding and agents with improvements across software engineering and knowledge work. The release includes updated safety safeguards against misuse in Chemical, Biological, Radiological, and Nuclear and cyber offense domains. The model is also being integrated into Gemini Spark and made available to developers and enterprises.",
-  "why_it_matters": "Organisations adopting new foundation models must review updated vendor safety safeguards and model cards to ensure risk controls remain effective for advanced use cases.",
+  "headline": "Google DeepMind releases Gemini 3.7 Flash with updated safety safeguards",
+  "summary": "Google DeepMind has launched Gemini 3.7 Flash, an updated AI model focused on coding, agent workflows, and knowledge work. The release includes performance benchmarks across software engineering and document processing. It also features updated safeguards aimed at mitigating misuse in CBRN and cyber offense domains.",
+  "why_it_matters": "Organisations deploying frontier models for automated workflows and software engineering must account for updated safety safeguards and model evaluations when assessing operational risks.",
   "quotes": [
     {
       "text": "Today, we’re building on the progress of our widely used Flash series by introducing Gemini 3.7 Flash, our most intelligent workhorse model yet for coding and agents.",
@@ -27,15 +27,17 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
-      "risk-compliance",
-      "boards"
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Announces a new frontier model release and minor safety updates, but does not alter regulatory or governance obligations.",
+    "significance_reason": "A major lab model release with updated safety safeguards and benchmark data, though primarily a commercial product announcement.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "8f3acd717761981904417165822f9e187418cda189f5c92b3291348b64918e36",
     "textChars": 4534,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:49:28.181Z",
-    "attempts": 2
+    "analysedAt": "2026-12-20T22:55:53.782Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

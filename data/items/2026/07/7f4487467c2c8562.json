@@ -12,8 +12,8 @@
   "fetchedAt": "2026-12-01T09:08:53.214Z",
   "status": "summarised",
   "headline": "Westpac highlights AI-driven scam tactics and calls for stronger platform rules",
-  "summary": "Westpac reports that criminals are using AI and digital platforms to reach more victims with convincing scams. The bank states that its transaction analysis systems process over 30 million transactions daily to prevent customer losses. Westpac calls for stronger obligations on social media platforms, including advertiser verification and faster removal of scam content, to stop scams at their source.",
-  "why_it_matters": "Australian financial institutions deploying real-time transaction monitoring to counter AI-enabled scams must navigate cross-sector dependencies and regulatory frameworks like the Scam Prevention Framework.",
+  "summary": "Westpac reports that AI and new technology are enabling scammers to reach more Australians with convincing lies. The bank highlights that its systems analyse over 30 million transactions daily, preventing more than $200 million in customer losses over six months. However, the bank argues that upstream prevention by social media platforms is essential, calling for advertiser verification and faster removal of scam content.",
+  "why_it_matters": "Financial institutions face significant operational risks from AI-powered scams originating on external platforms, reinforcing the need for coordinated cross-industry defenses and ecosystem-wide regulatory frameworks in Australia.",
   "quotes": [
     {
       "text": "AI and new technology are allowing scammers to reach more people with more convincing lies.",
@@ -28,6 +28,10 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "UK"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,7 +40,7 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides industry commentary on AI-enabled scams, transaction monitoring metrics, and regulatory expectations under Australia's Scam Prevention Framework, but introduces no new binding legal obligations.",
+    "significance_reason": "Provides an Australian major bank's strategic perspective on AI-enabled scams, ecosystem accountability, and the government's Scam Prevention Framework, though it is commentary rather than a binding regulatory update.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "b44ea658816eb57452dfbe20692d06a2704b3f91c9435ea8daf9c4c04fed14d6",
     "textChars": 3675,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:18:00.640Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:57:49.771Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

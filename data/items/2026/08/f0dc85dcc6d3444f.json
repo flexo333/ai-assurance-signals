@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-27T12:59:16.000Z",
   "fetchedAt": "2026-11-30T01:41:13.012Z",
   "status": "summarised",
-  "headline": "Google DeepMind pilots double-blind cryptographic AI model evaluations",
-  "summary": "Google DeepMind has introduced a double-blind evaluation framework for frontier AI models using cryptographic environments to prevent benchmark contamination. Partnering with bodies including the Singapore AI Safety Institute, OpenMined, AVERI, and MLCommons, the pilot tested a Gemini model against confidential benchmarks to ensure evaluation integrity.",
-  "why_it_matters": "Cryptographic double-blind testing addresses benchmark contamination by ensuring frontier models cannot access test questions in advance, providing organisations and regulators with trustworthy performance metrics.",
+  "headline": "Google DeepMind pilots double-blind AI evaluations using cryptographic environments",
+  "summary": "Google DeepMind has introduced a double-blind evaluation framework for frontier AI models designed to prevent benchmark contamination. In partnership with the Singapore AI Safety Institute, OpenMined, AVERI, and MLCommons, a Gemini model was tested using confidential benchmarks within a cryptographic environment to ensure evaluation integrity.",
+  "why_it_matters": "Organisations relying on frontier AI benchmarks must ensure evaluation integrity by preventing test contamination, as hidden exposure to test questions can artificially inflate model performance scores.",
   "quotes": [
     {
       "text": "Today, we’re introducing the world’s first double-blind evaluation of a proprietary, frontier class AI model, which keeps external evaluations confined to a cryptographic “box” where they can’t be used by models later to optimize performance ahead of testing.",
@@ -23,19 +23,28 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-27",
+      "what": "Publication of the double-blind AI evaluations announcement",
+      "quote": "August 27, 2026 Responsibility & Safety"
+    }
+  ],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "SG"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
-      "risk-compliance",
-      "practitioners"
+      "practitioners",
+      "risk-compliance"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Advances evaluation methodology for frontier models by introducing cryptographic safeguards against data contamination, though primarily a technical pilot.",
+    "significance_reason": "Introduces a technical standard for preventing benchmark contamination in frontier model evaluation, partnering with national AI safety institutes.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +54,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "00618f9dfa01c19b04bb5c1b768fe477e23b0e3d9fba92f3e51743e815b806e0",
     "textChars": 2307,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:46:54.161Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:53:28.302Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

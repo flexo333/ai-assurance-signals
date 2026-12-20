@@ -10,23 +10,26 @@
   "publishedAt": "2026-09-21T00:00:00.000Z",
   "fetchedAt": "2026-12-09T04:20:58.846Z",
   "status": "summarised",
-  "headline": "V7 Go uses OpenAI models to build auditable enterprise workflows and context graphs",
-  "summary": "V7 has integrated OpenAI's GPT models into its V7 Go agentic platform to extract business context from scattered documents and build multi-step workflows. The platform connects document repositories into a Context Graph that maintains an auditable trail of decisions for finance, insurance, and real estate use cases. V7 reports accuracy up to 99.9% and reduced error rates across complex tasks like deal screening and claims processing.",
-  "why_it_matters": "Financial and insurance institutions deploying agentic workflows must ensure that complex multi-step automated processes maintain auditable decision trails and reliably ground outputs in verifiable internal source data.",
+  "headline": "V7 Go platform uses OpenAI models to automate enterprise workflows",
+  "summary": "V7 has launched V7 Go, an agentic platform that uses OpenAI models like GPT-5.6 Luna, Terra, and Sol to extract information from millions of files, organize it into a Context Graph, and automate complex workflows in finance and insurance. The platform claims to achieve high accuracy and maintain an auditable trail of decisions across multi-step enterprise tasks. Customers in asset management and insurance are utilizing the system for deal screening, claims processing, and document review.",
+  "why_it_matters": "Organisations deploying multi-step AI agents in regulated sectors like finance and insurance must ensure their systems maintain auditable decision trails and grounded context to prevent costly workflow errors.",
   "quotes": [
     {
-      "text": "With context, models, and tools working together, V7 says agents complete 50–100 step workflows in minutes, reaching 99.9% accuracy, while maintaining an auditable trail of every decision made.",
+      "text": "V7 Go uses GPT‑5.6 Luna to extract information from millions of files and organize it in the Context Graph, which connects entities, relationships, and cited evidence, powering MCP search and repeatable workflows that can span hundreds of steps.",
       "supports": "summary"
     },
     {
-      "text": "Complex, multi-step workflows depend on a model reliably following lengthy instructions, running tools, interpreting results, and navigating a long series of steps.",
+      "text": "Complex, multi-step workflows depend on a model reliably following lengthy instructions, running tools, interpreting results, and navigating a long series of steps. A single upstream error can lead to expensive consequences and broken trust in AI systems.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "product",
+    "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Vendor product release highlighting enterprise AI workflow orchestration and auditing features for finance and insurance, without specific regulatory or governance mandates.",
+    "significance_reason": "Vendor product deployment details demonstrating operational cost reduction and workflow automation in financial services.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "3.1",
-      "5.2",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "6645e8ed816e30b92d3c643be565dd4dc75212980dc4900d7cba92167ff60880",
-    "textChars": 7944,
+    "promptVersion": 5,
+    "sourceSha256": "22466f67d9454dd027f72a54abca54da7f812a7a86f2f233d30e747a13ed920e",
+    "textChars": 7837,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-09T04:27:32.664Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:52:27.509Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

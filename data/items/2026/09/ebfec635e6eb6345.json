@@ -10,9 +10,9 @@
   "publishedAt": "2026-09-10T00:00:00.000Z",
   "fetchedAt": "2026-12-08T06:36:05.097Z",
   "status": "summarised",
-  "headline": "Anthropic evaluates AI capabilities in targeting and conventional weapons",
-  "summary": "Anthropic's Frontier Red Team and Threat Intelligence Team developed evaluations to measure advanced model capabilities in tactical intelligence targeting and conventional weapons software engineering. The findings demonstrate that frontier models can perform tasks previously restricted to scarce human experts, such as identity correlation, photo and text geolocation, and drone guidance code iteration. Anthropic highlights these evaluations to show the changing risk landscape and the necessity of on-platform safety measures like misuse classifiers.",
-  "why_it_matters": "These capability evaluations highlight the urgent need for robust model safeguards and deployment controls to prevent adversarial misuse in national security domains.",
+  "headline": "Anthropic research measures AI capability in targeting and weapons",
+  "summary": "Anthropic's Frontier Red Team and Threat Intelligence Team developed evaluations to measure AI capabilities in tactical intelligence targeting, such as account linkage and geolocation, and conventional weapons software development like drone guidance. The evaluations show that frontier models and certain open-weights models are approaching or exceeding expert human performance on simulated intelligence and weapons engineering tasks. These findings demonstrate that threat actors are already attempting to misuse AI for surveillance and conventional weapons development, prompting the need for robust on-platform safety measures and classifiers.",
+  "why_it_matters": "These capability evaluations highlight the growing national security risks associated with frontier AI models lowering the technical barrier to intelligence targeting and weapons engineering, underscoring the necessity for labs and regulators to implement strict safeguards and deployment controls.",
   "quotes": [
     {
       "text": "Anthropic’s Frontier Red Team developed new evaluations to measure AI capabilities in tactical intelligence targeting (like finding where people are based on fragmentary information) and conventional weapons development (like engineering drones to strike a moving target).",
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 0,
-    "significance": 3,
-    "significance_reason": "Provides empirical capability evaluations and red-teaming data regarding national security risks from frontier models, informing lab safety frameworks and governance.",
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Provides empirical evidence of frontier AI models exhibiting near-human or superhuman capabilities in military intelligence targeting and weapons guidance, carrying major implications for safety evaluations and misuse risk management.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
+      "4.1",
       "4.2",
       "7.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "06a9163cdf2f2340054f50615228ff3228fcc47c4b936767226d012ee0144ff8",
     "textChars": 19999,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-08T06:48:26.045Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:52:56.873Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

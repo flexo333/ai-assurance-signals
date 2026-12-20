@@ -1,0 +1,60 @@
+{
+  "id": "0a5ca4c5b5238e08",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/managing-ai-investments-in-agentic-era",
+  "title": "How to manage AI investments in the agentic era",
+  "publishedAt": "2026-07-14T10:00:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:16.912Z",
+  "status": "summarised",
+  "headline": "Managing AI investments and governance in the agentic era",
+  "summary": "OpenAI outlines a framework for enterprise leaders to manage AI investments by shifting focus from token costs to total value and operational efficiency. The guidance emphasises the need for centralized administrative controls, visibility into usage patterns, and rigorous evaluation of model performance against specific business tasks. It also highlights that governance must act as the operating layer to manage risks associated with agentic capabilities and system integrations.",
+  "why_it_matters": "For Australian organisations, this guidance underscores that effective AI governance requires integrating privacy, access controls, and compliance visibility directly into the deployment lifecycle of agentic workflows.",
+  "quotes": [
+    {
+      "text": "Enterprise leaders should treat governance as the operating layer that determines which AI work can scale.",
+      "supports": "summary"
+    },
+    {
+      "text": "Privacy and governance should be part of that work from the start: sensitive workflows need the right access controls, retention posture, compliance visibility, and approval paths before they scale.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a strategic framework for enterprise AI governance and cost management, though it is vendor-specific guidance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "abf358d04ceca267ee7e2c61c93cfa3782ad0a65622d51f5726f6d1d5bb18df5",
+    "textChars": 6658,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:02:26.608Z",
+    "attempts": 1
+  }
+}

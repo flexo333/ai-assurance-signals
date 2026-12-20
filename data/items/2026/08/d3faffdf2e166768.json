@@ -10,31 +10,35 @@
   "publishedAt": "2026-08-25T00:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:10.274Z",
   "status": "summarised",
-  "headline": "Anthropic launches $5m grant program for independent AI wellbeing evaluations",
-  "summary": "Anthropic has announced a $5 million grant program to fund independent research into how AI models affect user wellbeing. The initiative provides funding, model access, and technical support to grantees developing open-source evaluations and benchmarks. Alongside the grants, the company published guidance on designing rigorous wellbeing evaluations for conversational AI.",
-  "why_it_matters": "Organisations deploying conversational AI need robust, context-aware evaluation methods to assess risks such as emotional over-reliance and unsafe mental health support.",
+  "headline": "Anthropic launches $5 million grant program for independent AI wellbeing evaluations",
+  "summary": "Anthropic has announced a $5 million grant program to fund independent research into how AI models impact user wellbeing, providing funding, model access, and technical support. Grantees will develop open-source benchmarks to help the AI industry measure model effects on users, particularly regarding nuanced scenarios like companionship and mental health crises. The initiative aims to incorporate expertise from clinicians and psychologists to address the challenges of evaluating multi-turn conversations and long-term user interactions.",
+  "why_it_matters": "Practitioners and governance teams can use these emerging independent benchmarks and evaluation guidance to better assess multi-turn conversational risks and protect user wellbeing.",
   "quotes": [
     {
       "text": "We’re launching a $5 million grant program to fund independent research into how AI impacts users’ wellbeing.",
       "supports": "summary"
     },
     {
-      "text": "Reflect how users actually use AI (often, this means constructing scenarios that represent multi-turn conversations, where risk escalates and context shifts over the course of a long conversation);",
+      "text": "By funding the creation of independent evaluations and benchmarks of user wellbeing, we hope to invite more people to lend their expertise to this emerging and critical field, including clinicians, psychologists, methodologists, and others.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
+      "practitioners",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Establishes evaluation guidance and funding for wellbeing risks in conversational AI, though primarily a lab-led grant program.",
+    "significance_reason": "Provides grant funding and evaluation guidance for AI wellbeing and safety benchmarks, supporting practitioner methods without establishing direct regulatory requirements.",
     "is_consultation": true,
     "closing_date": null,
     "risks": [
@@ -45,12 +49,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "119e8c9a8801777208a5f8f9fefd804300043e09fd5aee8cfefbf7a91bdea1e0",
     "textChars": 3476,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:47:33.055Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:54:36.916Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

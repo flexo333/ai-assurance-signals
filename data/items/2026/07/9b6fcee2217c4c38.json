@@ -11,8 +11,8 @@
   "fetchedAt": "2026-12-02T15:50:46.631Z",
   "status": "summarised",
   "headline": "UK AISI evaluates lie detectors across model scale and belief-verified organisms",
-  "summary": "The UK AI Security Institute evaluated four lie detectors across 31 open-weight models and new reasoning model organisms with verified hidden beliefs. They found that activation- and logprob-based detectors struggle significantly on trained model organisms, while a chain-of-thought judge retained higher accuracy. The Institute concluded that current detectors cannot support high-confidence claims about model beliefs and released their datasets, organisms, and detectors.",
-  "why_it_matters": "Organisations relying on automated lie detection to audit or monitor frontier AI behaviour must account for current technological limitations in verifying hidden model beliefs.",
+  "summary": "The UK AI Security Institute evaluated four lie detectors across reasoning model organisms and prompted-lying testbeds. The evaluation found that while detectors scale positively with model capability, activation- and logprob-based detectors experience sharp performance drops on trained model organisms. Only the chain-of-thought judge remained strong, leading the Institute to conclude that current detectors cannot support high-confidence claims about model beliefs.",
+  "why_it_matters": "Organisations relying on automated model auditing and monitoring must be aware that current lie detection methods cannot yet provide high-confidence assurance regarding hidden model beliefs.",
   "quotes": [
     {
       "text": "On these testbeds we evaluate four detectors: a chain-of-thought judge, a logprob classifier, and two activation probes, including Did-You-Lie (DYL), a new method for training follow-up probes.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -34,7 +37,7 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides empirical evaluation of auditing tools for frontier AI models by a major national AI safety institute.",
+    "significance_reason": "Provides vital empirical evaluation of AI auditing and monitoring tools from a major safety institute, highlighting limitations in current model assurance techniques.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "d34565f8bdeb3c68e96dc0b1bc814bc0cbb87f3d710d5859c4279b3da53c4308",
     "textChars": 1526,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-02T15:59:47.285Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:59:31.361Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

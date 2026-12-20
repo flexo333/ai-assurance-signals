@@ -11,9 +11,9 @@
   "publishedAt": "2026-08-19T00:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:12.534Z",
   "status": "summarised",
-  "headline": "APRA highlights frontier AI risks for superannuation operational resilience",
-  "summary": "In a speech to the Conexus Retirement Leaders Summit, APRA Executive Director Jane Magill discussed trustee obligations under the Retirement Income Covenant and broader operational challenges as superannuation members transition into retirement. She noted that the emergence of frontier artificial intelligence introduces operational benefits while amplifying risks such as cyber threats and scams. Magill emphasised that trustees remain strictly responsible for the effectiveness of their cyber controls and asset protection.",
-  "why_it_matters": "Australian superannuation trustees must ensure their operational risk management and oversight of service providers adequately address the cyber and scam risks amplified by frontier AI adoption.",
+  "headline": "APRA highlights frontier AI risks and operational resilience for superannuation trustees",
+  "summary": "APRA Executive Director Jane Magill warned that the emergence of frontier artificial intelligence introduces potential operational benefits while amplifying risks such as cyber threats and scams. Speaking at the Conexus Retirement Leaders Summit, Magill highlighted that trustees must adhere to operational risk standards and strengthen cyber controls as more members enter the retirement phase. She noted that older Australians are increasingly vulnerable targets for bad actors.",
+  "why_it_matters": "Australian superannuation trustees must ensure their operational risk frameworks and cyber controls account for the heightened threats and scam risks amplified by frontier artificial intelligence.",
   "quotes": [
     {
       "text": "The emergence of frontier AI represents potential operational benefits, but it also amplifies risks including cyber risks and scams.",
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,7 +39,7 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "An APRA executive director speech explicitly calls out frontier AI risks and operational resilience expectations for superannuation trustees.",
+    "significance_reason": "APRA formally highlights frontier AI risks as an operational resilience priority for superannuation trustees, signalling regulatory focus on AI-amplified cyber threats and scams.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -47,12 +50,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "2e951c72c68a3f89ff59178b3013f4bddeb89fd29044c97c19bdafe7f973c31c",
     "textChars": 8475,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:49:00.547Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:55:30.823Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

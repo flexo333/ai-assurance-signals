@@ -11,9 +11,9 @@
   "publishedAt": "2026-08-04T10:50:50.000Z",
   "fetchedAt": "2026-12-01T09:08:51.761Z",
   "status": "summarised",
-  "headline": "Westpac highlights AI-powered scam and fraud risks for Australian business",
-  "summary": "Westpac has published an overview of five major risks for Australian business leaders, highlighting that artificial intelligence is making scams and fraud faster, larger in scale, and more sophisticated. The advisory notes that AI can be used for voice mimicking, convincing messaging, and business email compromise, requiring stronger internal controls and independent verification. It also outlines broader operational risks including resilience, supply chains, global uncertainty, and cash flow.",
-  "why_it_matters": "Financial institutions and corporate leaders must establish robust verification processes and security practices to counter increasingly sophisticated AI-enabled fraud and impersonation threats.",
+  "headline": "Westpac highlights AI-powered scam and fraud risks for Australian businesses",
+  "summary": "Westpac has outlined five key risks for Australian business leaders, noting that artificial intelligence is enabling criminals to operate faster and at greater scale. The bank warns that AI-powered impersonation scams, fake investments, and business email compromise attacks are expected to rise. Organisations are advised to implement strong independent verification processes, staff awareness, and robust security controls.",
+  "why_it_matters": "Australian organisations must strengthen their internal verification and security controls to mitigate the rising threat of sophisticated AI-driven scams and fraud.",
   "quotes": [
     {
       "text": "AI can be used to mimic voices, create convincing messages and make scams appear legitimate. Westpac has warned that AI-powered impersonation scams, fake investment opportunities and business email compromise attacks are likely to increase.",
@@ -28,15 +28,17 @@
   "classification": {
     "item_kind": "commentary",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides general risk guidance from a major Australian bank regarding AI-enabled fraud, but does not introduce new regulatory obligations or detailed technical deployments.",
+    "significance_reason": "Provides risk management perspective from a major Australian bank regarding AI scams, though it offers general executive commentary rather than binding regulatory guidance.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "7c1b387a9e3da83e56988ffcc5f1c57694e7d3f760c0c5f81ca0e1504d74174a",
     "textChars": 3359,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:17:05.742Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:56:44.614Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

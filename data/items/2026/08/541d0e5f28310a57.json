@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-03T02:17:00.000Z",
   "fetchedAt": "2026-12-01T09:08:51.761Z",
   "status": "summarised",
-  "headline": "AICD and ASD Release Frontier AI Cyber Threat Guidance for Boards",
-  "summary": "The Australian Institute of Company Directors and the Australian Signals Directorate have published joint guidance to help company boards understand frontier AI cyber threats and improve cyber resilience. The document highlights how advanced reasoning and coding capabilities in AI can be exploited by threat actors to automate cyber attacks. It provides threshold questions and priority actions for directors to oversee across immediate to long-term horizons.",
-  "why_it_matters": "Australian company directors must actively engage management on frontier AI cyber risks using the provided threshold questions and phased priorities to ensure organisational cyber resilience.",
+  "headline": "AICD and ASD issue joint guidance on frontier AI cyber threats for boards",
+  "summary": "The Australian Institute of Company Directors and the Australian Signals Directorate have released joint guidance to help company directors understand frontier AI cyber threats. The document highlights how advanced AI capabilities can be weaponised by threat actors to accelerate attacks and identifies threshold questions and priority actions for boards.",
+  "why_it_matters": "Australian boards must engage with management on frontier AI risks using structured threshold questions and phased priorities to strengthen organisational cyber resilience.",
   "quotes": [
     {
       "text": "The AICD and the Australian Signals Directorate (ASD) have collaborated on practical guidance for boards on understanding frontier AI cyber threats and strengthening cyber resilience.",
@@ -27,15 +27,17 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "regulator-guidance",
     "audiences": [
       "boards",
-      "risk-compliance",
-      "practitioners"
+      "risk-compliance"
     ],
     "au_relevance": 3,
-    "significance": 4,
-    "significance_reason": "Joint federal guidance from the AICD and ASD provides direct, authoritative expectations for Australian company directors governing AI cyber risks.",
+    "significance": 3,
+    "significance_reason": "Directly impacts Australian directors and governance practices by providing authoritative, government-backed guidance on emerging AI cyber risks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,12 +48,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "a24f369e01d8de838cae2b0ac7444bd8e606f9493c0018eb47f4e8fc8c002111",
     "textChars": 942,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:17:23.750Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:56:59.613Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

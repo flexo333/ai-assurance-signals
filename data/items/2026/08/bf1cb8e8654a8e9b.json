@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-04T12:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:16.619Z",
   "status": "summarised",
-  "headline": "NIST and DOE Partner on Genesis Mission for AI-Driven Science and Security",
-  "summary": "NIST and the U.S. Department of Energy have signed an MOU to collaborate on AI-accelerated innovation under the whole-of-government Genesis Mission. The initiative includes two-year sprints focused on advanced manufacturing productivity using autonomous robotics and securing critical infrastructure against cyberthreats. NIST will execute these efforts through public-private partnerships, targeting scalable production and ultra-high-speed cyberthreat detection.",
-  "why_it_matters": "Organisations operating in manufacturing, critical infrastructure, and cybersecurity must align with emerging public-private AI assurance frameworks and deployment strategies designed to accelerate secure AI adoption.",
+  "headline": "NIST and DOE partner on Genesis Mission for AI-driven innovation and security",
+  "summary": "NIST and the U.S. Department of Energy have signed a memorandum of understanding to collaborate on the White House Genesis Mission. The initiative leverages AI-accelerated innovation across fields such as biotechnology, manufacturing, and critical infrastructure protection. NIST will execute two two-year sprints focusing on AI-driven autonomous manufacturing and ultra-high-speed cyberthreat remediation.",
+  "why_it_matters": "Organisations operating in manufacturing and critical infrastructure sectors should monitor NIST's public-private initiatives and two-year sprints, which aim to develop generalizable strategies for deploying autonomous agents and AI-based cybersecurity tools.",
   "quotes": [
     {
       "text": "The U.S. Department of Commerce’s National Institute of Standards and Technology (NIST) and the U.S. Department of Energy (DOE) Office of Science have signed a memorandum of understanding establishing a collaboration to use AI-accelerated innovation to address national science and technology challenges established by the Genesis Mission.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
     "theme": "public-sector",
     "audiences": [
       "risk-compliance",
@@ -34,23 +37,23 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Establishes a bilateral agency partnership and specific public-private focus areas for AI in manufacturing and critical infrastructure, though its direct regulatory impact is limited to US federal scope.",
+    "significance_reason": "Establishes US government-backed AI innovation sprints for manufacturing and critical infrastructure, yielding strategies that may influence international practice.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
-      "6.4"
+      "2.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "df3dc1597049cf36d620559d386b002a333086c00ac0a196a0748d3d86d5b254",
     "textChars": 3556,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:50:28.284Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:56:39.837Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -10,16 +10,16 @@
   "publishedAt": "2026-08-24T17:00:04.000Z",
   "fetchedAt": "2026-11-30T01:41:13.738Z",
   "status": "summarised",
-  "headline": "UK and Ukraine sign AI partnership for military and security tech collaboration",
-  "summary": "The UK and Ukraine have signed a bilateral AI partnership giving British innovators and researchers access to Ukraine's Avengers AI Labs database. The platform collects real-world battlefield data from sensors and cameras to train military AI models. Initial pilot projects include a fibre-optic sensor security system for defence sites and the development of next-generation low-power AI chips for drones and autonomous systems.",
-  "why_it_matters": "Organisations developing national security or dual-use AI applications must navigate bilateral research frameworks and data-sharing agreements that link frontline operational data with domestic startup ecosystems.",
+  "headline": "UK and Ukraine partner for access to Avengers AI Labs battlefield data",
+  "summary": "The UK has signed an AI partnership with Ukraine to gain access to the Avengers AI Labs database, which uses battlefield sensors to train military AI models. The agreement brings together British researchers and startups with Ukrainian operational experience to develop defence technology and dual-use applications. Initial pilot projects include fiber-optic sensor protection systems and next-generation low-power AI chips for autonomous systems.",
+  "why_it_matters": "This bilateral agreement provides British researchers and startups with direct access to real-world operational datasets and pilot projects to accelerate the development of defence AI applications.",
   "quotes": [
     {
-      "text": "The platform provides real world data and insights to train AI models, collected by thousands of daylight cameras and infrared sensors across the battlefield in Ukraine.",
+      "text": "UK set to become the first international partner to access Ukraine’s Avengers AI Labs, allowing the two countries to accelerate the development of AI tools to shape the battlefield",
       "supports": "summary"
     },
     {
-      "text": "This is AI sovereignty in practice: building our own capabilities and turning frontline experience into systems that protect our armed forces overseas and our critical infrastructure at home.",
+      "text": "A goldmine of battlefield data, Avengers AI Labs will give British innovators and researchers unparalleled access to real-world operational insights and the opportunity to ‘plug and play’.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,36 @@
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "UK",
+      "EU"
+    ],
     "theme": "international",
     "audiences": [
-      "boards",
+      "practitioners",
       "risk-compliance",
-      "practitioners"
+      "boards"
     ],
     "au_relevance": 0,
     "significance": 3,
-    "significance_reason": "Establishes a major bilateral government-backed AI development framework integrating battlefield data with domestic commercial startups for defence applications.",
+    "significance_reason": "A significant bilateral state agreement enabling joint access to classified operational battlefield data and military AI systems development between allied nations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
       "4.2",
-      "7.3"
+      "7.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "87e9c8ec60da397afb50cc4e56d567635e7ee695564b49bdc212f91eb512774b",
     "textChars": 5875,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:47:37.801Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:54:40.346Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

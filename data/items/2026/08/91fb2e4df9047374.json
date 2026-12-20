@@ -11,16 +11,16 @@
   "publishedAt": "2026-08-27T00:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:09.956Z",
   "status": "summarised",
-  "headline": "APRA and ASIC release insights from APRA-ASIC Industry Roundtables on Frontier AI",
-  "summary": "APRA and ASIC have published insights from nine industry roundtables held in June and July 2026 involving over 380 financial entities to address frontier AI and cyber risks. The regulators highlighted that financial institutions must transition from risk awareness to actionable implementation, testing governance and operational resilience under compressed timeframes. Participants emphasised that frontier AI raises the cost of weak cyber fundamentals and amplifies concentration risks through shared third-party dependencies.",
-  "why_it_matters": "Financial institutions and regulated entities in Australia must review their cyber fundamentals, governance escalation pathways, and third-party dependencies to ensure they can withstand rapid AI-enabled disruptions in alignment with APRA and ASIC expectations.",
+  "headline": "Insights from APRA and ASIC Frontier AI Industry Roundtables",
+  "summary": "APRA and ASIC published key insights from nine industry roundtables held in June and July 2026, engaging over 380 financial entities to address frontier AI risks. The sessions highlighted that financial institutions must move from awareness to active implementation, testing governance, cyber fundamentals, and operational resilience under compressed timeframes. Regulators emphasised that weak cyber controls, governance bottlenecks, and shared third-party dependencies can severely amplify disruption across the financial system.",
+  "why_it_matters": "Australian financial institutions must urgently move from risk awareness to tested operational readiness, ensuring their governance frameworks, cyber controls, and third-party dependencies can withstand rapid frontier AI threats.",
   "quotes": [
     {
       "text": "The key message from the roundtable participants was that the financial services industry needs to move from awareness of frontier AI risk to action.",
       "supports": "summary"
     },
     {
-      "text": "As set out in APRA's and ASIC’s letters, the regulators expect entities to take action now to lift their resilience and to demonstrate that key decisions, escalation pathways, recovery arrangements, assurance activities and governance processes can operate at the speed required by emerging frontier AI threats.",
+      "text": "Preparedness for what lies ahead will depend on whether entities have built and tested the necessary resilience before disruption occurs, and this will continue to be a heightened focus of APRA and ASIC.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,24 +39,25 @@
     ],
     "au_relevance": 3,
     "significance": 4,
-    "significance_reason": "Joint guidance and extensive cross-industry roundtable findings from APRA and ASIC setting direct operational and governance expectations for the Australian financial sector regarding frontier AI risks.",
+    "significance_reason": "Joint guidance and extensive roundtables conducted by APRA and ASIC covering over 380 regulated financial entities signal direct, mandatory supervisory focus on frontier AI operational and cyber risks in Australia.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "2.2",
-      "4.2",
+      "6.5",
       "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-flash-lite-latest",
-    "promptVersion": 4,
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "01558bab6e876228d4544c0fb039276b3991bb14648304f41bd6dabaa3f8d4ae",
     "textChars": 13457,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:47:08.542Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:53:47.620Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

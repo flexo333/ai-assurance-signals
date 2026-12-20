@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-07T00:00:00.000Z",
   "fetchedAt": "2026-11-30T01:41:13.620Z",
   "status": "summarised",
-  "headline": "Anthropic updates Claude Fable 5 safeguards to reduce false positives",
-  "summary": "Anthropic has updated its safety classifiers for Claude Fable 5 to significantly reduce false positive fallbacks on biology queries. The update cuts biology-related fallbacks by about 85%, improving access for educational, everyday health, and clinical tasks. However, queries involving dual-use areas like virology and molecular design remain restricted while the lab develops trusted access pathways.",
-  "why_it_matters": "Frontier AI labs must continuously balance the reduction of safety false positives for benign users against the risk of misuse in dual-use domains like biology.",
+  "headline": "Anthropic updates Claude Fable 5 biology safeguards to reduce false positives",
+  "summary": "Anthropic has updated safety classifiers for Claude Fable 5 to reduce false positive biology-related fallbacks by about 85 percent. The update allows the model to better assist with everyday health, education, and clinical tasks while maintaining restrictions on dual-use domains such as virology, toxicology, and molecular design. The changes involved rewriting the classifier's constitution and retraining the system based on expert feedback.",
+  "why_it_matters": "Frontier AI developers must balance widening legitimate access to high-capability models with managing dual-use biological risks through refined safety classifiers and expert consultation.",
   "quotes": [
     {
       "text": "In our testing, this update reduced biology-related fallbacks by about 85% across our product surfaces.",
@@ -27,31 +27,33 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Demonstrates technical adjustments to frontier model safety classifiers and dual-use guardrails, relevant to AI safety and alignment practice.",
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Demonstrates practical operational improvements to safety classifiers and dual-use risk management for frontier models.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "4.2",
-      "7.3",
-      "7.4"
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "fe8d9a11c66b589f6dea248b08dfc9653a39584b5102a6f8b3d53b1cf359f1f1",
     "textChars": 7350,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:50:14.854Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:56:21.527Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

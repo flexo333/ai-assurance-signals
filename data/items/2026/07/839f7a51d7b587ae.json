@@ -1,0 +1,65 @@
+{
+  "id": "839f7a51d7b587ae",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-openai-presence",
+  "title": "Introducing OpenAI Presence",
+  "publishedAt": "2026-07-22T05:30:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:12.190Z",
+  "status": "summarised",
+  "headline": "OpenAI Launches Presence for Enterprise AI Agent Deployment and Governance",
+  "summary": "OpenAI has introduced 'Presence', a product designed to help enterprises deploy AI agents for high-value workflows like insurance claims and IT support. The system integrates model reasoning with defined policies, guardrails, and escalation rules to maintain operational control. It includes a feedback loop where production data informs agent updates, which are then tested and approved by human teams before deployment.",
+  "why_it_matters": "For Australian organisations, this product highlights the shift toward 'human-in-the-loop' governance frameworks where AI agents are constrained by explicit, testable policies and automated escalation rules to manage operational risk in production environments.",
+  "quotes": [
+    {
+      "text": "Presence pairs model reasoning with policies, guardrails, and escalation rules that verify accuracy and performance.",
+      "supports": "summary"
+    },
+    {
+      "text": "The company sets the policies: what the agent can do, when it needs approval, and when a person should take over.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Simulations and graders check whether it reached the right outcome, followed policy, used tools correctly, and escalated when appropriate.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "This is a product launch that formalises a specific approach to AI agent governance and operational control, though it does not change legal or regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "40aed4c05c274a8f8266c78be4db34ab9e8b073e60c6159785750ebc39f0d795",
+    "textChars": 5589,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:01:22.328Z",
+    "attempts": 1
+  }
+}

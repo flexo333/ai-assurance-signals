@@ -1,0 +1,60 @@
+{
+  "id": "2c2d85b1161f06a2",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/us-faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-631220",
+  "title": "US FAA officials push for AI to take some air traffic control duties",
+  "publishedAt": "2026-12-20T20:53:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:09.655Z",
+  "status": "summarised",
+  "headline": "US FAA officials push for AI in air traffic control roles",
+  "summary": "The US Federal Aviation Administration is considering expanding artificial intelligence to take over certain duties from human air traffic controllers. An initial tool named SMART was deployed nationwide in November to predict traffic flows, while internal plans discussed moving towards AI directing high-altitude aircraft with human supervisors acting on an exception basis. The initiative has faced congressional pushback and internal controversy regarding the pace of implementation.",
+  "why_it_matters": "High-risk safety deployments in critical infrastructure highlight the acute governance challenge of balancing rapid operational automation with rigorous human oversight and safety assurance.",
+  "quotes": [
+    {
+      "text": "The head of the US Federal Aviation ⁠Administration is ⁠pushing for artificial intelligence to take over some duties performed by human air traffic controllers",
+      "supports": "summary"
+    },
+    {
+      "text": "allow AI to direct aircraft at high altitudes, ‌using human ⁠supervisors only as \"control by exception,\"",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Involves safety-critical high-consequence public sector deployment of AI in aviation control, raising major oversight and risk management questions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "52eb4a6eb51c2263d7218b919fd98c670ae9f5df6e7a7efe5aa2dae4e48c1ba8",
+    "textChars": 1860,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:00:34.712Z",
+    "attempts": 1
+  }
+}

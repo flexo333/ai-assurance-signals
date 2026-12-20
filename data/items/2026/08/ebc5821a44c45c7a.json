@@ -10,9 +10,9 @@
   "publishedAt": "2026-08-06T15:06:15.000Z",
   "fetchedAt": "2026-11-30T01:41:16.533Z",
   "status": "summarised",
-  "headline": "Google DeepMind open-sources WeatherNext AI cyclone forecasting model",
-  "summary": "Google DeepMind has published research detailing WeatherNext, an AI model that achieves state-of-the-art accuracy in predicting tropical cyclone tracks, intensity, and wind structure. The model provides an extra day of predictive lead time, matching a decade of meteorological progress, and has been tested in collaboration with agencies like the US National Hurricane Center. Google DeepMind is now open-sourcing the WeatherNext 2 and WeatherNext Cyclones models and code to support the research and forecasting community.",
-  "why_it_matters": "Open-sourcing advanced frontier models like WeatherNext provides meteorological agencies and researchers with powerful tools for extreme weather preparedness, but organizations deploying such models must assure their reliability against tail-risks.",
+  "headline": "Google DeepMind open-sources WeatherNext models for cyclone forecasting",
+  "summary": "Google DeepMind has published research on its WeatherNext AI model, achieving state-of-the-art accuracy in predicting cyclone tracks, intensity, and wind structure. The model provides forecasters with an extra day of predictive lead time, matching a decade of meteorological progress. The company is now open-sourcing the WeatherNext 2 and WeatherNext Cyclones models, along with code and model weights, to support the research and meteorological communities.",
+  "why_it_matters": "Open-sourcing frontier scientific models enables global researchers and meteorological agencies to access advanced forecasting tools, though organizations deploying open-weights models must independently evaluate safety and performance for local operational use.",
   "quotes": [
     {
       "text": "Today, in a paper published in Nature , we show that our WeatherNext AI model achieved state-of-the-art accuracy in predicting a cyclone's track, intensity, and wind structure.",
@@ -23,16 +23,13 @@
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-08-06",
-      "what": "Publication of the WeatherNext paper in Nature and announcement of open-sourcing.",
-      "quote": "August 6, 2026 Science WeatherNext team WeatherNext enables accurate cyclone forecasts that can give an extra day of warning. Now we are open sourcing the model."
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -40,7 +37,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Releases open-source frontier weather AI models with operational use cases, though without binding regulatory or governance requirements.",
+    "significance_reason": "Represents a notable advance in scientific AI modeling and open-source release by a major lab, though it lacks direct regulatory or compliance obligations.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -50,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "b3f41156b1982d6a0cb23cc7ddee7d370fb789e0cca1e340ebfb9516dbb91287",
     "textChars": 8764,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-30T01:50:19.016Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:56:26.335Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

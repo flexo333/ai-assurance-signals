@@ -1,0 +1,59 @@
+{
+  "id": "ca90723f1a0b4714",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/policy/economy/cybersecurity-threats-to-hit-productivity-inflation-20261221-p61nrv",
+  "title": "Cybersecurity threats to hit productivity, inflation",
+  "publishedAt": "2026-12-20T13:01:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:08.788Z",
+  "status": "summarised",
+  "headline": "Cybersecurity threats emerge as barrier to AI adoption",
+  "summary": "Increased technology defence spending could reduce short-term business efficiency. Security risks are acting as a barrier to the broader adoption of artificial intelligence.",
+  "why_it_matters": "Organisations must navigate rising cybersecurity and defence costs when planning the secure deployment and governance of artificial intelligence systems.",
+  "quotes": [
+    {
+      "text": "Technology defence spending could drag down business efficiency in the short term as security risks emerge as a barrier to artificial intelligence adoption.",
+      "supports": "summary"
+    },
+    {
+      "text": "Technology defence spending could drag down business efficiency in the short term as security risks emerge as a barrier to artificial intelligence adoption.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 1,
+    "significance_reason": "Brief media standfirst noting general macroeconomic and security hurdles to AI adoption without specific regulatory or operational details.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "83b765699793df67fe915f95c312be9fae86781e54e23a8c99cb8ee4afe7898e",
+    "textChars": 156,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-20T23:00:52.635Z",
+    "attempts": 1
+  }
+}

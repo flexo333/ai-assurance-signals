@@ -1,0 +1,61 @@
+{
+  "id": "0c686ccf4d2fb059",
+  "sourceId": "legislation",
+  "sourceName": "Federal Register of Legislation",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://legislation.gov.au/F2026L01223",
+  "title": "ASIC Market Integrity Rules (Securities Markets) Amendment Instrument 2026/574",
+  "publishedAt": "2026-09-17T04:54:38.034Z",
+  "fetchedAt": "2026-12-20T22:52:08.789Z",
+  "status": "summarised",
+  "headline": "ASIC amends market integrity rules for algorithmic and AI trading",
+  "summary": "The Australian Securities and Investments Commission has issued an amendment instrument to modernise market integrity rules for securities and futures markets, introducing new algorithmic trading control obligations and governance requirements. The changes align rules with international regulatory regimes and address emerging risks from artificial intelligence and machine learning in trading systems.",
+  "why_it_matters": "Australian market participants must update their algorithmic governance, testing, and monitoring arrangements to comply with new regulatory controls addressing artificial intelligence and machine learning risks.",
+  "quotes": [
+    {
+      "text": "The Amendment Instrument primarily makes amendments to Parts 2.5, 4.1, 5.5, 5.6 and 5.7 of the Securities Rules to: introduce new algorithmic trading control obligations and governance requirements (including for the development, approval, testing, deployment and monitoring of trading algorithms);",
+      "supports": "summary"
+    },
+    {
+      "text": "The purpose of the Amendment Instrument is to modernise the Securities Rules to address the potential technological risks and systemic vulnerability from the use of algorithms, AI or ML and to align with international regulatory standards and approaches.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "This is a binding regulatory instrument by ASIC updating market integrity rules across Australian securities and futures markets to explicitly govern algorithmic, machine learning, and AI trading risks for 58 market participants.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e21a4b934f7b6e7bf07bae748cfc00efd5f97f14d053935982e6aae446911fa4",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "legislation-epub",
+    "analysedAt": "2026-12-20T23:01:02.572Z",
+    "attempts": 2
+  }
+}

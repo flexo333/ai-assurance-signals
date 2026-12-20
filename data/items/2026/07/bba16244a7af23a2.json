@@ -10,9 +10,9 @@
   "publishedAt": "2026-07-28T13:21:37.000Z",
   "fetchedAt": "2026-12-01T09:08:56.061Z",
   "status": "summarised",
-  "headline": "Google DeepMind Announces Gemini Robotics 2 with New Safety Framework",
-  "summary": "Google DeepMind has introduced Gemini Robotics 2, an intelligence layer featuring whole-body control, dexterity, and multi-robot collaboration. The release includes three models: a vision-language-action model, an embodied reasoning model, and an on-device model. Alongside the release, DeepMind introduced ASIMOV-Agentic, a new benchmark for agentic safety orchestration and uncertainty resolution.",
-  "why_it_matters": "Organisations deploying physical AI systems must establish robust safety frameworks and benchmarks, such as agentic safety orchestration, to manage real-world uncertainty and human proximity risks.",
+  "headline": "Google DeepMind Releases Gemini Robotics 2 with Safety Frameworks",
+  "summary": "Google DeepMind has introduced Gemini Robotics 2, a suite of vision-language-action and embodied reasoning models designed to provide whole-body intelligence and collaboration capabilities to robots. The release includes the ASIMOV-Agentic benchmark to measure agentic safety orchestration, uncertainty resolution, and human proximity safety constraints. The models are rolling out across Google AI Studio, private preview, and early-access partner programmes.",
+  "why_it_matters": "Organisations deploying physical AI systems must implement robust safety orchestration and human proximity controls to manage operational risks in collaborative environments.",
   "quotes": [
     {
       "text": "Today, we are introducing Gemini Robotics 2 - the intelligence layer powering the next generation of truly adaptable robots.",
@@ -27,6 +27,9 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "risk-compliance",
@@ -34,23 +37,24 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Introduces new frontier robotics models combined with an agentic safety benchmark and technical safety report.",
+    "significance_reason": "Introduces new frontier embodied AI models alongside safety benchmarks like ASIMOV-Agentic for physical AI deployment.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
-      "7.3"
+      "7.3",
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "bdf10c6e6e5e49df6837346a49823cb40eace50e2430418b962e9db2f6218fc3",
     "textChars": 12326,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:17:56.058Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:57:36.499Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

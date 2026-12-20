@@ -11,23 +11,26 @@
   "publishedAt": "2026-07-13T14:08:06.000Z",
   "fetchedAt": "2026-12-05T02:07:52.110Z",
   "status": "summarised",
-  "headline": "NAB runs bank-wide Data & AI literacy program focusing on safe and responsible use",
-  "summary": "NAB is hosting its fourth annual Data & AI month in August, offering 40 hours of learning across 19 working days for its employees. The programme covers ethical data practices, real-time customer personalization, and safe and responsible tool usage. Over 38,000 employees are invited to participate in sessions delivered alongside platform partners like Databricks, AWS, and Microsoft.",
-  "why_it_matters": "Financial institutions scaling internal AI literacy programmes must integrate safe and responsible tool usage alongside technical upskilling for thousands of employees.",
+  "headline": "NAB launches bank-wide Data and AI literacy program for 38,000 employees",
+  "summary": "National Australia Bank is hosting its fourth annual Data and AI month, delivering 40 hours of learning across 19 working days for its more than 38,000 employees. The program focuses on building workforce AI capabilities, ethical data practices, and safe deployment of tools to improve customer experiences. It also incorporates ongoing support structures such as internal Data and AI Guilds.",
+  "why_it_matters": "Financial institutions must scale workforce AI literacy and ethical data practices alongside technical deployments to ensure safe and responsible use across operations.",
   "quotes": [
     {
       "text": "This August, 40 hours of learning will be delivered across 19 working days, with sessions exploring how different tools can improve customer experiences, while being used safely and responsibly.",
       "supports": "summary"
     },
     {
-      "text": "“History shows us the pattern: from printing presses to electrification to the dot-com boom, every major leap has created new skills and roles.",
+      "text": "“Providing opportunities to learn are vital to helping drive creativity and innovation.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "business",
+    "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -35,8 +38,8 @@
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 1,
-    "significance_reason": "Internal corporate training initiative by an Australian bank, lacking new regulatory mandates or strict deployment specifics.",
+    "significance": 2,
+    "significance_reason": "Highlights internal capability building and training initiatives within a major Australian bank, though it does not establish new regulatory or risk frameworks.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [],
@@ -44,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "5e9b3c3b4bc962d318f83736f4ea5cbbe0636bcf1e21071efa6acd0911d9bb19",
     "textChars": 3429,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-05T02:15:21.041Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T23:00:06.805Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

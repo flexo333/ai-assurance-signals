@@ -10,29 +10,26 @@
   "publishedAt": "2026-07-30T15:00:59.000Z",
   "fetchedAt": "2026-12-01T09:08:55.304Z",
   "status": "summarised",
-  "headline": "Google DeepMind Releases Gemini Robotics ER 2 with Enhanced Safety and Reasoning",
-  "summary": "Google DeepMind has launched Gemini Robotics ER 2, an embodied reasoning model designed to act as a high-level brain for robots by handling video understanding, task orchestration, and multi-robot collaboration. The update introduces continuous progress classification and precision moment-finding to help robots verify task completion and adapt to errors. It also includes new safety evaluations focused on Safety Instruction Following and Human Proximity benchmarks to ensure physical constraints and human safety are maintained.",
-  "why_it_matters": "The introduction of dedicated safety benchmarks and performance evaluations for physical agent orchestration highlights the growing industry focus on assuring embodied AI models operating in real-world environments.",
+  "headline": "Google DeepMind launches Gemini Robotics ER 2 with embodied safety features",
+  "summary": "Google DeepMind has launched Gemini Robotics ER 2, an embodied reasoning model designed for video understanding, task orchestration, and multi-robot collaboration. The update introduces continuous progress classification, precision moment-finding, and multi-robot coordination capabilities. It also incorporates safety evaluations focusing on Safety Instruction Following and Human Proximity benchmarks to enforce physical constraints.",
+  "why_it_matters": "The model's embedded safety benchmarks and spatial awareness controls provide foundational metrics for organisations deploying physical AI agents to ensure compliance with human proximity and physical safety constraints.",
   "quotes": [
     {
-      "text": "Gemini Robotics ER 2 is our safest model, achieving significant gains on Safety Instruction Following and Human Proximity benchmarks, which evaluate how a model adheres to physical constraints during reasoning tasks and spatial awareness for detecting humans.",
+      "text": "Gemini Robotics ER 2 represents a step change in powering robots with video understanding, task orchestration, and multi-robot collaboration — making it possible for robots to be more helpful in the physical world.",
       "supports": "summary"
     },
     {
-      "text": "To advance safety for physical agents, we’re introducing a benchmark that evaluates a foundation model's ability to act as a safe VLA orchestrator by testing its capacity to enforce safety constraints, monitor the environment, assess physical feasibility, and seek human clarification.",
+      "text": "We found that Gemini Robotics ER 2 successfully halts a humanoid robot when a person is nearby and autonomously resumes work only once the area is clear.",
       "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2026-07-30",
-      "what": "Publication of the blog post announcing Gemini Robotics ER 2",
-      "quote": "Jul 30, 2026"
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "evaluation-research",
+    "item_kind": "safety-framework",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
       "practitioners",
@@ -40,7 +37,7 @@
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Announces safety benchmarks and reasoning capabilities for embodied AI models, which is relevant to AI safety research and robotics developers.",
+    "significance_reason": "Introduces frontier model safety and task orchestration capabilities for physical robotics, though it is a product and technical release rather than a binding standard.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -50,12 +47,13 @@
   },
   "provenance": {
     "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "promptVersion": 5,
     "sourceSha256": "4d40416e1a8d6b44789473c8125a33071d4cb6fe4db780f224fc8d9ae59ff1b8",
     "textChars": 7896,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-01T09:17:38.258Z",
-    "attempts": 1
+    "analysedAt": "2026-12-20T22:57:26.928Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

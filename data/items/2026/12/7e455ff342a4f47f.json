@@ -1,0 +1,60 @@
+{
+  "id": "7e455ff342a4f47f",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
+  "title": "‘Dumping carcasses of raw meat onto our table’: what happened to mathematics in 2026",
+  "publishedAt": "2026-12-20T19:08:52.000Z",
+  "fetchedAt": "2026-12-20T22:52:09.187Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Demonstrates frontier AI models achieving autonomous breakthroughs in advanced mathematics and uncovering vulnerabilities in core cryptographic standards, impacting global cybersecurity preparedness including Australian targets.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f45ed6de03b21bde421d6fa93abb7ab2f03db6b78ca02531b37b1438509e172d",
+    "textChars": 8104,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:00:41.281Z",
+    "attempts": 2
+  }
+}

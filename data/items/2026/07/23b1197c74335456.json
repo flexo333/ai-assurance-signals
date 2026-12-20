@@ -1,0 +1,62 @@
+{
+  "id": "23b1197c74335456",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/advancing-ai-safety-through-state-and-federal-action",
+  "title": "The US is advancing AI safety through state and federal action",
+  "publishedAt": "2026-07-15T12:00:00.000Z",
+  "fetchedAt": "2026-12-20T22:52:16.151Z",
+  "status": "summarised",
+  "headline": "OpenAI advocates for national AI safety framework via state-level alignment",
+  "summary": "OpenAI argues that US states should align their frontier AI safety legislation to create a de facto national standard, which would then inform a broader federal and international framework. The company identifies core elements for this governance approach, including documented risk assessments, incident reporting, and independent audits. It also calls for the federal government to lead technical testing and evaluation of the most advanced AI systems to address national security concerns.",
+  "why_it_matters": "The push for a 'reverse federalism' approach suggests that organisations should prepare for a potential convergence of state-level AI safety requirements into a unified national standard, which may eventually influence international AI governance expectations.",
+  "quotes": [
+    {
+      "text": "Broadly speaking, those elements are: A documented safety framework with risk assessments for frontier models and public disclosure of those assessments and their results. Reporting of serious safety incidents. Governance and accountability through independent, objective audits.",
+      "supports": "summary"
+    },
+    {
+      "text": "Without that discipline, we risk policy creep and a patchwork of state laws that are difficult for regulators to enforce, confusing for consumers to navigate, and divert developer resources",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Outlines a major developer's strategy for influencing US national and international AI safety standards, which will likely shape global compliance expectations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f0bf26fbeca7a633a71f4d34b442c0a06a81c515d2d8e43c8fe863bbc4c1f361",
+    "textChars": 9709,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-20T23:02:13.037Z",
+    "attempts": 1
+  }
+}
