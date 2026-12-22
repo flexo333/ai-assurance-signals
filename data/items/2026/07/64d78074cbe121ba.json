@@ -10,9 +10,9 @@
   "publishedAt": "2026-07-09T00:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:49.565Z",
   "status": "summarised",
-  "headline": "NSW Government Cyber Security Strategy addresses AI risks",
-  "summary": "Digital NSW published the 2026–2028 NSW Government Cyber Security Strategy, noting that the rise of artificial intelligence is increasing risks to government systems, essential services, and community trust. The strategy focuses on three goals: a connected, a protected, and a trusted NSW.",
-  "why_it_matters": "Organisations operating within the NSW public sector must align their digital and AI deployments with the strategy's core goals of security, privacy, and coordinated defense against AI-driven threats.",
+  "headline": "NSW Government releases 2026–2028 Cyber Security Strategy",
+  "summary": "The NSW Government has published its 2026–2028 Cyber Security Strategy to address evolving digital threats. The strategy identifies the rise of artificial intelligence as a key factor increasing risks to government systems, essential services, and community trust. It aims to build a connected, protected, and trusted NSW through secure digital systems and coordinated cyber capabilities.",
+  "why_it_matters": "The strategy signals that NSW government agencies must integrate AI-specific risk management into their broader cyber security and digital service delivery frameworks to maintain public trust.",
   "quotes": [
     {
       "text": "The rise of artificial intelligence, phishing, social engineering and cybercrime-as-a-service is increasing risks to government systems, essential services and community trust.",
@@ -26,13 +26,16 @@
   "dates_mentioned": [
     {
       "date": "2026-07-09",
-      "what": "Publication Date",
+      "what": "Publication date of the strategy",
       "quote": "Publication Date: 09 July 2026"
     }
   ],
   "classification": {
     "item_kind": "government-policy",
     "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "public-sector",
     "audiences": [
       "boards",
@@ -41,22 +44,24 @@
     ],
     "au_relevance": 3,
     "significance": 3,
-    "significance_reason": "It sets foundational state government cybersecurity and AI-related risk expectations across New South Wales public systems.",
+    "significance_reason": "Sets the strategic cyber security direction for the NSW government, explicitly incorporating AI-related risks into public sector digital service delivery.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2"
+      "2.2",
+      "4.2"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "6fca6e443378e060406ee33a6bcf9d024d9946371c125d09c24707695a354a9e",
     "textChars": 1042,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:38:32.380Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:55:37.170Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

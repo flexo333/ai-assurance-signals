@@ -1,0 +1,60 @@
+{
+  "id": "36abcb2e27cffa71",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/piloting-a-speed-limit",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:15.585Z",
+  "status": "summarised",
+  "headline": "Anthropic pilots 14-day waiting period for frontier AI model capabilities research",
+  "summary": "Anthropic implemented a 14-day waiting period for its new 'Model 8' to restrict its use in capabilities research while allowing it for safety work. The pilot aimed to slow recursive self-improvement and provide time for human oversight of new models. The lab successfully reduced capabilities-related usage of the model by approximately 98% compared to its predecessor.",
+  "why_it_matters": "This pilot provides a practical framework for AI labs and policymakers to implement 'speed limits' on AI development, demonstrating how to balance safety oversight with the need to continue critical alignment and security research.",
+  "quotes": [
+    {
+      "text": "As a pilot, we would adopt a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research.",
+      "supports": "summary"
+    },
+    {
+      "text": "It reinforced our cautious optimism that legislation requiring such delays could be workable and effective.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Demonstrates a concrete operational mechanism for managing recursive self-improvement risks that could inform future regulatory standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "7ef374b6eaca5e4887574f99e7981269afb7c2879af2d545ce8645828d45270d",
+    "textChars": 13786,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:04:16.370Z",
+    "attempts": 1
+  }
+}

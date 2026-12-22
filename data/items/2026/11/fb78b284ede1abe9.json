@@ -9,15 +9,51 @@
   "title": "VAST Data Receives IMDA Accreditation to Scale AI Adoption",
   "publishedAt": "2026-11-19T23:42:59.451Z",
   "fetchedAt": "2026-11-25T08:18:14.760Z",
-  "status": "irrelevant",
+  "status": "summarised",
+  "headline": "VAST Data Receives IMDA Accreditation for AI Infrastructure in Singapore",
+  "summary": "Singapore’s Infocomm Media Development Authority (IMDA) has accredited VAST Data following a rigorous assessment of its technical, financial, and operational capabilities. The accreditation qualifies the company as a provider for government and large enterprise AI projects. VAST Data is currently supporting AI workloads for public safety and high-performance video analytics in the region.",
+  "why_it_matters": "The accreditation highlights the importance of rigorous third-party assessment of AI infrastructure providers to ensure they meet the governance and operational standards required for national-scale AI deployments.",
+  "quotes": [
+    {
+      "text": "VAST’s accreditation follows a rigorous assessment of its technical, financial, and operational capabilities, and recognises its ability to deliver trusted technology solutions.",
+      "supports": "summary"
+    },
+    {
+      "text": "And each of those missions needs a data layer that can move at the speed of AI without compromising on governance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "SG"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The item details a vendor accreditation process for AI infrastructure, which serves as a model for how governments evaluate the reliability and governance of AI technology partners.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
-    "model": "models/gemini-3.6-flash",
-    "promptVersion": 1,
-    "sourceSha256": "2940cc5ff6441c502ad27b2af6b9fb0da587547e509e1df2920884815624eb2d",
-    "textChars": 2847,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "30263b9a63c74c1c4f3e5dc36ac64ab2e37430a7f3ed08fe4c0fe30baecfcab5",
+    "textChars": 2750,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:26:45.954Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:58:32.465Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

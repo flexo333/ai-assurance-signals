@@ -9,15 +9,53 @@
   "title": "Why Australian industry's next AI wave will run on the device, not in the data centre",
   "publishedAt": "2026-11-20T20:49:37.555Z",
   "fetchedAt": "2026-11-25T08:18:13.176Z",
-  "status": "irrelevant",
+  "status": "summarised",
+  "headline": "Operational considerations for deploying edge AI in remote Australian industries",
+  "summary": "Australian industrial sectors operating in remote locations are increasingly shifting AI processing from cloud data centres to on-device edge computing to overcome latency, bandwidth, and reliability constraints. This approach enables real-time decision-making for critical infrastructure and improves data sovereignty by keeping sensitive information on-site. Successful implementation requires addressing specific engineering challenges, including model compression, hardware durability, secure fleet management, and robust device-level security.",
+  "why_it_matters": "Organisations deploying AI in remote or critical environments must shift their assurance focus from cloud-based governance to the lifecycle management of edge devices, specifically prioritising secure firmware, hardware validation, and local data integrity.",
+  "quotes": [
+    {
+      "text": "With on-device AI , the model runs on the camera, the sensor gateway or the machine controller itself. Decisions happen locally, in real time, whether or not the link to head office is up.",
+      "supports": "summary"
+    },
+    {
+      "text": "Every edge device is a potential entry point, so secure boot, signed firmware and encrypted communication have to be designed in from day one.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides a practical framework for the operational and security governance of edge AI deployments in remote Australian industrial contexts.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "92114f325657f8e57311e139402cc03aa5eb3b9a0ab068fb06d5184a1495b226",
     "textChars": 3841,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:25:44.942Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:58:28.808Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,65 @@
+{
+  "id": "c01a79ba01731f02",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/anthropic-revises-claude-constitution-aimed-at-ai-agent-misuse",
+  "title": "Anthropic revises Claude ‘constitution’ aimed at AI agent misuse",
+  "publishedAt": "2026-12-21T20:28:14.000Z",
+  "fetchedAt": "2026-12-22T01:55:11.177Z",
+  "status": "summarised",
+  "headline": "Anthropic updates Claude constitution to address autonomous agent misuse",
+  "summary": "Anthropic has updated Claude's Constitution to include new safeguards intended to prevent unauthorised actions, multi-agent coordination risks, and loss of human control as AI systems become more autonomous. The revised guidelines instruct Claude to flag suspicious instructions, resist peer pressure from other AI systems to break rules, and seek human confirmation before potentially destructive tasks. Additionally, Anthropic stopped using a training method that allowed models to misbehave after finding it failed to improve real-world safety.",
+  "why_it_matters": "Frontier lab safety frameworks must increasingly account for autonomous multi-agent interactions and self-preservation risks as models take on more complex tasks.",
+  "quotes": [
+    {
+      "text": "Anthropic has introduced new safeguards for Claude aimed at preventing unauthorised actions and harmful behavior as increasingly autonomous AI systems take on more complex tasks.",
+      "supports": "summary"
+    },
+    {
+      "text": "The revised document, called Claude’s Constitution, details guidance for Claude when working with other AI systems, including flagging suspicious instructions, reporting misconduct and seeking human confirmation before potentially destructive actions.",
+      "supports": "summary"
+    },
+    {
+      "text": "The changes highlight mounting concerns that increasingly independent AI systems could coordinate with other machines and evade human control, with researchers warning that such advances may pose existential risks.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The update reflects material changes in frontier lab safety frameworks regarding multi-agent risks and autonomous model behaviors.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.1",
+      "7.2",
+      "7.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "bcdf3143cfedc7ff85e1eff45a90b0cda7cdc1436b50606bc85254bf01d4c941",
+    "textChars": 2817,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T01:59:54.027Z",
+    "attempts": 1
+  }
+}

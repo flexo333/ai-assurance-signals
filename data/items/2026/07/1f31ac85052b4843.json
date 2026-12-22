@@ -10,49 +10,49 @@
   "publishedAt": "2026-07-03T00:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:49.565Z",
   "status": "summarised",
-  "headline": "NSW Government Chatbot Prompt Essentials and AI Assurance Reminder",
-  "summary": "Digital NSW published guidance on crafting effective chatbot prompts for government work alongside a reminder that NSW Government projects using AI must adhere to the NSW AI Assurance Framework. The resource introduces practical prompting techniques for public sector staff while noting it does not cover advanced prompt engineering.",
-  "why_it_matters": "NSW public sector practitioners must ensure any AI projects or chatbot deployments comply with the mandatory NSW AI Assurance Framework.",
+  "headline": "NSW Government guidance on chatbot prompting and AI assurance",
+  "summary": "The NSW Government provides instructional material on crafting effective prompts for generative AI chatbots to assist public sector employees. The resource explicitly mandates that any NSW Government project utilising AI tools must comply with the existing NSW AI Assurance Framework. It clarifies that this specific module focuses on basic interaction rather than advanced prompt engineering techniques.",
+  "why_it_matters": "Public sector organisations must ensure that staff training on AI tools remains strictly aligned with established institutional safety and assurance frameworks to maintain compliance during AI adoption.",
   "quotes": [
     {
-      "text": "NSW Government projects that use AI tools in their development must adhere to the NSW AI Assurance Framework .",
-      "supports": "why_it_matters"
+      "text": "NSW Government projects that use AI tools in their development must adhere to the NSW AI Assurance Framework",
+      "supports": "summary"
     },
     {
-      "text": "In this resource, you’ll learn how to unlock the full potential of Generative Artificial Intelligence (AI) chatbots like ChatGPT, Bard, and Bing with expert prompt techniques.",
-      "supports": "summary"
+      "text": "Before you complete the activities in this learning module, ensure you familiarise yourself with the pillars of NSW Government's approach to Artificial Intelligence",
+      "supports": "why_it_matters"
     }
   ],
-  "dates_mentioned": [
-    {
-      "date": "2023-10-30",
-      "what": "Publication date of the article",
-      "quote": "This content was published on 30 October 2023 and may not reflect current AI tools and prompting practices."
-    }
-  ],
+  "dates_mentioned": [],
   "classification": {
-    "item_kind": "government-policy",
+    "item_kind": "regulator-guidance",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
     "audiences": [
       "practitioners"
     ],
     "au_relevance": 3,
-    "significance": 1,
-    "significance_reason": "It is an introductory prompt guide for public sector staff that reiterates existing compliance obligations under the NSW AI Assurance Framework without introducing new mandates.",
+    "significance": 2,
+    "significance_reason": "Reinforces the mandatory application of the NSW AI Assurance Framework for government projects.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
+    "risks": [
+      "6.5"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "29b01c179b4b8f92ca3762e652562f43f1662ced702a91fd98b7e217c9233a99",
     "textChars": 1307,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:38:59.970Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:57:50.968Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

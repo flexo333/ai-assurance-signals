@@ -1,0 +1,60 @@
+{
+  "id": "c9b1934883d7e79c",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/thought-for-the-week-what-comes-next-six-questions-every-ceo-should-be-asking-in-response-to-ai-assisted-cyberattacks",
+  "title": "Thought for the week: What comes next? Six questions every CEO should be asking in response to AI-assisted cyberattacks",
+  "publishedAt": "2026-12-21T16:20:33.163Z",
+  "fetchedAt": "2026-12-22T01:55:10.757Z",
+  "status": "summarised",
+  "headline": "CEO considerations for responding to AI-assisted cyberattacks",
+  "summary": "The rise of AI-assisted cyberattacks, such as those using the multiagent ARTEX framework, is increasing the speed and scale of threats against enterprise IT environments. Organizations are facing challenges in securing legacy systems, cloud platforms, and third-party partnerships against these automated attacks. The article outlines six strategic questions for senior leaders to address, focusing on incident response, supply chain resilience, communication protocols, and data governance.",
+  "why_it_matters": "Boards and executives must shift from reactive security postures to proactive governance, including evaluating the risks of delegating defensive actions to AI agents and hardening data governance to mitigate the impact of machine-speed cyber threats.",
+  "quotes": [
+    {
+      "text": "ARTEX moves at machine speed to coordinate AI agents to plan and execute attacks against companies, linking chains of agentic AI activities across vulnerability identification, exploitation, privilege escalation, lateral movement, data exfiltration and other tasks.",
+      "supports": "summary"
+    },
+    {
+      "text": "Another key dimension, likely to grow increasingly important, is whether or how to confer authority on defensive AI agents to take actions, such as blocking activities, with appropriate guardrails, even if those actions potentially cause business disruption or raise legal considerations on automated decision-making.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides strategic guidance for leadership on managing the governance and operational risks posed by AI-enabled cyber threats.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4db24e4dca38a856917846055482e6cc8da290b1843eb9a91400821ef7204153",
+    "textChars": 8609,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:00:31.519Z",
+    "attempts": 1
+  }
+}

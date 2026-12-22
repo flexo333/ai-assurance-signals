@@ -1,0 +1,59 @@
+{
+  "id": "09b2fb3437fd170e",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/tenable-named-a-visionary-leader-in-frost-radar-for-exposure-assessment-and-prioritisation-2026",
+  "title": "Tenable Named a Visionary Leader in Frost Radar™ for Exposure Assessment & Prioritisation, 2026",
+  "publishedAt": "2026-12-21T23:05:32.158Z",
+  "fetchedAt": "2026-12-22T01:55:10.285Z",
+  "status": "summarised",
+  "headline": "Tenable expands exposure management platform with new AI risk and governance features",
+  "summary": "Tenable has introduced new capabilities to its exposure management platform, including agentic investigation and remediation tools, and features for AI usage governance. The platform now includes specific modules for AI exposure discovery and safety reviews of AI components. These updates aim to help security teams identify and mitigate risks across enterprise AI deployments.",
+  "why_it_matters": "Organisations deploying AI must implement robust exposure management and safety reviews to address the increased speed and scale of cyber risks associated with AI systems.",
+  "quotes": [
+    {
+      "text": "Tenable One AI Exposure - unifies AI protection, discovery and usage governance across the enterprise, including SaaS platforms, cloud services, APIs and agents.",
+      "supports": "summary"
+    },
+    {
+      "text": "AI is fundamentally changing the speed and scale of cyber risk, and security teams can no longer afford to be reactive",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The item describes vendor product updates for AI risk management and governance, which are relevant to security practitioners but do not constitute a regulatory or policy change.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "bf6d60ab7f18b7a9d34823660aaa5012fde4b768cf3f1acee734f280f107301a",
+    "textChars": 3984,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T01:59:33.726Z",
+    "attempts": 1
+  }
+}

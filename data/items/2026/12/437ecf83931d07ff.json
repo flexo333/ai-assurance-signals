@@ -1,0 +1,65 @@
+{
+  "id": "437ecf83931d07ff",
+  "sourceId": "legislation",
+  "sourceName": "Federal Register of Legislation",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://legislation.gov.au/F2026L01772",
+  "title": "Competition and Consumer (Scams Prevention Framework—SPF Codes) Instrument 2026",
+  "publishedAt": "2026-12-21T00:45:07.496Z",
+  "fetchedAt": "2026-12-22T01:55:14.416Z",
+  "status": "summarised",
+  "headline": "New Scams Prevention Framework Codes for Banking, Telco and Digital Platforms",
+  "summary": "The Competition and Consumer (Scams Prevention Framework—SPF Codes) Instrument 2026 establishes mandatory, enforceable obligations for the banking, telecommunications, and digital platforms sectors. These codes set common standards for governance, prevention, detection, and disruption of scams to protect consumers. The framework allows for sector-specific provisions and will be enforced by designated sector regulators in coordination with the ACCC.",
+  "why_it_matters": "Regulated entities in these sectors must now align their AI-driven scam detection and disruption systems with these mandatory standards to ensure compliance and avoid civil penalties.",
+  "quotes": [
+    {
+      "text": "The Codes establish mandatory and enforceable obligations for regulated entities in these sectors.",
+      "supports": "summary"
+    },
+    {
+      "text": "This means that compliance with these code obligations is the primary factor when considering whether a regulated entity has taken reasonable steps for the purposes of the corresponding obligations under SPF principles of Prevent, Detect and Disrupt",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2027-03-31",
+      "what": "Commencement of the Instrument",
+      "quote": "The Instrument commences on the later of 31 March 2027 and the day after the Instrument is registered on the Federal Register of Legislation."
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 5,
+    "significance_reason": "This is a major legislative instrument imposing mandatory, enforceable obligations on critical sectors, including banking, regarding scam prevention and detection systems.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "c969ffd9231e10042ca9965406124a0ecdc1abf5d7b5bc5f370e923169bfbd7d",
+    "textChars": 19995,
+    "textSource": "article",
+    "extractMethod": "legislation-epub",
+    "analysedAt": "2026-12-22T02:03:43.998Z",
+    "attempts": 1
+  }
+}

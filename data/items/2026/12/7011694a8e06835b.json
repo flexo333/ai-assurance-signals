@@ -1,0 +1,60 @@
+{
+  "id": "7011694a8e06835b",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/smartsheet-launches-plugins-that-bring-the-full-marketing-lifecycle-and-approved-assets-into-chatgpt-for-marketing",
+  "title": "Smartsheet Launches Plugins That Bring the Full Marketing Lifecycle and Approved Assets into ChatGPT for Marketing",
+  "publishedAt": "2026-12-21T02:15:50.646Z",
+  "fetchedAt": "2026-12-22T01:55:14.386Z",
+  "status": "summarised",
+  "headline": "Smartsheet launches ChatGPT plugins integrating live work plans and brand assets",
+  "summary": "Smartsheet has released two plugins for OpenAI's ChatGPT for Marketing, connecting AI tools to live work plans and approved brand asset libraries via Model Context Protocol servers. The integration aims to prevent off-brand content creation and execution drift by allowing marketers to query schedules, update tasks, and access verified digital assets directly within chat interfaces. The plugins respect existing user permissions and are available to enterprise customers in Australia, the US, and the EU.",
+  "why_it_matters": "Connecting enterprise AI tools directly to governed data sources and live project plans helps Australian organisations reduce compliance risks and maintain brand control when deploying generative AI in marketing operations.",
+  "quotes": [
+    {
+      "text": "Smartsheet , the AI-powered enterprise work management platform, today announced two plugins for OpenAI's new ChatGPT for Marketing, connecting marketers using ChatGPT to their live plans and approved brand assets so teams can plan, create and stay on brand without leaving the conversation.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Smartsheet plugin is available in the ChatGPT plugin directory for Smartsheet Business and Enterprise customers in the U.S., EU and Australia.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "EU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "A vendor product launch introducing governance and permission controls for generative AI marketing workflows, but lacking novel regulatory or standard-setting impact.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c153f04470c8387c79d00c76d695f0edf5ae9b2a1a5a4ecb86af30baa0f9bf2f",
+    "textChars": 5808,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:02:53.571Z",
+    "attempts": 1
+  }
+}

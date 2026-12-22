@@ -1,0 +1,61 @@
+{
+  "id": "521cb8f5727237af",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/deutsche-telekom",
+  "title": "How Deutsche Telekom is rewiring telecommunications with AI",
+  "publishedAt": "2026-07-10T07:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:19.300Z",
+  "status": "summarised",
+  "headline": "Deutsche Telekom's AI-native transformation strategy and operational deployment",
+  "summary": "Deutsche Telekom is implementing a company-wide strategy to transition into an AI-native telecommunications provider by redesigning core workflows rather than simply deploying new tools. The initiative integrates AI into customer service, network operations, and voice communications, including real-time translation and automated call assistance. The company reports over 50,000 monthly active users of AI tools and a 546% increase in tool usage since early 2026.",
+  "why_it_matters": "The case study provides a practical framework for large-scale organisations to manage AI transformation by prioritising workflow redesign, leadership accountability, and data security to maintain customer trust.",
+  "quotes": [
+    {
+      "text": "The company set an ambitious goal: to be among the world's first AI-native telco. Rather than treating AI as another software rollout, the leadership team viewed it as a fundamental transformation of how decisions are made",
+      "supports": "summary"
+    },
+    {
+      "text": "Always keep data protection, sovereignty, and security in mind to maintain customer trust.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "US"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a detailed operational model for large-scale AI integration in a critical infrastructure sector, emphasising governance and workflow redesign.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f12732ff06421cef402a24b7ef605861753d0d235d72bb705d73a3a9be5fca5a",
+    "textChars": 5649,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:05:14.420Z",
+    "attempts": 1
+  }
+}

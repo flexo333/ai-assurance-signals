@@ -1,0 +1,61 @@
+{
+  "id": "658ed01c8150cffe",
+  "sourceId": "gradient",
+  "sourceName": "Gradient Institute",
+  "authority": "research",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://gradientinstitute.org/research-publications/beyond-the-slop-what-we-learned-about-ai-quality-and-the-work-we-put-our-names-to",
+  "title": "Beyond the slop: what we learned about AI, quality and the work we put our names to",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:15.585Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Provides expert analysis on the operational and cultural risks of AI-generated content in professional settings, relevant to Australian organisational governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "a3d11bea56149327c9af08da2399d117d8b9029642f08cebeeef0016ac5c1b7e",
+    "textChars": 15962,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:04:07.221Z",
+    "attempts": 2
+  }
+}

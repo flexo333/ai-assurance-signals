@@ -1,0 +1,59 @@
+{
+  "id": "0f86d3f883133710",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/uae-ai-3-ways-to-make-business-ai-use-less-computing-power-denis-salatin-company-founder-at-lumitech",
+  "title": "UAE AI: 3 Ways to Make Business AI Use Less Computing Power — Denis Salatin, Company Founder at Lumitech",
+  "publishedAt": "2026-12-21T00:20:26.750Z",
+  "fetchedAt": "2026-12-22T01:55:16.904Z",
+  "status": "summarised",
+  "headline": "Optimising AI Computing Power and Energy Efficiency in Business Operations",
+  "summary": "This article outlines three technical strategies for reducing the computing power and energy consumption of production AI systems: selecting task-specific models, minimizing input data, and implementing caching for repeated requests. It emphasizes that these optimizations can lower operational costs and improve sustainability as AI moves from pilot phases to everyday business operations. The author suggests that businesses should measure specific metrics, such as tokens per request and cache hit rates, to maintain efficiency over time.",
+  "why_it_matters": "For Australian organisations, these operational efficiency strategies provide a framework for managing the rising costs and environmental impact of AI, while the integration layer serves as a critical control point for maintaining data security and compliance.",
+  "quotes": [
+    {
+      "text": "Using the smallest model that delivers the required quality, limiting the data it processes and caching frequent requests can cut costs and energy consumption without sacrificing answer quality.",
+      "supports": "summary"
+    },
+    {
+      "text": "By controlling which information passes from business systems to the model, the integration layer becomes a natural enforcement point for security and compliance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "OTHER"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides practical operational guidance for managing AI resource consumption and security, which is relevant to broader AI governance and risk management practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "8e70aab316731f53f424f287b9f5e574b1be581acffaf319b08a215d987a3560",
+    "textChars": 9364,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:03:50.133Z",
+    "attempts": 1
+  }
+}

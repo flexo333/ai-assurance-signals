@@ -1,0 +1,58 @@
+{
+  "id": "cb335a570ca5c6d2",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+  "title": "Firmware Vulnerability Research With Codex",
+  "publishedAt": "2026-12-10T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:18.220Z",
+  "status": "summarised",
+  "headline": "Using Codex for Firmware Vulnerability Research",
+  "summary": "OpenAI has released a guide for security teams on using the Codex model to inspect firmware binaries without source code. The process involves tracing reachable attack paths and validating findings against actual device behaviour. Researchers are advised to define investigation boundaries and only test devices they own or are authorised to access.",
+  "why_it_matters": "This guidance provides a practical framework for security teams to integrate AI into vulnerability research while maintaining operational control and ethical boundaries.",
+  "quotes": [
+    {
+      "text": "This guide shows security teams how to use Codex to inspect binaries, trace reachable attack paths, and check their findings against what the device actually does.",
+      "supports": "summary"
+    },
+    {
+      "text": "Researchers set the boundaries of each investigation and validate findings on devices they own or are authorized to test.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a methodology for AI-assisted security research, though it is a technical guide rather than a formal governance standard.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "028d0c3af6742ae829e55a9d901ba111a94236d2841ce58fe87fb46bd069737c",
+    "textChars": 419,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:04:59.253Z",
+    "attempts": 1
+  }
+}

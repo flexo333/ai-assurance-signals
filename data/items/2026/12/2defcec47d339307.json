@@ -1,0 +1,63 @@
+{
+  "id": "2defcec47d339307",
+  "sourceId": "fmf",
+  "sourceName": "Frontier Model Forum",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum",
+  "title": "Announcement: NVIDIA and SpaceXSI join the Frontier Model Forum",
+  "publishedAt": "2026-12-21T17:35:37.000Z",
+  "fetchedAt": "2026-12-22T01:55:15.945Z",
+  "status": "summarised",
+  "headline": "NVIDIA and SpaceXSI join the Frontier Model Forum",
+  "summary": "NVIDIA and SpaceXSI have joined the Frontier Model Forum, an industry-led safety body focused on managing risks associated with frontier AI systems. The new members will contribute their expertise in model development and the broader software stack to help the forum establish consistent safety standards and best practices. This expansion aims to enhance the identification of risks and the development of safeguards across the entire AI ecosystem.",
+  "why_it_matters": "The inclusion of hardware and infrastructure providers in the Forum signals a shift toward a full-stack approach to AI safety, which is essential for organisations seeking to implement comprehensive risk management frameworks that extend beyond the model layer.",
+  "quotes": [
+    {
+      "text": "The Frontier Model Forum (FMF) is pleased to welcome NVIDIA and SpaceXSI as its newest members.",
+      "supports": "summary"
+    },
+    {
+      "text": "As a member of the Frontier Model Forum, NVIDIA will contribute to strengthening safeguards for models as well as the broader software stack needed to run agents securely.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Building superintelligence safely requires strong engineering and meaningful standards that hold up across both models and the systems that run them.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The expansion of the Frontier Model Forum to include hardware and infrastructure providers reflects an industry-wide effort to standardise safety across the full AI stack.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4e065b0ddd15c36ee6633421350351692995910630fba6c469f9ac1b4f0f5d32",
+    "textChars": 2832,
+    "textSource": "feed",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:00:23.105Z",
+    "attempts": 1
+  }
+}

@@ -9,15 +9,54 @@
   "title": "DXC Advances Intelligent Insurance Across Australia and New Zealand Through Platform, Workflow and AI Investment",
   "publishedAt": "2026-11-19T23:01:27.433Z",
   "fetchedAt": "2026-11-25T08:18:14.797Z",
-  "status": "irrelevant",
+  "status": "summarised",
+  "headline": "DXC Technology expands AI-driven insurance modernisation tools in Australia and New Zealand",
+  "summary": "DXC Technology has announced new AI-enabled capabilities for the Australian and New Zealand insurance sectors, including a Regulatory Assistant for workers' compensation and tools for reinsurance automation. The company reports that its AI-assisted approach to migrating custom enhancements for risk management can reduce implementation effort by over 50 percent. These developments are part of a strategy to modernise insurance operations while maintaining industry-specific governance and controls.",
+  "why_it_matters": "The deployment of AI in highly regulated insurance processes, such as workers' compensation calculations, highlights the industry's focus on balancing operational efficiency with the necessity of maintaining human oversight and accountability.",
+  "quotes": [
+    {
+      "text": "Assure Smart Apps build on that foundation, applying workflow, automation and AI to defined insurance processes while maintaining the governance and controls required by the industry.",
+      "supports": "summary"
+    },
+    {
+      "text": "it provides an early example of how DXC is applying Smart AI to highly regulated insurance processes while maintaining human oversight and accountability.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The report details concrete operational AI deployments in the Australian insurance sector, specifically addressing regulatory compliance and risk management processes.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
-    "model": "models/gemini-3.6-flash",
-    "promptVersion": 1,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "85179c2471ebc139f4a45fe7bf60977ed7ed26722dab30ec88dbbc38b5ec03e8",
     "textChars": 4499,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:27:05.871Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:58:37.148Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

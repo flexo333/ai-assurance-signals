@@ -10,16 +10,12 @@
   "publishedAt": "2026-07-02T13:55:54.000Z",
   "fetchedAt": "2026-12-03T20:21:55.220Z",
   "status": "summarised",
-  "headline": "Mistral releases Leanstral 1.5 open model for formal verification",
-  "summary": "Mistral AI has released Leanstral 1.5, a free Apache-2.0 licensed model with 6 billion active parameters designed for formal verification and agentic proof engineering in Lean 4. The model underwent a three-stage training process involving mid-training, supervised fine-tuning, and reinforcement learning with CISPO across multiturn and code agent environments. Evaluated on benchmarks including miniF2F, PutnamBench, and FATE-H/X, it demonstrates strong test-time scaling and successfully uncovered five previously unknown bugs across 57 tested repositories.",
-  "why_it_matters": "The release provides AI practitioners and developers with an open-source tool capable of rigorous formal verification and automated bug discovery in codebases, supporting safer software engineering practices.",
+  "headline": "Mistral AI releases Leanstral 1.5 for automated formal verification and bug discovery",
+  "summary": "Mistral AI has released Leanstral 1.5, an open-source model designed for formal mathematical proof engineering and code verification. The model uses a three-stage training process, including reinforcement learning, to perform tasks such as proving time complexity in algorithms and identifying previously unknown bugs in software repositories. It demonstrated its capabilities by uncovering five unreported bugs across 57 tested open-source repositories.",
+  "why_it_matters": "The model's ability to automate formal verification and identify complex software bugs provides organisations with a powerful tool to enhance the security and reliability of critical codebases, potentially reducing reliance on manual testing.",
   "quotes": [
     {
-      "text": "Today, we are releasing Leanstral 1.5 , a free Apache-2.0 licensed model with 119B total and only 6B active parameters, delivering a performance upgrade that makes formal verification more powerful and accessible than ever.",
-      "supports": "summary"
-    },
-    {
-      "text": "Across 57 tested repositories, this process flagged 47 violated properties, with 11 pointing to genuine bugs—5 of them previously unreported on GitHub.",
+      "text": "Leanstral 1.5, a free Apache-2.0 licensed model with 6B active parameters, delivers a major performance upgrade in formal verification",
       "supports": "summary"
     },
     {
@@ -31,14 +27,16 @@
   "classification": {
     "item_kind": "product",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "practitioners",
-      "risk-compliance"
+      "practitioners"
     ],
     "au_relevance": 1,
     "significance": 2,
-    "significance_reason": "Release of an open-source model for formal verification and code security testing, aiding software reliability but representing a vendor product launch.",
+    "significance_reason": "The release provides a new, accessible tool for formal verification, which is a significant advancement in AI-assisted software assurance, though it is a product release rather than a governance framework.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -48,13 +46,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "061ed6e7780dcd304fae120567dd22c9db7ddf6bfd9a252e348eb89e2dd5175c",
     "textChars": 7618,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:35:21.861Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:58:00.700Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

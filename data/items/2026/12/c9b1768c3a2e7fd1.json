@@ -1,0 +1,60 @@
+{
+  "id": "c9b1768c3a2e7fd1",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/updating-claudes-constitution",
+  "title": "Updating Claude’s constitution",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:15.585Z",
+  "status": "summarised",
+  "headline": "Anthropic releases updated version of Claude's constitution",
+  "summary": "Anthropic has published version 2 of Claude’s constitution, a document defining the intended character and behavior for its AI models. The update refines existing guidance, introduces new norms for autonomous multi-agent collaboration, and reorganizes the framework around the model's role and character. The constitution serves as a foundational guide for Anthropic's training processes and is released under a CC0 license.",
+  "why_it_matters": "This framework provides a transparent, publicly available model for how developers can codify safety and operational norms into AI systems, offering a reference point for organisations establishing their own internal AI governance and alignment standards.",
+  "quotes": [
+    {
+      "text": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "supports": "summary"
+    },
+    {
+      "text": "The project of understanding how to shape the character and behavior of AI models in desirable ways is still at an early stage.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The document represents a significant industry-standard approach to AI alignment and safety governance for frontier models.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.1",
+      "7.3",
+      "7.6"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "026dcb12ca7d7aa1cbb81e60bea5becfac12426f6438bb09980b0358f0b0558b",
+    "textChars": 8397,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:04:25.224Z",
+    "attempts": 1
+  }
+}

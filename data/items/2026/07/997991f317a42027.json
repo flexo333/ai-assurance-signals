@@ -10,9 +10,9 @@
   "publishedAt": "2026-07-03T00:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:49.565Z",
   "status": "summarised",
-  "headline": "NSW Government publishes guidance on using public generative AI tools safely",
-  "summary": "Digital NSW has released a fact sheet outlining the do's and don'ts for using public generative artificial intelligence tools without compromising privacy and security. The resource provides practical guidance for public sector personnel. The file was last updated on 3 July 2026.",
-  "why_it_matters": "Organisations in the public sector and regulated industries must ensure staff handling sensitive information avoid unapproved public AI tools that risk privacy and data security.",
+  "headline": "NSW Government guidance on safe use of public generative AI tools",
+  "summary": "Digital NSW has published a fact sheet outlining the do's and don'ts for using public generative AI tools. The resource provides guidance on maintaining privacy and security when interacting with these systems. It is intended for use within the NSW Government context.",
+  "why_it_matters": "This resource establishes baseline security and privacy expectations for public sector employees in NSW when engaging with third-party generative AI services.",
   "quotes": [
     {
       "text": "Do's and don'ts of using tools without compromising privacy and security.",
@@ -26,21 +26,29 @@
   "dates_mentioned": [
     {
       "date": "2026-07-03",
-      "what": "File last updated date",
+      "what": "File last updated",
       "quote": "File last updated on: 03 July 2026."
+    },
+    {
+      "date": "2023-10-01",
+      "what": "Publication Date",
+      "quote": "Publication Date: 01 October 2023"
     }
   ],
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": false,
-    "theme": "public-sector",
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
     "audiences": [
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides baseline state government operational guidance for safely navigating public generative AI tools.",
+    "significance_reason": "Provides foundational operational guidance for public sector AI usage in New South Wales.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -50,13 +58,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "c79b38768c32eb87dc125e62d10ab04d3e32200c8ad86ae8afb684ff1ad099ff",
     "textChars": 533,
     "textSource": "article",
     "extractMethod": "main-text",
-    "analysedAt": "2026-12-07T01:39:04.566Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:57:57.947Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

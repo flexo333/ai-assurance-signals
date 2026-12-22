@@ -1,0 +1,61 @@
+{
+  "id": "11d96f2da02f42ee",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/ai-poses-harder-to-predict-risks-for-insurers-in-2027-631237",
+  "title": "AI poses harder-to-predict risks for insurers in 2027",
+  "publishedAt": "2026-12-21T20:49:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:09.697Z",
+  "status": "summarised",
+  "headline": "AI-driven risks challenge insurance industry assessment and pricing for 2027",
+  "summary": "Rapid advances in AI are creating complex risks for insurers, including autonomous AI agents and increased reliance on concentrated cloud infrastructure. These developments are complicating liability assessments and prompting the insurance industry to re-evaluate coverage and pricing models. Insurers are specifically concerned about the potential for AI-related incidents to escalate into widespread systemic shocks.",
+  "why_it_matters": "Australian organisations should anticipate that insurers will increasingly scrutinise AI-related operational controls, such as agent oversight and quantum-resistant encryption, when determining cyber insurance premiums and policy coverage.",
+  "quotes": [
+    {
+      "text": "The challenge with ​AI deployment is it can rapidly escalate from a single business impact to a ⁠widespread systemic shock",
+      "supports": "summary"
+    },
+    {
+      "text": "We need to understand what those agents are being permitted to do, what controls are in place and what the financial impact could be if something goes wrong",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights a shift in how AI risk is being priced and governed by the global insurance market, directly impacting corporate risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "50cd316cb041184eb6a8c076432bb21a75d0de3e69923ad61ad4d86ef84d391b",
+    "textChars": 5119,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T01:59:42.859Z",
+    "attempts": 2
+  }
+}

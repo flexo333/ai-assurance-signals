@@ -11,13 +11,14 @@
   "fetchedAt": "2026-11-25T08:18:19.295Z",
   "status": "irrelevant",
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 1,
-    "sourceSha256": "76c36ee35e54d23c362ebabb95d9412b3ef9c2d4759ac0da8da36fc3f1d34aa9",
-    "textChars": 4000,
-    "textSource": "feed",
-    "extractMethod": "http-403",
-    "analysedAt": "2026-11-25T08:31:40.916Z",
-    "attempts": 1
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "d1c980d4ea20e12f83248651bdddc31118aa16076a80748df014ea4d59454b5a",
+    "textChars": 7337,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T01:59:13.512Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

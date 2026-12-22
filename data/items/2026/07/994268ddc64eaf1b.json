@@ -11,23 +11,26 @@
   "publishedAt": "2026-07-06T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:53.718Z",
   "status": "summarised",
-  "headline": "ANZ outlines technology strategy amid AI and legacy challenges",
-  "summary": "ANZ's Group Chief Information Officer published a new Group Technology strategy roadmap aimed at supporting the bank's 2030 objectives. The strategy addresses industry-wide challenges including the rapid rise of artificial intelligence, cybersecurity threats, and legacy technology modernisation. The roadmap sets out nine strategic priorities focused on strengthening resilience and simplifying platforms.",
-  "why_it_matters": "Financial institutions must balance rapid AI adoption and legacy system modernisation while maintaining operational resilience and customer continuity.",
+  "headline": "ANZ Group CIO outlines technology strategy amidst AI and cyber challenges",
+  "summary": "ANZ's Group Chief Information Officer has released a new Group Technology strategy to support the bank's 2030 objectives. The strategy focuses on strengthening resilience, simplifying legacy systems, and navigating industry challenges including the rise of artificial intelligence and cyber security threats. The bank aims to balance technological modernisation with maintaining service continuity for customers.",
+  "why_it_matters": "For Australian financial institutions, the explicit inclusion of AI alongside legacy modernisation and cyber security in a Group CIO's strategic roadmap highlights the operational necessity of integrating AI governance into core technology and risk management frameworks.",
   "quotes": [
     {
       "text": "Now is certainly an interesting time to step into a new CIO role as Technology divisions across the industry navigate a perfect storm of challenges including the rapid rise of artificial intelligence, increasingly sophisticated cyber security threats, and the complex work of unwinding legacy technology systems.",
       "supports": "summary"
     },
     {
-      "text": "what I can say is the path forward is about finding the balance between modernising while maintaining continuity for our customers.",
+      "text": "Central to success is a close partnership between Technology and the business divisions across ANZ. With this foundation, we can strengthen resilience, simplify legacy platforms and ultimately enable the business to deliver market-leading customer experiences.",
       "supports": "why_it_matters"
     }
   ],
   "dates_mentioned": [],
   "classification": {
-    "item_kind": "commentary",
+    "item_kind": "deployment",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,20 +39,24 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides executive perspective on managing AI adoption alongside legacy modernisation at a major Australian bank, but lacks concrete operational detail on specific AI controls or deployments.",
+    "significance_reason": "The article outlines the strategic priority of AI within a major Australian bank's technology roadmap, reflecting the integration of AI into broader operational and risk management agendas.",
     "is_consultation": false,
     "closing_date": null,
-    "risks": [],
+    "risks": [
+      "2.2",
+      "7.3"
+    ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "f784c2a22ce7ae268245f740dafc27692a6695a1e5f8687f89f36fde19e942e7",
     "textChars": 2368,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:35:07.598Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:57:34.531Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

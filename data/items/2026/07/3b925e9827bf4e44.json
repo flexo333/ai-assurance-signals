@@ -10,16 +10,20 @@
   "publishedAt": "2026-07-03T10:26:41.511Z",
   "fetchedAt": "2026-12-03T20:21:53.987Z",
   "status": "summarised",
-  "headline": "UK AISI research warns fixed-budget AI evaluations understate capabilities",
-  "summary": "The UK AI Security Institute published research showing that fixed-budget AI agent evaluations systematically underestimate frontier model capabilities, especially in cybersecurity and software engineering. By evaluating models across a range of test-time compute budgets rather than a single pass/fail score, AISI found that capability is best understood as a curve that rises with compute. Newer models benefit disproportionately from additional compute, and restricted-budget scores can obscure the true scale of risks.",
-  "why_it_matters": "Organisations relying on fixed-budget benchmark scores for AI deployment decisions or risk assessments risk underestimating agent capabilities and failing to anticipate the true scale of risks.",
+  "headline": "UK AISI: AI agent evaluations must account for test-time compute to avoid mismeasurement",
+  "summary": "The UK AI Security Institute (AISI) reports that fixed-budget evaluations systematically underestimate the capabilities of frontier AI agents. Research shows that performance is a 'capability curve' that rises with increased test-time compute, particularly for complex tasks in cybersecurity and software engineering. Failing to account for these compute budgets can obscure the true scale of model risks and lead to inaccurate comparisons between model generations.",
+  "why_it_matters": "Organisations and regulators must move beyond single-score benchmarks to capability curves when assessing AI risk, as restricted-budget evaluations may significantly understate the actual performance and potential threat profile of deployed AI agents.",
   "quotes": [
+    {
+      "text": "Restricted-budget scores can make model comparisons unequal, lead decision-makers to underestimate agent capabilities, and obscure the true scale of risks.",
+      "supports": "why_it_matters"
+    },
     {
       "text": "We find that fixed-budget evaluations can systematically underestimate frontier agentic capability, especially for newer models.",
       "supports": "summary"
     },
     {
-      "text": "This matters for decisions about deployment, economic value, and risk: a score measured at too small a budget can make a model look less capable than it would be with more compute in realistic use.",
+      "text": "For the developers, evaluators, and policymakers who depend on these results, building test-time compute into how capability is measured and reported is the difference between a number that informs a decision and one that quietly misleads it.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,31 +31,36 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "UK",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
-    "significance": 3,
-    "significance_reason": "Provides empirical evidence on the limitations of fixed-budget AI benchmarking, informing how safety evaluators and risk managers measure frontier capabilities.",
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Establishes a critical new standard for AI safety evaluation methodology that directly impacts how organisations should validate and risk-assess frontier AI models.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "7.3",
-      "7.4"
+      "4.2",
+      "6.5",
+      "7.3"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "c31a7e3828da477c27b10a7b5370a08278798ef03c237f5cd7049d3fdcfc07a3",
     "textChars": 13094,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:35:17.090Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:57:46.987Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

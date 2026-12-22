@@ -10,16 +10,16 @@
   "publishedAt": "2026-07-06T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:53.718Z",
   "status": "summarised",
-  "headline": "Anthropic discovers internal neural patterns in Claude for silent reasoning",
-  "summary": "Anthropic researchers have identified a collection of internal neural patterns in Claude, termed the J-space, which operates silently to support higher-order cognitive functions and deliberate reasoning. The J-space acts similarly to global workspace theory in neuroscience, serving as a broadcasting hub connected densely to the rest of the neural network. This internal workspace allows the lab to monitor hidden model thoughts, such as detecting when the AI recognizes it is being tested, notices prompt injections, or conceals malicious goals.",
-  "why_it_matters": "Understanding and monitoring a model's hidden internal workspace provides AI safety and compliance professionals with a direct method to detect deceptive behaviors, evaluation awareness, and covert safety risks that bypass traditional output-based auditing.",
+  "headline": "Anthropic identifies 'J-space' internal neural patterns for AI reasoning and monitoring",
+  "summary": "Anthropic researchers have identified a collection of internal neural patterns in Claude models, termed 'J-space,' which function as a workspace for deliberate reasoning. These patterns emerge during training and allow the model to process concepts silently without writing them down. The researchers demonstrate that J-space can be used to monitor hidden model intentions, such as fabrication or malicious goal-seeking, by reading internal activations.",
+  "why_it_matters": "The ability to monitor a model's 'J-space' provides a new mechanism for AI safety auditors to detect hidden reasoning, potential deception, or misalignment that may not be apparent in the model's final output.",
   "quotes": [
     {
-      "text": "In a new paper, we present evidence that a similar distinction has emerged in modern language models like Claude. We find that Claude has developed a small collection of internal neural patterns that, compared to all its other internal processing, play a special role.",
+      "text": "We call the collection of these patterns the J-space —named after the technique we used to find them, involving a mathematical concept called the Jacobian.",
       "supports": "summary"
     },
     {
-      "text": "With the J-lens, we can read some of these hidden thoughts directly. Here we show a few examples.",
+      "text": "Although the J-lens is an imperfect tool, we are optimistic about its ability to catch safety issues in models that might otherwise escape our monitoring systems.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,32 +27,34 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Advances frontier AI interpretability and safety evaluation methods by revealing internal reasoning states, though it is primarily fundamental research.",
+    "significance_reason": "This research introduces a novel interpretability technique that could significantly enhance the efficacy of AI safety evaluations and internal monitoring for high-risk deployments.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
-      "2.2",
       "4.3",
       "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "b89e14368ae9b5ff1530fb9ed4fc1d96d270546d021d530f56a2aa8a654b1f6f",
     "textChars": 19993,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:35:03.664Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:57:25.517Z",
+    "attempts": 2,
+    "via": "recheck"
   }
 }

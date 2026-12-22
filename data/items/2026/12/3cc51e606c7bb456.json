@@ -1,0 +1,60 @@
+{
+  "id": "3cc51e606c7bb456",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/329564-the-snake-eats-its-tail-a-cautionary-tale-for-ai-in-the-aps",
+  "title": "The snake eats its tail: A cautionary tale for AI in the APS",
+  "publishedAt": "2026-12-21T22:49:27.000Z",
+  "fetchedAt": "2026-12-22T01:55:12.604Z",
+  "status": "summarised",
+  "headline": "Risks of AI adoption to professional development in the Australian Public Service",
+  "summary": "This opinion piece explores the long-term risks of AI adoption within the Australian Public Service. It argues that relying on AI for tasks traditionally performed by junior staff may erode the development of professional judgment. The author suggests that short-term efficiency gains could undermine the future capability of the organisation.",
+  "why_it_matters": "Organisations must consider how AI-assisted workflows impact the training and skill acquisition of junior staff, as the loss of foundational experience may compromise the quality of future leadership and decision-making.",
+  "quotes": [
+    {
+      "text": "Because effective AI use depends on sound judgment, short-term gains may come with long-term costs.",
+      "supports": "summary"
+    },
+    {
+      "text": "Professional judgment is developed in junior roles. Because effective AI use depends on sound judgment, short-term gains may come with long-term costs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights a critical human-capital risk associated with AI integration in public sector governance and workforce planning.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f39531d06c975ab2ece5f4a6c567cfa36138b0bf7940d2e865fc755bc2facf32",
+    "textChars": 717,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T01:59:37.975Z",
+    "attempts": 1
+  }
+}

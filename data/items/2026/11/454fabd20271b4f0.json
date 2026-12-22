@@ -9,15 +9,52 @@
   "title": "Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era",
   "publishedAt": "2026-11-19T22:45:15.501Z",
   "fetchedAt": "2026-11-25T08:18:15.721Z",
-  "status": "irrelevant",
+  "status": "summarised",
+  "headline": "Cognizant and Qualys partner to launch AI-powered managed cyber risk operations",
+  "summary": "Cognizant has joined the Qualys Global mROC Alliance to provide a managed service for cyber risk detection, prioritisation, and remediation. The service uses Qualys's AI-powered tools to identify vulnerabilities and automate remediation processes within client environments. It aims to help organisations manage the increased volume of software vulnerabilities and AI-assisted cyber threats.",
+  "why_it_matters": "This partnership highlights the industry shift toward using autonomous AI agents to manage cyber risk and vulnerability remediation at the speed of AI-driven threat disclosure.",
+  "quotes": [
+    {
+      "text": "Cognizant will pair its Cyber Vulnerability Management services with Qualys Enterprise TruRisk™ Management (ETM) and TruRisk Eliminate™ with TruConfidence™ to deliver an AI-powered managed service that helps enterprises detect, prioritise and remediate cyber risk across AI, cloud and hybrid environments.",
+      "supports": "summary"
+    },
+    {
+      "text": "Together, we operationalise the AI-native Risk Operations Centre and help customers remediate at AI speed.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "This is a vendor product announcement detailing a new managed service for AI-driven cyber risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
-    "model": "models/gemini-3.5-flash",
-    "promptVersion": 1,
-    "sourceSha256": "b9b9d04036c7fbcf16baed2891072e812ba509c7cf2afa5af9ca2e01702600ef",
-    "textChars": 4197,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "01f60ff6edee1f1511cf135236c22793a60d09ba43d7d4c943ca865dc570591d",
+    "textChars": 4110,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:29:11.133Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:58:46.517Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

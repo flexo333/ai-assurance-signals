@@ -12,15 +12,15 @@
   "fetchedAt": "2026-12-07T01:31:49.565Z",
   "status": "summarised",
   "headline": "NAB outlines AI workforce strategy and governance approach",
-  "summary": "NAB is expanding its AI workforce by hiring for both technical and non-technical roles, including product managers and strategists, to support AI adoption. The bank emphasises a governance culture where AI is deployed only after testing confirms it provides safe benefits to customers and colleagues. This strategy includes the appointment of a Chief AI Officer and a focus on internal capability development and AI literacy.",
-  "why_it_matters": "The bank's focus on 'safe' deployment and the integration of governance skills into non-technical roles highlights the operational necessity of embedding risk management across all business functions, rather than treating AI as a purely technical domain.",
+  "summary": "NAB is expanding its AI workforce by hiring for non-technical roles such as product managers, strategists, and business analysts to support AI implementation and governance. The bank emphasizes a culture of safe AI deployment, where use cases are validated through testing before being implemented to benefit customers and staff. The organisation is also investing in AI literacy and reskilling programs to integrate these capabilities across its operations.",
+  "why_it_matters": "For Australian financial institutions, this highlights the shift toward embedding AI governance and strategy roles within business units to ensure safe, validated, and customer-focused AI adoption.",
   "quotes": [
     {
-      "text": "Our AI culture is very simple – we use it where testing shows we can offer our customers and colleagues a benefit - safely",
+      "text": "Ms Tran is an example of the market springing up for non-technical AI-related roles, as more AI use cases are validated, driving demand for strategy, implementation, adoption and governance skills.",
       "supports": "summary"
     },
     {
-      "text": "Ms Tran is an example of the market springing up for non-technical AI-related roles, as more AI use cases are validated, driving demand for strategy, implementation, adoption and governance skills.",
+      "text": "“Our AI culture is very simple – we use it where testing shows we can offer our customers and colleagues a benefit - safely,” Mr Steel said.",
       "supports": "why_it_matters"
     }
   ],
@@ -28,6 +28,9 @@
   "classification": {
     "item_kind": "other",
     "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
     "theme": "financial-services",
     "audiences": [
       "boards",
@@ -36,7 +39,7 @@
     ],
     "au_relevance": 3,
     "significance": 2,
-    "significance_reason": "Provides insight into how a major Australian financial institution is structuring its internal AI governance and workforce capability to manage operational risk.",
+    "significance_reason": "Provides insight into how a major Australian bank is structuring its AI governance and workforce to manage operational risk and safety.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -45,13 +48,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "23d29ca73e5287929ed6616700ba0930bc16f70d3cfa6d192ea631102e29fdfb",
     "textChars": 4568,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:39:19.717Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:58:12.514Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

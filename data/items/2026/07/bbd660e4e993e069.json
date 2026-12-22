@@ -10,9 +10,9 @@
   "publishedAt": "2026-07-07T04:43:18.000Z",
   "fetchedAt": "2026-12-03T20:21:57.607Z",
   "status": "summarised",
-  "headline": "Model Governance Framework for Agentic AI updated by AI Verify Foundation",
-  "summary": "The AI Verify Foundation updated its governance framework to provide guidance on deploying AI agents responsibly while maintaining human accountability. The updated framework outlines emerging risk management practices and includes real-world case studies to help organisations operationalise its recommendations.",
-  "why_it_matters": "Organisations deploying autonomous AI agents can use this framework to structure their risk management practices and ensure appropriate human accountability mechanisms are maintained.",
+  "headline": "Singapore releases updated Model Governance Framework for Agentic AI",
+  "summary": "The Infocomm Media Development Authority and AI Verify Foundation updated their model governance framework to provide guidance on deploying AI agents responsibly. The updated guidance emphasises ultimate human accountability and incorporates real-world case studies for operationalising recommendations.",
+  "why_it_matters": "Organisations deploying autonomous AI agents must establish governance structures that maintain clear human accountability over agentic workflows.",
   "quotes": [
     {
       "text": "This framework provides guidance to organisations on how to deploy AI agents responsibly, while emphasising that humans are ultimately accountable.",
@@ -27,7 +27,10 @@
   "classification": {
     "item_kind": "regulator-guidance",
     "is_financial_services": false,
-    "theme": "standards-frameworks",
+    "jurisdictions": [
+      "SG"
+    ],
+    "theme": "regulator-guidance",
     "audiences": [
       "boards",
       "risk-compliance",
@@ -35,24 +38,25 @@
     ],
     "au_relevance": 1,
     "significance": 3,
-    "significance_reason": "Provides structured international guidance and case studies on agentic AI governance, an emerging operational challenge.",
+    "significance_reason": "Provides structured international regulatory guidance and practical case studies on managing the complex risks associated with autonomous agentic AI systems.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
       "5.2",
       "6.5",
-      "7.3"
+      "7.1"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
-    "sourceSha256": "9950235f71040727943932b041fcb9b624e592765ec2066ce30cd9163bcec41e",
-    "textChars": 530,
-    "textSource": "feed",
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "8e8b563f69141b134a70de24466a90a69b0c1c54a94f50b128436b35f7984cbd",
+    "textChars": 438,
+    "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:34:54.056Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:57:15.054Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

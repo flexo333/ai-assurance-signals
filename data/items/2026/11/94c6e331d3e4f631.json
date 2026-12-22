@@ -9,15 +9,52 @@
   "title": "AI helps uncover critical flaw in ubiquitous internet software",
   "publishedAt": "2026-11-18T21:43:47.000Z",
   "fetchedAt": "2026-11-25T08:18:18.558Z",
-  "status": "irrelevant",
+  "status": "summarised",
+  "headline": "AI-driven discovery of critical Java vulnerability highlights software security shift",
+  "summary": "Security researchers used AI tools to identify a critical vulnerability, dubbed Java4Shell, within the Base64 decoding library of Oracle's Java Virtual Machine. This flaw could potentially allow attackers to execute unauthorized commands on vulnerable enterprise servers. The discovery was reported to international government agencies and major technology firms prior to public disclosure to facilitate patching.",
+  "why_it_matters": "The use of AI to systematically probe software for vulnerabilities accelerates the discovery of long-hidden flaws, necessitating that organisations maintain rigorous and prompt patch management processes for foundational infrastructure.",
+  "quotes": [
+    {
+      "text": "this Java flaw was uncovered by cybersecurity firm Calif using AI tools to search for vulnerabilities.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI accelerates the discovery of long-hidden software flaws, keeping the digital infrastructure patched remains one of the most effective cybersecurity practices.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "The incident highlights a shift in cybersecurity where AI is used to discover critical vulnerabilities in foundational software, impacting enterprise risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
-    "model": "models/gemini-3.1-flash-lite",
-    "promptVersion": 1,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "f94f8455dd5cba97857c07488c178d72e6d4b9d01ec2fc9de04ee47d3e9fa5e3",
     "textChars": 5472,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:30:44.635Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:59:00.204Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,61 @@
+{
+  "id": "bd3259b0d7189ae0",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/ai-changing-ai-research",
+  "title": "How AI is changing AI research",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:15.585Z",
+  "status": "summarised",
+  "headline": "Anthropic reports on AI agent usage and automation levels in internal R&D",
+  "summary": "Anthropic has released data detailing the increasing use of AI agents in its internal research and development processes throughout 2026. The report indicates that while AI agents now perform a significant portion of tasks under human supervision, no research area is fully autonomous. The company notes that it is intentionally pacing development and shifting staff toward safety and security work to ensure human control over AI capabilities.",
+  "why_it_matters": "This report provides a rare, granular look at how frontier AI labs are operationalising human-in-the-loop oversight and managing the risks of recursive self-improvement, offering a benchmark for other organisations developing or deploying high-stakes AI systems.",
+  "quotes": [
+    {
+      "text": "In much of our AI research and development (R&D), a human now gives high-level direction and supervises while AI carries out most of the work, or what we call Automation Level 4 (AL4).",
+      "supports": "summary"
+    },
+    {
+      "text": "Ultimately, our aim is to keep AI from improving itself faster than humans can understand and control it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides empirical data on the operationalisation of AI safety and human-oversight frameworks within a leading frontier AI lab.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "f309efa61a20bb84f440e6a75a2a284a6f9df145383530035be7bc77f1d41baf",
+    "textChars": 19998,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:04:22.740Z",
+    "attempts": 1
+  }
+}

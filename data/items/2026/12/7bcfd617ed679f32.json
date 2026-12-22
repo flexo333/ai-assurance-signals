@@ -1,0 +1,60 @@
+{
+  "id": "7bcfd617ed679f32",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+  "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:17.965Z",
+  "status": "summarised",
+  "headline": "OpenAI Releases GPT-6.2 Cyber for Cybersecurity Vulnerability Analysis and Patching",
+  "summary": "OpenAI has introduced GPT-6.2 Cyber, a model designed for identifying exploits, patching software binaries, and red-teaming security vulnerabilities. The model is being made available to select customers through the Daybreak platform, with enhanced capabilities for analyzing compiled firmware and software without requiring source code. OpenAI has implemented new safety controls and monitoring to mitigate risks associated with the model's advanced offensive security capabilities.",
+  "why_it_matters": "The deployment of models capable of autonomous exploit discovery and binary patching necessitates that Australian organisations strengthen their own vulnerability management and incident response frameworks to account for the increased speed and sophistication of potential cyber threats.",
+  "quotes": [
+    {
+      "text": "We are introducing GPT‑6.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches .",
+      "supports": "summary"
+    },
+    {
+      "text": "With defenders already facing a flood of vulnerability reports, our goal with GPT‑6.2 Cyber is to help them find and eliminate high-impact exploit chains that sophisticated attackers could use in the wild.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The release of models with autonomous exploit discovery and binary patching capabilities significantly shifts the threat landscape for critical infrastructure and enterprise security.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "1d246efaae09915492702cc49375a392df78b1e74b71d2ea358d0576a6237f4e",
+    "textChars": 12122,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:04:34.526Z",
+    "attempts": 1
+  }
+}

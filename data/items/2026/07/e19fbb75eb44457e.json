@@ -1,0 +1,60 @@
+{
+  "id": "e19fbb75eb44457e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/gpt-5-6",
+  "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
+  "publishedAt": "2026-07-09T10:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:24.160Z",
+  "status": "summarised",
+  "headline": "OpenAI releases GPT-5.6 model family with enhanced safety and cybersecurity controls",
+  "summary": "OpenAI has launched the GPT-5.6 model family, including Sol, Terra, and Luna, featuring improved performance in coding, cybersecurity, and scientific research. The release incorporates a new safety architecture that uses reasoning monitors alongside traditional classifiers to detect and mitigate potential misuse. The company has also implemented stricter access controls for high-risk cyber capabilities, requiring hardware-backed passkeys for certain users.",
+  "why_it_matters": "Organisations must account for the dual-use nature of these models, as enhanced defensive capabilities for tasks like patch validation and secure code review are accompanied by stricter access requirements and layered safety monitoring that may impact existing workflows.",
+  "quotes": [
+    {
+      "text": "GPT‑5.6 launches with our most robust safeguards to date, designed to be resilient against determined and adaptive misuse without broadly limiting legitimate work.",
+      "supports": "summary"
+    },
+    {
+      "text": "Effective safeguards account for the context and likely consequences of a request, preserving legitimate defensive work while applying stronger controls where the evidence indicates a serious risk of harm.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release introduces new safety monitoring architectures and stricter identity verification requirements for high-risk model access, which are relevant for enterprise AI governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6374640e8f715e1d503c4864bb0d7ed9dbd4e4cfd65df90a8300b226a93bdb00",
+    "textChars": 19997,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:05:34.639Z",
+    "attempts": 1
+  }
+}

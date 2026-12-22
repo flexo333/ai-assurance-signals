@@ -1,0 +1,64 @@
+{
+  "id": "6600937df5acf412",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/the-procurement-test-for-australias-ai-sovereignty",
+  "title": "The procurement test for Australia’s AI sovereignty",
+  "publishedAt": "2026-12-22T00:19:50.000Z",
+  "fetchedAt": "2026-12-22T01:55:11.801Z",
+  "status": "summarised",
+  "headline": "Commonwealth urged to define AI sovereignty for government procurement",
+  "summary": "Former minister Craig Emerson and industry experts are calling for a unified definition of AI sovereignty to guide Australian government procurement. A report commissioned by TechnologyOne proposes five criteria for assessing sovereignty, including legal jurisdiction, data storage, and control over systems. The proposal suggests that agencies should adopt a 'sliding scale' approach to sovereignty, weighing factors like cybersecurity and economic value when purchasing AI technology.",
+  "why_it_matters": "Establishing clear, consistent sovereignty criteria for government AI procurement will force agencies to formalise their risk management and vendor assessment frameworks, directly impacting how Australian organisations compete for and deliver public sector AI contracts.",
+  "quotes": [
+    {
+      "text": "The Commonwealth needs a working definition of AI sovereignty that agencies can apply when they buy technology, former federal minister Craig Emerson says.",
+      "supports": "summary"
+    },
+    {
+      "text": "You accept that we’re going to have a sliding scale of sovereignty",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Whose law applies here? Where do I go? And who’s answerable when things go wrong?",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The proposal directly addresses the governance of AI procurement at the federal level, which would set new compliance and operational standards for vendors and agencies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ead2ab3a090bb6ef71e8ab96ac411387e7fb3d7ec93a8f90ddcf32b60e8da5eb",
+    "textChars": 4138,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T01:59:25.517Z",
+    "attempts": 1
+  }
+}

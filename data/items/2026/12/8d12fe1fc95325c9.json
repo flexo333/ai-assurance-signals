@@ -1,0 +1,59 @@
+{
+  "id": "8d12fe1fc95325c9",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "publishedAt": "2026-12-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:21.000Z",
+  "status": "summarised",
+  "headline": "Hebbia reports improved efficiency in financial analysis using GPT-6.3 Astra",
+  "summary": "Hebbia, a platform for mergers and acquisitions, has integrated GPT-6.3 Astra to assist in analyzing financial statements and loan agreements. Internal testing indicates that the model completes complex financial analyses in fewer steps compared to previous versions. The system is designed to parse documents and provide verifiable citations for its outputs.",
+  "why_it_matters": "The use of AI for automated financial covenant calculations and document analysis in high-stakes M&A environments necessitates robust verification controls to ensure model accuracy and prevent errors in critical financial decision-making.",
+  "quotes": [
+    {
+      "text": "GPT‑6.3 Astra took about five.",
+      "supports": "summary"
+    },
+    {
+      "text": "The investor could go straight to that quarter and check the math against the terms of the loan.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "This is a vendor-led customer story describing a production deployment in financial services, highlighting operational efficiency gains rather than new governance or assurance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "722feab7ab90a989a859ee12f2af67d1e6a1a9623c21615dc89a9853548963f1",
+    "textChars": 2255,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:04:41.595Z",
+    "attempts": 1
+  }
+}

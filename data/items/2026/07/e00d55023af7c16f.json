@@ -1,0 +1,63 @@
+{
+  "id": "e00d55023af7c16f",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/government-national-security-partnerships",
+  "title": "Our approach to government and national security partnerships",
+  "publishedAt": "2026-07-08T13:30:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:22.742Z",
+  "status": "summarised",
+  "headline": "OpenAI publishes national security principles for government AI partnerships",
+  "summary": "OpenAI has released a set of National Security Principles to govern its collaboration with government and law enforcement agencies. The framework outlines restrictions on the use of its technology, including prohibitions on mass domestic surveillance, autonomous weapons systems, and high-stakes automated decision-making. These principles are intended to guide the company's expanding partnerships in defensive areas such as cyber and biosecurity.",
+  "why_it_matters": "The formalisation of these principles provides a transparency benchmark for how frontier AI labs manage the risks of dual-use technology when integrating with critical national security infrastructure, including in Australia.",
+  "quotes": [
+    {
+      "text": "Today we are publishing OpenAI’s National Security Principles to offer transparency into how we approach government partnerships and national security uses of our technology.",
+      "supports": "summary"
+    },
+    {
+      "text": "But increasingly capable AI systems must be deployed in ways that reinforce democratic accountability, meaningful human judgment, and the rule of law, and that strengthen democratic institutions rather than concentrate power.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "AU",
+      "US"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Establishes explicit safety and ethical constraints for the deployment of frontier AI in national security contexts, directly involving Australian government partnerships.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ed85e285f5af709acc595ed4a5c6789a8cd64c4dfb6fa415c357a1e41bcf3ae4",
+    "textChars": 3339,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:05:39.011Z",
+    "attempts": 1
+  }
+}

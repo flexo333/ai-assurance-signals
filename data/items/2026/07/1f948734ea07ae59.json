@@ -10,16 +10,20 @@
   "publishedAt": "2026-07-09T00:00:00.000Z",
   "fetchedAt": "2026-12-07T01:31:49.565Z",
   "status": "summarised",
-  "headline": "Anthropic evaluates frontier model performance on robotics tasks",
-  "summary": "Anthropic tested several language models on various robot bodies and control interfaces to evaluate capabilities in classic control, locomotion, and manipulation. The evaluation examined direct joint control, programmatic controller writing, reinforcement learning, and high-level supervision of pretrained policies. Results indicate that while direct low-level control remains difficult and error-prone, models perform significantly better when supervising pretrained policies or using high-level abstractions.",
-  "why_it_matters": "As frontier models gain tangible capabilities to act on the physical world through robotic systems, developers and risk practitioners must account for the safety risks of embodied AI and the growing need for robust assurance mechanisms.",
+  "headline": "Anthropic research evaluates language model performance and safety in robotics tasks",
+  "summary": "Anthropic researchers tested how various language models control different robot bodies, ranging from simulated quadrupeds to real robotic arms. The study found that model performance varies significantly based on the control interface, with models struggling at low-level torque control but showing improvement when supervising pretrained policies. While full task success remains rare, newer models demonstrate increased capability in navigation and manipulation, highlighting the need for careful safety considerations in physical deployments.",
+  "why_it_matters": "As frontier models gain the ability to influence the physical world through robotics, organisations must account for the safety risks of misaligned physical actions and the potential for models to cause harm when controlling complex hardware.",
   "quotes": [
     {
-      "text": "We tested models’ performance in three areas: on classic control problems (like balancing a pendulum), locomotion and navigation (getting legged robots to balance, walk, and move through space), and manipulation (using a robotic arm to grasp and move objects).",
+      "text": "This has important implications for the safe development and deployment of language models.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Models are getting better at robotics quickly, but we found that how capable they are depends heavily on how they are connected to the robot—which of the control methods they used.",
       "supports": "summary"
     },
     {
-      "text": "This has important implications for the safe development and deployment of language models.",
+      "text": "It is difficult to train robust humanoid and quadruped policies, but once trained they are deployed in situations in which misaligned behavior could enable serious physical harm.",
       "supports": "why_it_matters"
     }
   ],
@@ -27,15 +31,17 @@
   "classification": {
     "item_kind": "evaluation-research",
     "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
     "theme": "frontier-labs",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
     "au_relevance": 1,
-    "significance": 2,
-    "significance_reason": "Provides empirical evaluation research from a frontier lab regarding physical embodiment capabilities and safety implications, but does not introduce specific regulatory obligations or standards.",
+    "significance": 3,
+    "significance_reason": "Provides empirical data on the physical agency of frontier models, which is critical for assessing safety and operational risk in future AI-integrated physical systems.",
     "is_consultation": false,
     "closing_date": null,
     "risks": [
@@ -46,13 +52,14 @@
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
     "sourceSha256": "884015cbe6a189abff68e2060a9b03645a0e84625322d870d8cdc744dfcd4153",
     "textChars": 19994,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-07T01:38:37.271Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:55:32.956Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

@@ -1,0 +1,64 @@
+{
+  "id": "be0d60de82ae2347",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/planning-for-systems-to-fail-cyber-resiliency-in-the-age-of-ai",
+  "title": "Planning for systems to fail: Cyber resiliency in the age of AI",
+  "publishedAt": "2026-12-17T15:50:39.329Z",
+  "fetchedAt": "2026-12-22T01:55:16.102Z",
+  "status": "summarised",
+  "headline": "Microsoft outage highlights systemic vulnerability and resilience challenges",
+  "summary": "A global outage of Microsoft 365 services on 12 November 2026 was caused by a combination of a latent software bug and reduced server capacity. While Microsoft confirmed the incident was not caused by a cyberattack or AI tooling, it has raised concerns regarding systemic vulnerability. The failure occurred when increased traffic during a peak window overwhelmed network gateways.",
+  "why_it_matters": "The incident serves as a critical reminder for organisations to stress-test their infrastructure and maintain robust contingency plans for when AI-integrated services experience cascading failures.",
+  "quotes": [
+    {
+      "text": "An underlying software flaw caused servers to stop responding under certain load conditions. This was further compounded by a separate issue that occurred the day before the incident that reduced server capacity by 14%",
+      "supports": "summary"
+    },
+    {
+      "text": "the incident was interpreted as part of a more worrying trend of vulnerability and lack of resiliency due to what happened in the following days.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-11-12",
+      "what": "Date of the global Microsoft outage",
+      "quote": "On Thursday, 12 Nov. 2026, a global outage of numerous Microsoft services occurred."
+    }
+  ],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "The incident highlights systemic risks in cloud-based AI service delivery that impact global operational resilience.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "e0f4ae77cd2eea5579f3e02ee0fb51f03b97a0845ec782fe040dc6815e8426fd",
+    "textChars": 2057,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:04:43.891Z",
+    "attempts": 1
+  }
+}

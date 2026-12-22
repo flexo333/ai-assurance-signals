@@ -9,15 +9,52 @@
   "title": "Solara Digital sets out growth plans with cyber resilience at the core",
   "publishedAt": "2026-11-19T22:49:24.407Z",
   "fetchedAt": "2026-11-25T08:18:15.859Z",
-  "status": "irrelevant",
+  "status": "summarised",
+  "headline": "Solara Digital outlines AI and cyber resilience integration for enterprise clients",
+  "summary": "Australian consultancy Solara Digital is expanding its services to assist enterprise and government clients in implementing AI and data projects. The firm emphasizes a design approach that integrates cyber security, data quality, and human oversight into AI deployments. Their methodology includes testing AI outputs and safeguards before broader implementation to ensure operational resilience.",
+  "why_it_matters": "The firm's focus on integrating human oversight and testing into AI-dependent services highlights the growing industry requirement for evidence-based assurance when deploying AI in critical infrastructure and enterprise environments.",
+  "quotes": [
+    {
+      "text": "Human oversight and checks on output quality form an integral part of the design, with focused implementations tested for the time saved, measuring useful outputs and effective safeguards before broader deployment.",
+      "supports": "summary"
+    },
+    {
+      "text": "That focus also extends to AI-dependent services, including understanding the information AI uses, how its outputs influence decisions, where exactly human oversight is needed and what alternatives are available if it becomes unreliable or unavailable.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "This is a company growth announcement describing a service methodology rather than a new regulatory requirement or major industry-wide incident.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
   "provenance": {
-    "model": "models/gemini-3.6-flash",
-    "promptVersion": 1,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "eb62e143b50dbc67e9d30cd7706b61e6b607115ae55302d0521c15766abae610",
     "textChars": 4461,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-11-25T08:27:30.077Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:58:43.213Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

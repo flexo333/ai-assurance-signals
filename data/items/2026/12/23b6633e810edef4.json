@@ -1,0 +1,71 @@
+{
+  "id": "23b6633e810edef4",
+  "sourceId": "legislation",
+  "sourceName": "Federal Register of Legislation",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://legislation.gov.au/F2026L01778",
+  "title": "Competition and Consumer (Scams Prevention Framework—SPF Codes) Amendment (Digital Platforms Code) Instrument 2026",
+  "publishedAt": "2026-12-21T00:45:43.552Z",
+  "fetchedAt": "2026-12-22T01:55:14.416Z",
+  "status": "summarised",
+  "headline": "Digital Platforms Scams Prevention Framework Code Introduced",
+  "summary": "The Competition and Consumer (Scams Prevention Framework—SPF Codes) Amendment (Digital Platforms Code) Instrument 2026 establishes sector-specific obligations for digital platforms to prevent, detect, and disrupt scams. Regulated entities must implement governance policies, verify high-risk advertisers, and maintain systems to identify high-risk activities and advertisements. The instrument introduces civil penalty provisions for non-compliance and requires platforms to update terms of service to explicitly prohibit scam activity.",
+  "why_it_matters": "This framework imposes mandatory, enforceable obligations on digital platforms to implement robust systems for identifying and mitigating scam risks, which directly impacts how platforms must govern their automated content moderation and user verification processes.",
+  "quotes": [
+    {
+      "text": "The Instrument sets out obligations that apply specifically to regulated entities in the digital platforms sector. Designated digital platforms services are frequently targeted by scammers as means to carry out scams.",
+      "supports": "summary"
+    },
+    {
+      "text": "A regulated digital platform must have reasonable systems and processes to identify kinds of high-risk advertisements other than advertisements for financial services or gambling services",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-05-28",
+      "what": "Start of public consultation",
+      "quote": "Treasury conducted public consultation on an exposure draft of the Instrument from 28 May 2026 to 25 June 2026"
+    },
+    {
+      "date": "2026-06-25",
+      "what": "End of public consultation",
+      "quote": "Treasury conducted public consultation on an exposure draft of the Instrument from 28 May 2026 to 25 June 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Introduces mandatory, enforceable scam prevention obligations for digital platforms with civil penalty consequences for non-compliance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.3",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "8e6945e8247b36f736c2b1a235cbee2f28682e3b9a7ea6dc8b0ad79398cb7f0c",
+    "textChars": 19995,
+    "textSource": "article",
+    "extractMethod": "legislation-epub",
+    "analysedAt": "2026-12-22T02:03:39.386Z",
+    "attempts": 1
+  }
+}

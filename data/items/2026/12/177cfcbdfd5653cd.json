@@ -1,0 +1,59 @@
+{
+  "id": "177cfcbdfd5653cd",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/tenable-brings-ai-model-independence-to-exposure-management",
+  "title": "Tenable Brings AI Model Independence to Exposure Management",
+  "publishedAt": "2026-12-21T00:52:20.210Z",
+  "fetchedAt": "2026-12-22T01:55:14.598Z",
+  "status": "summarised",
+  "headline": "Tenable Introduces AI Model Independence for Hexa AI Exposure Management",
+  "summary": "Tenable has announced an AI model selection capability for its Tenable One platform, allowing customers to choose which model powers Hexa AI. Starting with Mistral AI, the feature enables European organisations and regulated industries to maintain control over data processing while utilizing agentic exposure management. Customers can switch underlying models without altering their established workflows or governance frameworks.",
+  "why_it_matters": "Organisations adopting agentic AI in regulated sectors must maintain data sovereignty and governance alignment, making model choice a critical risk control when handling sensitive vulnerability data.",
+  "quotes": [
+    {
+      "text": "Customers can now choose the model that powers Hexa AI , beginning with Mistral AI, a sovereign, open-weight model family.",
+      "supports": "summary"
+    },
+    {
+      "text": "The model doing that work affects accuracy, speed and cost, and it determines whether the work meets an organisation’s own governance standards.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 1,
+    "significance_reason": "A vendor product feature update enabling model selection for exposure management, primarily relevant to European data sovereignty requirements.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ec414432284cec5f9756cc6a8d87524f5ebd1da85c733dfd44f163b65837c749",
+    "textChars": 2960,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:03:33.171Z",
+    "attempts": 1
+  }
+}

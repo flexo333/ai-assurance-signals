@@ -1,0 +1,60 @@
+{
+  "id": "7e05919cf05dab15",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/scx-ai-arms-cyber-defenders-with-advanced-ai-as-hacking-crisis-escalates",
+  "title": "SCX.ai arms cyber defenders with advanced AI as hacking crisis escalates",
+  "publishedAt": "2026-12-21T00:16:25.833Z",
+  "fetchedAt": "2026-12-22T01:55:16.102Z",
+  "status": "summarised",
+  "headline": "SCX.ai launches sovereign AI cybersecurity suite for Australian organisations",
+  "summary": "Australian company SCX.ai has launched SCX Cyber, a suite of five purpose-built AI models designed for cybersecurity tasks including vulnerability identification, threat simulation, and continuous monitoring. The platform is intended to operate within a secure, sovereign environment, ensuring that operational telemetry and security findings remain under local control. The initiative includes partnerships to provide integrated guardrails and operational oversight for enterprise deployments.",
+  "why_it_matters": "The platform provides a framework for Australian organisations, particularly in critical infrastructure and finance, to deploy agentic AI for security while maintaining data sovereignty and adhering to Australian Signals Directorate guidance on restricted access and human oversight.",
+  "quotes": [
+    {
+      "text": "SCX.ai ( ASX: SCX ) has today launched SCX Cyber, a dedicated suite of advanced artificial intelligence models designed to help organisations identify vulnerabilities, simulate emerging threats and continuously monitor and strengthen their cyber defences.",
+      "supports": "summary"
+    },
+    {
+      "text": "SCX Cyber has developed a dedicated zero-trust agent environment, known as an agent harness, designed in line with Australian Signals Directorate guidance on restricted access privileges, isolation, logging, human approval for sensitive actions and agent shutdown mechanisms.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "The announcement introduces a new sovereign AI product for cybersecurity, but as a vendor product launch, it does not change regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "3cbe405d2f552157a48bdbfbc2befa44f4611f493b156ecce960d5579fc32742",
+    "textChars": 7920,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:03:53.375Z",
+    "attempts": 2
+  }
+}

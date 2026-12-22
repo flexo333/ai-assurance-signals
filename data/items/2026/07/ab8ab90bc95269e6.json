@@ -10,12 +10,12 @@
   "publishedAt": "2026-07-02T00:00:00.000Z",
   "fetchedAt": "2026-12-03T20:21:54.304Z",
   "status": "summarised",
-  "headline": "Anthropic releases Fable 5 cyber safeguards and draft jailbreak framework",
-  "summary": "Anthropic has published details on the cybersecurity safeguards and safety classifiers accompanying its globally deployed Claude Fable 5 model, outlining four distinct categories of dual-use cyber activities. It has also released an early draft of a Cyber Jailbreak Severity (CJS) scale—developed with Glasswing partners—to standardise how AI jailbreak severity is measured across industry and government. To gather external critique, Anthropic opened an email feedback channel and launched a HackerOne bug bounty program for security researchers.",
-  "why_it_matters": "AI safety and compliance teams must navigate complex dual-use cybersecurity risks where model safeguards balance defensive assistance against the prevention of high-risk offensive capabilities.",
+  "headline": "Anthropic releases cybersecurity safety classifiers and AI jailbreak severity framework",
+  "summary": "Anthropic has deployed updated safety classifiers for its Claude Fable 5 model to manage cybersecurity-related dual-use risks. The company also introduced a draft 'Cyber Jailbreak Severity' (CJS) framework to standardize how industry and government assess the risk of prompts that bypass model safeguards. This framework evaluates jailbreaks across four axes: capability gain, breadth, ease of weaponization, and discoverability.",
+  "why_it_matters": "The proposed CJS framework provides a structured, quantitative approach for organisations to communicate AI security risks to regulators and stakeholders, potentially setting a new industry standard for evaluating model safety and vulnerability management.",
   "quotes": [
     {
-      "text": "First, we provide more information on the cybersecurity safeguards —specifically, the safety classifiers —that we launched with the model.",
+      "text": "Second, we lay out an early draft version of our proposed AI jailbreak severity framework , on which we’ve been working with our Glasswing partners.",
       "supports": "summary"
     },
     {
@@ -27,32 +27,35 @@
   "classification": {
     "item_kind": "safety-framework",
     "is_financial_services": false,
-    "theme": "frontier-labs",
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
     "audiences": [
-      "boards",
       "risk-compliance",
       "practitioners"
     ],
-    "au_relevance": 1,
+    "au_relevance": 2,
     "significance": 3,
-    "significance_reason": "Provides a substantive technical framework and categorization model for AI dual-use cybersecurity risks and jailbreak severity, serving as an industry benchmark.",
-    "is_consultation": false,
+    "significance_reason": "Establishes a novel, structured methodology for assessing AI jailbreak severity that could influence global standards for AI risk management and regulatory reporting.",
+    "is_consultation": true,
     "closing_date": null,
     "risks": [
       "2.2",
       "4.2",
-      "7.3"
+      "7.4"
     ],
     "closing_date_quote": null
   },
   "provenance": {
-    "model": "models/gemini-3.5-flash-lite",
-    "promptVersion": 4,
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
     "sourceSha256": "7dcd9f21569747e454d66ddfb693f1e86916a12f4ba619a64e58703c28505043",
     "textChars": 20000,
     "textSource": "article",
     "extractMethod": "readability",
-    "analysedAt": "2026-12-03T20:35:26.959Z",
-    "attempts": 1
+    "analysedAt": "2026-12-22T01:58:14.268Z",
+    "attempts": 1,
+    "via": "recheck"
   }
 }

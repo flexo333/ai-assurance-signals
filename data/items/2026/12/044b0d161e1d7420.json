@@ -1,0 +1,61 @@
+{
+  "id": "044b0d161e1d7420",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/the-biggest-ai-threat-to-banks-could-come-from-within-5c3ec7da-43ba-4b79-ab94-11b534d196c6",
+  "title": "The biggest AI threat to banks could come from within",
+  "publishedAt": "2026-12-21T01:06:19.000Z",
+  "fetchedAt": "2026-12-22T01:55:14.519Z",
+  "status": "summarised",
+  "headline": "Experts warn internal AI agents pose major risk to banks",
+  "summary": "Financial experts warn that as banks invest heavily in defending against external AI-enabled cyberattacks, their own deployed AI agents may present an even greater internal risk. The commentary highlights emerging operational vulnerabilities stemming from proprietary agentic AI deployments within banking institutions.",
+  "why_it_matters": "Risk and compliance professionals in Australian financial institutions must ensure internal agentic AI deployments are subjected to rigorous governance and oversight, rather than focusing solely on perimeter defense against external threats.",
+  "quotes": [
+    {
+      "text": "As banks pour money and resources into defending against AI-enabled cyberattacks, experts warn their own AI agents could pose an even bigger risk.",
+      "supports": "summary"
+    },
+    {
+      "text": "As banks pour money and resources into defending against AI-enabled cyberattacks, experts warn their own AI agents could pose an even bigger risk.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights an important internal risk perspective for banking AI deployments, though based on brief expert commentary.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7724d7aaa300673fe57bc6b5de13429fbbdd0eed9b8067586e755b171790006c",
+    "textChars": 146,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-22T02:03:31.386Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "07aa5a8a45a2217e",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/bio-bug-bounty",
+  "title": "GPT-5.5 Bio Bug Bounty",
+  "publishedAt": "2026-07-09T10:00:00.000Z",
+  "fetchedAt": "2026-12-22T01:55:21.264Z",
+  "status": "summarised",
+  "headline": "OpenAI transitions Bio Bug Bounty to ongoing private program",
+  "summary": "OpenAI is evolving its GPT-5.5 Bio Bug Bounty into an ongoing private initiative called the OpenAI Bio Bounty Program. The program focuses on identifying universal jailbreaks that bypass biosafety challenges in frontier models, with GPT-5.6 as the primary target moving forward. Reward amounts for successful jailbreaks have been increased to $50,000.",
+  "why_it_matters": "This program demonstrates a shift toward continuous, private red-teaming for high-consequence AI capabilities, highlighting the importance of specialised external validation in managing catastrophic biological risks.",
+  "quotes": [
+    {
+      "text": "we’re evolving our GPT‑5.5 Bio Bug Bounty to become an ongoing private program—the OpenAI Bio Bounty Program.",
+      "supports": "summary"
+    },
+    {
+      "text": "The program will remain focused on universal jailbreaks that can defeat our predefined biosafety challenge against OpenAI’s frontier models",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-07-27",
+      "what": "Testing for the GPT-5.5 Bio Bounty Program ends",
+      "quote": "testing ending on July 27, 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Represents a scaling of industry-standard red-teaming practices for high-risk biological capabilities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.2",
+      "7.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "817ce3b2a525847d55e43147e623f202a7bace7504c22cf5d2738fc8c8284c4f",
+    "textChars": 1636,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T02:05:29.811Z",
+    "attempts": 1
+  }
+}

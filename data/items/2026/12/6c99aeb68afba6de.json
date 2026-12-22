@@ -1,0 +1,57 @@
+{
+  "id": "6c99aeb68afba6de",
+  "sourceId": "capital-brief",
+  "sourceName": "Capital Brief",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://capitalbrief.com/article/we-cant-outspend-silicon-valley-claude-curbs-test-australias-ai-ambitions-48f272ff-d990-4375-a9f9-81f58dddc863",
+  "title": "‘We can’t outspend Silicon Valley’: Claude curbs test Australia’s AI ambitions",
+  "publishedAt": "2026-12-21T05:52:41.000Z",
+  "fetchedAt": "2026-12-22T01:55:14.041Z",
+  "status": "summarised",
+  "headline": "Anthropic's regional access restrictions impact Australian AI research",
+  "summary": "Australian AI researchers have expressed concerns regarding Anthropic's regional access restrictions. They warn that these limitations could stifle competition and hinder the development of homegrown AI models in Australia.",
+  "why_it_matters": "Regional access restrictions imposed by international AI labs create dependencies that may impede the ability of Australian organisations to build and test sovereign AI capabilities.",
+  "quotes": [
+    {
+      "text": "Australian AI researchers warn Anthropic’s restrictions could stifle competition and undermine efforts to build homegrown models.",
+      "supports": "summary"
+    },
+    {
+      "text": "Australian AI researchers warn Anthropic’s restrictions could stifle competition and undermine efforts to build homegrown models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights the impact of global AI lab access policies on local research and development sovereignty.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e6dfc6c847fca565e98f7d1bd4fc17a5a32c8a5468db52df3718411f574fd001",
+    "textChars": 129,
+    "textSource": "standfirst",
+    "extractMethod": "standfirst",
+    "analysedAt": "2026-12-22T02:01:00.614Z",
+    "attempts": 1
+  }
+}
