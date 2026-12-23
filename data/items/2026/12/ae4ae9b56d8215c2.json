@@ -1,0 +1,63 @@
+{
+  "id": "ae4ae9b56d8215c2",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/will-claude-discover-dark-matter",
+  "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+  "publishedAt": "2026-12-22T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:31.104Z",
+  "status": "summarised",
+  "headline": "Researchers use AI-driven adversarial review to develop physics simulation software",
+  "summary": "A team of physicists at UC Berkeley used Claude to develop a large-scale, open-source finite element code package for designing dark matter detectors. To ensure the reliability of the AI-generated code, the researchers implemented a rigorous adversarial review process, using separate AI agents to attack and test the code against benchmarks. This approach allowed the team to identify and correct significant errors, including logic and sign errors, that were not immediately apparent.",
+  "why_it_matters": "The project demonstrates that robust adversarial testing and automated verification are essential for managing the risks of AI-generated code in scientific and high-stakes engineering applications.",
+  "quotes": [
+    {
+      "text": "The first version took Claude about half a day: by the end of the first afternoon Claude had a working two-dimensional solver that matched a formula we could work out by hand, and by midnight it had a three-dimensional solver, too.",
+      "supports": "summary"
+    },
+    {
+      "text": "I found that the AI-generated code often failed out of the box. Adversarial review would catch many mistakes, just like it would for human-written code.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Toward the end of code development, we spent most of the agent and human time in developing such harnesses.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a practical case study on implementing adversarial verification frameworks for AI-generated code in complex engineering environments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3f682018758a28dd1092167f0b33b2adb1762a43efbe18f065f8d66a2ab3e820",
+    "textChars": 19993,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:02:07.632Z",
+    "attempts": 1
+  }
+}

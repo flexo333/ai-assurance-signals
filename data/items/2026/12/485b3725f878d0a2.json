@@ -1,0 +1,59 @@
+{
+  "id": "485b3725f878d0a2",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "publishedAt": "2026-12-22T19:00:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:25.126Z",
+  "status": "summarised",
+  "headline": "OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra",
+  "summary": "OpenAI has updated its ChatGPT for Financial Services platform with the GPT-6.3 Astra model, introducing enhanced financial reasoning, improved document search capabilities, and new datasets from LSEG and Grata Intelligence. The release includes administrative controls enabling firms to manage app access, role-based actions, information barriers, and compliance log exports. Additionally, financial institutions can configure data storage locations, deploy inference via cloud platforms like Amazon Bedrock and Microsoft Azure, and prevent business data from being used for default model training.",
+  "why_it_matters": "Financial institutions deploying advanced AI models must implement robust administrative controls, data residency configurations, and information barriers to maintain compliance and secure sensitive business data.",
+  "quotes": [
+    {
+      "text": "Administrators can control which apps and data sources employees can access, choose which actions teams can take by role, and publish approved templates for Excel and PowerPoint. Firms can also use separate workspaces to maintain information barriers between teams.",
+      "supports": "summary"
+    },
+    {
+      "text": "We encrypt your firm’s business data in transit and at rest and don’t use it to train our models by default. Administrators can set data retention policies, and compliance teams can export supported workspace logs to their existing audit systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Announces enterprise product updates and admin controls for financial services, relevant to institutional deployment governance but vendor marketing in nature.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "965315507bc27aeec2ab970c13dd1f6bc03790f68d4840df56ec8dc3acdff935",
+    "textChars": 7919,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:00:21.481Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "f0d10c2831494cc6",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+  "title": "Opening an OpenAI Office in Canada",
+  "publishedAt": "2026-12-22T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:32.968Z",
+  "status": "summarised",
+  "headline": "OpenAI expands operations to Canada with new Toronto office",
+  "summary": "OpenAI has announced the opening of a new office in Toronto to support its growing Canadian market presence. The company highlighted existing deployments, including Loblaw's use of AI for inventory management and KPMG Canada's implementation of ChatGPT Enterprise and Codex for financial document review.",
+  "why_it_matters": "The adoption of AI tools by major financial and retail entities for operational tasks like financial data review underscores the increasing integration of generative AI into critical business processes, necessitating robust internal governance and validation frameworks.",
+  "quotes": [
+    {
+      "text": "Loblaw ⁠ (opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves.",
+      "supports": "summary"
+    },
+    {
+      "text": "KPMG Canada ⁠ (opens in a new window) has rolled out ChatGPT Enterprise to more than 3,000 employees, and its Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "business",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "CA"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights the operational adoption of AI in financial advisory and retail sectors, relevant to Australian firms assessing similar enterprise-scale deployments.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "be0b0bf879a7bba33ce1d9b21a0e299a79d7eb7b3d4b17750a0d24672a95a9cf",
+    "textChars": 1519,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:02:11.782Z",
+    "attempts": 1
+  }
+}

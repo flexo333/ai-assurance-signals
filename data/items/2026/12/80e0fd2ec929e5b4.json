@@ -1,0 +1,60 @@
+{
+  "id": "80e0fd2ec929e5b4",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-technology/why-bigger-gpus-can-t-solve-ai-s-efficiency-problem",
+  "title": "Why bigger GPUs can’t solve AI’s efficiency problem",
+  "publishedAt": "2026-12-22T19:40:36.233Z",
+  "fetchedAt": "2026-12-22T23:59:24.642Z",
+  "status": "summarised",
+  "headline": "Why hardware expansion alone cannot solve AI efficiency limits",
+  "summary": "AI development has heavily relied on acquiring larger models and more powerful GPUs, but much of this computing power often remains unused due to hardware bottlenecks and system inefficiencies. Optimising AI performance requires a coordinated approach spanning software, memory management, model architecture, and hardware execution. Tools and techniques such as optimised kernels, PagedAttention, quantisation, and distillation help organisations extract greater useful output from existing computing resources.",
+  "why_it_matters": "Organisations must look beyond raw GPU scale and benchmark complete workloads under production conditions to manage escalating infrastructure costs and operating overheads effectively.",
+  "quotes": [
+    {
+      "text": "Uptime Institute’s 2025 analysis shows how wide the difference can be. On average, GPU servers used for training are operational about 80% of the time . Even then, well-optimised models reach just 35% to 45% of the compute the hardware can theoretically deliver.",
+      "supports": "summary"
+    },
+    {
+      "text": "Sustained performance beats peak benchmark results in production, since heat, memory pressure, and traffic spikes can slow a system over time.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Offers an overview of hardware utilisation and optimisation challenges for enterprise AI deployments, but introduces no new regulatory or legal obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.6",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b88c9ad3c2980551f7e2c81ef8582fe93cb711f84dfd08394fb45701be949996",
+    "textChars": 9919,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:00:17.022Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "20790eff12acdc71",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/ai-and-the-rise-of-cybersecurity-breaches-in-california",
+  "title": "AI and the Rise of Cybersecurity Breaches in California",
+  "publishedAt": "2026-12-22T03:46:41.285Z",
+  "fetchedAt": "2026-12-22T23:59:28.722Z",
+  "status": "summarised",
+  "headline": "Managing AI-Enhanced Cybersecurity Risks in Business Operations",
+  "summary": "The article details how generative AI is being used by attackers to improve the quality of phishing lures and accelerate data exfiltration by making traditional social engineering more convincing. It highlights several 2026 security incidents in California where compromised credentials and vendor breaches led to significant data exposure. IT leaders emphasise that while AI has not created new attack types, it has made existing methods faster, cheaper, and more effective.",
+  "why_it_matters": "Organisations must shift from relying on traditional 'typo-spotting' training to implementing phishing-resistant authentication and robust vendor risk management to counter AI-generated social engineering.",
+  "quotes": [
+    {
+      "text": "AI tools let attackers build login pages and emails that look exactly like the ones your staff use every day, so ‘look for the typos’ doesn’t work anymore.",
+      "supports": "summary"
+    },
+    {
+      "text": "Organisations that tighten identity controls, watch their vendors and slow down urgent requests will be far harder targets, wherever their next attacker comes from.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2025-12-28",
+      "what": "Start of unauthorised access to Los Angeles City Attorney’s Office data",
+      "quote": "The access ran from December 28, 2025, to January 22, 2026."
+    },
+    {
+      "date": "2026-01-22",
+      "what": "End of unauthorised access to Los Angeles City Attorney’s Office data",
+      "quote": "The access ran from December 28, 2025, to January 22, 2026."
+    },
+    {
+      "date": "2026-03-20",
+      "what": "Los Angeles City Attorney’s Office noticed suspicious activity",
+      "quote": "On March 20, 2026, the Los Angeles City Attorney’s Office noticed suspicious activity."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides practical, actionable advice for organisations to mitigate AI-enhanced cyber threats, though it is a commentary piece rather than a regulatory mandate.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b08c67241be65bbc0b271b7599181dfda9eb4d10229f7cbaceaa0878a4967020",
+    "textChars": 7004,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:01:31.150Z",
+    "attempts": 1
+  }
+}

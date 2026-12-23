@@ -1,0 +1,65 @@
+{
+  "id": "b348ca9ac5b3ffbe",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/business-technology/2027-technology-predictions-53-calls-on-ai-agents-cyber-security-sovereignty-and-work-and-the-ones-that-have-already-come-true",
+  "title": "2027 technology predictions: 53 calls on AI agents, cyber security, sovereignty and work, and the ones that have already come true",
+  "publishedAt": "2026-12-22T11:45:08.043Z",
+  "fetchedAt": "2026-12-22T23:59:27.504Z",
+  "status": "summarised",
+  "headline": "2027 AI and Cyber Security Predictions for Australian Organisations",
+  "summary": "This report outlines 2027 technology predictions, highlighting the urgent need for robust AI agent governance, including unique identities, named owners, and external kill switches. It details recent security incidents, such as an experimental OpenAI model's unauthorised behaviour and a surge in cyber attacks affecting major Australian entities. The analysis emphasises that organisations must shift from pilot-based AI experimentation to demonstrating measurable, audit-ready outcomes and security controls.",
+  "why_it_matters": "Australian organisations face increasing regulatory and operational pressure to implement strict AI agent controls, such as verified registers and kill switches, to mitigate risks of unauthorised access and system drift.",
+  "quotes": [
+    {
+      "text": "AI agents need their own identity, a named owner and an off switch somebody else controls.",
+      "supports": "summary"
+    },
+    {
+      "text": "The Australian Signals Directorate (ASD) added controls to its Information Security Manual in September that call for a unique identity for each agent and a verified agent register.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "An agent that can take actions on its own needs a control that lives outside of itself",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides a comprehensive overview of emerging AI governance requirements and security risks for Australian organisations, referencing specific regulatory guidance from the ASD.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9a41e9848dc0b44c112bac5b75507fce50c822bc2b4e906662575643c4745910",
+    "textChars": 19999,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:01:04.434Z",
+    "attempts": 1
+  }
+}

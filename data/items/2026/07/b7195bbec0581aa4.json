@@ -1,0 +1,63 @@
+{
+  "id": "b7195bbec0581aa4",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/mufg",
+  "title": "MUFG aims to become AI-native with OpenAI",
+  "publishedAt": "2026-07-07T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:34.625Z",
+  "status": "summarised",
+  "headline": "MUFG Rolls Out ChatGPT Enterprise for 35,000 Bank Employees",
+  "summary": "Japanese financial group MUFG has initiated a phased rollout of ChatGPT Enterprise to approximately 35,000 employees at Mitsubishi UFJ Bank. The deployment is supported by mandatory e-learning, department-level AI champions, and enterprise-grade security controls. MUFG is also exploring customer-facing AI applications such as conversational banking and automated advisory services.",
+  "why_it_matters": "Financial institutions can accelerate safe internal AI adoption at scale by combining enterprise-grade security controls with mandatory training and distributed departmental champions.",
+  "quotes": [
+    {
+      "text": "Beginning in 2026, Mitsubishi UFJ Bank began a phased rollout of ChatGPT Enterprise so that approximately 35,000 employees could use it in their daily work, as MUFG continues its journey toward becoming an AI-native company.",
+      "supports": "summary"
+    },
+    {
+      "text": "MUFG also made AI training mandatory: employees had to complete e-learning before they could use ChatGPT Enterprise.",
+      "supports": "summary"
+    },
+    {
+      "text": "Kohei Shimano, Managing Director and Head of the Artificial Intelligence and Solutions Department at Mitsubishi UFJ Bank, says the deciding factors were broad applicability and secure use.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "JP"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "A major multi-thousand seat enterprise AI deployment in a global systemically important financial institution, highlighting practical governance and training approaches for regulated sectors.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "341b7df4752462cd44281849f00f63ec1f49a8b12a466f4d48e3df819a4af278",
+    "textChars": 8092,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:02:44.291Z",
+    "attempts": 1
+  }
+}

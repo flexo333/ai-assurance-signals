@@ -1,0 +1,59 @@
+{
+  "id": "161a762c1c6344d9",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/small-creators-already-have-someone-in-their-corner",
+  "title": "Small creators already have someone in their corner",
+  "publishedAt": "2026-12-22T02:30:53.000Z",
+  "fetchedAt": "2026-12-22T23:59:32.149Z",
+  "status": "summarised",
+  "headline": "Critique of proposed AI copyright opt-out schemes for Australian creators",
+  "summary": "The CEO of music distributor GYRO argues that existing licensing models for independent artists are already functional and that proposed 'opt-out' statutory licensing schemes for AI training could undermine these arrangements. The author contends that AI companies should instead be required to negotiate direct licenses for training data, rather than relying on legislative frameworks that shift the burden of protection onto individual creators. The commentary highlights that current copyright laws are sufficient if enforced, and that distributors already provide the necessary infrastructure to manage rights at scale.",
+  "why_it_matters": "For Australian organisations and policymakers, this highlights the tension between proposed statutory licensing models for AI training and existing commercial copyright practices, suggesting that new regulatory frameworks could inadvertently weaken the bargaining power of independent creators.",
+  "quotes": [
+    {
+      "text": "That’s a new law letting approved AI companies use people’s work without asking first, as long as they pay into a pool at a price set by an independent body.",
+      "supports": "summary"
+    },
+    {
+      "text": "A scheme pitched as helping small artists could end up undercutting the deals that are paying them right now.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The article provides a critical industry perspective on active policy debates regarding AI copyright and statutory licensing in Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.3",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "1c3c5069181507a157d2a6cc409860143546011eece783068b5d821a96d1b956",
+    "textChars": 6191,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:01:44.384Z",
+    "attempts": 1
+  }
+}

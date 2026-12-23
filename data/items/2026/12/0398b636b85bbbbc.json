@@ -1,0 +1,59 @@
+{
+  "id": "0398b636b85bbbbc",
+  "sourceId": "legislation",
+  "sourceName": "Federal Register of Legislation",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://legislation.gov.au/F2026L01789",
+  "title": "Defence and Strategic Goods List 2026",
+  "publishedAt": "2026-12-22T03:38:38.559Z",
+  "fetchedAt": "2026-12-22T23:59:28.722Z",
+  "status": "summarised",
+  "headline": "Australia releases Defence and Strategic Goods List 2026",
+  "summary": "The Australian Government has issued the Defence and Strategic Goods List 2026 (DSGL 2026), which serves as the primary regulatory instrument for controlling the export of military and dual-use goods, software, and technologies. This update replaces the 2024 version and incorporates changes from international non-proliferation and export control regimes. It includes 33 new export controls and various editorial clarifications to ensure consistency and readability.",
+  "why_it_matters": "Organisations developing or exporting dual-use software and technology must ensure compliance with the updated DSGL 2026, as it defines the specific items subject to Australian export permit requirements.",
+  "quotes": [
+    {
+      "text": "The purpose of the DSGL is to list the military and dual-use goods, software, and technologies that are subject to export control regulation in Australia.",
+      "supports": "summary"
+    },
+    {
+      "text": "The DSGL is used by exporters and suppliers to identify which goods, software, and technology are prohibited from being exported, supplied, published, brokered, or related services being provided without a permit first being obtained.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "This is a primary legislative instrument governing the export of dual-use technologies, including software and computing systems, which directly impacts the compliance obligations of Australian technology and research entities.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "89bacbb7472f10c673ba24bba3e9ed8ba539a6f051efd5051b58490abe5d467c",
+    "textChars": 19997,
+    "textSource": "article",
+    "extractMethod": "legislation-epub",
+    "analysedAt": "2026-12-23T00:01:35.026Z",
+    "attempts": 1
+  }
+}

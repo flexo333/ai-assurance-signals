@@ -1,0 +1,59 @@
+{
+  "id": "a33768c436c9d98d",
+  "sourceId": "innovationaus",
+  "sourceName": "InnovationAus",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://innovationaus.com/one-year-on-australia-is-in-a-very-different-place-on-ai",
+  "title": "One year on, Australia is in a very different place on AI",
+  "publishedAt": "2026-12-22T06:51:50.000Z",
+  "fetchedAt": "2026-12-22T23:59:30.449Z",
+  "status": "summarised",
+  "headline": "Australia's shift in AI regulatory approach",
+  "summary": "Australia has moved away from a previously planned trajectory toward mandatory guardrails for high-risk AI. The government's National AI Plan initially favoured a laissez-faire approach to regulation despite a two-year development process.",
+  "why_it_matters": "The shift away from mandatory guardrails suggests a significant change in the regulatory landscape that risk and compliance professionals must monitor to understand current expectations for AI safety.",
+  "quotes": [
+    {
+      "text": "the government in its National AI Plan opted for a laissez-faire approach to regulation, despite a two-year process that had Australia moving towards mandatory guardrails for high-risk AI.",
+      "supports": "summary"
+    },
+    {
+      "text": "the government in its National AI Plan opted for a laissez-faire approach to regulation, despite a two-year process that had Australia moving towards mandatory guardrails for high-risk AI.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Indicates a major policy pivot in the Australian government's approach to AI regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "970ef5c504c7f7c127acf747198692d9e7c2a27f9edd7eb869474bfa367c29d1",
+    "textChars": 657,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:01:21.261Z",
+    "attempts": 1
+  }
+}

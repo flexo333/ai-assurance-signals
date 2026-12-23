@@ -1,0 +1,56 @@
+{
+  "id": "3bcd909403ca8c2f",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/company-news/tenable-demonstrates-the-power-of-anthropic-s-claude-opus-5-6-to-prioritise-critical-cyber-attack-paths",
+  "title": "Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritise Critical Cyber Attack Paths",
+  "publishedAt": "2026-12-22T23:01:01.184Z",
+  "fetchedAt": "2026-12-22T23:59:24.502Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Vendor evaluation research demonstrating improvements in frontier AI reasoning for cybersecurity attack path analysis and vulnerability validation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8b499642f2023d5fe622c3b8633a09c2762169260ea1483899e184fbfc915cf0",
+    "textChars": 4997,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-22T23:59:44.875Z",
+    "attempts": 2
+  }
+}

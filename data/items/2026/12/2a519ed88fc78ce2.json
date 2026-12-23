@@ -1,0 +1,63 @@
+{
+  "id": "2a519ed88fc78ce2",
+  "sourceId": "mistral",
+  "sourceName": "Mistral AI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://mistral.ai/news/mistral-discovery",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "publishedAt": "2026-12-22T12:00:42.000Z",
+  "fetchedAt": "2026-12-22T23:59:28.248Z",
+  "status": "summarised",
+  "headline": "Mistral AI launches Mistral Discovery research team for scientific AI development",
+  "summary": "Mistral AI has established Mistral Discovery, a research team dedicated to advancing scientific discovery through open, frontier AI models. The initiative focuses on integrating AI into scientific workflows, such as quantum physics simulations and mathematical reasoning, while promoting reproducibility and open access to research tools. The team collaborates with global institutions including CNRS, INRIA, and CERN to develop specialized models and computational instruments for scientific applications.",
+  "why_it_matters": "The focus on open-weight models and transparent methodologies provides a governance alternative to proprietary 'black-box' systems, offering researchers and institutions greater control and reproducibility in scientific AI applications.",
+  "quotes": [
+    {
+      "text": "Mistral Discovery , a new research team and partnership inside Mistral dedicated to scientific discovery.",
+      "supports": "summary"
+    },
+    {
+      "text": "True to our open weight culture, we release what underpins our results: methodologies, datasets, and thinking traces, so that scientists everywhere can reproduce and extend our methods",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-05",
+      "what": "William Lowell Putnam Mathematical Competition",
+      "quote": "For the William Lowell Putnam Mathematical Competition held on December 5, 2026, both models solved 11 of 12 problems"
+    }
+  ],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The announcement highlights a shift toward open-weight models for scientific research, impacting how institutions evaluate and adopt AI for specialized technical tasks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "16a33ef09719cbfff1db1e9dd953ef734ddb763ee0f6709c5e72aeca0b406e32",
+    "textChars": 11219,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:00:49.350Z",
+    "attempts": 2
+  }
+}

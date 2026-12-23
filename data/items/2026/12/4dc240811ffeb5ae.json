@@ -1,0 +1,65 @@
+{
+  "id": "4dc240811ffeb5ae",
+  "sourceId": "mandarin",
+  "sourceName": "The Mandarin",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://themandarin.com.au/329627-asd-confirms-it-can-and-will-punch-back-against-marauding-ai-intruders",
+  "title": "ASD confirms it can, and will, punch back against marauding AI intruders",
+  "publishedAt": "2026-12-22T18:44:01.000Z",
+  "fetchedAt": "2026-12-22T23:59:29.922Z",
+  "status": "summarised",
+  "headline": "Australian Signals Directorate to use offensive cyber measures against AI-driven attacks",
+  "summary": "The Australian Signals Directorate (ASD) has announced it will employ offensive cyber measures to counter AI-enhanced network exploitation tools. This response follows a surge in malicious attacks targeting government and business data. The decision was confirmed by ASD director-general Abigail Bradshaw alongside the Prime Minister and the national cyber security coordinator.",
+  "why_it_matters": "Organisations must recognise that the Australian government is shifting to an active, offensive posture to neutralise AI-enabled cyber threats, which may influence how businesses report and manage AI-related security incidents.",
+  "quotes": [
+    {
+      "text": "the nation will use offensive cyber measures to neutralise a wave of intrusive attacks against government and business data hoards, after malicious actors sent AI-enhanced network exploitation tools feral.",
+      "supports": "summary"
+    },
+    {
+      "text": "the nation will use offensive cyber measures to neutralise a wave of intrusive attacks against government and business data hoards",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-23",
+      "what": "Date of publication",
+      "quote": "Dec 23, 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "Signals a major shift in national cyber strategy to actively counter AI-enabled threats, impacting the risk landscape for all Australian organisations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "eeb926bdc0ca326a972eb77beacf98839da4c296a89ed3a0155bb859125be568",
+    "textChars": 937,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:00:30.580Z",
+    "attempts": 1
+  }
+}

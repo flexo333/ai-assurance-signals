@@ -1,0 +1,60 @@
+{
+  "id": "ab9ea62ec59ebe1a",
+  "sourceId": "openai",
+  "sourceName": "OpenAI",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://openai.com/index/australian-payments-plus",
+  "title": "Australian Payments Plus moves faster with ChatGPT and Codex",
+  "publishedAt": "2026-07-07T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:36.263Z",
+  "status": "summarised",
+  "headline": "Australian Payments Plus deploys ChatGPT Enterprise and Codex for payments infrastructure",
+  "summary": "Australian Payments Plus (AP+) has deployed ChatGPT Enterprise and Codex across its payments and identity infrastructure operations to assist with technical investigations, security workflows, and product prototyping. The organisation integrated secure AI tools to accelerate document synthesis, log analysis, and simulation building while retaining human accountability for final risk decisions and review. AP+ shared lessons on responsible scaling, emphasising the need to embed governance as a launch partner and provide secure, governed tooling within clear boundaries.",
+  "why_it_matters": "Regulated financial market operators can use these deployment practices to balance innovation speed with rigorous human oversight and risk management.",
+  "quotes": [
+    {
+      "text": "These early use cases show how AI can help specialists investigate complex issues faster while keeping human experts accountable for risk decisions, validation, and response.",
+      "supports": "summary"
+    },
+    {
+      "text": "Make governance a launch partner. In a regulated environment, adoption depends on high-quality conversations across the teams accountable for privacy, security, governance, and operational risk.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Provides a concrete case study of AI deployment and governance within critical Australian payments infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5b24a6d79bc3f56c6574d8d45b8478de6d34742da7ad2a76e9abd83e720f46de",
+    "textChars": 6488,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:02:48.387Z",
+    "attempts": 1
+  }
+}

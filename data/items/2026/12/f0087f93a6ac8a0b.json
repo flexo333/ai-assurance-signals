@@ -1,0 +1,53 @@
+{
+  "id": "f0087f93a6ac8a0b",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itnews.com.au/news/flybuys-rolls-more-ai-into-its-service-centre-operations-631222",
+  "title": "Flybuys rolls more AI into its service centre operations",
+  "publishedAt": "2026-12-22T20:44:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:24.307Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "deployment",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "practitioners",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "A concrete operational customer service AI deployment by a major Australian loyalty operator, showing practical integration of AI agents and backend tooling.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": []
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "60d8a59ad880024df0611967599dc92421798cb3175822d6eb08266e2335132e",
+    "textChars": 5626,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:00:02.669Z",
+    "attempts": 2
+  }
+}

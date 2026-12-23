@@ -1,0 +1,59 @@
+{
+  "id": "368b990eff931618",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+  "title": "AI in science: 5 existential questions, answered",
+  "publishedAt": "2026-12-22T10:00:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:31.567Z",
+  "status": "summarised",
+  "headline": "The impact of AI on scientific research and academic integrity",
+  "summary": "AI is increasingly used in scientific research to generate hypotheses, design experiments, and analyze large datasets, raising questions about the future role of human scientists. While AI tools improve efficiency, they also contribute to the proliferation of low-quality research papers and create challenges for the training of junior scientists. Academic institutions and journals are responding by implementing new submission policies, such as requiring original data, to maintain research integrity.",
+  "why_it_matters": "The shift toward AI-driven discovery necessitates new governance frameworks for research integrity, as the automation of scientific processes risks eroding human expertise and enabling the mass production of unreliable academic outputs.",
+  "quotes": [
+    {
+      "text": "To ward off the slop, journals including PLOS and Frontiers changed their submission policies in 2025. They now require researchers to include original data in their submissions.",
+      "supports": "summary"
+    },
+    {
+      "text": "The literature is only defended if everybody defends it.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights systemic risks to scientific integrity and the need for new institutional policies to govern AI-assisted research.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7c9c66890d402205c318cf9ea2fe456ef6f244ff0021e283c120e42df3aeea17",
+    "textChars": 16704,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:01:12.810Z",
+    "attempts": 1
+  }
+}

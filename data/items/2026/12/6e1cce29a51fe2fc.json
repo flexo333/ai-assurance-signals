@@ -1,0 +1,60 @@
+{
+  "id": "6e1cce29a51fe2fc",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/research/oss-scanner-dec-2026",
+  "title": "OSS Scanner: Early results and updates",
+  "publishedAt": "2026-12-22T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:31.103Z",
+  "status": "summarised",
+  "headline": "Anthropic reports on performance and updates for its automated OSS Scanner tool",
+  "summary": "Anthropic has released performance data for its OSS Scanner, an opt-in tool that uses AI models to identify vulnerabilities in open-source projects and suggest patches. Since its October launch, the tool has sent over 85,000 reports, with maintainers patching 25% of all reported issues and 36% of high- or critical-severity findings. The company is now introducing new features, including integration with GitHub Security Advisories and custom reporting guidelines, to improve the utility of automated vulnerability management.",
+  "why_it_matters": "The results demonstrate that AI-driven vulnerability detection and automated patching can significantly accelerate remediation timelines for open-source software, providing a scalable model for organisations to manage security risks in their software supply chains.",
+  "quotes": [
+    {
+      "text": "Within two weeks of the scanner’s first reports on October 15, maintainers patched as many high- and critical-severity vulnerabilities as they had in the preceding six months of our manual reporting.",
+      "supports": "summary"
+    },
+    {
+      "text": "Models can shorten the window of exposure, but only if model-written reports are actionable, produce correct and mergeable patches, and are trusted by maintainers.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides empirical data on the efficacy of AI-assisted vulnerability management and patching, which is highly relevant for organisations managing software supply chain risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a11d70c637941d202f8a9660ba5b30f54a4d08f0f7392fa5328b047535268940",
+    "textChars": 16742,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:02:03.728Z",
+    "attempts": 1
+  }
+}

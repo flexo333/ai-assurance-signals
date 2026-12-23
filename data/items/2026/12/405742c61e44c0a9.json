@@ -1,0 +1,60 @@
+{
+  "id": "405742c61e44c0a9",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+  "title": "Bringing real-time security oversight to AI agents",
+  "publishedAt": "2026-12-22T14:02:46.000Z",
+  "fetchedAt": "2026-12-22T23:59:29.663Z",
+  "status": "summarised",
+  "headline": "Google DeepMind introduces hybrid security oversight agent for autonomous AI systems",
+  "summary": "Google DeepMind has released a security oversight agent designed to protect autonomous AI agents from malicious instructions and prompt injection attacks. The system uses a hybrid approach that combines rule-based security tools with selective AI reasoning to inspect actions across multi-step workflows. It is currently deployed internally at Google and is being rolled out to select external products, including the Gemini app.",
+  "why_it_matters": "This hybrid security architecture demonstrates a practical method for organisations to mitigate AI agent risks by layering deterministic code-based controls with AI-driven monitoring to reduce successful prompt injection and unauthorised command execution.",
+  "quotes": [
+    {
+      "text": "our security oversight agent is an active defense that governs what an autonomous agent does before it acts—inspecting real actions across multi-step workflows rather than just checking prompts and outputs.",
+      "supports": "summary"
+    },
+    {
+      "text": "The key advance behind our security oversight agent is to invoke AI selectively. Rather than delegating end-to-end security decisions to a single, monolithic AI monitor, it invokes AI for targeted tasks when needed and makes the majority of decisions in code",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides a technical framework for securing autonomous AI agents, which is a critical emerging risk area for enterprise AI deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "3.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ae6a4d9ef549ac546be6375189c9927b084c7c741f48222169b3b9aef60a2ecb",
+    "textChars": 5793,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:00:40.007Z",
+    "attempts": 1
+  }
+}

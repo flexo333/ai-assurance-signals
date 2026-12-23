@@ -1,0 +1,59 @@
+{
+  "id": "ad297f0c1f3454b1",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-is-already-part-of-your-health-care-often-without-you-knowing-292600",
+  "title": "AI is already part of your health care, often without you knowing",
+  "publishedAt": "2026-12-22T18:31:50.000Z",
+  "fetchedAt": "2026-12-22T23:59:25.989Z",
+  "status": "summarised",
+  "headline": "Governance and safety requirements for AI in healthcare",
+  "summary": "AI is increasingly integrated into healthcare workflows, ranging from administrative tasks like scribing to clinical applications such as diagnostic imaging and sepsis risk prediction. The article highlights that while these tools offer significant benefits, they carry high risks if not rigorously validated. It emphasises that healthcare providers and regulators must independently verify AI tools to ensure they are fit for purpose, rather than relying on vendor claims.",
+  "why_it_matters": "Healthcare organisations must implement independent testing and validation frameworks to ensure AI tools are 'medical grade' and safe for clinical use, as reliance on unverified models can lead to significant patient safety failures.",
+  "quotes": [
+    {
+      "text": "applications using AI should be rigorously tested to make sure they are “ medical grade ”. In other words, AI needs to be fit for medical purposes, and adequately tested to address safety, accuracy, reliability and privacy.",
+      "supports": "summary"
+    },
+    {
+      "text": "AI used in health care should be independently tested, by regulators and by the health providers that use it. Regulators should judge these tools by what they have independently demonstrated to do, not by what their makers claim.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights critical assurance and safety gaps in healthcare AI adoption, relevant to clinical governance and risk management practices.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "bfc70d8ba441c104b497fbc7ccabcfe17445743c10d4db1c5183e2b06f5da0dc",
+    "textChars": 5925,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:00:35.579Z",
+    "attempts": 1
+  }
+}

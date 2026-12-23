@@ -1,0 +1,58 @@
+{
+  "id": "747048f93208148f",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/tino-cuellar",
+  "title": "Tino Cuéllar joins as Chief Global Affairs Officer",
+  "publishedAt": "2026-08-04T00:00:00.000Z",
+  "fetchedAt": "2026-12-22T23:59:31.300Z",
+  "status": "summarised",
+  "headline": "Anthropic appoints Tino Cuéllar as first Chief Global Affairs Officer",
+  "summary": "Anthropic has appointed Mariano-Florentino (Tino) Cuéllar as its inaugural Chief Global Affairs Officer to lead the company's international policy, government relations, and strategic engagement. Cuéllar brings extensive experience from roles in the judiciary, academia, and public policy, including co-leading California’s Frontier AI Working Group. He previously served as a Trustee of Anthropic's Long-Term Benefit Trust, a position he has vacated to join the company.",
+  "why_it_matters": "The appointment signals a strategic shift for frontier AI labs toward formalising high-level engagement with democratic governments and regulatory bodies to shape the governance of advanced AI systems.",
+  "quotes": [
+    {
+      "text": "Mariano-Florentino (Tino) Cuéllar will join Anthropic as its first Chief Global Affairs Officer, leading the company’s work on policy, strategic international engagement, and government relationships worldwide.",
+      "supports": "summary"
+    },
+    {
+      "text": "Democracies must set the terms on which this technology advances, and there is no more consequential place to be shaping that work right now than Anthropic.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The appointment of a senior policy leader to a frontier lab reflects the increasing integration of AI development with global regulatory and public policy strategy.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "6a629eac9564ce56848f6c73a8bcce1455a7172c6e3781eee3ab9b37d106e1ef",
+    "textChars": 3693,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T00:02:16.495Z",
+    "attempts": 1
+  }
+}
