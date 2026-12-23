@@ -1,0 +1,60 @@
+{
+  "id": "b5f05f7f42e3da38",
+  "sourceId": "imda-sg",
+  "sourceName": "Singapore IMDA / AI Verify Foundation",
+  "authority": "official",
+  "jurisdiction": "SG",
+  "paywalled": false,
+  "url": "https://aiverifyfoundation.sg/events/building-trust-in-agentic-ai-highlights-from-the-ai-assurance-exchange-agentic-ai-edition",
+  "title": "Building Trust in Agentic AI: Highlights from the AI Assurance Exchange Agentic AI edition",
+  "publishedAt": "2026-10-30T07:49:53.000Z",
+  "fetchedAt": "2026-12-23T23:53:28.708Z",
+  "status": "summarised",
+  "headline": "Singapore IMDA Launches AI Tester Accreditation and Agentic AI Testing Starter Kit",
+  "summary": "The Singapore Infocomm Media Development Authority (IMDA) and the AI Verify Foundation have launched the AI Tester Accreditation Programme to recognise third-party AI testing firms. Additionally, IMDA released a Starter Kit for Testing Agentic Systems for Safety and Reliability, providing guidance on risk identification, behaviour testing, and continuous monitoring. These initiatives aim to support the responsible deployment and assurance of increasingly autonomous AI agents.",
+  "why_it_matters": "The introduction of formal accreditation for AI testers and structured testing guidance provides a practical framework for organisations to validate the safety and reliability of agentic AI systems, a model that is increasingly relevant for Australian entities seeking to operationalise AI governance.",
+  "quotes": [
+    {
+      "text": "The second is IMDA’s Starter Kit for Testing Agentic Systems for Safety and Reliability. It offers step-by-step guidance to identify risks, test agent behaviour and actions, and continuously monitor and re-test systems.",
+      "supports": "summary"
+    },
+    {
+      "text": "As AI agents become more capable and autonomous, practical, evidence-based approaches to governance, testing and assurance will only grow in importance.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "SG"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Establishes a formalised, regulator-backed framework for third-party AI assurance and agentic system testing, which serves as a benchmark for international best practice.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e07eef7a4d3c3804035dd69c4bfbe26f4f5af28216bcaa67b2000cd0a5f70a02",
+    "textChars": 3571,
+    "textSource": "feed",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T23:54:34.240Z",
+    "attempts": 1
+  }
+}

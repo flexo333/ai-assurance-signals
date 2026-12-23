@@ -1,0 +1,60 @@
+{
+  "id": "c9188684c37e1a5f",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/donation-public-first-action",
+  "title": "Donating another $20 million to Public First Action",
+  "publishedAt": "2026-07-21T00:00:00.000Z",
+  "fetchedAt": "2026-12-23T23:53:24.071Z",
+  "status": "summarised",
+  "headline": "Anthropic increases funding for AI policy advocacy group Public First Action",
+  "summary": "Anthropic has contributed an additional $20 million to Public First Action, bringing its total support to $40 million. The organization focuses on public education and policy advocacy for AI safeguards. Anthropic states the funding supports efforts to promote transparency and risk mitigation measures for frontier AI models.",
+  "why_it_matters": "The donation highlights the increasing role of frontier AI labs in shaping national policy frameworks, specifically advocating for government-led verification of safety claims and the authority to restrict high-risk model deployments.",
+  "quotes": [
+    {
+      "text": "Public First Action is a nonpartisan organization that educates the public about AI and works with Republicans, Democrats, and Independents who are serious about putting sensible AI safeguards in place.",
+      "supports": "summary"
+    },
+    {
+      "text": "Governments should be able to verify companies’ safety claims, enforce safe practices through civil penalties, and ultimately have a way to slow or block the deployment of AI models that pose a serious risk of catastrophic harm.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "government-policy",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Reflects the active lobbying and policy positioning of a major frontier AI lab regarding mandatory safety testing and government oversight of model deployment.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "342c6278f51e95071c31c68c2e03629e413ece34bf7a2db61ce46e3bcb0e963c",
+    "textChars": 3694,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T23:54:48.443Z",
+    "attempts": 1
+  }
+}

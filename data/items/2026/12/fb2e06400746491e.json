@@ -1,0 +1,75 @@
+{
+  "id": "fb2e06400746491e",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/ai-cybersecurity-breaches-california",
+  "title": "AI and the Rise of Cybersecurity Breaches in California",
+  "publishedAt": "2026-12-22T03:46:41.285Z",
+  "fetchedAt": "2026-12-23T23:53:23.875Z",
+  "status": "summarised",
+  "headline": "AI-Driven Phishing and Credential Risks in California Cybersecurity Breaches",
+  "summary": "Recent cybersecurity breaches in California, including incidents at the Los Angeles City Attorney’s Office and educational institutions, highlight how AI is being used to enhance phishing and credential-based attacks. Attackers are leveraging AI to create more convincing lures and process stolen data at scale, significantly reducing the time and cost required to execute successful intrusions. IT leaders emphasize that while AI has not invented new attack types, it has made existing methods more effective, necessitating a shift toward phishing-resistant authentication and improved vendor risk management.",
+  "why_it_matters": "Organisations must update their security controls to address AI-enhanced social engineering, as traditional indicators like typos are no longer reliable, requiring a shift toward phishing-resistant MFA and robust verification processes for urgent requests.",
+  "quotes": [
+    {
+      "text": "AI tools let attackers build login pages and emails that look exactly like the ones your staff use every day, so ‘look for the typos’ doesn’t work anymore.",
+      "supports": "summary"
+    },
+    {
+      "text": "Phishing-resistant MFA and alerts on unusual downloads can shrink a window like that from weeks to hours.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-03-20",
+      "what": "Los Angeles City Attorney’s Office noticed suspicious activity",
+      "quote": "On March 20, 2026, the Los Angeles City Attorney’s Office noticed suspicious activity."
+    },
+    {
+      "date": "2025-12-28",
+      "what": "Start of unauthorised access to Los Angeles City Attorney’s Office files",
+      "quote": "The access ran from December 28, 2025, to January 22, 2026."
+    },
+    {
+      "date": "2026-01-22",
+      "what": "End of unauthorised access to Los Angeles City Attorney’s Office files",
+      "quote": "The access ran from December 28, 2025, to January 22, 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides practical security guidance for organisations facing AI-enhanced social engineering threats, though it is a commentary piece rather than a regulatory development.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b08c67241be65bbc0b271b7599181dfda9eb4d10229f7cbaceaa0878a4967020",
+    "textChars": 7004,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T23:54:25.683Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "35c1feb982768b6d",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/guest-articles/guest-opinion/ai-pharma-visual-inspection-guide",
+  "title": "A Practical Guide to Artificial Intelligence in Pharma Visual Inspection",
+  "publishedAt": "2026-12-21T19:52:52.154Z",
+  "fetchedAt": "2026-12-23T23:53:24.071Z",
+  "status": "summarised",
+  "headline": "A Practical Guide to AI-Based Visual Inspection in Pharmaceutical Manufacturing",
+  "summary": "This article outlines the application of unsupervised machine learning for the visual inspection of complex pharmaceutical products, such as lyophilised cakes and suspensions. It contrasts this approach with traditional manual and rule-based automated inspection methods, highlighting the ability of unsupervised models to identify anomalies without requiring large labelled defect libraries. The guide also details the regulatory and operational requirements for qualifying AI-based inspection systems within a GMP environment.",
+  "why_it_matters": "For Australian pharmaceutical manufacturers, adopting AI-based inspection requires rigorous validation and adherence to data integrity standards, such as 21 CFR Part 11, to ensure compliance with existing regulatory expectations for quality control.",
+  "quotes": [
+    {
+      "text": "Unsupervised machine learning flips the approach. Instead of learning what defects look like, it learns what a compliant product looks like, including all of that product's normal variation, and flags any unit that falls outside that range as an anomaly.",
+      "supports": "summary"
+    },
+    {
+      "text": "An AI inspection system has to meet the same regulatory bar as any other inspection method, and manufacturers should plan qualification from the start.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides practical guidance on the validation and regulatory qualification of AI systems in a highly regulated manufacturing sector.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8c9ccb0021afa5fb99c00e888f593d0d389016f50e4419ef5f5585ff79c692a7",
+    "textChars": 10715,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T23:54:29.735Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "c4c5c8e85a61aefd",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/instagram-and-canva-clash-over-where-human-design-ends-and-ai-begins-20261223-p61ofu",
+  "title": "Instagram and Canva clash over where human design ends and AI begins",
+  "publishedAt": "2026-12-23T06:50:52.000Z",
+  "fetchedAt": "2026-12-23T23:53:22.493Z",
+  "status": "summarised",
+  "headline": "Canva in talks with Meta and Google on AI-generated content labelling",
+  "summary": "Canva is currently negotiating with Meta and Google to establish technical standards for distinguishing between AI-assisted design modifications and fully AI-generated content. These discussions aim to clarify the provenance of digital assets across major platforms. The initiative addresses the growing challenge of identifying the extent of AI involvement in creative outputs.",
+  "why_it_matters": "Establishing clear provenance standards for AI-assisted content is critical for organisations managing intellectual property, copyright compliance, and transparency in digital marketing and communications.",
+  "quotes": [
+    {
+      "text": "The Australian design software giant is in talks with Meta and Google to separate artificial intelligence-assisted tweaks from fully generated content.",
+      "supports": "summary"
+    },
+    {
+      "text": "separate artificial intelligence-assisted tweaks from fully generated content.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Industry-led efforts to standardise AI content labelling have significant implications for transparency and compliance frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8b545773081ae78f6eda1c5e8c4690fa0fe82b366bfc82421b916c8b54afb701",
+    "textChars": 151,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-23T23:53:57.286Z",
+    "attempts": 1
+  }
+}

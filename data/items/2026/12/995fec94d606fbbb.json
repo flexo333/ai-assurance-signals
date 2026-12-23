@@ -1,0 +1,61 @@
+{
+  "id": "995fec94d606fbbb",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+  "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+  "publishedAt": "2026-12-23T17:00:00.000Z",
+  "fetchedAt": "2026-12-23T23:53:24.376Z",
+  "status": "summarised",
+  "headline": "Border AI surveillance towers rarely reviewed in migrant death probes",
+  "summary": "An investigative report reveals that local law enforcement and medical examiners along the US-Mexico border rarely or never review footage from powerful federal surveillance towers—many equipped with AI tracking equipment—when investigating migrant deaths. Despite hundreds of deaths occurring within the line of sight of these cameras, reports show that video is seldom requested, leaving causes of death undetermined and families without answers. Furthermore, technical limitations, privacy masking, and short data retention policies often prevent or hinder the retrieval of such footage.",
+  "why_it_matters": "The operational failure to utilise AI-enabled border surveillance data in forensic investigations highlights a significant gap in accountability, demonstrating how automated monitoring systems deployed at scale can fail to support public transparency and justice.",
+  "quotes": [
+    {
+      "text": "The more than 800 towers deployed along the 2,000-mile US-Mexico border—equipped with a combination of long-range lenses, optical sensors, and AI tracking equipment—represent a public investment in border surveillance worth billions of dollars.",
+      "supports": "summary"
+    },
+    {
+      "text": "The advanced AI-powered cameras, provided by a California technology company called Anduril, see only what the internal algorithm directs the cameras to watch.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "public-sector",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 3,
+    "significance_reason": "Highlights critical real-world oversight and transparency failures concerning the operational use and accountability of public-sector AI surveillance infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3c56255b5cf040c04920fde24d9bfefb8f7974dc233c173941f6037371b510c1",
+    "textChars": 20001,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T23:53:38.326Z",
+    "attempts": 1
+  }
+}

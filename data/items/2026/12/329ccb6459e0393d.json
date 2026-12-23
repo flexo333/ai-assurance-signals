@@ -1,0 +1,59 @@
+{
+  "id": "329ccb6459e0393d",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+  "title": "See the data behind our investigation of deaths at the border",
+  "publishedAt": "2026-12-23T17:00:00.000Z",
+  "fetchedAt": "2026-12-23T23:53:24.830Z",
+  "status": "summarised",
+  "headline": "MIT Technology Review releases border surveillance and mortality dataset",
+  "summary": "MIT Technology Review has published a dataset and analysis examining migrant deaths relative to the locations and visibility ranges of advanced border surveillance towers along the US-Mexico border. The investigation found that the government has not conducted comparable analyses, and that local law enforcement agencies frequently fail to request or review footage from nearby cameras during death investigations. Researchers, forensic anthropologists, and policy experts can now access the underlying data and documentation via GitHub.",
+  "why_it_matters": "Organisations deploying high-stakes surveillance technologies must ensure operational accountability and auditability, as external investigations can expose severe gaps in oversight, incident review, and transparency.",
+  "quotes": [
+    {
+      "text": "Our dataset includes records on surveillance towers and the locations of human remains found along the border.",
+      "supports": "summary"
+    },
+    {
+      "text": "Investigators, such as medical examiners or law enforcement officials, can now use records made public by MIT Technology Review to identify which surveillance systems may have been watching a particular death, and then request relevant footage or data from the government.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Highlights critical operational oversight and transparency failures in high-stakes government surveillance deployments, though it is investigative journalism rather than binding regulation.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "4.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2fdb044f3ff8d404c5a38cffdd2d137a9c5d99af70d9c50ed1468a212bc8952a",
+    "textChars": 3626,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T23:53:31.700Z",
+    "attempts": 1
+  }
+}

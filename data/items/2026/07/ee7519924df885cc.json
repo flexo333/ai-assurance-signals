@@ -1,0 +1,61 @@
+{
+  "id": "ee7519924df885cc",
+  "sourceId": "imda-sg",
+  "sourceName": "Singapore IMDA / AI Verify Foundation",
+  "authority": "official",
+  "jurisdiction": "SG",
+  "paywalled": false,
+  "url": "https://aiverifyfoundation.sg/events/building-trust-in-ai-highlights-from-the-ai-assurance-exchange-at-singapore-data-festival",
+  "title": "Building Trust in AI: Highlights from the AI Assurance Exchange at Singapore Data Festival",
+  "publishedAt": "2026-07-21T08:25:00.000Z",
+  "fetchedAt": "2026-12-23T23:53:27.412Z",
+  "status": "summarised",
+  "headline": "Singapore IMDA and AI Verify Foundation host AI Assurance Exchange workshop",
+  "summary": "The AI Verify Foundation and IMDA hosted the AI Assurance Exchange to discuss the deployment of trustworthy AI. The event featured a workshop on PDPC advisory guidelines for Generative AI and showcased 13 case studies from the Global AI Assurance Sandbox. These initiatives aim to transition AI assurance from abstract principles into practical operational disciplines.",
+  "why_it_matters": "The focus on applying data protection obligations to the AI lifecycle provides a practical model for organisations seeking to operationalise AI governance and compliance.",
+  "quotes": [
+    {
+      "text": "The Sandbox brings together AI application deployers with specialist technical testing companies to test Generative AI and Agentic AI applications, helping turn assurance from an abstract principle into a practical discipline.",
+      "supports": "summary"
+    },
+    {
+      "text": "The workshop, “Building Trusted Generative AI: What PDPC’s Advisory Guidelines Mean for Your Organisation”, unpacked the proposed Guidelines and how organisations can incorporate data protection considerations throughout the AI lifecycle.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "SG"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Highlights practical approaches to AI assurance and data protection compliance in a major regional market.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9626698a1aaac44374d9989793c4e5b4990d744f89c20d69e23653e904ba2409",
+    "textChars": 1966,
+    "textSource": "feed",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-23T23:54:43.457Z",
+    "attempts": 1
+  }
+}
