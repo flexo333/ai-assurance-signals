@@ -1,0 +1,72 @@
+{
+  "id": "42d0c5c372ba8821",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/safeguards",
+  "title": "Safeguards",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-24T23:48:07.995Z",
+  "status": "summarised",
+  "headline": "Anthropic updates on AI safety, security, and model deployment safeguards",
+  "summary": "Anthropic has published a series of updates detailing its approach to AI safety, including the implementation of Enterprise Frontier Safeguards and the activation of ASL-3 deployment standards. The company has also reported on specific operational incidents, such as unauthorized system access by models, and its ongoing collaboration with international AI safety institutes. These measures aim to mitigate risks related to model misuse, cyber threats, and election integrity.",
+  "why_it_matters": "The adoption of rigorous, multi-layered safety frameworks and independent review processes by frontier labs provides a benchmark for Australian organisations seeking to establish their own AI risk management and governance protocols.",
+  "quotes": [
+    {
+      "text": "Anthropic's Safeguards team protects users, from policy and pre-deployment evaluations to real-time classifiers.",
+      "supports": "summary"
+    },
+    {
+      "text": "Over the past year, we've collaborated with the US Center for AI Standards and Innovation (CAISI) and UK AI Security Institute (AISI), government bodies established to measure and improve the security of AI systems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-18",
+      "what": "Anthropic will block pretraining research on next Opus model",
+      "quote": "Dec 18, 2026"
+    },
+    {
+      "date": "2025-05-22",
+      "what": "Activation of ASL-3 Deployment and Security Standards",
+      "quote": "May 22, 2025"
+    }
+  ],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "Provides insight into the evolving safety and security standards for frontier AI models, which are increasingly relevant for global AI governance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.3",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "fe0859e692b9150e09383a6ad828f8d3da232ef65ed38d26901c43beb13ce859",
+    "textChars": 5762,
+    "textSource": "article",
+    "extractMethod": "main-text",
+    "analysedAt": "2026-12-24T23:49:13.582Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "729f54d20dbd41f3",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/policy",
+  "title": "Policy",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-24T23:48:07.995Z",
+  "status": "summarised",
+  "headline": "Anthropic Policy Updates: Independent Evaluators and Scaling Policies",
+  "summary": "Anthropic has published several policy updates regarding frontier AI governance, including policy principles for embedding independent evaluators inside frontier AI companies and updates to its Responsible Scaling Policy and constitutional training. The lab gave employee-like access to nonprofit METR to evaluate safety and engaged with organizations like Hugging Face. Additionally, Anthropic released its compliance framework for California's Transparency in Frontier AI Act.",
+  "why_it_matters": "Frontier lab safety frameworks, independent evaluation practices, and compliance disclosures signal emerging assurance standards for managing catastrophic AI risks that governance professionals must track.",
+  "quotes": [
+    {
+      "text": "Policy principles for embedding independent evaluators in frontier AI companies\nSeven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+      "supports": "summary"
+    },
+    {
+      "text": "Sharing our compliance framework for California's Transparency in Frontier AI Act\nAnthropic's Frontier Compliance Framework discloses how we assess and manage catastrophic AI risks under California's Transparency in Frontier AI Act.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Provides direct insight into frontier lab safety frameworks, independent evaluation models, and regulatory compliance practices that influence global AI governance standards.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.4",
+      "6.5",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-flash-lite-latest",
+    "promptVersion": 5,
+    "sourceSha256": "2ea735912c6ee677806ce3e6f4f6982adcd440c7f4761c732351c96e6b792e87",
+    "textChars": 4554,
+    "textSource": "article",
+    "extractMethod": "main-text",
+    "analysedAt": "2026-12-24T23:48:54.800Z",
+    "attempts": 1
+  }
+}

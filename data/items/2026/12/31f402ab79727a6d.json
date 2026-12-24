@@ -1,0 +1,62 @@
+{
+  "id": "31f402ab79727a6d",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783",
+  "title": "Feeling sick at 3am? What AI can and can’t tell you",
+  "publishedAt": "2026-12-24T20:00:57.000Z",
+  "fetchedAt": "2026-12-24T23:48:08.221Z",
+  "status": "summarised",
+  "headline": "Evaluating consumer health AI: Capabilities, benchmarks and safety risks",
+  "summary": "The proportion of Australians using AI for health information has risen, with many asking high-risk questions about symptoms or diagnoses. While benchmark scores and model accuracy have improved, benchmarks have blind spots and real-world testing shows public users often receive incorrect answers due to poor prompt formulation. The article highlights the risks of AI inaccuracies, privacy concerns regarding medical data, and the need for caution when using general-purpose chatbots for health decisions.",
+  "why_it_matters": "Organisations and practitioners guiding public AI use must recognise that model benchmark improvements do not eliminate real-world risks caused by user prompt formulation and blind spots in high-stakes domains.",
+  "quotes": [
+    {
+      "text": "In Australia, 61% of users had asked AI at least one higher-risk question in the previous six months – such as what their symptoms mean or whether they need to see a doctor.",
+      "supports": "summary"
+    },
+    {
+      "text": "Understanding the consequences of using AI for health information is the first rule to using it safely.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "UK",
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Discusses public adoption trends, safety risks, and evaluation limitations of consumer AI health tools in Australia, but serves as general commentary rather than binding regulation or guidance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "3.1",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a5ba3764123b457bf49045d01f7d6db344053b6be21a9f13f34bcbe2b98618d4",
+    "textChars": 6421,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-24T23:52:30.111Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "452b9ed146896b93",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://afr.com/technology/a-crazy-prediction-about-turning-off-the-internet-starts-sounding-sane-20261225-p61lvi",
+  "title": "A crazy prediction about turning off the internet starts sounding sane",
+  "publishedAt": "2026-12-24T18:00:00.000Z",
+  "fetchedAt": "2026-12-24T23:48:07.996Z",
+  "status": "summarised",
+  "headline": "Cybersecurity and AI-powered hacking pressures",
+  "summary": "The cyber front lines face relentless attacks and sleepless nights amid an artificial intelligence-powered hacking deluge, creating a difficult environment without an end in sight.",
+  "why_it_matters": "Organisations must prepare security controls and resilience measures against sophisticated, automated AI attacks.",
+  "quotes": [
+    {
+      "text": "The cyber front lines are a difficult place to be amid an artificial intelligence-powered hacking deluge.",
+      "supports": "summary"
+    },
+    {
+      "text": "Relentless attacks. Sleepless nights. No end in sight.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "A brief news standfirst highlighting AI-powered cyber threats without specific governance or regulatory details.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4f201027f33eb21db0a1b1bdd1a20d39cd2529ab99ce56d3a08f7af481992724",
+    "textChars": 160,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-24T23:52:34.450Z",
+    "attempts": 1
+  }
+}

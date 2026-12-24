@@ -1,0 +1,60 @@
+{
+  "id": "e6eef050e6f8bcd6",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/security",
+  "title": "Security",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-24T23:48:07.995Z",
+  "status": "summarised",
+  "headline": "Anthropic releases archive of AI security research and threat reports",
+  "summary": "Anthropic has published a repository of security articles detailing efforts to identify, prevent, and respond to malicious uses of its Claude models. The publications cover threat intelligence disclosures, cybersecurity evaluations, model distillation campaigns, and red teaming initiatives. They also highlight collaborations aimed at securing critical software infrastructure.",
+  "why_it_matters": "Insights into threat actor behavior and model vulnerabilities help risk professionals and developers refine security controls and evaluation frameworks for AI deployments.",
+  "quotes": [
+    {
+      "text": "Over the past eight months, our Threat Intelligence team identified and disrupted operations in which threat actors tried to use Claude for malicious activity.",
+      "supports": "summary"
+    },
+    {
+      "text": "We spent 150+ hours red teaming frontier models with biosecurity experts and found mitigations that meaningfully reduce harmful outputs.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 0,
+    "significance": 2,
+    "significance_reason": "Provides valuable reference material on frontier lab security practices and threat intelligence, but presents no new regulatory or compliance obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "4.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.6-flash",
+    "promptVersion": 5,
+    "sourceSha256": "e30783a9abf782ff429acf494544f67cd825f2023a760d7b56637b02560ea0c1",
+    "textChars": 3739,
+    "textSource": "article",
+    "extractMethod": "main-text",
+    "analysedAt": "2026-12-24T23:52:27.304Z",
+    "attempts": 1
+  }
+}

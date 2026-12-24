@@ -1,0 +1,55 @@
+{
+  "id": "906074cadc30a8c6",
+  "sourceId": "anthropic",
+  "sourceName": "Anthropic",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://anthropic.com/news/product",
+  "title": "Product",
+  "publishedAt": null,
+  "fetchedAt": "2026-12-24T23:48:07.995Z",
+  "status": "headline-only",
+  "reason": "grounding-failed",
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "The release provides specific AI tooling for regulated financial sectors, requiring internal assessment of operational and compliance risks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.3"
+    ]
+  },
+  "grounding": [
+    {
+      "found": true,
+      "supports": "summary"
+    },
+    {
+      "found": false,
+      "reason": "not-in-source",
+      "supports": "why_it_matters"
+    }
+  ],
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite-preview",
+    "promptVersion": 5,
+    "sourceSha256": "6d61a4b472063b65d9776eb1a5ca41c1de49d65d5b20774b9108ba281b90569a",
+    "textChars": 5200,
+    "textSource": "article",
+    "extractMethod": "main-text",
+    "analysedAt": "2026-12-24T23:49:02.547Z",
+    "attempts": 2
+  }
+}

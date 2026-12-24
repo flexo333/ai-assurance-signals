@@ -1,0 +1,62 @@
+{
+  "id": "62b487ef7f8773af",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/it-people-news/enterprise-staff/three-cybersecurity-predictions-for-2027-why-defenders-need-to-rethink-their-priorities",
+  "title": "Three cybersecurity predictions for 2027: Why defenders need to rethink their priorities",
+  "publishedAt": "2026-12-23T23:59:05.494Z",
+  "fetchedAt": "2026-12-24T23:48:08.358Z",
+  "status": "summarised",
+  "headline": "Cybersecurity predictions for 2027: Rethinking AI risk management and governance",
+  "summary": "The article outlines three cybersecurity shifts for 2027 driven by the acceleration of AI in both offensive and defensive operations. It highlights the need for organisations to move beyond simple technology investment toward more robust governance, including strict controls on AI agent autonomy and continuous exposure assessment. The author argues that security teams must shift from reactive postures to pre-emptive strategies to manage the evolving threat landscape.",
+  "why_it_matters": "For Australian organisations, the increasing speed of AI-driven vulnerability discovery necessitates a shift toward operational discipline and evidence-based governance to manage cyber risk effectively.",
+  "quotes": [
+    {
+      "text": "Clear ownership, limited permissions and tested intervention plans will become conditions for expanding their responsibilities.",
+      "supports": "summary"
+    },
+    {
+      "text": "Technology will be an important enabler, but effective governance, informed decision-making and operational discipline will ultimately determine which organisations are best positioned to manage cyber risk in the year ahead.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "NZ"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides strategic foresight on AI-related cybersecurity governance requirements for 2027.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "793d9398e9e8cd1656f8993399d7e9dc30939e18741dfeb92fc3c2cd14a53893",
+    "textChars": 3355,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-24T23:52:57.023Z",
+    "attempts": 1
+  }
+}

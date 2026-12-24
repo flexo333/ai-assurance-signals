@@ -1,0 +1,68 @@
+{
+  "id": "b0bdbb3bf5035b91",
+  "sourceId": "mit-tr",
+  "sourceName": "MIT Technology Review (AI)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+  "title": "AI is giving people an extreme case of future shock",
+  "publishedAt": "2026-12-24T10:00:00.000Z",
+  "fetchedAt": "2026-12-24T23:48:14.058Z",
+  "status": "summarised",
+  "headline": "Societal and Regulatory Responses to Rapid AI Adoption and Workplace Impacts",
+  "summary": "The rapid deployment of AI is creating significant societal tension, with concerns regarding its impact on labor, critical thinking, and institutional stability. While some individuals leverage AI to enhance productivity and leisure, others face risks of job degradation and increased workplace intensity. The article highlights that historical patterns of technological change often involve a period of disruption followed by eventual regulatory and social reform.",
+  "why_it_matters": "For organisations, the emergence of 'reverse centaur' dynamics—where humans are conscripted into assisting machines—highlights a critical governance risk regarding employee autonomy, job quality, and the potential for AI to intensify rather than alleviate workplace pressures.",
+  "quotes": [
+    {
+      "text": "The feeling that technology is racing ahead, going beyond the control of even its makers, is hardly a new one.",
+      "supports": "summary"
+    },
+    {
+      "text": "Asking who will end up in a reverse centaur position requires us to examine what kinds of jobs people have—in particular, how much autonomy they have to set their pace and do the work the way they see fit.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-07-18",
+      "what": "Nationwide protest against AI data center expansion",
+      "quote": "Demonstrators wave signs in Imperial, California, during a nationwide protest against AI data center expansion on July 18, 2026."
+    }
+  ],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "Provides a high-level analysis of the socio-technical risks and the historical context of AI regulation, relevant for framing long-term governance strategies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.5",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a9e262d1ddaabb9ce4159fe8931d8d27a66a2a39b7afd231b664728b2f51157d",
+    "textChars": 16060,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-24T23:52:38.730Z",
+    "attempts": 2
+  }
+}
