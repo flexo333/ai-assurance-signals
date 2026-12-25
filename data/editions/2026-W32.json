@@ -14,12 +14,11 @@
       "score": 4.46
     },
     {
-      "id": "541d0e5f28310a57",
-      "score": 3.921
-    },
-    {
       "id": "402803ae8da90ab8",
-      "score": 3.611
+      "score": 3.792,
+      "also": [
+        "f8ec64126bdac17b"
+      ]
     },
     {
       "id": "43dbe36dfbe6e288",
@@ -34,6 +33,18 @@
         {
           "id": "4f333f6d32bdb3ef",
           "score": 0.871
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
+    {
+      "id": "regulator-guidance",
+      "title": "Regulator Guidance & Enforcement",
+      "items": [
+        {
+          "id": "541d0e5f28310a57",
+          "score": 2.941
         }
       ],
       "more": [],
@@ -72,20 +83,65 @@
       "title": "Frontier Labs",
       "items": [
         {
+          "id": "c99ec862b4e71599",
+          "score": 2.643
+        },
+        {
           "id": "c11752414ddb49e8",
-          "score": 1.966
+          "score": 2.528
+        },
+        {
+          "id": "97e92714d577da88",
+          "score": 2.419
         },
         {
           "id": "ebc5821a44c45c7a",
           "score": 1.93
         },
         {
-          "id": "a594752653c1015b",
-          "score": 1.737
+          "id": "0c4923a8268d927d",
+          "score": 1.894
+        },
+        {
+          "id": "747048f93208148f",
+          "score": 1.695
+        },
+        {
+          "id": "deec56a13e2b9b57",
+          "score": 1.636
+        },
+        {
+          "id": "e299630b866e2d7e",
+          "score": 1.461
         }
       ],
-      "more": [],
-      "overflow": 0
+      "more": [
+        {
+          "id": "966cd163f8692d8c",
+          "score": 1.219
+        },
+        {
+          "id": "b1c9322e571fec76",
+          "score": 1.146
+        },
+        {
+          "id": "a594752653c1015b",
+          "score": 1.042
+        },
+        {
+          "id": "3763c3e63f841c3b",
+          "score": 0.935
+        },
+        {
+          "id": "129511f54188e7df",
+          "score": 0.871
+        },
+        {
+          "id": "4a9b73e77846b899",
+          "score": 0.307
+        }
+      ],
+      "overflow": 6
     },
     {
       "id": "international",
@@ -112,6 +168,10 @@
           "score": 2.785
         },
         {
+          "id": "cd88270c00622daf",
+          "score": 2.115
+        },
+        {
           "id": "8469e6487728477b",
           "score": 1.671
         }
@@ -121,10 +181,10 @@
     }
   ],
   "counts": {
-    "candidates": 16,
-    "stories": 16,
-    "summarised": 16,
-    "headlineOnly": 0
+    "candidates": 29,
+    "stories": 28,
+    "summarised": 28,
+    "headlineOnly": 1
   },
   "publishedAt": "2026-08-07T04:17:00.000Z",
   "backfilled": true

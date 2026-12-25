@@ -6,8 +6,12 @@
   },
   "topSignals": [
     {
-      "id": "e03884a0e7a51b38",
-      "score": 4.46
+      "id": "0c686ccf4d2fb059",
+      "score": 6.004,
+      "also": [
+        "089b5dccc24e46e5",
+        "e03884a0e7a51b38"
+      ]
     },
     {
       "id": "f90b8881a8c68a2c",
@@ -61,10 +65,11 @@
         },
         {
           "id": "6aae488b1bb65e59",
-          "score": 1.106,
-          "also": [
-            "192794312f979cbd"
-          ]
+          "score": 1.053
+        },
+        {
+          "id": "192794312f979cbd",
+          "score": 0.962
         }
       ],
       "more": [],
@@ -112,9 +117,9 @@
     }
   ],
   "counts": {
-    "candidates": 18,
-    "stories": 17,
-    "summarised": 17,
+    "candidates": 20,
+    "stories": 18,
+    "summarised": 19,
     "headlineOnly": 1
   },
   "publishedAt": "2026-09-18T04:17:00.000Z",

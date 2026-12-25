@@ -60,7 +60,11 @@
       "items": [
         {
           "id": "0e7f690aa4ff229b",
-          "score": 3.389
+          "score": 3.558,
+          "also": [
+            "454fabd20271b4f0",
+            "d3862e0d1fec771e"
+          ]
         },
         {
           "id": "493d72a7cf8fa0d0",
@@ -198,6 +202,10 @@
           "score": 2.706
         },
         {
+          "id": "d15ace600a5f7db5",
+          "score": 2.671
+        },
+        {
           "id": "c7a46e21c31e0c3f",
           "score": 2.529
         },
@@ -216,13 +224,13 @@
         {
           "id": "9817b1d7b68dc473",
           "score": 1.642
-        },
-        {
-          "id": "cd5324fda45577a1",
-          "score": 1.63
         }
       ],
       "more": [
+        {
+          "id": "cd5324fda45577a1",
+          "score": 1.63
+        },
         {
           "id": "7d4d71d056da0286",
           "score": 0.86
@@ -232,7 +240,7 @@
           "score": 0.69
         }
       ],
-      "overflow": 2
+      "overflow": 3
     },
     {
       "id": "news-commentary",
@@ -241,6 +249,10 @@
         {
           "id": "65615bb84a005a58",
           "score": 2.515
+        },
+        {
+          "id": "94c6e331d3e4f631",
+          "score": 2.253
         },
         {
           "id": "00d568ab8a7ecb1c",
@@ -265,13 +277,13 @@
         {
           "id": "67e22515a9353872",
           "score": 2.036
-        },
-        {
-          "id": "a43a8e25b8085213",
-          "score": 1.878
         }
       ],
       "more": [
+        {
+          "id": "a43a8e25b8085213",
+          "score": 1.878
+        },
         {
           "id": "5244a10a0d9cbd96",
           "score": 1.85
@@ -279,6 +291,10 @@
         {
           "id": "4a83b8367d372a2b",
           "score": 1.8
+        },
+        {
+          "id": "b48d68bd92508b83",
+          "score": 1.775
         },
         {
           "id": "0ee177b12835fc77",
@@ -305,6 +321,10 @@
           "score": 1.5
         },
         {
+          "id": "fb78b284ede1abe9",
+          "score": 1.387
+        },
+        {
           "id": "0b49ab1c603c6f6c",
           "score": 1.375
         },
@@ -327,6 +347,10 @@
         {
           "id": "d492dd0f71906ab6",
           "score": 1.296
+        },
+        {
+          "id": "52652d8eacdf04a6",
+          "score": 1.262
         },
         {
           "id": "a753658e6e913625",
@@ -413,13 +437,13 @@
           "score": 0.33
         }
       ],
-      "overflow": 35
+      "overflow": 39
     }
   ],
   "counts": {
-    "candidates": 94,
-    "stories": 87,
-    "summarised": 92,
+    "candidates": 101,
+    "stories": 92,
+    "summarised": 99,
     "headlineOnly": 2
   },
   "publishedAt": "2026-11-20T04:17:00.000Z",
