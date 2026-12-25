@@ -1,0 +1,68 @@
+{
+  "id": "74fc3e77eada273c",
+  "sourceId": "legislation",
+  "sourceName": "Federal Register of Legislation",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://legislation.gov.au/C2026A00077",
+  "title": "News Media Bargaining (Administration) Act 2026",
+  "publishedAt": "2026-08-28T06:29:30.747Z",
+  "fetchedAt": "2026-12-25T23:35:40.735Z",
+  "status": "summarised",
+  "headline": "News Media Bargaining (Administration) Act 2026",
+  "summary": "The Parliament of Australia enacted legislation implementing a news media bargaining charge applicable to entities providing significant social media or internet search services. The charge applies if an entity or its corporate group has relevant Australian digital advertising revenue exceeding $250 million for the financial year. The liability can be offset if the entity provides consideration to Australian news businesses for news content production or online availability. Search services that solely or primarily use large language models are explicitly excluded, though the use of large language models merely to summarise or interpret search results does not exclude a service.",
+  "why_it_matters": "Major digital platforms operating in Australia with significant advertising revenue face specific statutory obligations and potential financial charges unless they support Australian news businesses, with explicit regulatory definitions distinguishing search engines from foundational large language models.",
+  "quotes": [
+    {
+      "text": "Charge is payable by an entity for a financial year if the entity (or the entity’s group if the entity is the head of a corporate group): (a) provides a social media or internet search service of significance for Australia in the financial year; and (b) has total relevant Australian digital advertising revenue that exceeds $250 million for the financial year.",
+      "supports": "summary"
+    },
+    {
+      "text": "(c) the service neither solely nor primarily uses large language models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-08-27",
+      "what": "Commencement of the Act the day after receiving Royal Assent",
+      "quote": "The day after this Act receives the Royal Assent. 27 August 2026"
+    },
+    {
+      "date": "2025-01-01",
+      "what": "Reporting period start date requirement for charge liability",
+      "quote": "reporting period that starts on or after 1 January 2025"
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Establishes formal statutory parameters and revenue thresholds for digital platforms providing search and social media services in Australia, directly intersecting with AI-driven search technologies.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "86d69782fd83d45da248bdb1089ab7710c6a6d25db2a50aa343cf9ae01a2b41f",
+    "textChars": 19996,
+    "textSource": "article",
+    "extractMethod": "legislation-epub",
+    "analysedAt": "2026-12-25T23:35:45.579Z",
+    "attempts": 2
+  }
+}
