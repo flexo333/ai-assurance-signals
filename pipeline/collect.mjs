@@ -11,7 +11,7 @@ import { parseFeedItems, isAllowed, feedType, discoverFeedLinks, newestItem, par
 import { parseCitizenSpaceItems, parseCsBody } from "./lib/citizen-space.js";
 import { buildLegislationQueryUrl, parseODataPage, parseLegislationTitles, isLegislationAppShell, DEFAULT_LEGISLATION_API, DEFAULT_COLLECTIONS } from "./lib/legislation.js";
 import { isAiRelated, passesMustMatch } from "./lib/keywords.js";
-import { canonicalUrl, itemId, sha256, truncate } from "./lib/text-pure.js";
+import { cleanUrl, itemId, sha256, truncate } from "./lib/text-pure.js";
 import { extractMainText, extractStandfirst, extractTitle, pagePublished } from "./lib/extract.js";
 
 const MAX_TEXT_CHARS = 20_000;
@@ -120,7 +120,7 @@ async function listSitemap(src, { since, known }) {
 
 const idOfUrl = (u) => {
   try {
-    return itemId(canonicalUrl(u));
+    return itemId(u);
   } catch {
     return null;
   }
@@ -186,7 +186,7 @@ async function checkPages(src, picked, { since, log, dropped }) {
     }
     candidates.push({
       id,
-      url: canonicalUrl(page.url || e.loc),
+      url: cleanUrl(page.url || e.loc),
       title,
       date,
       summary: null,
@@ -277,7 +277,7 @@ async function listLegislation(src, { since, known }) {
     }
     candidates.push({
       id,
-      url: canonicalUrl(entry.url),
+      url: cleanUrl(entry.url),
       title: entry.title,
       date: entry.date,
       summary: null,
@@ -333,7 +333,7 @@ async function listCitizenSpace(src, { since, known }) {
     log.sample ??= { link: i.link, date: i.date, since };
     let url;
     try {
-      url = canonicalUrl(i.link);
+      url = cleanUrl(i.link);
     } catch {
       log.skipped.badUrl++;
       continue;
@@ -395,7 +395,7 @@ async function listSource(src, { since, known }) {
     let url;
     log.sample ??= { link: i.link, date: i.date, since };
     try {
-      url = canonicalUrl(new URL(i.link, feedUrl).toString());
+      url = cleanUrl(new URL(i.link, feedUrl).toString());
     } catch {
       log.skipped.badUrl++;
       continue;
@@ -490,7 +490,7 @@ async function fetchCandidate(c) {
  */
 async function fetchSeed(seed, src) {
   const fetchUrl = String(seed.url).trim();
-  const url = canonicalUrl(fetchUrl);
+  const url = cleanUrl(fetchUrl);
   if (!isAllowed((await robotsFor(fetchUrl)).parsed, USER_AGENT, fetchUrl)) return null;
   const page = await get(fetchUrl);
   if (!page.ok) return null;

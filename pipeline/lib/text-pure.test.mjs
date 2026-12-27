@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { stripHtml, canonicalUrl, itemId, truncate, decodeEntities } from "./text-pure.js";
+import { stripHtml, canonicalUrl, cleanUrl, itemId, truncate, decodeEntities } from "./text-pure.js";
 
 test("stripHtml keeps paragraph breaks and decodes entities", () => {
   assert.equal(stripHtml("<p>AI &amp; privacy</p><p>Second&nbsp;para</p><script>x()</script>"), "AI & privacy\nSecond para");
@@ -65,4 +65,9 @@ test("labelledDate reads 'Published <date>' pills; mainTextFallback strips chrom
 
 test("extractTitle strips zero-width characters (#31)", () => {
   assert.equal(extractTitle("<title>\u200B\u200BANZ completes major cloud data transformation\u200B  | ANZ</title>"), "ANZ completes major cloud data transformation");
+});
+
+test("cleanUrl keeps the published host; ids ignore www", () => {
+  assert.equal(cleanUrl("http://www.HKMA.gov.hk/eng/x/?utm_source=a#top"), "https://www.hkma.gov.hk/eng/x");
+  assert.equal(itemId(cleanUrl("https://www.hkma.gov.hk/eng/x/")), itemId("https://hkma.gov.hk/eng/x"));
 });

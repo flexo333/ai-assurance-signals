@@ -28,17 +28,25 @@ export function stripHtml(html) {
 
 const TRACKING = /^(utm_|mc_|fbclid$|gclid$|ref$|ref_src$|cmpid$|itm_)/i;
 
-/** Canonical form for dedupe/ids: https, no fragment, no tracking params, no trailing slash. */
-export function canonicalUrl(raw) {
+/**
+ * The address to fetch and link to: https, no fragment, no tracking params, no
+ * trailing slash. The host stays as published, because some sites don't serve
+ * the bare domain (www.hkma.gov.hk, #64).
+ */
+export function cleanUrl(raw) {
   const u = new URL(String(raw).trim());
   u.hash = "";
   u.protocol = "https:";
-  u.hostname = u.hostname.toLowerCase().replace(/^www\./, "");
   for (const k of [...u.searchParams.keys()]) if (TRACKING.test(k)) u.searchParams.delete(k);
   u.searchParams.sort();
   let s = u.toString();
   if (u.pathname !== "/" && s.endsWith("/") && !u.search) s = s.slice(0, -1);
   return s;
+}
+
+/** Canonical form for dedupe/ids only, never for fetching: cleanUrl without "www.". */
+export function canonicalUrl(raw) {
+  return cleanUrl(raw).replace(/^https:\/\/www\./, "https://");
 }
 
 /** Stable 16-hex item id from the canonical URL. */
