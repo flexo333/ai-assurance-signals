@@ -21,7 +21,7 @@ test("planSeeds keeps seeds on their source's host, skips known, rejects the res
   const { seeds, rejected } = planSeeds(
     [
       { url: "https://www.anz.com.au/bluenotes/2026/November/ai-in-action-at-anz/", source: "anz" },
-      { url: "https://bluenotes.anz.com/posts/x", source: "anz", published: "2026-11-17" },
+      { url: "https://bluenotes.anz.com/posts/x", source: "anz", published: "2026-11-17", title: " Curated title " },
       { url: "https://www.itnews.com.au/news/known-1", source: "itnews" },
       { url: "https://evil.example.com/x", source: "itnews" }, // not the source's host
       { url: "https://www.oaic.gov.au/x", source: "oaic" }, // blocked
@@ -37,6 +37,8 @@ test("planSeeds keeps seeds on their source's host, skips known, rejects the res
   assert.ok(seeds.every((s) => s.id && s.url));
   assert.equal(seeds[1].publishedAt, "2026-11-17T00:00:00.000Z");
   assert.equal(seeds[0].publishedAt, undefined);
+  assert.equal(seeds[1].title, "Curated title");
+  assert.ok(!("title" in seeds[0]));
 });
 
 test("pickRechecks: old-prompt irrelevant news/industry/FS items, newest first, limited", () => {
