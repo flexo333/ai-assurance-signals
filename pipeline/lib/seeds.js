@@ -25,7 +25,7 @@ export const sourceHosts = (src) => new Set([hostOf(src.homepage), ...[].concat(
 
 /**
  * Validate seed entries against the allow-list. Returns { seeds, rejected }:
- * seeds = [{ id, url, sourceId }] not yet stored; rejected = [{ url, reason }].
+ * seeds = [{ id, url, sourceId, title?, publishedAt? }] not yet stored; rejected = [{ url, reason }].
  */
 export function planSeeds(entries, sources, knownIds = new Set()) {
   const byId = new Map(sources.map((s) => [s.id, s]));
@@ -58,10 +58,11 @@ export function planSeeds(entries, sources, knownIds = new Set()) {
     if (knownIds.has(id) || seen.has(id)) continue;
     seen.add(id);
     // Fetched as written; id from the canonical URL. A curated `published`
-    // date (YYYY-MM-DD) wins over the page's, for pages with no usable date.
+    // date (YYYY-MM-DD) wins over the page's, for pages with no usable date;
+    // a curated `title` likewise, for pages whose <title> is only the site name.
     const pub = e.published instanceof Date ? e.published.toISOString().slice(0, 10) : String(e.published || "");
     const published = /^\d{4}-\d{2}-\d{2}$/.test(pub) ? `${pub}T00:00:00.000Z` : null;
-    seeds.push({ id, url: String(url).trim(), sourceId: src.id, ...(published ? { publishedAt: published } : {}) });
+    seeds.push({ id, url: String(url).trim(), sourceId: src.id, ...(e.title ? { title: String(e.title).trim() } : {}), ...(published ? { publishedAt: published } : {}) });
   }
   return { seeds, rejected };
 }
