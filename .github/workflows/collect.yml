@@ -82,7 +82,7 @@ jobs:
         env:
           SINCE: ${{ github.event_name == 'pull_request' && '30' || github.event.inputs.since_days }}
           MAX_ITEMS: ${{ github.event_name == 'pull_request' && '6' || github.event.inputs.max_calls || '120' }}
-          ONLY: ${{ github.event_name == 'pull_request' && 'hkma' || github.event.inputs.only }}
+          ONLY: ${{ github.event_name == 'pull_request' && 'conversation-au,mit-tr,uk-dsit,innovationaus' || github.event.inputs.only }}
           # Paced re-check of items stored under an older prompt (#31, #55): published first, a few a day.
           RECHECK: ${{ github.event_name == 'pull_request' && '0' || github.event.inputs.recheck || '5' }}
         run: node build-collect-event.mjs ${SINCE:+--since-days "$SINCE"} --max-items "$MAX_ITEMS" ${ONLY:+--only "$ONLY"} --recheck "$RECHECK" > event.json
@@ -117,7 +117,7 @@ jobs:
             collected.json > invoke-meta.json
           cat invoke-meta.json
           if grep -q FunctionError invoke-meta.json; then head -c 4000 collected.json; exit 1; fi
-          node -e 'const c=require("./collected.json"); console.log(`${c.location}: ${c.items.length} items, deferred ${c.deferred}`); for (const i of c.items) console.log(i.url, i.extractMethod, i.text.length, i.title)'
+          node -e 'const c=require("./collected.json"); console.log(`${c.location}: ${c.items.length} items, deferred ${c.deferred}`)'
 
       - name: Analyse + ground (Gemini)
         env:
