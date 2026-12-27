@@ -1,0 +1,69 @@
+{
+  "id": "f1f6b0443e4b1f4a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/anthropic-introduces-claude-opus-5-6-and-claude-sonnet-5-6",
+  "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6",
+  "publishedAt": "2026-12-27T05:46:51.872Z",
+  "fetchedAt": "2026-12-27T23:17:34.242Z",
+  "status": "summarised",
+  "headline": "Anthropic releases Claude 5.6 models and updates safety safeguards",
+  "summary": "Anthropic has launched its Claude Opus 5.6 and Sonnet 5.6 models, featuring improved performance in coding and business workflow automation. The release includes a new beta feature for 3D design and updated safety measures in high-risk areas. The company noted that these tightened safeguards may impact some legitimate user requests.",
+  "why_it_matters": "The introduction of tightened safety safeguards in high-risk areas highlights the ongoing trade-off between model utility and risk mitigation that organisations must navigate when integrating frontier models into production workflows.",
+  "quotes": [
+    {
+      "text": "The company says it has also tightened safeguards in high-risk areas, acknowledging that some legitimate requests could be affected.",
+      "supports": "summary"
+    },
+    {
+      "text": "The company says it has also tightened safeguards in high-risk areas, acknowledging that some legitimate requests could be affected.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-12-21",
+      "what": "Announcement of the models",
+      "quote": "The models were announced on 21 December 2026."
+    },
+    {
+      "date": "2027-01-04",
+      "what": "End of promotional usage offer",
+      "quote": "Eligible existing Pro, Max, Ultra, Team and seat-based Enterprise customers can receive up to twice their normal usage until 11am AEDT on Monday, 4 January 2027"
+    }
+  ],
+  "classification": {
+    "item_kind": "product",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The release includes updates to safety safeguards, which is relevant for practitioners assessing model risk, though it is primarily a product announcement.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "194c2ce662b0850a8eb850db474db46e78ea502572ff9b28a09ec2e6d0baf127",
+    "textChars": 2388,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:18:10.541Z",
+    "attempts": 1
+  }
+}

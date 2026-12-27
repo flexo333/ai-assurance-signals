@@ -1,0 +1,62 @@
+{
+  "id": "4e6c11f8cd1c9114",
+  "sourceId": "hkma",
+  "sourceName": "Hong Kong Monetary Authority",
+  "authority": "official",
+  "jurisdiction": "HK",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/speeches/2026/10/20261016-1",
+  "title": "Opening Remarks at Finance + A.I. Forum by Carmen Chu, Executive Director (Banking Supervision), Hong Kong Monetary Authority",
+  "publishedAt": "2026-10-15T16:00:00.000Z",
+  "fetchedAt": "2026-12-27T23:17:35.561Z",
+  "status": "summarised",
+  "headline": "HKMA releases ART Framework for AI adoption in banking",
+  "summary": "The Hong Kong Monetary Authority (HKMA) has introduced the 'ART' Framework—Accountability, Resilience, and Trust—to guide responsible AI adoption in the banking sector. This follows insights from the second cohort of its GenA.I. Sandbox, which highlighted the rise of agentic AI and multi-agent applications. The framework emphasises clear ownership, robust recovery capabilities, and the operationalisation of risk appetite through agent harnesses.",
+  "why_it_matters": "The HKMA's shift toward 'human-on-the-loop' oversight and intent-anchored governance for agentic AI provides a critical regulatory benchmark for financial institutions managing autonomous AI systems.",
+  "quotes": [
+    {
+      "text": "Our latest guidance is built around the “ART” Framework, comprising three pillars: Accountability, Resilience and Trust. It provides a practical basis for responsible A.I. adoption.",
+      "supports": "summary"
+    },
+    {
+      "text": "For agentic A.I., governance must be anchored to intent . Banks should be clear about what the agent is designed to achieve, and ensure that such intent is carried through the entire process",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "HK"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The HKMA's formalisation of the ART framework and specific guidance on agentic AI governance sets a high-level standard for financial sector AI risk management.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3e3dd392eb9478b986dfbbdb90aebc4a9a0ba1183ac3759f4df6031be9fd8d9a",
+    "textChars": 6367,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:18:24.399Z",
+    "attempts": 1
+  }
+}

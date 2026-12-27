@@ -1,0 +1,62 @@
+{
+  "id": "da5bf0b4fe98a1c8",
+  "sourceId": "hkma",
+  "sourceName": "Hong Kong Monetary Authority",
+  "authority": "official",
+  "jurisdiction": "HK",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/10/20261015-3",
+  "title": "HKMA announces “ART” Framework to promote responsible A.I. adoption",
+  "publishedAt": "2026-10-14T16:00:00.000Z",
+  "fetchedAt": "2026-12-27T23:17:36.002Z",
+  "status": "summarised",
+  "headline": "HKMA launches ART Framework for responsible AI adoption in banking",
+  "summary": "The Hong Kong Monetary Authority has introduced the “ART” Framework—focusing on Accountability, Resilience, and Trust—to guide the responsible adoption of AI in the banking sector. The framework includes new supervisory guidance, a collaborative AI training data platform, and the expansion of its sandbox to test agentic AI applications. The initiative aims to support banks in managing the transition from generative to agentic AI while maintaining operational stability.",
+  "why_it_matters": "The framework provides a structured approach for managing the risks of agentic AI, including proposals for agent registries and intervention mechanisms, which serves as a relevant model for Australian financial institutions navigating similar shifts in AI deployment.",
+  "quotes": [
+    {
+      "text": "The Hong Kong Monetary Authority (HKMA) announced today (15 October) the “ART” Framework to support the responsible adoption of artificial intelligence (A.I.) in the banking sector, fostering an A.I.-enabled banking ecosystem with A ccountability , R esilience , and T rust .",
+      "supports": "summary"
+    },
+    {
+      "text": "Further testing of agentic A.I. applications through the GenA.I. Sandbox++ 2 and an upcoming discussion paper on a proposed supervisory framework for agentic A.I. governance, exploring intent-anchored accountability, a registry of material A.I. agents, and effective intervention mechanisms.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "HK"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The framework establishes specific supervisory expectations for agentic AI, a critical emerging risk area for financial institutions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "2cb3ec4afd16e7c8e6eedf801ee5d6e52796baadaec8a03410860538e7e7c779",
+    "textChars": 2556,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:18:29.213Z",
+    "attempts": 1
+  }
+}

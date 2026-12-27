@@ -1,0 +1,62 @@
+{
+  "id": "e6941f32dd6e43e6",
+  "sourceId": "hkma",
+  "sourceName": "Hong Kong Monetary Authority",
+  "authority": "official",
+  "jurisdiction": "HK",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-4",
+  "title": "HKMA launches Project SAGE and establishes Expert Group for agentic finance",
+  "publishedAt": "2026-11-01T16:00:00.000Z",
+  "fetchedAt": "2026-12-27T23:17:35.003Z",
+  "status": "summarised",
+  "headline": "HKMA launches Project SAGE to govern agentic finance development",
+  "summary": "The Hong Kong Monetary Authority has launched Project SAGE to support the responsible adoption of agentic finance. The project focuses on four key areas: market development, agent identity verification, interoperability standards, and legal and regulatory frameworks. An Expert Group comprising financial institutions, technology providers, and academics has been established to support these initiatives.",
+  "why_it_matters": "This initiative provides a critical regulatory roadmap for managing the risks of autonomous AI agents in financial services, including liability and identity verification, which are essential considerations for Australian financial institutions exploring similar agentic technologies.",
+  "quotes": [
+    {
+      "text": "the HKMA launched Project SAGE, which stands for “ S ecuring A gentic Finance with G overnance and E nablement ”, to enable practical applications of agentic finance, while ensuring governance framework is in place.",
+      "supports": "summary"
+    },
+    {
+      "text": "Exchange views on legal and regulatory considerations arising from agentic finance, including governance arrangement, liability, consumer protection.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "HK"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 4,
+    "significance_reason": "The HKMA is setting a precedent for the formal governance of agentic AI in finance, addressing complex issues like agent identity and liability.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4b97fb5c8928cbf982aaaaed286a7e863f38790ff9f9258c61582730c9ba1cf3",
+    "textChars": 3082,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:18:19.757Z",
+    "attempts": 1
+  }
+}

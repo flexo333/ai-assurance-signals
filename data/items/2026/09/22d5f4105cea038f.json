@@ -1,0 +1,61 @@
+{
+  "id": "22d5f4105cea038f",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/the-fria-is-coming-assess-ai-connectors-not-just-ai-systems",
+  "title": "The FRIA is coming: Assess AI connectors, not just AI systems",
+  "publishedAt": "2026-09-21T20:13:35.720Z",
+  "fetchedAt": "2026-12-27T23:17:35.003Z",
+  "status": "summarised",
+  "headline": "Assessing AI Connectors and Data Access Layers in Governance Frameworks",
+  "summary": "Current AI governance programs often focus on model risk and regulatory obligations while overlooking the permissions of the connectors that link AI to enterprise data. These connectors determine what information an AI system can retrieve, combine, and expose across internal repositories. Failing to assess these access layers creates a significant gap in privacy and security oversight.",
+  "why_it_matters": "Organisations must shift their assessment focus from just the AI model to the permissions of the connector layer to effectively manage privacy and confidentiality risks, particularly as they prepare for EU AI Act compliance.",
+  "quotes": [
+    {
+      "text": "But many assessments remain focused on the AI system itself rather than the connector and retrieval layer that determines what the system can access, combine and expose.",
+      "supports": "summary"
+    },
+    {
+      "text": "In practice, the permissions assigned to the connector often matter more than the model architecture itself.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "EU"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights a critical oversight in current AI risk assessment practices that impacts compliance with emerging regulatory frameworks.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "5d9902fc5669b386b7235a1fc8ac81b95d8a324a55aff3b115ae6247c2c24c09",
+    "textChars": 1914,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:18:38.199Z",
+    "attempts": 2
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "c37a5e3d08a0b3dc",
+  "sourceId": "iapp",
+  "sourceName": "IAPP (International Association of Privacy Professionals)",
+  "authority": "news",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://iapp.org/news/a/as-the-eu-debates-the-kids-act-brazil-is-already-enforcing-one",
+  "title": "As the EU debates the KIDS Act, Brazil is already enforcing one",
+  "publishedAt": "2026-09-28T17:50:11.671Z",
+  "fetchedAt": "2026-12-27T23:17:35.003Z",
+  "status": "summarised",
+  "headline": "Brazil's Digital ECA and the EU KIDS Act: Comparative AI and Safety Regulation",
+  "summary": "Brazil is currently enforcing the Digital Statute of Children and Adolescents (Digital ECA), which mandates transparency reporting for platforms with over one million users under 18. This legislation, which took effect in March 2026, includes specific provisions for AI chatbots and bans on addictive design. Meanwhile, the European Commission has proposed the EU KIDS Act, which similarly seeks to establish age-based access rules and safety-by-design duties.",
+  "why_it_matters": "Organisations operating globally must navigate diverging regulatory approaches to AI safety and age-gating, as Brazil's established enforcement framework provides a practical case study for the compliance obligations currently being debated in the EU.",
+  "quotes": [
+    {
+      "text": "Both texts reverse the burden of proof, ban addictive design by name, prohibit self-declared age, cover artificial intelligence chatbots and threaten revenue-based fines",
+      "supports": "summary"
+    },
+    {
+      "text": "As Europe is starting its ordinary legislative procedure, Brazil is already litigating the questions Europe is about to raise.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [
+    {
+      "date": "2026-03-17",
+      "what": "Digital ECA took effect",
+      "quote": "took effect 17 March 2026"
+    }
+  ],
+  "classification": {
+    "item_kind": "legislation",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "EU",
+      "OTHER"
+    ],
+    "theme": "policy-legislation",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Highlights the emergence of stringent global regulatory frameworks for AI safety and child protection that set precedents for compliance and enforcement.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7f4d3e085b3d438bf19066ee9a53e9857218ad52153e52e44d28035dfcbc3014",
+    "textChars": 1632,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:18:33.604Z",
+    "attempts": 1
+  }
+}

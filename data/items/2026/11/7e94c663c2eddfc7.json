@@ -1,0 +1,61 @@
+{
+  "id": "7e94c663c2eddfc7",
+  "sourceId": "hkma",
+  "sourceName": "Hong Kong Monetary Authority",
+  "authority": "official",
+  "jurisdiction": "HK",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261117-3",
+  "title": "Report on “From Assistance to Autonomy: A.I. Adoption, Governance, and Compliance in Hong Kong’s Financial Services Industry”",
+  "publishedAt": "2026-11-16T16:00:00.000Z",
+  "fetchedAt": "2026-12-27T23:17:34.704Z",
+  "status": "summarised",
+  "headline": "HKIMR report on AI adoption, governance and compliance in financial services",
+  "summary": "The Hong Kong Institute for Monetary and Financial Research released a report examining the adoption of Generative and agentic AI within the financial services sector. The study highlights that 90% of surveyed institutions have adopted or plan to adopt Generative AI, while agentic AI adoption is also increasing. The report identifies ongoing industry challenges, specifically regarding AI explainability and security, and provides considerations for responsible AI implementation.",
+  "why_it_matters": "The report provides critical benchmarks for financial institutions on the shift toward agentic AI and highlights that explainability and security remain the primary barriers to responsible adoption in the sector.",
+  "quotes": [
+    {
+      "text": "The report underscores sustained momentum for GenA.I. adoption in Hong Kong’s financial services industry, with current or planned adoption reaching 90%, up from 75% in 2025.",
+      "supports": "summary"
+    },
+    {
+      "text": "There are still challenges hindering the further adoption of GenA.I. and agentic A.I., such as concerns regarding explainability and security.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "evaluation-research",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "HK"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides empirical data on AI adoption trends and governance challenges in a major financial hub, relevant for benchmarking Australian financial institutions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "7.4",
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8c08c7e02488c1027cd64acd8285bb87dcf5d679506517ed7a514a13c021f5da",
+    "textChars": 4108,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:18:15.252Z",
+    "attempts": 1
+  }
+}

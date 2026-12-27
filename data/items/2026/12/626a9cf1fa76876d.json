@@ -1,0 +1,61 @@
+{
+  "id": "626a9cf1fa76876d",
+  "sourceId": "deepmind",
+  "sourceName": "Google DeepMind",
+  "authority": "lab",
+  "jurisdiction": "INTL",
+  "paywalled": false,
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "publishedAt": "2026-12-27T14:50:31.000Z",
+  "fetchedAt": "2026-12-27T23:17:37.897Z",
+  "status": "summarised",
+  "headline": "Google DeepMind updates policy and safeguards for Gemini against cryptanalysis misuse",
+  "summary": "Google DeepMind is updating its Generative AI Prohibited Use Policy and rolling out safeguards on its latest Gemini models to prevent users from breaking widely used cryptographic schemes or weakening cryptographic hardness assumptions. The updates follow a US government advisory urging accelerated migration to post-quantum encryption and are designed to avoid disrupting defensive cybersecurity work, education, and academic research.",
+  "why_it_matters": "Frontier AI labs are implementing explicit use-case restrictions and model safeguards to prevent the misuse of AI for cryptanalysis, while attempting to preserve legitimate developer workflows for post-quantum migration.",
+  "quotes": [
+    {
+      "text": "we will be updating our Generative AI Prohibited Use Policy to make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.",
+      "supports": "summary"
+    },
+    {
+      "text": "we’ve taken great care to minimize the impact of our new safeguards on defensive security, education, and other parts of science.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL",
+      "US"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "Represents a notable policy update and safeguard deployment by a major frontier lab targeting AI-accelerated cryptanalysis risks, aligning with international cybersecurity advisories.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "c5dabf1193d2bb727f4b4fe6e3ce0260877d5320b5d16019c9df5ad6dff84bde",
+    "textChars": 3247,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:17:50.557Z",
+    "attempts": 2
+  }
+}

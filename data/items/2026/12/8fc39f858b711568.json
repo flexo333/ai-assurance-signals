@@ -1,0 +1,62 @@
+{
+  "id": "8fc39f858b711568",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/could-ai-build-a-smarter-ai-by-2027-and-what-would-that-mean-for-white-collar-jobs",
+  "title": "Could AI build a smarter AI by 2027, and what would that mean for white-collar jobs?",
+  "publishedAt": "2026-12-27T11:55:48.998Z",
+  "fetchedAt": "2026-12-27T23:17:35.298Z",
+  "status": "summarised",
+  "headline": "Anthropic tests safeguards on recursive self-improvement as AI speeds R&D",
+  "summary": "Anthropic is utilizing AI to accelerate its research and development, with internal projections suggesting models could perform white-collar work by mid-2027. Amid concerns over rapid development, the company recently trialled a two-week restriction on using a frontier model to build more capable AI to ensure human oversight. Independent assessments confirm that improvements in model capabilities on defined tasks are proceeding rapidly.",
+  "why_it_matters": "For Australian organisations with high rates of AI adoption, future systems may handle substantial multi-day project work rather than just isolated tasks, requiring businesses to focus on productivity gains and human accountability rather than headcount growth.",
+  "quotes": [
+    {
+      "text": "Anthropic, the company behind Claude, is already using AI to accelerate its research and development. Internal projections reported by the Financial Times suggest that this process could produce models capable of performing economically valuable white-collar work by the middle of 2027.",
+      "supports": "summary"
+    },
+    {
+      "text": "For Australian businesses, the interesting question is not simply how many jobs AI could replace. It is how much more productive a business could become with the same number of employees, and whether organisations will be able to grow without increasing their headcount at the same rate.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "safety-framework",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Highlights frontier AI lab self-governance measures, trials on slowing recursive self-improvement, and implications for white-collar productivity in high-adoption markets like Australia.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "6.2",
+      "6.4",
+      "7.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "e96e4e604a6709a56e956d455a0dbde0e5ba3834a75eaa55b411b28995ac680e",
+    "textChars": 4433,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-27T23:18:00.483Z",
+    "attempts": 1
+  }
+}
