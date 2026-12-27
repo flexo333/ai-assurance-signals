@@ -6,13 +6,14 @@
 // sources keep the feed description only). Returns raw items for the
 // Actions-side processor (summarise + ground + commit). No LLM calls here.
 
-import { get, robotsFor, USER_AGENT } from "./lib/http.js";
+import { get, getBytes, robotsFor, USER_AGENT } from "./lib/http.js";
 import { parseFeedItems, isAllowed, feedType, discoverFeedLinks, newestItem, parseSitemap, selectSitemapEntries, extractListingLinks, reconcileUrlDate } from "./lib/feed-pure.js";
 import { parseCitizenSpaceItems, parseCsBody } from "./lib/citizen-space.js";
 import { buildLegislationQueryUrl, parseODataPage, parseLegislationTitles, isLegislationAppShell, DEFAULT_LEGISLATION_API, DEFAULT_COLLECTIONS } from "./lib/legislation.js";
 import { isAiRelated, passesMustMatch } from "./lib/keywords.js";
 import { cleanUrl, itemId, sha256, truncate } from "./lib/text-pure.js";
 import { extractMainText, extractStandfirst, extractTitle, pagePublished } from "./lib/extract.js";
+import { findPdfLink, extractPdfText } from "./lib/pdf.js";
 
 const MAX_TEXT_CHARS = 20_000;
 const MAX_ITEMS_PER_SOURCE = 15;
@@ -429,6 +430,18 @@ async function listSource(src, { since, known }) {
 }
 
 // Phase B: fetch + extract the article for one selected candidate.
+const MIN_PDF_CHARS = 200; // less is a scan or a cover sheet: keep the page text
+
+/** Text of the PDF a page links to (`pdf_link` sources), or null to keep the page's own text. */
+async function linkedPdfText(src, page) {
+  if (!src.pdf_link || src.paywalled) return null;
+  const url = findPdfLink(page.body, page.url, src.pdf_link);
+  if (!url || !isAllowed((await robotsFor(url)).parsed, USER_AGENT, url)) return null;
+  const pdf = await getBytes(url);
+  const text = pdf.ok ? await extractPdfText(pdf.bytes) : "";
+  return text.length >= MIN_PDF_CHARS ? text : null;
+}
+
 async function fetchCandidate(c) {
   const src = c.src;
   let text = c.summary || "";
@@ -460,6 +473,11 @@ async function fetchCandidate(c) {
       if (ex.text && ex.text.length > text.length) {
         text = ex.text;
         textSource = "article";
+      }
+      const pdf = await linkedPdfText(src, page);
+      if (pdf) {
+        text = pdf;
+        textSource = extractMethod = "pdf";
       }
     } else {
       extractMethod = `http-${page.status}`;
@@ -503,9 +521,10 @@ async function fetchSeed(seed, src) {
     textSource = "standfirst";
     extractMethod = "standfirst";
   } else {
-    text = ex.text || "";
-    textSource = "article";
-    extractMethod = ex.method;
+    const pdf = await linkedPdfText(src, page);
+    text = pdf || ex.text || "";
+    textSource = pdf ? "pdf" : "article";
+    extractMethod = pdf ? "pdf" : ex.method;
   }
   text = truncate(text, MAX_TEXT_CHARS);
   return {

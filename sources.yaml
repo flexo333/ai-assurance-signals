@@ -30,6 +30,9 @@
 #   include       regex a URL/title must match (method: sitemap | listing | citizen-space | legislation)
 #   exclude       regex that rejects a URL/title, case-insensitive (sitemap | listing | citizen-space | legislation)
 #   hosts         extra hostnames the source publishes on (seed URLs, #31)
+#   pdf_link      URL regex: read the item's text from the first matching PDF link on
+#                 its page (same host), for pages that hold only a title and date
+#                 (method: feed, and seeds). Falls back to the page text (#64)
 #   max_pages     pages checked per run (method: sitemap | listing | legislation, default 25);
 #                 for page sources the AI keyword check runs on the page BODY
 #   status        active (default) | blocked | pending — blocked sources are listed on
@@ -1045,10 +1048,11 @@ sources:
     # Press releases and speeches, plus circulars, guidelines and consultations
     # (#64). The last three feeds sit on www.hkma.gov.hk but their items link
     # to brdr.hkma.gov.hk (e.g. the Oct 2026 "Responsible Adoption of AI"
-    # circular). Those pages carry only the title and date, with the text in
-    # a PDF the extractor can't read yet, so they come in headline-only. The
-    # feeds have no descriptions, so the AI keyword check runs on titles.
+    # circular). Those pages carry only the title and date, so the text is
+    # read from the PDF they link to. The feeds have no descriptions, so the
+    # AI keyword check runs on titles.
     hosts: [brdr.hkma.gov.hk]
+    pdf_link: /doc-ldg/docId/getPdf/
     feeds:
       - https://www.hkma.gov.hk/eng/other-information/rss/rss_press-release.xml
       - https://www.hkma.gov.hk/eng/other-information/rss/rss_speeches.xml
