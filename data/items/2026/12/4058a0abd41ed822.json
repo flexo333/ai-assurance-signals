@@ -1,0 +1,62 @@
+{
+  "id": "4058a0abd41ed822",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501",
+  "title": "AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027",
+  "publishedAt": "2026-12-28T18:42:07.000Z",
+  "fetchedAt": "2026-12-29T02:38:11.840Z",
+  "status": "summarised",
+  "headline": "Expert predictions for AI governance, risks and work design in 2027",
+  "summary": "This article outlines four expert predictions for AI developments in 2027, focusing on governance challenges, workplace disruption, cyber security risks, and economic inequalities caused by token-based pricing. It highlights that the central question will shift from adoption to cost, accountability, and workflow changes. Leaders are advised to prioritise practical, permissible use cases and robust human oversight over mere technological ambition.",
+  "why_it_matters": "Organisations must move beyond hype and focus on operationalising responsible AI by establishing clear accountability, managing agent access, and safeguarding junior staff training against overreliance.",
+  "quotes": [
+    {
+      "text": "In 2027, the question will shift from “should we use AI?” to “what does it cost, who checks its work, who’s responsible, and how will work need to change?”",
+      "supports": "summary"
+    },
+    {
+      "text": "And use AI responsibly: give agents only the access they need, and make sure a person answers for what they do.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "prediction",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Provides valuable strategic commentary and forward-looking risk analysis for organisational leaders and risk professionals navigating AI adoption.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "5.1",
+      "5.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "ae448bc51b8e09d6953638e724fb0f3315dc41d12e474263b6921ef3fc459899",
+    "textChars": 5846,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-29T02:38:20.790Z",
+    "attempts": 1
+  }
+}

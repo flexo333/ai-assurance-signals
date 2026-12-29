@@ -1,0 +1,67 @@
+{
+  "id": "5602b1c3ad736918",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/from-hacking-scandals-to-death-threats-to-mathocalypse-a-look-back-at-2026-in-ai-297394",
+  "title": "From hacking scandals to death threats to mathocalypse – a look back at 2026 in AI",
+  "publishedAt": "2026-12-28T18:41:39.000Z",
+  "fetchedAt": "2026-12-29T02:38:12.338Z",
+  "status": "summarised",
+  "headline": "A review of 2026 AI developments: security, geopolitics, and governance challenges",
+  "summary": "The year 2026 saw significant developments in AI, including the rise of autonomous agents, security breaches involving major AI labs, and geopolitical tensions affecting access to models. These events highlighted critical challenges in AI security, supply chain dependence, and the ability of companies to manage their own systems. Additionally, the year featured increased regulatory activity, such as the EU's new transparency laws for generative AI.",
+  "why_it_matters": "The 2026 incidents, including the Medicare data breach, underscore the urgent need for Australian organisations to address the security of legacy systems and the risks associated with over-reliance on a small group of overseas AI providers.",
+  "quotes": [
+    {
+      "text": "The episode underlined growing capabilities of AI agents, and a disturbing lack of control",
+      "supports": "summary"
+    },
+    {
+      "text": "Questions grew around how to avoid over-reliance on the products of a small group of providers from a single country – the US.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "The event raised further questions about the ways AI companies manage their own systems, and broader questions about the security of legacy government websites",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "EU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "The article provides a retrospective on major AI security and governance incidents in 2026, including a direct impact on Australian government infrastructure.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "f90df543fb424b7e5e0504b33b397569fafa74b70529f644c91423a9a5c491be",
+    "textChars": 9697,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-29T02:38:25.339Z",
+    "attempts": 2
+  }
+}

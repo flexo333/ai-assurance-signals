@@ -1,0 +1,59 @@
+{
+  "id": "40763b184b8baf18",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/in-2027-space-agencies-are-preparing-for-space-exploration-that-prioritizes-people-299178",
+  "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
+  "publishedAt": "2026-12-28T17:07:50.000Z",
+  "fetchedAt": "2026-12-29T02:38:12.120Z",
+  "status": "summarised",
+  "headline": "Space agencies and private firms test autonomous AI systems for deep space missions",
+  "summary": "In 2027, space agencies and private companies are testing autonomous spacecraft systems to manage operations in environments where communication delays with Earth make human control difficult. The AstroForge Autonomy-1 mission will evaluate an AI system called Solo, designed to manage spacecraft operations independently after deployment. These developments highlight the need for human-centered design to ensure astronauts can effectively interact with and oversee autonomous systems during long-duration missions.",
+  "why_it_matters": "The shift toward autonomous spacecraft systems necessitates robust governance frameworks to manage human-machine interaction, ensuring that automated decision-making remains transparent and that human operators retain appropriate control during critical operations.",
+  "quotes": [
+    {
+      "text": "The spacecraft will test an artificial intelligence system called Solo, which is designed to manage operations without receiving commands from Earth after deployment.",
+      "supports": "summary"
+    },
+    {
+      "text": "Space agencies and engineers will need to decide when humans should remain in control, how automated systems communicate their decisions, and how astronauts can recognize and respond when those systems behave unexpectedly.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "other",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "standards-frameworks",
+    "audiences": [
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 2,
+    "significance_reason": "The article discusses the integration of autonomous AI in high-stakes environments, highlighting critical human-machine interaction and safety governance challenges.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "5.2",
+      "7.3",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "8c54a740830fbd63472c3aeb6f56059cd0cc6cd14074c7c0fa1490c80935a978",
+    "textChars": 9173,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-29T02:38:39.330Z",
+    "attempts": 1
+  }
+}

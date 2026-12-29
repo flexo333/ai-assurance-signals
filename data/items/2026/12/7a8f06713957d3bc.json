@@ -1,0 +1,58 @@
+{
+  "id": "7a8f06713957d3bc",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/bots-are-writing-5-star-reviews-heres-how-to-spot-the-fakes-297637",
+  "title": "Bots are writing 5-star reviews. Here’s how to spot the fakes",
+  "publishedAt": "2026-12-28T18:42:40.000Z",
+  "fetchedAt": "2026-12-29T02:38:11.564Z",
+  "status": "summarised",
+  "headline": "Generative AI and the proliferation of fake online product reviews",
+  "summary": "Generative artificial intelligence models can now generate persuasive, human-sounding product reviews with artificial enthusiasm and spelling mistakes. Studies show that people struggle to distinguish AI-generated reviews from genuine human reviews, often rating fabricated content as human. This manipulation distorts online marketplaces, risks consumer trust, and requires platforms and consumers to adopt better detection strategies.",
+  "why_it_matters": "As AI-generated fake reviews erode consumer trust in digital marketplaces, organisations and platforms face increasing pressure to verify user authenticity and maintain reliable recommendation systems.",
+  "quotes": [
+    {
+      "text": "Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes.",
+      "supports": "summary"
+    },
+    {
+      "text": "If shoppers cannot separate genuine recommendations from manufactured praise, honest reviewers and businesses lose credibility too.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 1,
+    "significance_reason": "An analytical commentary highlighting the proliferation of AI-generated fake reviews and consumer risks, referencing ACCC guidance without establishing new regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "81db46857916fd34a069caa9ec45c033a24e2d109e8b0977199e562241804024",
+    "textChars": 4758,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-29T02:38:16.042Z",
+    "attempts": 1
+  }
+}
