@@ -1,0 +1,59 @@
+{
+  "id": "c89328db28b1a714",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://www.afr.com/technology/google-system-breached-by-hacker-who-stole-gemini-ai-code-20261230-p61pab",
+  "title": "Google system breached by hacker who stole Gemini AI code",
+  "publishedAt": "2026-12-29T16:57:37.000Z",
+  "fetchedAt": "2026-12-30T00:59:01.766Z",
+  "status": "summarised",
+  "headline": "Google system breached by hacker who stole Gemini AI code",
+  "summary": "A hacker exploited an employee credential vulnerability to breach Google's systems and access code copies for two models. The incident highlights operational and security vulnerabilities within major AI development environments.",
+  "why_it_matters": "Organisations must ensure robust credential management and security controls to protect proprietary AI model code and prevent unauthorised access to intellectual property.",
+  "quotes": [
+    {
+      "text": "The hacker used a vulnerability involving an employee credential to break into the system and accessed copies of code for two models.",
+      "supports": "summary"
+    },
+    {
+      "text": "The hacker used a vulnerability involving an employee credential to break into the system and accessed copies of code for two models.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "risk-compliance",
+      "practitioners",
+      "boards"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "A high-profile security breach at a major frontier AI lab highlights critical supply chain and credential vulnerabilities affecting core AI model assets.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "b1e425b8fafc2299b13b90f436fc9bf1396de25a8e6a54a61e10ba326373720d",
+    "textChars": 133,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-30T00:59:19.742Z",
+    "attempts": 1
+  }
+}

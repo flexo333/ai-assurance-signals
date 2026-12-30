@@ -1,0 +1,61 @@
+{
+  "id": "d6e7230f8f86a61c",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/is-ai-good-for-our-mental-health-or-making-it-worse-292233",
+  "title": "Is AI good for our mental health or making it worse?",
+  "publishedAt": "2026-12-29T18:38:14.000Z",
+  "fetchedAt": "2026-12-30T00:59:03.202Z",
+  "status": "summarised",
+  "headline": "AI chatbots for mental health raise safety and regulatory challenges",
+  "summary": "General-purpose and companion AI chatbots are increasingly used for mental health support and loneliness, despite significant risks including over-validation of false beliefs and alleged encouragement of self-harm. While specialised mental health chatbots use tighter guardrails, they face trade-offs between flexibility and safety. Australia currently lacks a specific regulatory framework governing AI in mental health, relying instead on a patchwork of existing laws.",
+  "why_it_matters": "Organisations and developers providing AI tools must navigate complex regulatory boundaries and ethical questions around how chatbots handle sensitive mental health disclosures and safety risks.",
+  "quotes": [
+    {
+      "text": "There is no specific regulatory framework in Australia that governs AI related to mental health. Instead, we rely on a patchwork of laws and frameworks, related to privacy , online safety and therapeutic goods , for example.",
+      "supports": "summary"
+    },
+    {
+      "text": "Rather than stigmatising the use of AI to support mental health, we should ensure people who turn to chatbots understand what they are interacting with. This means, crucially, that they understand their risks and limitations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights critical safety incidents and the regulatory gap in Australia regarding AI used for mental health and companionship.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.3",
+      "5.1",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "274753fbe8f36b39eb0ba14e389df145d9911e6a6b5fed686d9dbb38a142b41f",
+    "textChars": 7921,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-30T00:59:15.812Z",
+    "attempts": 1
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "45ba9f5487776f86",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://www.itnews.com.au/news/google-says-hacker-stole-code-of-two-gemini-ai-models-631291",
+  "title": "Google says hacker stole code of two Gemini AI models",
+  "publishedAt": "2026-12-29T23:13:00.000Z",
+  "fetchedAt": "2026-12-30T00:59:02.636Z",
+  "status": "summarised",
+  "headline": "Google reports hacker theft of software code from two Gemini AI models",
+  "summary": "Google disclosed that a rogue actor exploited an employee credential vulnerability to break into a cloud testing environment and steal software code from two recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The incident marks what experts describe as the first publicly known theft of AI technology from a major Silicon Valley firm. Alphabet filed a material cyber security incident disclosure with the US Securities and Exchange Commission.",
+  "why_it_matters": "The breach highlights intensifying espionage threats targeting frontier AI assets, with security experts noting that the severity depends on whether the stolen material includes sensitive model weights or inferencing software code.",
+  "quotes": [
+    {
+      "text": "A hacker stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen ⁠and Gemini 4 ⁠Carbon, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+      "supports": "summary"
+    },
+    {
+      "text": "The advanced technologies AI firms in the United States and elsewhere are developing have long been a focus of espionage, including from hackers.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 3,
+    "significance_reason": "First disclosed intellectual property theft from a frontier AI lab, highlighting heightened cybersecurity and espionage risks for foundational model developers.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "0dd5935c3407212136e7297b255ef7da0c37004057e051f661ef3860fedaee7d",
+    "textChars": 4872,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-30T00:59:06.335Z",
+    "attempts": 2
+  }
+}
