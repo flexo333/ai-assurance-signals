@@ -1,0 +1,64 @@
+{
+  "id": "d225d736695c73ce",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/ai-proves-to-be-a-mixed-blessing-for-australia-s-high-rise-apartment-owners-chris-griffith",
+  "title": "AI proves to be a mixed blessing for Australia’s high rise apartment owners",
+  "publishedAt": "2026-12-30T10:46:54.024Z",
+  "fetchedAt": "2026-12-31T00:41:34.571Z",
+  "status": "summarised",
+  "headline": "Risks of AI-generated legal and strata documentation in Australia",
+  "summary": "Australian strata owners and prospective buyers are increasingly using AI tools to process complex property documents, leading to instances of inaccurate legal claims and administrative errors. Industry experts warn that AI models often hallucinate, cite repealed legislation, or provide information from incorrect jurisdictions. While AI can assist in summarising dense financial or maintenance records, professionals caution that it is not a substitute for expert legal advice and requires rigorous human verification.",
+  "why_it_matters": "Organisations and individuals must implement strict verification processes when using AI for document analysis to mitigate the risks of misinformation, legal errors, and potential privacy breaches associated with public AI models.",
+  "quotes": [
+    {
+      "text": "General AI models aren't trained on relevant state body corporate legislation, the Body Corporate and Community Management Act and its regulation modules, and they can produce answers that are outdated, drawn from other jurisdictions, or simply invented.",
+      "supports": "summary"
+    },
+    {
+      "text": "Owners should treat anything AI produces as a prompt for further verification, not a final answer.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Sensitive or personal information shouldn't be entered into public AI tools, given privacy considerations.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Highlights practical risks of AI hallucination and data privacy in administrative and legal contexts for Australian property owners.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "3.1",
+      "5.1"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7b8ccd4e3cca50fff2dc6fc92a72fbc81de65401042c5f5f854ff9c9ddb6a629",
+    "textChars": 6884,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-31T00:42:09.169Z",
+    "attempts": 1
+  }
+}

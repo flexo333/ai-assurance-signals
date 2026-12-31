@@ -1,0 +1,67 @@
+{
+  "id": "c010c29d63c4837a",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/security/googles-gemini-4-code-was-stolen-over-christmas-and-one-unanswered-question-decides-how-much-trouble-were-in",
+  "title": "Google's Gemini 4 code was stolen over Christmas, and one unanswered question decides how much trouble we're in",
+  "publishedAt": "2026-12-30T22:58:51.056Z",
+  "fetchedAt": "2026-12-31T00:41:34.791Z",
+  "status": "summarised",
+  "headline": "Google confirms theft of Gemini 4 code from testing environment",
+  "summary": "Google reported that an intruder accessed a standalone testing environment on 24 and 25 December 2026, exfiltrating code related to its Gemini 4 Hydrogen and Carbon models. While Google stated there is no evidence of model tampering or user data access, it has not confirmed whether the model weights were stolen. The incident has raised concerns among security experts regarding the potential for unrestricted use of the models if the weights were compromised.",
+  "why_it_matters": "The potential theft of frontier AI model weights necessitates that organisations using AI for sensitive operations implement independent monitoring and robust internal security controls rather than relying solely on vendor-provided safety filters.",
+  "quotes": [
+    {
+      "text": "The intruder got in on 24 and 25 December through a vulnerability involving an employee credential, and took code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "supports": "summary"
+    },
+    {
+      "text": "Add your own monitoring around any AI tool that touches sensitive work, so you aren't relying on the vendor's filters alone.",
+      "supports": "why_it_matters"
+    },
+    {
+      "text": "Google hasn't said whether the model weights went too. That's the question that matters, because a criminal with the weights could run a private copy of Gemini and strip out its safety controls.",
+      "supports": "summary"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US",
+      "INTL"
+    ],
+    "theme": "frontier-labs",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 4,
+    "significance_reason": "The incident involves the potential exfiltration of frontier AI model weights, which poses significant operational and security risks for organisations relying on these models for critical functions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "7387e336990a25b2f33f7673771738c0b4bba27296f18464465cf9bf7c367e1f",
+    "textChars": 14117,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-31T00:41:46.354Z",
+    "attempts": 1
+  }
+}

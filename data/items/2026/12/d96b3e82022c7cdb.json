@@ -1,0 +1,61 @@
+{
+  "id": "d96b3e82022c7cdb",
+  "sourceId": "hkma",
+  "sourceName": "Hong Kong Monetary Authority",
+  "authority": "official",
+  "jurisdiction": "HK",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3",
+  "title": "Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience",
+  "publishedAt": "2026-12-29T16:00:00.000Z",
+  "fetchedAt": "2026-12-31T00:41:34.148Z",
+  "status": "summarised",
+  "headline": "HKMA Joint Task Force releases guidance on AI-driven cyber risks for financial sector",
+  "summary": "The Hong Kong Monetary Authority's Joint Task Force on A.I.-driven Cyber Risks has published a practice guide for managing AI cyber risks and a catalogue of AI-based cyber defence use cases. These resources aim to assist financial institutions in adopting an 'A.I. versus A.I.' strategy for cyber security. The initiative follows a series of seminars involving over 6,000 participants from across the banking, insurance, and capital market sectors.",
+  "why_it_matters": "The guidance provides a structured framework for financial institutions to manage AI-related cyber threats, offering a model for cross-sector collaboration that Australian financial entities can adapt to enhance their own cyber resilience.",
+  "quotes": [
+    {
+      "text": "Practice Guide for Addressing A.I.-driven Cyber Risks , which collates sound practices, based on members’ expertise and experience, that financial institutions can adopt across the end-to-end cyber risk management lifecycle",
+      "supports": "summary"
+    },
+    {
+      "text": "Uplifting cyber resilience is a collective effort. We would like to express gratitude to Task Force members, especially the workstream co-leads, for turning their deep expertise into resources for the public good.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "HK"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 3,
+    "significance_reason": "Provides concrete, sector-specific guidance on AI-driven cyber risk management and defensive AI strategies for financial institutions.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "4.2",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "4d8ceb5f2011d529281529081365ac74caa2052495f654092a10595123ca1d17",
+    "textChars": 2274,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-31T00:42:13.516Z",
+    "attempts": 1
+  }
+}

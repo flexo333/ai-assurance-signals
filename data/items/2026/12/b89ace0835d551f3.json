@@ -1,0 +1,62 @@
+{
+  "id": "b89ace0835d551f3",
+  "sourceId": "itwire",
+  "sourceName": "iTWire",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://itwire.com/business-it-news/data/sony-says-it-can-train-ai-on-your-playstation-life-and-australians-dont-get-an-off-switch",
+  "title": "Sony says it can train AI on your PlayStation life, and Australians don't get an off switch",
+  "publishedAt": "2026-12-31T00:29:49.350Z",
+  "fetchedAt": "2026-12-31T00:41:34.450Z",
+  "status": "summarised",
+  "headline": "Sony updates PlayStation privacy policy to allow AI training without opt-out",
+  "summary": "Sony updated PlayStation's Australian privacy policy to permit the use of player personal information for training artificial intelligence and machine learning models. The policy took effect in September but was communicated to players in December emails without offering an AI opt-out mechanism. Australian users lack the data objection rights available to users in the UK, European Economic Area and Switzerland.",
+  "why_it_matters": "The lack of meaningful consent mechanisms or opt-out switches for consumer hardware highlights significant gaps in current Australian privacy regulation regarding AI training on personal data.",
+  "quotes": [
+    {
+      "text": "PlayStation's Australian privacy policy now says Sony can use your personal information to build new technologies, \"including developing and training artificial intelligence and machine learning models\".",
+      "supports": "summary"
+    },
+    {
+      "text": "The Australian page has no section on Australian rights at all. It gives us a request form, an email address and a street address in London.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "UK",
+      "EU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Highlights widespread consumer data harvesting for AI training by major platforms and tests the adequacy of Australian privacy guidance.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "fa23976c44cab2e34dd5558c89678fa6781c0ec15c05008f9004487e122b0bdb",
+    "textChars": 15170,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-31T00:41:43.192Z",
+    "attempts": 1
+  }
+}

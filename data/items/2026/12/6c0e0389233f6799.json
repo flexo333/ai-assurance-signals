@@ -1,0 +1,59 @@
+{
+  "id": "6c0e0389233f6799",
+  "sourceId": "afr",
+  "sourceName": "Australian Financial Review",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": true,
+  "url": "https://www.afr.com/technology/anthropic-pulls-hidden-tracking-code-after-user-backlash-20261231-p61pfu",
+  "title": "Anthropic pulls hidden tracking code after user backlash",
+  "publishedAt": "2026-12-30T19:07:51.000Z",
+  "fetchedAt": "2026-12-31T00:41:32.849Z",
+  "status": "summarised",
+  "headline": "Anthropic removes covert tracking code following user feedback",
+  "summary": "Anthropic implemented a tool described as a fraud prevention test that collected user security settings. This information was covertly transmitted back to the company without user awareness.",
+  "why_it_matters": "The incident highlights the critical importance of transparency and user consent in AI product development, particularly when security-related telemetry is involved.",
+  "quotes": [
+    {
+      "text": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
+      "supports": "summary"
+    },
+    {
+      "text": "The tool, described as a fraud prevention test, gathered details including users’ security settings and covertly sent that information back to Anthropic.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "incident",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "INTL"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "Demonstrates a failure in transparency and data handling practices for a major AI provider, relevant to Australian organisations assessing vendor risk.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.1",
+      "7.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a669dad46de626caf3ac922b9692f0034ddc1a6d170c7b56216160ecf5e93b57",
+    "textChars": 153,
+    "textSource": "feed",
+    "extractMethod": null,
+    "analysedAt": "2026-12-31T00:41:50.167Z",
+    "attempts": 2
+  }
+}

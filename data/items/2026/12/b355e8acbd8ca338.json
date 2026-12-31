@@ -1,0 +1,61 @@
+{
+  "id": "b355e8acbd8ca338",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/how-ai-fake-news-can-shape-our-health-system-if-we-let-it-291661",
+  "title": "How AI fake news can shape our health system – if we let it",
+  "publishedAt": "2026-12-30T18:38:18.000Z",
+  "fetchedAt": "2026-12-31T00:41:33.367Z",
+  "status": "summarised",
+  "headline": "Risks of AI-generated misinformation and errors in health systems",
+  "summary": "AI-generated misinformation and fabricated references are increasingly appearing in government health reports and clinical documentation. This 'AI slop' risks contaminating the evidence base used to train future health AI models, potentially leading to systemic medical errors. The article highlights that once misinformation enters training data, it becomes difficult to distinguish from legitimate evidence.",
+  "why_it_matters": "Organisations deploying AI in health must implement rigorous human-in-the-loop verification processes for AI-generated content to prevent the propagation of errors into clinical records and future training datasets.",
+  "quotes": [
+    {
+      "text": "The next generation of health AI will learn from, and look things up in, this same tainted body of evidence. So today’s AI slop is tomorrow’s training data.",
+      "supports": "summary"
+    },
+    {
+      "text": "Health services should require human review before AI takes actions affecting care, and give clinicians and patients a simple way to report problems.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU",
+      "US"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 3,
+    "significance": 2,
+    "significance_reason": "Highlights critical systemic risks in health AI deployment and the need for robust verification frameworks in clinical settings.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "3.1",
+      "5.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.1-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "9211efe7aad717ceb099b59d09c6ed5972e883ec716367017d242129bcee72dd",
+    "textChars": 7513,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2026-12-31T00:42:04.586Z",
+    "attempts": 1
+  }
+}
