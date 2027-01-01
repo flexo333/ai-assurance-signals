@@ -175,10 +175,6 @@
           "score": 1.924
         },
         {
-          "id": "216c4d6c6fbf9bb8",
-          "score": 1.66
-        },
-        {
           "id": "c10c08f1b073c5af",
           "score": 1.652
         }
@@ -195,6 +191,13 @@
           "score": 4.037,
           "also": [
             "4fae191b246968dd"
+          ]
+        },
+        {
+          "id": "7e94c663c2eddfc7",
+          "score": 3.088,
+          "also": [
+            "216c4d6c6fbf9bb8"
           ]
         },
         {
@@ -220,13 +223,13 @@
         {
           "id": "88493000c790fc01",
           "score": 1.726
-        },
-        {
-          "id": "9817b1d7b68dc473",
-          "score": 1.642
         }
       ],
       "more": [
+        {
+          "id": "9817b1d7b68dc473",
+          "score": 1.642
+        },
         {
           "id": "cd5324fda45577a1",
           "score": 1.63
@@ -240,7 +243,7 @@
           "score": 0.69
         }
       ],
-      "overflow": 3
+      "overflow": 4
     },
     {
       "id": "news-commentary",
@@ -441,9 +444,9 @@
     }
   ],
   "counts": {
-    "candidates": 101,
+    "candidates": 102,
     "stories": 92,
-    "summarised": 99,
+    "summarised": 100,
     "headlineOnly": 2
   },
   "publishedAt": "2026-11-20T04:17:00.000Z",

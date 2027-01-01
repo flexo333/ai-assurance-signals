@@ -6,24 +6,27 @@
   },
   "topSignals": [
     {
+      "id": "4e6c11f8cd1c9114",
+      "score": 4.778,
+      "also": [
+        "29e14a4f14e8fa23"
+      ]
+    },
+    {
+      "id": "da5bf0b4fe98a1c8",
+      "score": 4.33
+    },
+    {
       "id": "0d57384f88e6abd8",
       "score": 4.245
     },
     {
+      "id": "d0822635c93559ae",
+      "score": 3.773
+    },
+    {
       "id": "b79f3ae1e52917df",
       "score": 3.742
-    },
-    {
-      "id": "b76b11a1199f73b7",
-      "score": 3.576
-    },
-    {
-      "id": "1dc99b611b2499a3",
-      "score": 3.53
-    },
-    {
-      "id": "42a9ef36a983152f",
-      "score": 3.19
     }
   ],
   "sections": [
@@ -68,6 +71,10 @@
       "title": "Frontier Labs",
       "items": [
         {
+          "id": "1dc99b611b2499a3",
+          "score": 3.53
+        },
+        {
           "id": "7a1cd32307fdcbaa",
           "score": 2.949
         },
@@ -94,13 +101,13 @@
         {
           "id": "e80312ced00a18ef",
           "score": 2.419
-        },
-        {
-          "id": "570fe3204556675e",
-          "score": 2.115
         }
       ],
       "more": [
+        {
+          "id": "570fe3204556675e",
+          "score": 2.115
+        },
         {
           "id": "3f20ef10e3e9bd63",
           "score": 1.966
@@ -142,7 +149,7 @@
           "score": 0.763
         }
       ],
-      "overflow": 10
+      "overflow": 11
     },
     {
       "id": "international",
@@ -164,6 +171,14 @@
       "title": "Financial Services",
       "items": [
         {
+          "id": "b76b11a1199f73b7",
+          "score": 3.576
+        },
+        {
+          "id": "42a9ef36a983152f",
+          "score": 3.19
+        },
+        {
           "id": "94ee28b93f9d2d83",
           "score": 2.71
         },
@@ -174,10 +189,6 @@
         {
           "id": "e9e144fc152f3259",
           "score": 2.671
-        },
-        {
-          "id": "29e14a4f14e8fa23",
-          "score": 2.04
         },
         {
           "id": "b6756c0a180ee554",
@@ -225,9 +236,9 @@
     }
   ],
   "counts": {
-    "candidates": 40,
-    "stories": 39,
-    "summarised": 40,
+    "candidates": 43,
+    "stories": 41,
+    "summarised": 43,
     "headlineOnly": 0
   },
   "publishedAt": "2026-10-16T04:17:00.000Z",

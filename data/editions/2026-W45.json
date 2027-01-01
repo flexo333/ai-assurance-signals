@@ -14,6 +14,13 @@
       "score": 4.46
     },
     {
+      "id": "e6941f32dd6e43e6",
+      "score": 3.919,
+      "also": [
+        "b5f05f7f42e3da38"
+      ]
+    },
+    {
       "id": "024d2db8de557f9d",
       "score": 3.656,
       "also": [
@@ -23,10 +30,6 @@
     {
       "id": "fbaa86a829ad59fd",
       "score": 3.62
-    },
-    {
-      "id": "5f32b4f33b09d9e1",
-      "score": 3.482
     }
   ],
   "sections": [
@@ -136,21 +139,13 @@
       "overflow": 16
     },
     {
-      "id": "international",
-      "title": "International",
-      "items": [
-        {
-          "id": "b5f05f7f42e3da38",
-          "score": 2.493
-        }
-      ],
-      "more": [],
-      "overflow": 0
-    },
-    {
       "id": "financial-services",
       "title": "Financial Services",
       "items": [
+        {
+          "id": "5f32b4f33b09d9e1",
+          "score": 3.482
+        },
         {
           "id": "fd7c0d5357abdac4",
           "score": 3.482
@@ -181,13 +176,13 @@
         {
           "id": "d1aad8494c71669d",
           "score": 1.775
-        },
-        {
-          "id": "0f2dab0bdf2dd49d",
-          "score": 1.48
         }
       ],
       "more": [
+        {
+          "id": "0f2dab0bdf2dd49d",
+          "score": 1.48
+        },
         {
           "id": "1134c11889daac69",
           "score": 1.48
@@ -217,7 +212,7 @@
           "score": 0.457
         }
       ],
-      "overflow": 5
+      "overflow": 6
     },
     {
       "id": "news-commentary",
@@ -318,9 +313,9 @@
     }
   ],
   "counts": {
-    "candidates": 73,
+    "candidates": 74,
     "stories": 65,
-    "summarised": 71,
+    "summarised": 72,
     "headlineOnly": 2
   },
   "publishedAt": "2026-11-06T04:17:00.000Z",

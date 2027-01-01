@@ -1,0 +1,145 @@
+{
+  "id": "2026-W53",
+  "window": {
+    "from": "2026-12-25T11:37:33.610Z",
+    "to": "2027-01-01T12:54:55.830Z"
+  },
+  "topSignals": [
+    {
+      "id": "c010c29d63c4837a",
+      "score": 3.662,
+      "also": [
+        "c89328db28b1a714",
+        "45ba9f5487776f86"
+      ]
+    },
+    {
+      "id": "d96b3e82022c7cdb",
+      "score": 3.036
+    },
+    {
+      "id": "cb942cffdfcae28a",
+      "score": 2.671
+    }
+  ],
+  "sections": [
+    {
+      "id": "frontier-labs",
+      "title": "Frontier Labs",
+      "items": [
+        {
+          "id": "626a9cf1fa76876d",
+          "score": 2.332
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
+    {
+      "id": "financial-services",
+      "title": "Financial Services",
+      "items": [
+        {
+          "id": "ba4780584e06acff",
+          "score": 0.504
+        }
+      ],
+      "more": [],
+      "overflow": 0
+    },
+    {
+      "id": "news-commentary",
+      "title": "News & Commentary",
+      "items": [
+        {
+          "id": "5602b1c3ad736918",
+          "score": 2.353,
+          "also": [
+            "d7b30ab133e1cb7f"
+          ]
+        },
+        {
+          "id": "b89ace0835d551f3",
+          "score": 2.129
+        },
+        {
+          "id": "d6e7230f8f86a61c",
+          "score": 2.002
+        },
+        {
+          "id": "8fc39f858b711568",
+          "score": 1.87
+        },
+        {
+          "id": "b355e8acbd8ca338",
+          "score": 1.402
+        },
+        {
+          "id": "20992b4b0f36939a",
+          "score": 1.311
+        },
+        {
+          "id": "6c0e0389233f6799",
+          "score": 1.284
+        },
+        {
+          "id": "646938a5768f4479",
+          "score": 1.247
+        }
+      ],
+      "more": [
+        {
+          "id": "d225d736695c73ce",
+          "score": 1.226
+        },
+        {
+          "id": "40763b184b8baf18",
+          "score": 1.158
+        },
+        {
+          "id": "4058a0abd41ed822",
+          "score": 0.664
+        },
+        {
+          "id": "f1f6b0443e4b1f4a",
+          "score": 0.646
+        },
+        {
+          "id": "7a8f06713957d3bc",
+          "score": 0.565
+        }
+      ],
+      "overflow": 5
+    }
+  ],
+  "counts": {
+    "candidates": 21,
+    "stories": 18,
+    "summarised": 20,
+    "headlineOnly": 1
+  },
+  "publishedAt": "2027-01-01T12:54:55.830Z",
+  "intro": {
+    "sentences": [
+      {
+        "text": "Australian financial services firms and company directors must urgently strengthen cyber resilience and treat it as a core responsibility amid escalating risks driven by rapid artificial intelligence advances.",
+        "cites": [
+          "cb942cffdfcae28a"
+        ]
+      },
+      {
+        "text": "To address these threats, organisations using artificial intelligence for sensitive operations should implement independent monitoring and robust internal security controls rather than relying solely on vendor-provided safety filters following recent frontier model security incidents.",
+        "cites": [
+          "c010c29d63c4837a"
+        ]
+      },
+      {
+        "text": "Additionally, financial institutions can adapt structured frameworks and cross-sector collaboration models from overseas regulators to enhance their own cyber defence and resilience.",
+        "cites": [
+          "d96b3e82022c7cdb"
+        ]
+      }
+    ],
+    "model": "models/gemini-3.5-flash-lite"
+  }
+}
