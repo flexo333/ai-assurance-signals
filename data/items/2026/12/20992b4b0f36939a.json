@@ -1,0 +1,61 @@
+{
+  "id": "20992b4b0f36939a",
+  "sourceId": "conversation-au",
+  "sourceName": "The Conversation (AU, AI)",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://theconversation.com/how-long-will-i-live-doc-ai-may-one-day-tell-you-291453",
+  "title": "How long will I live, doc? AI may one day tell you",
+  "publishedAt": "2026-12-31T19:08:52.000Z",
+  "fetchedAt": "2027-01-01T00:57:42.914Z",
+  "status": "summarised",
+  "headline": "How AI mortality prediction models work in health care and their risks",
+  "summary": "Researchers are developing artificial intelligence models to predict mortality risks using patient data to help clinicians tailor care plans. While clinical trials show promise in identifying high-risk patients, the technology faces significant challenges such as potential over-reliance by clinicians, algorithmic bias across diverse populations, and error amplification.",
+  "why_it_matters": "Organisations deploying clinical AI must ensure rigorous validation and guardrails against over-reliance and bias, as errors in mortality predictions can lead to inappropriate treatment withdrawals or reinforced training loops.",
+  "quotes": [
+    {
+      "text": "AI has the capacity to much more accurately predict when someone will die. This can be in different settings, including in the ICU or emergency department",
+      "supports": "summary"
+    },
+    {
+      "text": "Imagine AI makes a mistake and wrongly identifies someone as high risk. The doctors overtrust AI and won’t offer a potentially beneficial treatment.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "commentary",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "news-commentary",
+    "audiences": [
+      "practitioners",
+      "risk-compliance",
+      "boards"
+    ],
+    "au_relevance": 2,
+    "significance": 2,
+    "significance_reason": "An analytical overview highlighting clinical AI deployment risks, evaluation challenges, and Australian trial contexts without introducing new binding regulatory obligations.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "1.3",
+      "5.1",
+      "7.3"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "a63d33ab88b93dfa8a6aae360c26fbad268bc17e1284461600e6420c75a3d4e0",
+    "textChars": 6828,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2027-01-01T00:57:48.057Z",
+    "attempts": 2
+  }
+}

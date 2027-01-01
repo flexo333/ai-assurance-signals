@@ -1,0 +1,60 @@
+{
+  "id": "cb942cffdfcae28a",
+  "sourceId": "asic",
+  "sourceName": "Australian Securities and Investments Commission",
+  "authority": "official",
+  "jurisdiction": "AU-federal",
+  "sector": "financial-services",
+  "paywalled": false,
+  "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/cyber-preparedness-and-resilience",
+  "title": "Cyber preparedness and resilience",
+  "publishedAt": "2026-12-22T00:00:00.000Z",
+  "fetchedAt": "2027-01-01T00:57:42.593Z",
+  "status": "summarised",
+  "headline": "ASIC urges cyber uplift for financial services as AI accelerates threats",
+  "summary": "The Australian Securities and Investments Commission has urged financial services firms, critical service operators and company directors to urgently strengthen cyber resilience amid escalating risks driven by rapid AI advances. Throughout 2026, ASIC has shared messages, resources and Australian Signals Directorate guidance to reinforce security measures. Regulators highlight key readiness questions for leaders regarding critical services, dependencies, incident response plans, and system access restrictions.",
+  "why_it_matters": "Financial services organisations and their boards must treat cyber resilience as a core responsibility and actively test their readiness against AI-accelerated threats, aligning with Australian regulator and signals directorate expectations.",
+  "quotes": [
+    {
+      "text": "The cyber risk environment is escalating, driven by rapid advances in AI, putting a premium on cyber preparedness and resilience.",
+      "supports": "summary"
+    },
+    {
+      "text": "Cyber resilience is a core responsibility of financial services licensees and their boards.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": true,
+    "jurisdictions": [
+      "AU"
+    ],
+    "theme": "financial-services",
+    "audiences": [
+      "boards",
+      "risk-compliance"
+    ],
+    "au_relevance": 3,
+    "significance": 3,
+    "significance_reason": "Direct regulatory guidance from ASIC targeting financial services boards and licensees regarding AI-accelerated cyber threats and resilience.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.5"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "3a33b35aa72190788390496804775c27798c150046a5b46694faeff76f0259d5",
+    "textChars": 3691,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2027-01-01T00:57:59.432Z",
+    "attempts": 1
+  }
+}
