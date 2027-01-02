@@ -1,0 +1,65 @@
+{
+  "id": "345dc8e95a4e51c4",
+  "sourceId": "itnews",
+  "sourceName": "iTnews",
+  "authority": "news",
+  "jurisdiction": "AU-federal",
+  "paywalled": false,
+  "url": "https://www.itnews.com.au/news/nsa-identifies-vulnerablecryptographic-algorithms-631301",
+  "title": "NSA identifies vulnerable cryptographic algorithms",
+  "publishedAt": "2027-01-01T09:05:00.000Z",
+  "fetchedAt": "2027-01-02T00:57:56.388Z",
+  "status": "summarised",
+  "headline": "NSA names encryption algorithms vulnerable to AI-assisted codebreaking",
+  "summary": "The US National Security Agency publicly identified specific cryptographic algorithms, including P-256 and DSA, that are vulnerable to new AI-assisted discoveries. The announcement provides an explicit road map to help organisations prioritise their migration to more resilient forms of encryption. Major tech companies and AI labs have already begun moving away from these algorithms and restricting advanced cryptographic research.",
+  "why_it_matters": "Organisations must accelerate their migration away from vulnerable cryptographic algorithms identified by the NSA to protect their data against advancing AI-assisted codebreaking capabilities.",
+  "quotes": [
+    {
+      "text": "The US National Security Agency has publicly identified the cryptographic algorithms it saw as ⁠vulnerable to ⁠new AI-assisted discoveries, urging organisations to quickly ditch them in favour of newer and more robust forms of encryption.",
+      "supports": "summary"
+    },
+    {
+      "text": "The explicit identification of vulnerable algorithms follows a more cryptic announcement made on December 2 in which the NSA said AI companies had discovered a \"significant threat\" to encryption, without identifying which algorithms were at risk.",
+      "supports": "summary"
+    },
+    {
+      "text": "The agency singled out algorithms based on P-256, a specific curve and an associated set of parameters that are used, among other things, to ⁠encrypt the traffic between internet users and many of the websites they visit.",
+      "supports": "why_it_matters"
+    }
+  ],
+  "dates_mentioned": [],
+  "classification": {
+    "item_kind": "regulator-guidance",
+    "is_financial_services": false,
+    "jurisdictions": [
+      "US",
+      "INTL"
+    ],
+    "theme": "regulator-guidance",
+    "audiences": [
+      "boards",
+      "risk-compliance",
+      "practitioners"
+    ],
+    "au_relevance": 1,
+    "significance": 4,
+    "significance_reason": "Direct identification of globally relied-upon cryptographic algorithms vulnerable to AI-assisted discovery, prompting urgent infrastructure and security migration across the digital economy.",
+    "is_consultation": false,
+    "closing_date": null,
+    "risks": [
+      "2.2",
+      "6.4"
+    ],
+    "closing_date_quote": null
+  },
+  "provenance": {
+    "model": "models/gemini-3.5-flash-lite",
+    "promptVersion": 5,
+    "sourceSha256": "113cc9009c32935194cbaef9d67c1a60d5352436f8fef2463fe57d1d226fb942",
+    "textChars": 4159,
+    "textSource": "article",
+    "extractMethod": "readability",
+    "analysedAt": "2027-01-02T00:57:58.973Z",
+    "attempts": 1
+  }
+}
